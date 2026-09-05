@@ -1,0 +1,30 @@
+{
+  "trade_indices": [
+    0,
+    28,
+    168,
+    202
+  ],
+  "trades": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      140
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "candidate_count": 323,
+  "threshold": 35,
+  "solver_returncode": 0,
+  "elapsed_wall_seconds": 30.048538749997533
+}

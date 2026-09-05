@@ -1,0 +1,44 @@
+{
+  "command": [
+    "cadical",
+    "--report",
+    "--stats",
+    "--no-colors",
+    "-t",
+    "600",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.witness",
+    "-o",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.simplified.cnf",
+    "-e",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.extension",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.cnf"
+  ],
+  "elapsed_seconds": 600.067,
+  "finished_utc": "2026-09-05T18:04:45.554028+00:00",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "peak_combined_rss_bytes": 354467840,
+  "process_group": 43616,
+  "process_usage": [
+    {
+      "cpu_percent": 0.1,
+      "pid": 43607,
+      "rss_bytes": 33128448
+    },
+    {
+      "cpu_percent": 94.2,
+      "pid": 43616,
+      "rss_bytes": 259358720
+    }
+  ],
+  "proof_bytes": 0,
+  "proof_limit_bytes": 250000000,
+  "return_code": 0,
+  "solver_pid": 43616,
+  "started_utc": "2026-09-05T17:54:45.508702+00:00",
+  "stop_reason": null,
+  "supervisor_pid": 43607,
+  "updated_utc": "2026-09-05T18:04:45.143574+00:00",
+  "wall_seconds": 600
+}

@@ -1,0 +1,16 @@
+{
+  "certificate_scope": "No new UNSAT claim; an original-CNF proof bridge remains necessary.",
+  "clauses": 217005,
+  "cnf_bytes": 3224869,
+  "cnf_sha256": "01e0d4c80f600ae0246772860f013a7f3177b1fbed32ead658f735cbaee7c9db",
+  "extension_clauses_restored": 78352,
+  "remaining_clauses": 138653,
+  "source_artifact_hashes": {
+    "cnf": "c93c00211ccd2f285b6207839115514e8c56530a945e3705ee089379fcea5199",
+    "extension_stack": "0e328b91aec9aa82b4e5773d12257ca9d14abb8a1ab3e1942bf2236bc57fea0f",
+    "simplified_cnf": "20294a8d7a410b153ceaf5b5d32a8430d18da66472ab3b88c0727cf911bdb9c8"
+  },
+  "source_result": "research/binary-q-fano-plane/work/data/affine-compare-product-30.result.json",
+  "state_limit": "Restores clauses, not redundant learned clauses or search heuristic state.",
+  "variables": 24192
+}

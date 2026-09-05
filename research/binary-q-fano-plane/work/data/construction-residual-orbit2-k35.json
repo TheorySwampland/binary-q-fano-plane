@@ -1,0 +1,25 @@
+{
+  "threshold": 35,
+  "core_block_count": 280,
+  "candidate_count": 308,
+  "vertical_line_group_count": 34,
+  "status": "IMPOSSIBLE_BY_VERTICAL_LINE_COUNT",
+  "trades": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      140
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      41
+    ]
+  ]
+}

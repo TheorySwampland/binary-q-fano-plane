@@ -1,0 +1,20 @@
+{
+  "candidates_per_line": 24,
+  "clauses": 204121,
+  "cnf_sha256": "e166111f3b65b2e0a2743193d753c18b1737a2c4bc5bfd4ad2e2a15742cdfda1",
+  "determinant_counts": {
+    "1": 360,
+    "2": 360,
+    "3": 360
+  },
+  "graph_candidates": 8640,
+  "normalized_graph_basis": [
+    17,
+    2,
+    4
+  ],
+  "quotient_planes": 1080,
+  "remaining_lines": 2520,
+  "scope": "one prescribed geometric star; all scattered projections allowed",
+  "variables": 33840
+}

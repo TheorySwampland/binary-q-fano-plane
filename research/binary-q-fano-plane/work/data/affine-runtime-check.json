@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "cnf_sha256": "6642f3ff4fae6f869a53f303bc768802cec0a16af731686c6bf03f342cf0489e",
+      "elapsed_seconds": 0.117,
+      "kind": "sat",
+      "return_code": 10,
+      "stdout_has_status": false,
+      "witness_text": "s SATISFIABLE\nv 1 0\n"
+    },
+    {
+      "cnf_sha256": "ac42a371b5a124286c410ed5dfa2e3be7ee7d5b1feac6f08e7e1715f0c3669a8",
+      "elapsed_seconds": 0.119,
+      "independent_drat_check": "verified",
+      "kind": "unsat",
+      "return_code": 20,
+      "stdout_has_status": false,
+      "witness_text": "s UNSATISFIABLE\n"
+    }
+  ],
+  "scope": "One-variable SAT/UNSAT runtime branch smoke check only; no q-Fano result."
+}

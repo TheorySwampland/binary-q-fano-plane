@@ -1,0 +1,32 @@
+{
+  "field_polynomial_binary": "10011",
+  "domain_field_elements": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "graph_code_size": 256,
+  "fixed_scalar_trade_count": 32,
+  "fixed_scalar_compatible_pair_count": 16,
+  "fixed_scalar_clique_count": {
+    "1": 32,
+    "2": 16,
+    "3": 0,
+    "4": 0
+  },
+  "fixed_scalar_clique_example": {
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      28
+    ]
+  },
+  "elapsed_wall_seconds": 0.2762327920027019
+}

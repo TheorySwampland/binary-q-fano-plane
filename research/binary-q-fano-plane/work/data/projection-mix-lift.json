@@ -1,0 +1,39 @@
+{
+  "variables": 2880,
+  "clauses": 83522,
+  "time_limit_seconds": 30,
+  "elapsed_seconds": 0.41415391600094154,
+  "return_code": 20,
+  "limit_reason": null,
+  "status": "UNSAT_VERIFIED for this mixed projected cover",
+  "proof_check": {
+    "verified": true,
+    "return_code": 0,
+    "elapsed_seconds": 0.24020841600213316
+  },
+  "proof_bytes": 830453,
+  "compressed_proof_bytes": 319902,
+  "sha256": {
+    "projection-mix-lift.cnf": "6ca544f06a812d1fcc3a66c293258b57396397613a459101f898597a570f7092",
+    "projection-mix-lift.drat": "3d989dd57fc240020ff4b726804819eabf565de919df52b81fb96907438958f5",
+    "projection-mix-lift.drat.gz": "322a2a37b7faf153b3a672bea1a2a60e027f032c2d58304aeec82d3e3fea4770"
+  },
+  "scope": "only this 240 det1 + 120 detomega projected cover",
+  "projection_witness": "projection-mix.json",
+  "normalized_plane_indices": [
+    0,
+    136
+  ],
+  "normalized_plane_bases": [
+    [
+      17,
+      2,
+      4
+    ],
+    [
+      33,
+      34,
+      8
+    ]
+  ]
+}

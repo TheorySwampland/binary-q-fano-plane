@@ -1,0 +1,45 @@
+{
+  "threshold": 35,
+  "core_block_count": 280,
+  "candidate_count": 308,
+  "vertical_line_group_count": 35,
+  "variable_count": 308,
+  "clause_count": 3622,
+  "solver_returncode": 20,
+  "elapsed_wall_seconds": 0.013576707999163773,
+  "status": "UNSAT_VERIFIED",
+  "trades": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      140
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "proof_check": {
+    "returncode": 0,
+    "verified": true,
+    "elapsed_wall_seconds": 0.04806874999849242
+  },
+  "retained_unsat_proof": {
+    "path": "construction-residual-0-k35.drat.gz",
+    "compression": "gzip",
+    "uncompressed_bytes": 148,
+    "compressed_bytes": 127,
+    "uncompressed_sha256": "61dae38c91a35ff971bddc8c09db260f2574699f79927b327145438be74a6005",
+    "compressed_sha256": "9ec48eb2701477290274cabbda6525e57755e7c1872f63e1cf56520e7c4cc9db",
+    "cnf_sha256": "81552e1a221815e3f482ebddbecd75d06edce0cac93e01db641467ce4e70057a",
+    "lossless_roundtrip_checked": true
+  },
+  "equivalent_cnf": "construction-residual-0-k35.cnf"
+}

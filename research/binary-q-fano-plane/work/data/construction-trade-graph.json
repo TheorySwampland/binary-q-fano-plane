@@ -1,0 +1,36 @@
+{
+  "node_count": 480,
+  "edge_count": 11760,
+  "degree_histogram": {
+    "49": 480
+  },
+  "clique_count": {
+    "1": 480,
+    "2": 11760,
+    "3": 69120,
+    "4": 30720
+  },
+  "maximum_clique_size": 4,
+  "maximum_clique_count": 30720,
+  "maximum_clique_example": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      140
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "restricted_family_block_upper_bound": 315,
+  "enumeration_method": "Every clique is visited exactly once with strictly increasing node indices; child candidates are intersected with the new node's neighbors.",
+  "elapsed_wall_seconds": 0.3624045420001494
+}

@@ -69,3 +69,19 @@ UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python work
 取任意行列式为 \(a\in\mathbb F_4^*\) 的坐标变换，便将行列式一的完整类别映到类别 \(a\)，保持固定 spread。因此另外两个完整类别也被排除。
 
 一般固定 star 的设计可以从全部 \(1080\) 个非零行列式空间中混合选取 \(360\) 个，使每条非 spread 商线出现四次，再寻求相容的函数提升。当前证书没有覆盖这样的混合选集。自然的下一步是研究混合投影的交换结构，并求解允许全部候选图像的精确覆盖；即使这条分支全部排除，仍须研究没有 alpha 点的设计。
+
+后续确实找到了混合投影：沿一个 \(\mathbb F_4\) 超平面进行一百二十换一百二十的交换，得到行列式数量为 \(240+120\) 的合法四重覆盖。它的提升也有已检查的否定证书，详见 [混合行列式投影](projection-mix.md)。所以四重覆盖方程本身不能迫使单一行列式类别。
+
+## 允许全部商投影的搜索
+
+[`alpha_star_search.py`](alpha_star_search.py) 进一步允许全部 \(1080\) 个 scattered 商空间及其八种图像，共 \(8640\) 个候选块。程序直接在七维展开它们的线，得到 \(2520\) 个覆盖单元，每单元有 \(24\) 个候选；加上固定 star，恰覆盖全部 \(2667\) 条线。相同商投影的不同图像至多选一个。覆盖单元使用 [仿射搜索实现](affine_search.py) 的网格 exactly-one 编码，最终共 \(33840\) 个变量、\(204121\) 条子句。
+
+规范化只固定一个图块：\(\mathrm{GL}(3,4)\) 对 scattered 三维空间传递，并保持 spread；随后二元剪切消去该块的函数。因此固定首候选是无损的。候选完备性、规范化和同投影排斥经过另一条研究路线及其独立审查任务核对。这仍然只固定了上述明确 geometric star，不覆盖没有该 star 的设计。
+
+一次六十秒搜索返回 UNKNOWN，峰值合并 RSS 为 \(280494080\) 字节，没有得到构造或否定证书；结果见 [alpha-star-full-60.result.json](data/alpha-star-full-60.result.json)。为限制没有结论的证明轨迹体积，本次未写 DRAT。如果未来得到 SAT，代码将恢复全部块并调用完整七维验证器；没有证书的 UNSAT 则仍需要另行认证。
+
+从仓库根目录用尚不存在的新输出前缀复现：
+
+```sh
+UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/alpha_star_search.py --seconds 60 --output /private/tmp/alpha-star-fresh
+```

@@ -1,0 +1,90 @@
+{
+  "artifacts": {
+    "cnf": {
+      "bytes": 1642643,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf",
+      "sha256": "c93c00211ccd2f285b6207839115514e8c56530a945e3705ee089379fcea5199"
+    },
+    "extension_stack": {
+      "bytes": 1768668,
+      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension",
+      "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-product-30.extension",
+      "sha256": "0e328b91aec9aa82b4e5773d12257ca9d14abb8a1ab3e1942bf2236bc57fea0f",
+      "storage": "local temporary archive; excluded from repository"
+    },
+    "proof": {
+      "bytes": 75534645,
+      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat",
+      "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-product-30.drat",
+      "sha256": "dc1b5d138b9927177236d4fa1fd4268bd13799d9c04c9c4dc7b55d9cad874af7",
+      "storage": "local temporary archive; excluded from repository"
+    },
+    "simplified_cnf": {
+      "bytes": 2105911,
+      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf",
+      "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-product-30.simplified.cnf",
+      "sha256": "20294a8d7a410b153ceaf5b5d32a8430d18da66472ab3b88c0727cf911bdb9c8",
+      "storage": "local temporary archive; excluded from repository"
+    },
+    "witness": {
+      "bytes": 10,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
+    }
+  },
+  "checkpoint_limit": "Simplified CNF plus extension stack retain an equivalent residual problem, not the learned-clause database or search heuristic state. Any resumed SAT model must be reconstructed and globally verified.",
+  "command": [
+    "cadical",
+    "--report",
+    "--stats",
+    "--no-colors",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness",
+    "-o",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf",
+    "-e",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat"
+  ],
+  "elapsed_seconds": 30.054,
+  "finished_utc": "2026-09-05T17:50:59.914285+00:00",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "peak_combined_rss_bytes": 257458176,
+  "process_group": 40150,
+  "process_usage": [
+    {
+      "cpu_percent": 0.1,
+      "pid": 40148,
+      "rss_bytes": 33161216
+    },
+    {
+      "cpu_percent": 98.7,
+      "pid": 40150,
+      "rss_bytes": 224296960
+    }
+  ],
+  "proof_bytes": 75534645,
+  "proof_limit_bytes": 250000000,
+  "return_code": 0,
+  "solver_pid": 40150,
+  "started_utc": "2026-09-05T17:50:29.859945+00:00",
+  "statistics": {
+    "conflicts": 447427,
+    "decisions": 1831064,
+    "eliminated": 9467,
+    "fixed": 174,
+    "learned": 437058,
+    "propagations": 283542263,
+    "restarts": 22133,
+    "status_lines": []
+  },
+  "status": "unknown; no existence or nonexistence conclusion",
+  "stop_reason": "solver_wall_limit",
+  "supervisor_pid": 40148,
+  "updated_utc": "2026-09-05T17:50:59.607627+00:00",
+  "wall_seconds": 30
+}

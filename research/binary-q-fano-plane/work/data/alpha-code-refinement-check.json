@@ -1,0 +1,276 @@
+{
+  "formal_macwilliams_feasible_spectrum": {
+    "dual": [
+      1,
+      0,
+      0,
+      2,
+      469,
+      2436,
+      9787,
+      41526,
+      143757,
+      410216,
+      1022719,
+      2233170,
+      4282017,
+      7259324,
+      10880655,
+      14477942,
+      17215027,
+      18259632,
+      17215027,
+      14477942,
+      10880655,
+      7259324,
+      4282017,
+      2233170,
+      1022719,
+      410216,
+      143757,
+      41526,
+      9787,
+      2436,
+      469,
+      2,
+      0,
+      0,
+      1
+    ],
+    "primal": {
+      "0": 1,
+      "16": 97,
+      "18": 16,
+      "24": 14
+    },
+    "warning": "A formal enumerator only, not an actual code."
+  },
+  "hamming_obstruction": [
+    {
+      "ambient_size": 256,
+      "ball_union_lower_bound": 288,
+      "dimension": 5,
+      "distance_at_least": 3,
+      "length": 8
+    },
+    {
+      "ambient_size": 512,
+      "ball_union_lower_bound": 640,
+      "dimension": 6,
+      "distance_at_least": 3,
+      "length": 9
+    }
+  ],
+  "length_32_method_boundary": {
+    "dual": [
+      1,
+      0,
+      0,
+      28,
+      260,
+      1708,
+      7280,
+      25608,
+      81460,
+      221128,
+      505520,
+      1004404,
+      1761788,
+      2717764,
+      3685600,
+      4417968,
+      4693398,
+      4417968,
+      3685600,
+      2717764,
+      1761788,
+      1004404,
+      505520,
+      221128,
+      81460,
+      25608,
+      7280,
+      1708,
+      260,
+      28,
+      0,
+      0,
+      1
+    ],
+    "necessary_residual_parameters": [
+      [
+        18,
+        6,
+        7
+      ],
+      [
+        16,
+        6,
+        6
+      ],
+      [
+        14,
+        6,
+        5
+      ],
+      [
+        12,
+        6,
+        4
+      ]
+    ],
+    "primal": {
+      "0": 1,
+      "14": 64,
+      "16": 19,
+      "18": 16,
+      "20": 28
+    },
+    "warning": "A formal enumerator only; the tested residual and moment bounds do not exclude it."
+  },
+  "moment_contradiction": [
+    {
+      "equal_nonzero_column_pairs": 0,
+      "nonzero_columns": 34,
+      "sum_of_weight_polynomial": -1344
+    },
+    {
+      "equal_nonzero_column_pairs": 1,
+      "nonzero_columns": 34,
+      "sum_of_weight_polynomial": -1280
+    },
+    {
+      "equal_nonzero_column_pairs": 0,
+      "nonzero_columns": 33,
+      "sum_of_weight_polynomial": -448
+    }
+  ],
+  "q_fano_scope": "Alpha <=32 and non-alpha >=95, using the proved spanning focal bound 18; existence remains unresolved.",
+  "residual_exclusion": [
+    {
+      "griesmer_length_lower_bound": 17,
+      "obstruction": "Exact minimum 8; residual [9,5,>=4]; puncture to forbidden [8,5,>=3].",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 8,
+      "residual_length": 17,
+      "word_weight": 17
+    },
+    {
+      "griesmer_length_lower_bound": 16,
+      "obstruction": "Parity extension gives forbidden [17,6,>=8].",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 7,
+      "residual_length": 16,
+      "word_weight": 18
+    },
+    {
+      "griesmer_length_lower_bound": 16,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 7,
+      "residual_length": 15,
+      "word_weight": 19
+    },
+    {
+      "griesmer_length_lower_bound": 14,
+      "obstruction": "Exact minimum 6; residual gives forbidden [8,5,>=3].",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 6,
+      "residual_length": 14,
+      "word_weight": 20
+    },
+    {
+      "griesmer_length_lower_bound": 14,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 6,
+      "residual_length": 13,
+      "word_weight": 21
+    },
+    {
+      "griesmer_length_lower_bound": 13,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 5,
+      "residual_length": 12,
+      "word_weight": 22
+    },
+    {
+      "griesmer_length_lower_bound": 13,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 5,
+      "residual_length": 11,
+      "word_weight": 23
+    },
+    {
+      "griesmer_length_lower_bound": 10,
+      "obstruction": "Puncture to forbidden [9,6,>=3].",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 4,
+      "residual_length": 10,
+      "word_weight": 24
+    },
+    {
+      "griesmer_length_lower_bound": 10,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 4,
+      "residual_length": 9,
+      "word_weight": 25
+    },
+    {
+      "griesmer_length_lower_bound": 9,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 3,
+      "residual_length": 8,
+      "word_weight": 26
+    },
+    {
+      "griesmer_length_lower_bound": 9,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 3,
+      "residual_length": 7,
+      "word_weight": 27
+    },
+    {
+      "griesmer_length_lower_bound": 7,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 2,
+      "residual_length": 6,
+      "word_weight": 28
+    },
+    {
+      "griesmer_length_lower_bound": 7,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 2,
+      "residual_length": 5,
+      "word_weight": 29
+    },
+    {
+      "griesmer_length_lower_bound": 6,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 1,
+      "residual_length": 4,
+      "word_weight": 30
+    },
+    {
+      "griesmer_length_lower_bound": 6,
+      "obstruction": "Griesmer length contradiction.",
+      "residual_dimension": 6,
+      "residual_distance_at_least": 1,
+      "residual_length": 3,
+      "word_weight": 31
+    }
+  ],
+  "spanning_focal_proof": "spanning-refinement.md",
+  "unconditional_code_conclusion": [
+    "No projective binary [34,7,d>=16] code.",
+    "No projective binary [33,7,d>=15] code."
+  ]
+}

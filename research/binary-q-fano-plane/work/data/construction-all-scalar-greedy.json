@@ -1,0 +1,119 @@
+{
+  "node_count": 480,
+  "edge_count": 11760,
+  "degree_histogram": {
+    "49": 480
+  },
+  "greedy_trials": 200,
+  "greedy_best_trade_count": 4,
+  "greedy_best_trade_indices": [
+    284,
+    266,
+    69,
+    309
+  ],
+  "greedy_best_trades": [
+    [
+      9,
+      76
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      10,
+      21
+    ]
+  ],
+  "elapsed_wall_seconds": 1.728472333001264,
+  "packing_check": {
+    "partial_packing_valid": true,
+    "block_count": 302,
+    "covered_line_count": 2114,
+    "uncovered_line_count": 553,
+    "projection_rank_histogram": {
+      "1": 22,
+      "2": 56,
+      "3": 224
+    },
+    "is_complete_design": false,
+    "trades": [
+      {
+        "scalar": 9,
+        "coset_representative": 76
+      },
+      {
+        "scalar": 9,
+        "coset_representative": 10
+      },
+      {
+        "scalar": 3,
+        "coset_representative": 5
+      },
+      {
+        "scalar": 10,
+        "coset_representative": 21
+      }
+    ],
+    "skipped_rank_one_slots": [
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        34
+      ],
+      [
+        4,
+        24
+      ],
+      [
+        4,
+        29
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        33
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        32
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        28
+      ]
+    ],
+    "pure_addition_candidate_count": 3
+  }
+}

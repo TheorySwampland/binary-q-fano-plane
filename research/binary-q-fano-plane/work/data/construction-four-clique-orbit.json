@@ -1,0 +1,435 @@
+{
+  "all_four_clique_count": 30720,
+  "all_four_clique_scalar_multiplicity": [
+    2,
+    1,
+    1
+  ],
+  "every_four_clique_normalization_checked": true,
+  "normalized_pair": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      140
+    ]
+  ],
+  "normalized_four_clique_count": 128,
+  "normalization_fibre_size_histogram": {
+    "240": 128
+  },
+  "normalizing_generators": [
+    "add h_1",
+    "add h_2",
+    "add h_4",
+    "add h_8",
+    "Frobenius"
+  ],
+  "orbit_count": 4,
+  "orbits": [
+    {
+      "size": 64,
+      "representative_indices": [
+        0,
+        28,
+        168,
+        202
+      ],
+      "representative_trades": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          140
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "completion_runs": [
+        {
+          "threshold": 35,
+          "core_block_count": 280,
+          "candidate_count": 308,
+          "vertical_line_group_count": 35,
+          "variable_count": 308,
+          "clause_count": 3622,
+          "solver_returncode": 20,
+          "elapsed_wall_seconds": 0.013576707999163773,
+          "status": "UNSAT_VERIFIED",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "proof_check": {
+            "returncode": 0,
+            "verified": true,
+            "elapsed_wall_seconds": 0.04806874999849242
+          },
+          "retained_unsat_proof": {
+            "path": "construction-residual-0-k35.drat.gz",
+            "compression": "gzip",
+            "uncompressed_bytes": 148,
+            "compressed_bytes": 127,
+            "uncompressed_sha256": "61dae38c91a35ff971bddc8c09db260f2574699f79927b327145438be74a6005",
+            "compressed_sha256": "9ec48eb2701477290274cabbda6525e57755e7c1872f63e1cf56520e7c4cc9db",
+            "cnf_sha256": "81552e1a221815e3f482ebddbecd75d06edce0cac93e01db641467ce4e70057a",
+            "lossless_roundtrip_checked": true
+          },
+          "equivalent_cnf": "construction-residual-0-k35.cnf"
+        },
+        {
+          "threshold": 34,
+          "core_block_count": 280,
+          "candidate_count": 308,
+          "vertical_line_group_count": 35,
+          "variable_count": 972,
+          "clause_count": 6378,
+          "solver_returncode": 10,
+          "elapsed_wall_seconds": 0.013136583998857532,
+          "status": "SAT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "verification": {
+            "partial_packing_valid": true,
+            "block_count": 314,
+            "covered_line_count": 2198,
+            "uncovered_line_count": 469,
+            "projection_rank_histogram": {
+              "1": 34,
+              "2": 56,
+              "3": 224
+            },
+            "is_complete_design": false
+          }
+        }
+      ]
+    },
+    {
+      "size": 32,
+      "representative_indices": [
+        0,
+        28,
+        168,
+        216
+      ],
+      "representative_trades": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          140
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          40
+        ]
+      ],
+      "completion_runs": [
+        {
+          "threshold": 35,
+          "core_block_count": 280,
+          "candidate_count": 306,
+          "vertical_line_group_count": 34,
+          "status": "IMPOSSIBLE_BY_VERTICAL_LINE_COUNT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              40
+            ]
+          ]
+        },
+        {
+          "threshold": 34,
+          "core_block_count": 280,
+          "candidate_count": 306,
+          "vertical_line_group_count": 34,
+          "variable_count": 306,
+          "clause_count": 3588,
+          "solver_returncode": 10,
+          "elapsed_wall_seconds": 0.006649041002674494,
+          "status": "SAT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              40
+            ]
+          ],
+          "verification": {
+            "partial_packing_valid": true,
+            "block_count": 314,
+            "covered_line_count": 2198,
+            "uncovered_line_count": 469,
+            "projection_rank_histogram": {
+              "1": 34,
+              "2": 56,
+              "3": 224
+            },
+            "is_complete_design": false
+          }
+        }
+      ]
+    },
+    {
+      "size": 16,
+      "representative_indices": [
+        0,
+        28,
+        168,
+        217
+      ],
+      "representative_trades": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          140
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          41
+        ]
+      ],
+      "completion_runs": [
+        {
+          "threshold": 35,
+          "core_block_count": 280,
+          "candidate_count": 308,
+          "vertical_line_group_count": 34,
+          "status": "IMPOSSIBLE_BY_VERTICAL_LINE_COUNT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              41
+            ]
+          ]
+        },
+        {
+          "threshold": 34,
+          "core_block_count": 280,
+          "candidate_count": 308,
+          "vertical_line_group_count": 34,
+          "variable_count": 308,
+          "clause_count": 3652,
+          "solver_returncode": 10,
+          "elapsed_wall_seconds": 0.006776374997571111,
+          "status": "SAT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              41
+            ]
+          ],
+          "verification": {
+            "partial_packing_valid": true,
+            "block_count": 314,
+            "covered_line_count": 2198,
+            "uncovered_line_count": 469,
+            "projection_rank_histogram": {
+              "1": 34,
+              "2": 56,
+              "3": 224
+            },
+            "is_complete_design": false
+          }
+        }
+      ]
+    },
+    {
+      "size": 16,
+      "representative_indices": [
+        0,
+        28,
+        168,
+        222
+      ],
+      "representative_trades": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          140
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          46
+        ]
+      ],
+      "completion_runs": [
+        {
+          "threshold": 35,
+          "core_block_count": 280,
+          "candidate_count": 304,
+          "vertical_line_group_count": 34,
+          "status": "IMPOSSIBLE_BY_VERTICAL_LINE_COUNT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              46
+            ]
+          ]
+        },
+        {
+          "threshold": 34,
+          "core_block_count": 280,
+          "candidate_count": 304,
+          "vertical_line_group_count": 34,
+          "variable_count": 304,
+          "clause_count": 3524,
+          "solver_returncode": 10,
+          "elapsed_wall_seconds": 0.006727500000124564,
+          "status": "SAT",
+          "trades": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              140
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              7,
+              46
+            ]
+          ],
+          "verification": {
+            "partial_packing_valid": true,
+            "block_count": 314,
+            "covered_line_count": 2198,
+            "uncovered_line_count": 469,
+            "projection_rank_histogram": {
+              "1": 34,
+              "2": 56,
+              "3": 224
+            },
+            "is_complete_design": false
+          }
+        }
+      ]
+    }
+  ],
+  "restricted_family": "The 256 graph planes with pairwise compatible complete affine 8-to-14 trades, followed by arbitrary projection-rank-at-most-one blocks.",
+  "restricted_family_exact_maximum": 314
+}
