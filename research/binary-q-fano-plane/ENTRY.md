@@ -31,10 +31,16 @@ V=\mathbb F_2^7.
 ### 资源和权限
 
 * 资源：工作目录为 `research/binary-q-fano-plane/`；输入及来源说明见 [`input/README.md`](input/README.md)。
-* 权限：禁止互联网搜索。
+* 权限：禁止通过互联网搜索研究文献，以保持独立思考；允许联网查找工具文档及下载工具和依赖。
 * 预算：本机为 Mac mini，Apple M2（arm64，8 核 CPU：4 性能核、4 能效核），24 GB 统一内存、10 核 Apple GPU，macOS 26.5.2。内存与 CPU 由本机各任务共享。
-* 已有工具：本机已验证 Wolfram Language 15.0、Lean 4.33.1/Lake 和 uv 管理的 Python 3.14 可运行。Lean 可用于关键引理和证书的形式化核验；本 Unit 的 mathlib 与 Python 数学依赖尚未配置。
-* 可选补充：[PySAT](https://pysathq.github.io/docs/html/api/solvers.html) 的 CaDiCaL 后端用于精确覆盖约束，配合 [DRAT-trim](https://github.com/marijnheule/drat-trim) 检查所导出的 DRAT 无解证书；[SageMath](https://doc.sagemath.org/html/en/reference/) 用于有限域、子空间与群作用计算。这些补充工具尚未配置。
+* 工具参考：
+
+    * Wolfram Language（已安装）：符号运算、精确矩阵与组合计算。
+    * SageMath / GAP（已安装）：有限域、子空间与群计算。
+    * CaDiCaL（已安装）：SAT 求解器。
+    * PySAT（未安装，按需安装）：SAT 求解器的 Python 接口。
+    * DRAT-trim（已安装）：DRAT 无解证明检查。
+    * Lean / Lake（已安装）：形式化证明及项目构建。
 
 ## 问题界定
 
