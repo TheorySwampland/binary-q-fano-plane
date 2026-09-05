@@ -1,0 +1,21 @@
+{
+  "all_requested_processes_absent": true,
+  "checked_pids": [
+    14763,
+    14765
+  ],
+  "checked_utc": "2026-09-05T21:08:15.542396+00:00",
+  "command": [
+    "ps",
+    "-o",
+    "pid=,ppid=,pgid=,stat=,rss=,command=",
+    "-p",
+    "14763,14765"
+  ],
+  "native_state_retained": false,
+  "result_sha256": "7947f0a87ed734bbd41710bc08c8fdbbffbfcc5828112daf49ea1fd19646c881",
+  "return_code": 1,
+  "solver_process_reaped": true,
+  "stderr": "",
+  "stdout": ""
+}

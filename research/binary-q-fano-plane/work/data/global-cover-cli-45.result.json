@@ -1,0 +1,87 @@
+{
+  "children_cpu_seconds": 46.087491,
+  "command": [
+    "/private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5",
+    "--threads",
+    "1",
+    "--verb",
+    "3",
+    "--maxtime",
+    "45",
+    "--maxmatrixrows",
+    "20000",
+    "--maxmatrixcols",
+    "40000",
+    "--autodisablegauss",
+    "0",
+    "--dumpresult",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf"
+  ],
+  "coverage_matrix_initialized": true,
+  "elapsed_seconds": 45.615,
+  "external_stop_seconds": 49,
+  "finished_utc": "2026-09-05T21:20:44.624339+00:00",
+  "gaussian_activity": {
+    "column_cap_message": false,
+    "expected_matrix_selected_and_initialized": true,
+    "expected_matrix_shape": [
+      2646,
+      11178
+    ],
+    "initialized_matrix_ids": [
+      0
+    ],
+    "matrix_use_counts": [
+      1
+    ],
+    "positive_matrix_use_reported": true,
+    "row_cap_message": false,
+    "selected_matrices": [
+      {
+        "columns": 11178,
+        "literal_shape_context": [
+          "c [matrix] disabling SLS since matrix is found",
+          "   2646 x11178  density:0.0026  xorlen avg: 29.57"
+        ],
+        "matrix_id": 0,
+        "rows": 2646,
+        "source_line": 25
+      }
+    ]
+  },
+  "gaussian_activity_scope": "First matrix-initialization round only; IDs cannot link to later rounds.",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "native_state_retained": false,
+  "outer_limit_seconds": 50,
+  "peak_combined_rss_bytes": 367919104,
+  "probe_only": false,
+  "process_group": 20260,
+  "process_usage": [
+    {
+      "cpu_percent": 0.1,
+      "pid": 20258,
+      "rss_bytes": 37552128
+    },
+    {
+      "cpu_percent": 99.1,
+      "pid": 20260,
+      "rss_bytes": 330366976
+    }
+  ],
+  "proof_enabled": false,
+  "resource_note": "Child CPU includes the solver and ps sampler children; separate peak sum is a conservative bound, not a simultaneous measurement.",
+  "return_code": 15,
+  "run_config_sha256": "bb5a50c3249fe2c1ffb6040edf7ec749d6a201d2d06d689a6d328436315b6045",
+  "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",
+  "separate_peak_sum_upper_bound_bytes": 403488768,
+  "solver_pid": 20260,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 45,
+  "started_utc": "2026-09-05T21:19:59.010118+00:00",
+  "status": "UNKNOWN; no existence or nonexistence conclusion",
+  "stop_reason": null,
+  "supervisor_pid": 20258,
+  "updated_utc": "2026-09-05T21:20:44.522687+00:00"
+}

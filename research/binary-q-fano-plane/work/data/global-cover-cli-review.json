@@ -1,0 +1,120 @@
+{
+  "status": "PASS339: current runner, actual preflight diagnostic correction, full extended-DIMACS bytes, isolated CLI branches and linked formal gate",
+  "native_solver_called": false,
+  "source_or_prepared_input_modified": false,
+  "ordinary_cnf_body_identical": true,
+  "all_native_xor_rows_reconstructed": 2667,
+  "positive_xor_literals_rhs_one": true,
+  "extended_header_variables": 35419,
+  "extended_header_constraints": 183014,
+  "mock_branch_results": {
+    "UNKNOWN_initialized": {
+      "status": "UNKNOWN; no existence or nonexistence conclusion",
+      "coverage_matrix_initialized": true
+    },
+    "UNKNOWN_cross_round_id": {
+      "status": "UNKNOWN; no existence or nonexistence conclusion",
+      "coverage_matrix_initialized": false
+    },
+    "invalid_SAT": {
+      "status": "SAT response without a valid full candidate; no existence conclusion",
+      "coverage_matrix_initialized": true
+    },
+    "formal_gate_uninitialized": false,
+    "formal_gate_wrong_config_link": false,
+    "formal_gate_different_caps": false,
+    "formal_gate_valid": true,
+    "formal_rejects_archived_runner_hash": true,
+    "formal_rejects_corrupt_probe_snapshot": true
+  },
+  "mock_monitor_calls": 3,
+  "invalid_full_SAT_dump_retained_unchanged": true,
+  "stale_candidate_blocked_before_monitor": true,
+  "formal_guard_tests_start_no_monitor": true,
+  "geometric_validation_after_native_exit": true,
+  "geometric_validation_checks_all_sections": true,
+  "zero_or_one_space_after_x_parser_cases_passed": true,
+  "no_epoch_marker_does_not_certify_initialization": true,
+  "expected_shape_scope": "2646x11178 is the residual coverage matrix after the three true and 630 false substitutions, and the existing probe log independently confirms its selection and initialization. No formal-search result is audited here.",
+  "actual_probe_review": {
+    "one_initialization_epoch": true,
+    "selected_shape": [
+      2646,
+      11178
+    ],
+    "selected_and_initialized_matrix_id": 0,
+    "matrix_use_count": 1,
+    "return_code": 15,
+    "status": "UNKNOWN; no existence or nonexistence conclusion",
+    "elapsed_seconds": 0.126,
+    "children_cpu_seconds": 0.11604199999999999,
+    "runtime_elimination_calls_in_probe": 0,
+    "scope": "Initialization only; no claim of search-time Gaussian propagation.",
+    "changed_top_level_fields": [
+      "coverage_matrix_initialized",
+      "diagnostic_amendment",
+      "gaussian_activity"
+    ],
+    "all_native_statistics_and_config_unchanged": true,
+    "raw_result_sha256": "e4a72ee099a6fe584f955c6f69807cdee99d07978a147681115e8d29f345a044",
+    "corrected_result_sha256": "cf18fc7490058ce667b686d91a719107fb4124907383ef2e4816f5e79fefc89d",
+    "log_sha256": "f4e71760d551ddb531e061b700ba6aff309bc2ecc325e7cecc1e904ed6289c1c",
+    "executed_runner_snapshot_sha256": "f0d57782d74da1a4aaac3e78a4234c6fe565dd79dec81bba2a60d23368d5d894",
+    "corrected_parser_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a"
+  },
+  "actual_formal_configuration_checked_without_running": true,
+  "actual_formal_run_config_sha256": "bb5a50c3249fe2c1ffb6040edf7ec749d6a201d2d06d689a6d328436315b6045",
+  "source_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a",
+  "helper_sha256": "7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d",
+  "run_config_sha256": "0763f8618680947148cbe7730af5dc4fa369a3ab5759f78cf2bab15ac11a4383",
+  "extended_dimacs_sha256": "55992879ce401c006a9528f0d9cc654052a6277c7fd688cacd0c0c09121aa37f",
+  "checker_source_sha256": "6e4030d05a9069fe6c5dcbe535bc12cf525624c63ac2b08869fcb5e667d6323e",
+  "cpu_seconds": 0.831211,
+  "peak_rss_bytes": 103612416,
+  "report_stage": "The retained executable checker covers the runner and preflight. formal_result_review is a later read-only log, hash and report comparison; no solver or mathematical computation was repeated.",
+  "formal_result_review": {
+    "status": "PASS: actual formal UNKNOWN result and Gaussian-activity scope agree with original evidence",
+    "method": "Read-only comparison of original log lines, diagnostic excerpts, result/config/termination hashes and the running-result prose in global-cover-cut.md.",
+    "log_sha256": "39c4692a409f0ec56bcc6b42560c01411690d0f6ccabd3c982457b2e6570804a",
+    "result_sha256": "d0ae59ea648697285253eef618f8047fbb028b4448f9b9e7ccae98eedc6bc531",
+    "run_config_sha256": "bb5a50c3249fe2c1ffb6040edf7ec749d6a201d2d06d689a6d328436315b6045",
+    "all_diagnostic_selected_lines_match_original_log": true,
+    "initialization_epoch_start_lines": [
+      23,
+      8542,
+      9678
+    ],
+    "first_epoch_statistics_line_span": [
+      619,
+      637
+    ],
+    "first_epoch_selected_shape": [
+      2646,
+      11178
+    ],
+    "first_epoch_runtime_shape": [
+      2031,
+      11178
+    ],
+    "first_epoch_elim_called_literal": "281K",
+    "first_epoch_num_props_literal": "40K",
+    "first_epoch_num_conflicts": 12232,
+    "matrix_ids_not_joined_across_epochs": true,
+    "abbreviated_values_not_claimed_as_exact_integers": true,
+    "native_final_conflicts": 186365,
+    "native_thread_time_literal": "45.39",
+    "elapsed_wall_seconds": 45.615,
+    "children_cpu_seconds_including_sampler": 46.087491,
+    "sampled_combined_peak_rss_bytes": 367919104,
+    "separate_peak_sum_upper_bound_bytes": 403488768,
+    "native_return_code": 15,
+    "status_from_native_result": "UNKNOWN; no existence or nonexistence conclusion",
+    "monitor_stop_reason": null,
+    "worker_reaped": true,
+    "termination_record_confirms_both_pids_absent": true,
+    "candidate_and_validation_artifacts_absent": true,
+    "scope": "The full unrestricted model with lossless three-block normalization was searched; Gaussian inference ran on its intended coverage matrix. UNKNOWN proves neither existence nor nonexistence.",
+    "review_launched_solver": false,
+    "review_recomputed_geometry_or_rank": false
+  }
+}

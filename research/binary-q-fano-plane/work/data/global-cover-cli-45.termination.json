@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-09-05T21:21:31.682750+00:00",
+  "result_sha256": "d0ae59ea648697285253eef618f8047fbb028b4448f9b9e7ccae98eedc6bc531",
+  "log_sha256": "39c4692a409f0ec56bcc6b42560c01411690d0f6ccabd3c982457b2e6570804a",
+  "solver_pid": 20260,
+  "supervisor_pid": 20258,
+  "native_exit_code": 15,
+  "wrapper_exit_code": 0,
+  "solver_process_reaped": true,
+  "post_completion_check": {
+    "command": "ps -p 20258,20260 -o pid=,ppid=,state=,rss=,comm=",
+    "exit_code": 1,
+    "stdout": "",
+    "both_pids_absent": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "Syntax, JSON parsing, existing local documentation links, current native-run hash chain, independent checker binding and literal selected log lines. No solver or rank rerun.",
+  "checked": {
+    "python": 6,
+    "json": 22,
+    "markdown": 14,
+    "local_links": 235
+  },
+  "formal_run_source_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a",
+  "formal_run_result_sha256": "d0ae59ea648697285253eef618f8047fbb028b4448f9b9e7ccae98eedc6bc531",
+  "cpu_seconds": 0.596583,
+  "peak_rss_bytes": 75235328
+}

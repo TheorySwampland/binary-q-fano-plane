@@ -1,0 +1,41 @@
+{
+  "status": "Prepared exact full-design model up to lossless three-block normalization; no solver run",
+  "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",
+  "variables": 35419,
+  "cnf_clauses": 180347,
+  "native_xor_rows": 2667,
+  "original_plane_variables": 11811,
+  "fixed_selected_variables": 3,
+  "fixed_forbidden_variables": 630,
+  "remaining_unfixed_plane_variables": 11178,
+  "old_cnf_clauses": 165223,
+  "additional_cnf_clauses": 15124,
+  "cross_group_sizes": {
+    "22": 3,
+    "25": 46
+  },
+  "source_sha256": "51d68cf118c5cc08c108d111c6ac1dac6d462bf65a4393dd01d13d918cfcb633",
+  "old_input_sha256": {
+    ".encoding.json": "579a41d8d5161101ea112554997234296b4426ba127d457a51bd32e0b85a335c",
+    ".cnf": "5f623ff33e0e362b43440f42d7198153469e1c578cf1cf516881b73a38e54088",
+    ".xor.json": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f",
+    ".counter.json": "d9b3fbff0ec8f6428567c561420f82cbcac8c2fcb7cb2c4c6492b0984c8d53dd"
+  },
+  "file": {
+    ".cnf": {
+      "sha256": "12aaad4270a0b65a4f41130c6447060b74467b68c238d877d1e2c0191ba828f1",
+      "bytes": 4247850
+    },
+    ".xor.json": {
+      "sha256": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f",
+      "bytes": 578081
+    },
+    ".cut.json": {
+      "sha256": "92a3ae5b5b23a099f7cf07e682e023e8d7516e662b47a1a3be0c2e78591f74b5",
+      "bytes": 86857
+    }
+  },
+  "cpu_seconds": 0.055315,
+  "peak_rss_bytes": 69419008,
+  "solver_run": false
+}

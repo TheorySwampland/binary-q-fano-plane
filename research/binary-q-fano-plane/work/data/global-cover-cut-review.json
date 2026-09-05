@@ -1,0 +1,54 @@
+{
+  "status": "PASS: lossless third-block normalization followed by logically redundant packing cuts",
+  "mathematical_scope": "All binary q-Fano designs up to coordinates. The third true unit preserves existence; the subsequent clauses preserve all models with the three blocks fixed.",
+  "independent_hand_review": "A separate reviewer confirmed the third-block normalization, 630 exclusions and 49 crossline counts.",
+  "imports_cut_encoder_or_geometry_module": false,
+  "old_cnf_body_unchanged_byte_for_byte": true,
+  "old_counter_recomputed": false,
+  "xor_file_unchanged_byte_for_byte": true,
+  "fixed_block_variables": [
+    1,
+    11797,
+    7747
+  ],
+  "forbidden_per_block": [
+    210,
+    210,
+    210
+  ],
+  "forbidden_groups_pairwise_disjoint": true,
+  "all_630_forbidden_reasons_checked_from_point_intersections": true,
+  "all_49_crossline_rows_reconstructed_by_plane_point_containment": true,
+  "crossline_survivor_histogram": {
+    "22": 3,
+    "25": 46
+  },
+  "crossline_groups_pairwise_disjoint": true,
+  "distinct_crossline_surviving_variables": 1216,
+  "new_positive_units": 1,
+  "new_negative_units": 630,
+  "new_binary_amo_clauses": 14493,
+  "all_15124_appended_clauses_exactly_match": true,
+  "final_variables": 35419,
+  "final_cnf_clauses": 180347,
+  "native_xor_rows": 2667,
+  "source_sha256": "51d68cf118c5cc08c108d111c6ac1dac6d462bf65a4393dd01d13d918cfcb633",
+  "artifact_sha256": {
+    ".cnf": "12aaad4270a0b65a4f41130c6447060b74467b68c238d877d1e2c0191ba828f1",
+    ".xor.json": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f",
+    ".cut.json": "92a3ae5b5b23a099f7cf07e682e023e8d7516e662b47a1a3be0c2e78591f74b5",
+    ".encoding.json": "3268ca66b5b252127161390455b9302421cded0df87913235e38e637cfd89206"
+  },
+  "old_input_sha256": {
+    ".encoding.json": "579a41d8d5161101ea112554997234296b4426ba127d457a51bd32e0b85a335c",
+    ".cnf": "5f623ff33e0e362b43440f42d7198153469e1c578cf1cf516881b73a38e54088",
+    ".xor.json": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f",
+    ".counter.json": "d9b3fbff0ec8f6428567c561420f82cbcac8c2fcb7cb2c4c6492b0984c8d53dd"
+  },
+  "prior_model_review_sha256": "c0d3aa7452ec4849efbd080a310486fe65011ee342f194e0260557e0df400d56",
+  "checker_source_sha256": "f732adc77f21c8ec1380c4bd6743fd78929ef51b26b4dc91cafe4f7632109a75",
+  "cpu_seconds": 0.064373,
+  "peak_rss_bytes": 61931520,
+  "solver_run": false,
+  "complete_design_found": false
+}

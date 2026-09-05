@@ -1,0 +1,44 @@
+{
+  "autodisablegauss": false,
+  "binary_path": "/private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5",
+  "binary_sha256": "b215aa202caf7ac0f172e940fe5c85b35709d53c9d77e3363d79ca453a8e4c3a",
+  "conflict_budget": null,
+  "conversion": {
+    "bytes": 4674171,
+    "constraint_count": 183014,
+    "ordinary_clauses": 180347,
+    "sha256": "55992879ce401c006a9528f0d9cc654052a6277c7fd688cacd0c0c09121aa37f",
+    "variables": 35419,
+    "xor_rows": 2667
+  },
+  "expected_initial_coverage_shape": [
+    2646,
+    11178
+  ],
+  "extended_dimacs_sha256": "55992879ce401c006a9528f0d9cc654052a6277c7fd688cacd0c0c09121aa37f",
+  "maxmatrixcols": 40000,
+  "maxmatrixrows": 20000,
+  "native_cpu_seconds": 45,
+  "outer_seconds": 50,
+  "preflight_result_sha256": "cf18fc7490058ce667b686d91a719107fb4124907383ef2e4816f5e79fefc89d",
+  "probe_only": false,
+  "proof_enabled": false,
+  "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",
+  "source_amendments": [
+    {
+      "file": "global_cover_cli_search.py",
+      "new_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a",
+      "old_sha256": "caf236bea02cf5f17f2a70919e4698a5b2d66f30102d62e26d45a4073b9fd377",
+      "reason": "Before formal run: update the existing helper diagnostic field consistently after zero-padding correction."
+    }
+  ],
+  "source_encoding_sha256": "3268ca66b5b252127161390455b9302421cded0df87913235e38e637cfd89206",
+  "source_sha256": {
+    "affine_cover_cli_probe.py": "7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d",
+    "affine_cover_search.py": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+    "affine_search.py": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+    "finite_geometry.py": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+    "global_cover_cli_search.py": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a"
+  },
+  "threads": 1
+}

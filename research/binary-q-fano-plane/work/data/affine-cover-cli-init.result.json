@@ -1,0 +1,94 @@
+{
+  "automatic_large_search": false,
+  "binary_sha256": "b215aa202caf7ac0f172e940fe5c85b35709d53c9d77e3363d79ca453a8e4c3a",
+  "command": [
+    "/private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5",
+    "--threads",
+    "1",
+    "--verb",
+    "3",
+    "--maxtime",
+    "1",
+    "--maxconfl",
+    "1",
+    "--maxmatrixrows",
+    "2000",
+    "--maxmatrixcols",
+    "6000",
+    "--autodisablegauss",
+    "0",
+    "--dumpresult",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cli-result",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf"
+  ],
+  "elapsed_seconds": 0.074,
+  "external_stop_seconds": 1,
+  "finished_utc": "2026-09-05T21:05:58.532332+00:00",
+  "gaussian_activity": {
+    "column_cap_message": false,
+    "expected_matrix_selected_and_initialized": true,
+    "expected_matrix_shape": [
+      1736,
+      5348
+    ],
+    "initialized_matrix_ids": [
+      0
+    ],
+    "matrix_use_counts": [
+      1
+    ],
+    "positive_matrix_use_reported": true,
+    "row_cap_message": false,
+    "selected_matrices": [
+      {
+        "columns": 5348,
+        "literal_shape_context": [
+          "c [matrix] disabling SLS since matrix is found",
+          "   1736 x 5348  density:0.0030  xorlen avg: 15.91"
+        ],
+        "matrix_id": 0,
+        "rows": 1736,
+        "source_line": 25
+      }
+    ]
+  },
+  "maximum_reaped_child_peak_rss_bytes": 10764288,
+  "memory_limit_bytes": 1000000000,
+  "memory_note": "Sum of separate process high-water marks is a conservative bound for supervisor plus solver, not a simultaneous measured peak; reaped-child maximum also includes ps sampler children.",
+  "memory_stop_bytes": 950000000,
+  "native_state_retained": false,
+  "outer_limit_seconds": 2,
+  "peak_combined_rss_bytes": 39862272,
+  "prepared_encoding_sha256": "d3382fc7d76b33f0ee3e3f5c9d52340d25ddf287f08003b1d527135701b831b5",
+  "probe_only": true,
+  "process_group": 14765,
+  "process_usage": [
+    {
+      "cpu_percent": 13.5,
+      "pid": 14763,
+      "rss_bytes": 36028416
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 14765,
+      "rss_bytes": 3833856
+    }
+  ],
+  "proof_enabled": false,
+  "reported_conflict_counts": [
+    2,
+    2,
+    2
+  ],
+  "return_code": 15,
+  "solver_pid": 14765,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 1,
+  "started_utc": "2026-09-05T21:05:58.458593+00:00",
+  "status": "UNKNOWN bounded CLI initialization probe; no existence or nonexistence conclusion",
+  "stop_reason": null,
+  "supervisor_peak_rss_bytes": 36061184,
+  "supervisor_pid": 14763,
+  "supervisor_plus_solver_peak_upper_bound_bytes": 46825472,
+  "updated_utc": "2026-09-05T21:05:58.471877+00:00"
+}

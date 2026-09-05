@@ -1,0 +1,5431 @@
+{
+  "fixed_block_bases": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      8,
+      16,
+      32
+    ],
+    [
+      9,
+      18,
+      64
+    ]
+  ],
+  "fixed_block_variables": [
+    1,
+    11797,
+    7747
+  ],
+  "new_selected_unit": 7747,
+  "forbidden_by_fixed_block": [
+    [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      33,
+      35,
+      49,
+      52,
+      65,
+      69,
+      81,
+      86,
+      97,
+      103,
+      113,
+      120,
+      129,
+      137,
+      145,
+      154,
+      161,
+      171,
+      177,
+      188,
+      193,
+      205,
+      209,
+      222,
+      225,
+      239,
+      241,
+      256,
+      257,
+      258,
+      273,
+      274,
+      513,
+      515,
+      545,
+      547,
+      769,
+      772,
+      817,
+      820,
+      1025,
+      1029,
+      1089,
+      1093,
+      1281,
+      1286,
+      1361,
+      1366,
+      1537,
+      1543,
+      1633,
+      1639,
+      1793,
+      1800,
+      1905,
+      1912,
+      2049,
+      2057,
+      2177,
+      2185,
+      2305,
+      2314,
+      2449,
+      2458,
+      2561,
+      2571,
+      2721,
+      2731,
+      2817,
+      2828,
+      2993,
+      3004,
+      3073,
+      3085,
+      3265,
+      3277,
+      3329,
+      3342,
+      3537,
+      3550,
+      3585,
+      3599,
+      3809,
+      3823,
+      3841,
+      3856,
+      4081,
+      4096,
+      4097,
+      4098,
+      4113,
+      4114,
+      4353,
+      4354,
+      4369,
+      4370,
+      4609,
+      4610,
+      4625,
+      4626,
+      4865,
+      4866,
+      4881,
+      4882,
+      5121,
+      5122,
+      5137,
+      5138,
+      5377,
+      5378,
+      5393,
+      5394,
+      5633,
+      5634,
+      5649,
+      5650,
+      5889,
+      5890,
+      5905,
+      5906,
+      6145,
+      6146,
+      6161,
+      6162,
+      6401,
+      6402,
+      6417,
+      6418,
+      6657,
+      6658,
+      6673,
+      6674,
+      6913,
+      6914,
+      6929,
+      6930,
+      7169,
+      7170,
+      7185,
+      7186,
+      7425,
+      7426,
+      7441,
+      7442,
+      7681,
+      7682,
+      7697,
+      7698,
+      7937,
+      7938,
+      8065,
+      8066,
+      8193,
+      8194,
+      8321,
+      8322,
+      8449,
+      8450,
+      8577,
+      8578,
+      8705,
+      8706,
+      8833,
+      8834,
+      8961,
+      8962,
+      9089,
+      9090,
+      9217,
+      9218,
+      9345,
+      9346,
+      9473,
+      9474,
+      9601,
+      9602,
+      9729,
+      9730,
+      10417,
+      10481,
+      10545,
+      10609,
+      10673,
+      10737,
+      10801,
+      10865,
+      10929,
+      10993,
+      11057,
+      11121,
+      11185,
+      11249,
+      11313
+    ],
+    [
+      9857,
+      9858,
+      9859,
+      9860,
+      9861,
+      9862,
+      9863,
+      9864,
+      9865,
+      9866,
+      9867,
+      9868,
+      9869,
+      9870,
+      9871,
+      9872,
+      9873,
+      9874,
+      9875,
+      9876,
+      9877,
+      9878,
+      9879,
+      9880,
+      9881,
+      9882,
+      9883,
+      9884,
+      9885,
+      9886,
+      9887,
+      9888,
+      9921,
+      9922,
+      9923,
+      9924,
+      9925,
+      9926,
+      9927,
+      9928,
+      9929,
+      9930,
+      9931,
+      9932,
+      9933,
+      9934,
+      9935,
+      9936,
+      9937,
+      9938,
+      9939,
+      9940,
+      9941,
+      9942,
+      9943,
+      9944,
+      9945,
+      9946,
+      9947,
+      9948,
+      9949,
+      9950,
+      9951,
+      9952,
+      10113,
+      10114,
+      10115,
+      10116,
+      10117,
+      10118,
+      10119,
+      10120,
+      10121,
+      10122,
+      10123,
+      10124,
+      10125,
+      10126,
+      10127,
+      10128,
+      10129,
+      10130,
+      10131,
+      10132,
+      10133,
+      10134,
+      10135,
+      10136,
+      10137,
+      10138,
+      10139,
+      10140,
+      10141,
+      10142,
+      10143,
+      10144,
+      10305,
+      10306,
+      10307,
+      10308,
+      10309,
+      10310,
+      10311,
+      10312,
+      10313,
+      10314,
+      10315,
+      10316,
+      10317,
+      10318,
+      10319,
+      10320,
+      11377,
+      11378,
+      11379,
+      11380,
+      11381,
+      11382,
+      11383,
+      11384,
+      11385,
+      11386,
+      11387,
+      11388,
+      11389,
+      11390,
+      11391,
+      11392,
+      11409,
+      11410,
+      11411,
+      11412,
+      11413,
+      11414,
+      11415,
+      11416,
+      11417,
+      11418,
+      11419,
+      11420,
+      11421,
+      11422,
+      11423,
+      11424,
+      11505,
+      11506,
+      11507,
+      11508,
+      11509,
+      11510,
+      11511,
+      11512,
+      11513,
+      11514,
+      11515,
+      11516,
+      11517,
+      11518,
+      11519,
+      11520,
+      11601,
+      11602,
+      11603,
+      11604,
+      11605,
+      11606,
+      11607,
+      11608,
+      11657,
+      11658,
+      11659,
+      11660,
+      11661,
+      11662,
+      11663,
+      11664,
+      11673,
+      11674,
+      11675,
+      11676,
+      11677,
+      11678,
+      11679,
+      11680,
+      11721,
+      11722,
+      11723,
+      11724,
+      11725,
+      11726,
+      11727,
+      11728,
+      11769,
+      11770,
+      11771,
+      11772,
+      11798,
+      11799,
+      11800,
+      11801,
+      11802,
+      11803,
+      11804,
+      11805,
+      11806,
+      11807,
+      11808,
+      11809,
+      11810,
+      11811
+    ],
+    [
+      34,
+      42,
+      162,
+      170,
+      290,
+      298,
+      418,
+      426,
+      546,
+      554,
+      674,
+      682,
+      802,
+      810,
+      930,
+      938,
+      1058,
+      1066,
+      1186,
+      1194,
+      1314,
+      1322,
+      1442,
+      1450,
+      1570,
+      1578,
+      1698,
+      1706,
+      1826,
+      1834,
+      1954,
+      1962,
+      2082,
+      2090,
+      2210,
+      2218,
+      2338,
+      2346,
+      2466,
+      2474,
+      2594,
+      2602,
+      2722,
+      2730,
+      2850,
+      2858,
+      2978,
+      2986,
+      3106,
+      3114,
+      3234,
+      3242,
+      3362,
+      3370,
+      3490,
+      3498,
+      3618,
+      3626,
+      3746,
+      3754,
+      3874,
+      3882,
+      4002,
+      4010,
+      4129,
+      4137,
+      4257,
+      4265,
+      4387,
+      4395,
+      4515,
+      4523,
+      4645,
+      4653,
+      4773,
+      4781,
+      4903,
+      4911,
+      5031,
+      5039,
+      5153,
+      5161,
+      5281,
+      5289,
+      5411,
+      5419,
+      5539,
+      5547,
+      5669,
+      5677,
+      5797,
+      5805,
+      5927,
+      5935,
+      6055,
+      6063,
+      6147,
+      6155,
+      6275,
+      6283,
+      6467,
+      6475,
+      6595,
+      6603,
+      6659,
+      6667,
+      6787,
+      6795,
+      6979,
+      6987,
+      7107,
+      7115,
+      7235,
+      7243,
+      7363,
+      7371,
+      7491,
+      7499,
+      7619,
+      7627,
+      7683,
+      7687,
+      7699,
+      7704,
+      7715,
+      7717,
+      7731,
+      7734,
+      7745,
+      7746,
+      7748,
+      7749,
+      7750,
+      7751,
+      7752,
+      7753,
+      7754,
+      7755,
+      7756,
+      7757,
+      7758,
+      7759,
+      7760,
+      7763,
+      7764,
+      7777,
+      7779,
+      7794,
+      7795,
+      7811,
+      7823,
+      7827,
+      7840,
+      7843,
+      7853,
+      7859,
+      7870,
+      7875,
+      7883,
+      7891,
+      7900,
+      7907,
+      7913,
+      7923,
+      7930,
+      9731,
+      9736,
+      9747,
+      9752,
+      9763,
+      9768,
+      9779,
+      9784,
+      9795,
+      9800,
+      9811,
+      9816,
+      9827,
+      9832,
+      9843,
+      9848,
+      10241,
+      10246,
+      10258,
+      10261,
+      10281,
+      10286,
+      10298,
+      10301,
+      10373,
+      10374,
+      10389,
+      10398,
+      10405,
+      10414,
+      11315,
+      11323,
+      11331,
+      11339,
+      11347,
+      11355,
+      11363,
+      11371,
+      11571,
+      11579,
+      11587,
+      11595,
+      11633,
+      11645,
+      11653
+    ]
+  ],
+  "forbidden_variable_reasons": {
+    "2": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "3": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "4": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "5": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "6": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "7": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "8": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "9": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "12": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "13": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "14": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "15": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "16": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "17": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "18": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "33": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "34": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "35": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "42": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "49": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "52": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "65": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "69": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "81": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "86": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "97": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "103": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "113": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "120": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "129": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "137": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "145": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "154": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "161": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "162": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "170": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "171": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "177": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "188": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "193": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "205": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "209": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "222": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "225": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "239": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "241": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "256": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "257": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "258": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "273": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "274": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "290": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "298": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "418": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "426": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "513": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "515": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "545": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "546": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "547": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "554": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "674": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "682": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "769": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "772": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "802": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "810": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "817": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "820": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "930": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "938": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "1025": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "1029": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "1058": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "1066": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "1089": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "1093": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "1186": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "1194": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "1281": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "1286": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "1314": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "1322": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "1361": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "1366": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "1442": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "1450": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "1537": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "1543": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "1570": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "1578": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "1633": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "1639": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "1698": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "1706": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "1793": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "1800": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "1826": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "1834": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "1905": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "1912": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "1954": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "1962": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "2049": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "2057": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "2082": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "2090": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "2177": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "2185": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "2210": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "2218": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "2305": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "2314": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "2338": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "2346": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "2449": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "2458": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "2466": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "2474": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "2561": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "2571": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "2594": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "2602": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "2721": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "2722": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "2730": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "2731": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "2817": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "2828": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "2850": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "2858": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "2978": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "2986": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "2993": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "3004": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "3073": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "3085": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "3106": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "3114": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "3234": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "3242": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "3265": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "3277": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "3329": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "3342": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "3362": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "3370": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "3490": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "3498": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "3537": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "3550": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "3585": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "3599": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "3618": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "3626": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "3746": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "3754": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "3809": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "3823": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "3841": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "3856": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "3874": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "3882": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "4002": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "4010": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "4081": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "4096": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "4097": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "4098": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "4113": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "4114": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "4129": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "4137": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "4257": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "4265": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "4353": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "4354": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "4369": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "4370": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "4387": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "4395": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "4515": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "4523": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "4609": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "4610": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "4625": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "4626": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "4645": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "4653": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "4773": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "4781": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "4865": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "4866": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "4881": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "4882": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "4903": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "4911": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "5031": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "5039": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "5121": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "5122": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "5137": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "5138": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "5153": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "5161": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "5281": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "5289": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "5377": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "5378": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "5393": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "5394": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "5411": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "5419": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "5539": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "5547": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "5633": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "5634": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "5649": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "5650": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "5669": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "5677": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "5797": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "5805": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "5889": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "5890": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "5905": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "5906": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "5927": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "5935": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "6055": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "6063": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "6145": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "6146": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "6147": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "6155": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "6161": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "6162": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "6275": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "6283": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "6401": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "6402": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "6417": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "6418": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "6467": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "6475": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "6595": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "6603": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "6657": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "6658": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "6659": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "6667": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "6673": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "6674": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "6787": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "6795": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "6913": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "6914": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "6929": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "6930": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "6979": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "6987": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "7107": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "7115": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "7169": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "7170": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "7185": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "7186": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "7235": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "7243": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "7363": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "7371": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "7425": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "7426": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "7441": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "7442": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "7491": {
+      "fixed_variable": 7747,
+      "line_index": 130
+    },
+    "7499": {
+      "fixed_variable": 7747,
+      "line_index": 146
+    },
+    "7619": {
+      "fixed_variable": 7747,
+      "line_index": 642
+    },
+    "7627": {
+      "fixed_variable": 7747,
+      "line_index": 658
+    },
+    "7681": {
+      "fixed_variable": 1,
+      "line_index": 0
+    },
+    "7682": {
+      "fixed_variable": 1,
+      "line_index": 1
+    },
+    "7683": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7687": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7697": {
+      "fixed_variable": 1,
+      "line_index": 32
+    },
+    "7698": {
+      "fixed_variable": 1,
+      "line_index": 33
+    },
+    "7699": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7704": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7715": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7717": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7731": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7734": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7745": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7746": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7748": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7749": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7750": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7751": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7752": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7753": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7754": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7755": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7756": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7757": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7758": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7759": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7760": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "7763": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7764": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7777": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7779": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7794": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7795": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7811": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7823": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7827": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7840": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7843": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7853": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7859": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7870": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7875": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7883": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7891": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7900": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7907": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7913": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7923": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "7930": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "7937": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "7938": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8065": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8066": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8193": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8194": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8321": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8322": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8449": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8450": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8577": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8578": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8705": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8706": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8833": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8834": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "8961": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "8962": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9089": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "9090": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9217": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "9218": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9345": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "9346": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9473": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "9474": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9601": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "9602": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9729": {
+      "fixed_variable": 1,
+      "line_index": 1024
+    },
+    "9730": {
+      "fixed_variable": 1,
+      "line_index": 1025
+    },
+    "9731": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9736": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9747": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9752": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9763": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9768": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9779": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9784": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9795": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9800": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9811": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9816": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9827": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9832": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9843": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "9848": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "9857": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9858": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9859": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9860": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9861": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9862": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9863": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9864": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9865": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9866": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9867": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9868": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9869": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9870": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9871": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9872": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "9873": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9874": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9875": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9876": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9877": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9878": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9879": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9880": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9881": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9882": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9883": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9884": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9885": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9886": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9887": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9888": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "9921": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9922": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9923": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9924": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9925": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9926": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9927": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9928": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9929": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9930": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9931": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9932": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9933": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9934": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9935": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9936": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "9937": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9938": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9939": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9940": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9941": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9942": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9943": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9944": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9945": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9946": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9947": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9948": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9949": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9950": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9951": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "9952": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "10113": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10114": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10115": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10116": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10117": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10118": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10119": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10120": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10121": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10122": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10123": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10124": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10125": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10126": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10127": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10128": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "10129": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10130": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10131": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10132": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10133": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10134": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10135": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10136": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10137": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10138": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10139": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10140": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10141": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10142": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10143": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10144": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "10241": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10246": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10258": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10261": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10281": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10286": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10298": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10301": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10305": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10306": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10307": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10308": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10309": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10310": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10311": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10312": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10313": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10314": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10315": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10316": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10317": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10318": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10319": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10320": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "10373": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10374": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10389": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10398": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10405": {
+      "fixed_variable": 7747,
+      "line_index": 1988
+    },
+    "10414": {
+      "fixed_variable": 7747,
+      "line_index": 1997
+    },
+    "10417": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10481": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10545": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10609": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10673": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10737": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10801": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10865": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10929": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "10993": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11057": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11121": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11185": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11249": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11313": {
+      "fixed_variable": 1,
+      "line_index": 2016
+    },
+    "11315": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11323": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11331": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11339": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11347": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11355": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11363": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11371": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11377": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11378": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11379": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11380": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11381": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11382": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11383": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11384": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11385": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11386": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11387": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11388": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11389": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11390": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11391": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11392": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11409": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11410": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11411": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11412": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11413": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11414": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11415": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11416": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11417": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11418": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11419": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11420": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11421": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11422": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11423": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11424": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11505": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11506": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11507": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11508": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11509": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11510": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11511": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11512": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11513": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11514": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11515": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11516": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11517": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11518": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11519": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11520": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11571": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11579": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11587": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11595": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11601": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11602": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11603": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11604": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11605": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11606": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11607": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11608": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11633": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11645": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11653": {
+      "fixed_variable": 7747,
+      "line_index": 2500
+    },
+    "11657": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11658": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11659": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11660": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11661": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11662": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11663": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11664": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11673": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11674": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11675": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11676": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11677": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11678": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11679": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11680": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11721": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11722": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11723": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11724": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11725": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11726": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11727": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11728": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11769": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11770": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11771": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11772": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11798": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    },
+    "11799": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11800": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11801": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11802": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11803": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11804": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11805": {
+      "fixed_variable": 11797,
+      "line_index": 2632
+    },
+    "11806": {
+      "fixed_variable": 11797,
+      "line_index": 2633
+    },
+    "11807": {
+      "fixed_variable": 11797,
+      "line_index": 2636
+    },
+    "11808": {
+      "fixed_variable": 11797,
+      "line_index": 2637
+    },
+    "11809": {
+      "fixed_variable": 11797,
+      "line_index": 2648
+    },
+    "11810": {
+      "fixed_variable": 11797,
+      "line_index": 2649
+    },
+    "11811": {
+      "fixed_variable": 11797,
+      "line_index": 2660
+    }
+  },
+  "cross_line_group": [
+    {
+      "p": 1,
+      "q": 8,
+      "line_index": 1536,
+      "meets_third_fixed_block": true,
+      "remaining_variables": [
+        4145,
+        4161,
+        4177,
+        4193,
+        4209,
+        4225,
+        4241,
+        4273,
+        4289,
+        4305,
+        4321,
+        4337,
+        7953,
+        7969,
+        7985,
+        8001,
+        8017,
+        8033,
+        8049,
+        9985,
+        10049,
+        10177
+      ]
+    },
+    {
+      "p": 1,
+      "q": 16,
+      "line_index": 1792,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6177,
+        6193,
+        6209,
+        6225,
+        6241,
+        6257,
+        6273,
+        6289,
+        6305,
+        6321,
+        6337,
+        6353,
+        6369,
+        6385,
+        8977,
+        8993,
+        9009,
+        9025,
+        9041,
+        9057,
+        9073,
+        9889,
+        9905,
+        10337,
+        10369
+      ]
+    },
+    {
+      "p": 1,
+      "q": 24,
+      "line_index": 1568,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4385,
+        4401,
+        4417,
+        4433,
+        4449,
+        4465,
+        4481,
+        4497,
+        4513,
+        4529,
+        4545,
+        4561,
+        4577,
+        4593,
+        8081,
+        8097,
+        8113,
+        8129,
+        8145,
+        8161,
+        8177,
+        10017,
+        10097,
+        10193,
+        10257
+      ]
+    },
+    {
+      "p": 1,
+      "q": 32,
+      "line_index": 1920,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7201,
+        7217,
+        7233,
+        7249,
+        7265,
+        7281,
+        7297,
+        7313,
+        7329,
+        7345,
+        7361,
+        7377,
+        7393,
+        7409,
+        9489,
+        9505,
+        9521,
+        9537,
+        9553,
+        9569,
+        9585,
+        10145,
+        10161,
+        10321,
+        10401
+      ]
+    },
+    {
+      "p": 1,
+      "q": 40,
+      "line_index": 1600,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4641,
+        4657,
+        4673,
+        4689,
+        4705,
+        4721,
+        4737,
+        4753,
+        4769,
+        4785,
+        4801,
+        4817,
+        4833,
+        4849,
+        8209,
+        8225,
+        8241,
+        8257,
+        8273,
+        8289,
+        8305,
+        10001,
+        10065,
+        10209,
+        10273
+      ]
+    },
+    {
+      "p": 1,
+      "q": 48,
+      "line_index": 1824,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6433,
+        6449,
+        6465,
+        6481,
+        6497,
+        6513,
+        6529,
+        6545,
+        6561,
+        6577,
+        6593,
+        6609,
+        6625,
+        6641,
+        9105,
+        9121,
+        9137,
+        9153,
+        9169,
+        9185,
+        9201,
+        9953,
+        9969,
+        10353,
+        10385
+      ]
+    },
+    {
+      "p": 1,
+      "q": 56,
+      "line_index": 1632,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4897,
+        4913,
+        4929,
+        4945,
+        4961,
+        4977,
+        4993,
+        5009,
+        5025,
+        5041,
+        5057,
+        5073,
+        5089,
+        5105,
+        8337,
+        8353,
+        8369,
+        8385,
+        8401,
+        8417,
+        8433,
+        10033,
+        10081,
+        10225,
+        10289
+      ]
+    },
+    {
+      "p": 2,
+      "q": 8,
+      "line_index": 2272,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4099,
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4105,
+        4106,
+        4107,
+        4108,
+        4109,
+        4110,
+        4111,
+        4112,
+        10425,
+        10433,
+        10441,
+        10449,
+        10457,
+        10465,
+        10473,
+        11441,
+        11473,
+        11537,
+        11569
+      ]
+    },
+    {
+      "p": 2,
+      "q": 16,
+      "line_index": 2400,
+      "meets_third_fixed_block": true,
+      "remaining_variables": [
+        6148,
+        6149,
+        6150,
+        6151,
+        6152,
+        6153,
+        6154,
+        6156,
+        6157,
+        6158,
+        6159,
+        6160,
+        10937,
+        10945,
+        10953,
+        10961,
+        10969,
+        10977,
+        10985,
+        11393,
+        11401,
+        11617
+      ]
+    },
+    {
+      "p": 2,
+      "q": 24,
+      "line_index": 2288,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4355,
+        4356,
+        4357,
+        4358,
+        4359,
+        4360,
+        4361,
+        4362,
+        4363,
+        4364,
+        4365,
+        4366,
+        4367,
+        4368,
+        10489,
+        10497,
+        10505,
+        10513,
+        10521,
+        10529,
+        10537,
+        11457,
+        11497,
+        11545,
+        11577
+      ]
+    },
+    {
+      "p": 2,
+      "q": 32,
+      "line_index": 2464,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7171,
+        7172,
+        7173,
+        7174,
+        7175,
+        7176,
+        7177,
+        7178,
+        7179,
+        7180,
+        7181,
+        7182,
+        7183,
+        7184,
+        11193,
+        11201,
+        11209,
+        11217,
+        11225,
+        11233,
+        11241,
+        11521,
+        11529,
+        11609,
+        11649
+      ]
+    },
+    {
+      "p": 2,
+      "q": 40,
+      "line_index": 2304,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4611,
+        4612,
+        4613,
+        4614,
+        4615,
+        4616,
+        4617,
+        4618,
+        4619,
+        4620,
+        4621,
+        4622,
+        4623,
+        4624,
+        10553,
+        10561,
+        10569,
+        10577,
+        10585,
+        10593,
+        10601,
+        11449,
+        11481,
+        11553,
+        11585
+      ]
+    },
+    {
+      "p": 2,
+      "q": 48,
+      "line_index": 2416,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6403,
+        6404,
+        6405,
+        6406,
+        6407,
+        6408,
+        6409,
+        6410,
+        6411,
+        6412,
+        6413,
+        6414,
+        6415,
+        6416,
+        11001,
+        11009,
+        11017,
+        11025,
+        11033,
+        11041,
+        11049,
+        11425,
+        11433,
+        11625,
+        11641
+      ]
+    },
+    {
+      "p": 2,
+      "q": 56,
+      "line_index": 2320,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4867,
+        4868,
+        4869,
+        4870,
+        4871,
+        4872,
+        4873,
+        4874,
+        4875,
+        4876,
+        4877,
+        4878,
+        4879,
+        4880,
+        10617,
+        10625,
+        10633,
+        10641,
+        10649,
+        10657,
+        10665,
+        11465,
+        11489,
+        11561,
+        11593
+      ]
+    },
+    {
+      "p": 3,
+      "q": 8,
+      "line_index": 1537,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4131,
+        4148,
+        4165,
+        4182,
+        4199,
+        4216,
+        4233,
+        4250,
+        4267,
+        4284,
+        4301,
+        4318,
+        4335,
+        4352,
+        7954,
+        7970,
+        7986,
+        8002,
+        8018,
+        8034,
+        8050,
+        9986,
+        10050,
+        10178,
+        10242
+      ]
+    },
+    {
+      "p": 3,
+      "q": 16,
+      "line_index": 1793,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6179,
+        6196,
+        6213,
+        6230,
+        6247,
+        6264,
+        6281,
+        6298,
+        6315,
+        6332,
+        6349,
+        6366,
+        6383,
+        6400,
+        8978,
+        8994,
+        9010,
+        9026,
+        9042,
+        9058,
+        9074,
+        9890,
+        9906,
+        10338,
+        10370
+      ]
+    },
+    {
+      "p": 3,
+      "q": 24,
+      "line_index": 1569,
+      "meets_third_fixed_block": true,
+      "remaining_variables": [
+        4404,
+        4421,
+        4438,
+        4455,
+        4472,
+        4489,
+        4506,
+        4540,
+        4557,
+        4574,
+        4591,
+        4608,
+        8082,
+        8098,
+        8114,
+        8130,
+        8146,
+        8162,
+        8178,
+        10018,
+        10098,
+        10194
+      ]
+    },
+    {
+      "p": 3,
+      "q": 32,
+      "line_index": 1921,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7203,
+        7220,
+        7237,
+        7254,
+        7271,
+        7288,
+        7305,
+        7322,
+        7339,
+        7356,
+        7373,
+        7390,
+        7407,
+        7424,
+        9490,
+        9506,
+        9522,
+        9538,
+        9554,
+        9570,
+        9586,
+        10146,
+        10162,
+        10322,
+        10402
+      ]
+    },
+    {
+      "p": 3,
+      "q": 40,
+      "line_index": 1601,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4643,
+        4660,
+        4677,
+        4694,
+        4711,
+        4728,
+        4745,
+        4762,
+        4779,
+        4796,
+        4813,
+        4830,
+        4847,
+        4864,
+        8210,
+        8226,
+        8242,
+        8258,
+        8274,
+        8290,
+        8306,
+        10002,
+        10066,
+        10210,
+        10274
+      ]
+    },
+    {
+      "p": 3,
+      "q": 48,
+      "line_index": 1825,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6435,
+        6452,
+        6469,
+        6486,
+        6503,
+        6520,
+        6537,
+        6554,
+        6571,
+        6588,
+        6605,
+        6622,
+        6639,
+        6656,
+        9106,
+        9122,
+        9138,
+        9154,
+        9170,
+        9186,
+        9202,
+        9954,
+        9970,
+        10354,
+        10386
+      ]
+    },
+    {
+      "p": 3,
+      "q": 56,
+      "line_index": 1633,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4899,
+        4916,
+        4933,
+        4950,
+        4967,
+        4984,
+        5001,
+        5018,
+        5035,
+        5052,
+        5069,
+        5086,
+        5103,
+        5120,
+        8338,
+        8354,
+        8370,
+        8386,
+        8402,
+        8418,
+        8434,
+        10034,
+        10082,
+        10226,
+        10290
+      ]
+    },
+    {
+      "p": 4,
+      "q": 8,
+      "line_index": 2512,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7939,
+        7940,
+        7941,
+        7942,
+        7943,
+        7944,
+        7945,
+        7946,
+        7947,
+        7948,
+        7949,
+        7950,
+        7951,
+        7952,
+        10418,
+        10419,
+        10420,
+        10421,
+        10422,
+        10423,
+        10424,
+        11689,
+        11705,
+        11737,
+        11753
+      ]
+    },
+    {
+      "p": 4,
+      "q": 16,
+      "line_index": 2576,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        8963,
+        8964,
+        8965,
+        8966,
+        8967,
+        8968,
+        8969,
+        8970,
+        8971,
+        8972,
+        8973,
+        8974,
+        8975,
+        8976,
+        10930,
+        10931,
+        10932,
+        10933,
+        10934,
+        10935,
+        10936,
+        11665,
+        11669,
+        11777,
+        11785
+      ]
+    },
+    {
+      "p": 4,
+      "q": 24,
+      "line_index": 2520,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        8067,
+        8068,
+        8069,
+        8070,
+        8071,
+        8072,
+        8073,
+        8074,
+        8075,
+        8076,
+        8077,
+        8078,
+        8079,
+        8080,
+        10482,
+        10483,
+        10484,
+        10485,
+        10486,
+        10487,
+        10488,
+        11697,
+        11717,
+        11741,
+        11757
+      ]
+    },
+    {
+      "p": 4,
+      "q": 32,
+      "line_index": 2608,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        9475,
+        9476,
+        9477,
+        9478,
+        9479,
+        9480,
+        9481,
+        9482,
+        9483,
+        9484,
+        9485,
+        9486,
+        9487,
+        9488,
+        11186,
+        11187,
+        11188,
+        11189,
+        11190,
+        11191,
+        11192,
+        11729,
+        11733,
+        11773,
+        11793
+      ]
+    },
+    {
+      "p": 4,
+      "q": 40,
+      "line_index": 2528,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        8195,
+        8196,
+        8197,
+        8198,
+        8199,
+        8200,
+        8201,
+        8202,
+        8203,
+        8204,
+        8205,
+        8206,
+        8207,
+        8208,
+        10546,
+        10547,
+        10548,
+        10549,
+        10550,
+        10551,
+        10552,
+        11693,
+        11709,
+        11745,
+        11761
+      ]
+    },
+    {
+      "p": 4,
+      "q": 48,
+      "line_index": 2584,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        9091,
+        9092,
+        9093,
+        9094,
+        9095,
+        9096,
+        9097,
+        9098,
+        9099,
+        9100,
+        9101,
+        9102,
+        9103,
+        9104,
+        10994,
+        10995,
+        10996,
+        10997,
+        10998,
+        10999,
+        11000,
+        11681,
+        11685,
+        11781,
+        11789
+      ]
+    },
+    {
+      "p": 4,
+      "q": 56,
+      "line_index": 2536,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        8323,
+        8324,
+        8325,
+        8326,
+        8327,
+        8328,
+        8329,
+        8330,
+        8331,
+        8332,
+        8333,
+        8334,
+        8335,
+        8336,
+        10610,
+        10611,
+        10612,
+        10613,
+        10614,
+        10615,
+        10616,
+        11701,
+        11713,
+        11749,
+        11765
+      ]
+    },
+    {
+      "p": 5,
+      "q": 8,
+      "line_index": 1538,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4130,
+        4146,
+        4162,
+        4178,
+        4194,
+        4210,
+        4226,
+        4242,
+        4258,
+        4274,
+        4290,
+        4306,
+        4322,
+        4338,
+        7955,
+        7973,
+        7991,
+        8009,
+        8027,
+        8045,
+        8063,
+        9987,
+        10051,
+        10179,
+        10243
+      ]
+    },
+    {
+      "p": 5,
+      "q": 16,
+      "line_index": 1794,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6178,
+        6194,
+        6210,
+        6226,
+        6242,
+        6258,
+        6274,
+        6290,
+        6306,
+        6322,
+        6338,
+        6354,
+        6370,
+        6386,
+        8979,
+        8997,
+        9015,
+        9033,
+        9051,
+        9069,
+        9087,
+        9891,
+        9907,
+        10339,
+        10371
+      ]
+    },
+    {
+      "p": 5,
+      "q": 24,
+      "line_index": 1570,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4386,
+        4402,
+        4418,
+        4434,
+        4450,
+        4466,
+        4482,
+        4498,
+        4514,
+        4530,
+        4546,
+        4562,
+        4578,
+        4594,
+        8083,
+        8101,
+        8119,
+        8137,
+        8155,
+        8173,
+        8191,
+        10019,
+        10099,
+        10195,
+        10259
+      ]
+    },
+    {
+      "p": 5,
+      "q": 32,
+      "line_index": 1922,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7202,
+        7218,
+        7234,
+        7250,
+        7266,
+        7282,
+        7298,
+        7314,
+        7330,
+        7346,
+        7362,
+        7378,
+        7394,
+        7410,
+        9491,
+        9509,
+        9527,
+        9545,
+        9563,
+        9581,
+        9599,
+        10147,
+        10163,
+        10323,
+        10403
+      ]
+    },
+    {
+      "p": 5,
+      "q": 40,
+      "line_index": 1602,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4642,
+        4658,
+        4674,
+        4690,
+        4706,
+        4722,
+        4738,
+        4754,
+        4770,
+        4786,
+        4802,
+        4818,
+        4834,
+        4850,
+        8211,
+        8229,
+        8247,
+        8265,
+        8283,
+        8301,
+        8319,
+        10003,
+        10067,
+        10211,
+        10275
+      ]
+    },
+    {
+      "p": 5,
+      "q": 48,
+      "line_index": 1826,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6434,
+        6450,
+        6466,
+        6482,
+        6498,
+        6514,
+        6530,
+        6546,
+        6562,
+        6578,
+        6594,
+        6610,
+        6626,
+        6642,
+        9107,
+        9125,
+        9143,
+        9161,
+        9179,
+        9197,
+        9215,
+        9955,
+        9971,
+        10355,
+        10387
+      ]
+    },
+    {
+      "p": 5,
+      "q": 56,
+      "line_index": 1634,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4898,
+        4914,
+        4930,
+        4946,
+        4962,
+        4978,
+        4994,
+        5010,
+        5026,
+        5042,
+        5058,
+        5074,
+        5090,
+        5106,
+        8339,
+        8357,
+        8375,
+        8393,
+        8411,
+        8429,
+        8447,
+        10035,
+        10083,
+        10227,
+        10291
+      ]
+    },
+    {
+      "p": 6,
+      "q": 8,
+      "line_index": 2273,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4115,
+        4116,
+        4117,
+        4118,
+        4119,
+        4120,
+        4121,
+        4122,
+        4123,
+        4124,
+        4125,
+        4126,
+        4127,
+        4128,
+        10426,
+        10435,
+        10444,
+        10453,
+        10462,
+        10471,
+        10480,
+        11442,
+        11474,
+        11538,
+        11570
+      ]
+    },
+    {
+      "p": 6,
+      "q": 16,
+      "line_index": 2401,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6163,
+        6164,
+        6165,
+        6166,
+        6167,
+        6168,
+        6169,
+        6170,
+        6171,
+        6172,
+        6173,
+        6174,
+        6175,
+        6176,
+        10938,
+        10947,
+        10956,
+        10965,
+        10974,
+        10983,
+        10992,
+        11394,
+        11402,
+        11618,
+        11634
+      ]
+    },
+    {
+      "p": 6,
+      "q": 24,
+      "line_index": 2289,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4371,
+        4372,
+        4373,
+        4374,
+        4375,
+        4376,
+        4377,
+        4378,
+        4379,
+        4380,
+        4381,
+        4382,
+        4383,
+        4384,
+        10490,
+        10499,
+        10508,
+        10517,
+        10526,
+        10535,
+        10544,
+        11458,
+        11498,
+        11546,
+        11578
+      ]
+    },
+    {
+      "p": 6,
+      "q": 32,
+      "line_index": 2465,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7187,
+        7188,
+        7189,
+        7190,
+        7191,
+        7192,
+        7193,
+        7194,
+        7195,
+        7196,
+        7197,
+        7198,
+        7199,
+        7200,
+        11194,
+        11203,
+        11212,
+        11221,
+        11230,
+        11239,
+        11248,
+        11522,
+        11530,
+        11610,
+        11650
+      ]
+    },
+    {
+      "p": 6,
+      "q": 40,
+      "line_index": 2305,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4627,
+        4628,
+        4629,
+        4630,
+        4631,
+        4632,
+        4633,
+        4634,
+        4635,
+        4636,
+        4637,
+        4638,
+        4639,
+        4640,
+        10554,
+        10563,
+        10572,
+        10581,
+        10590,
+        10599,
+        10608,
+        11450,
+        11482,
+        11554,
+        11586
+      ]
+    },
+    {
+      "p": 6,
+      "q": 48,
+      "line_index": 2417,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6419,
+        6420,
+        6421,
+        6422,
+        6423,
+        6424,
+        6425,
+        6426,
+        6427,
+        6428,
+        6429,
+        6430,
+        6431,
+        6432,
+        11002,
+        11011,
+        11020,
+        11029,
+        11038,
+        11047,
+        11056,
+        11426,
+        11434,
+        11626,
+        11642
+      ]
+    },
+    {
+      "p": 6,
+      "q": 56,
+      "line_index": 2321,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4883,
+        4884,
+        4885,
+        4886,
+        4887,
+        4888,
+        4889,
+        4890,
+        4891,
+        4892,
+        4893,
+        4894,
+        4895,
+        4896,
+        10618,
+        10627,
+        10636,
+        10645,
+        10654,
+        10663,
+        10672,
+        11466,
+        11490,
+        11562,
+        11594
+      ]
+    },
+    {
+      "p": 7,
+      "q": 8,
+      "line_index": 1539,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4132,
+        4147,
+        4166,
+        4181,
+        4200,
+        4215,
+        4234,
+        4249,
+        4268,
+        4283,
+        4302,
+        4317,
+        4336,
+        4351,
+        7956,
+        7974,
+        7992,
+        8010,
+        8028,
+        8046,
+        8064,
+        9988,
+        10052,
+        10180,
+        10244
+      ]
+    },
+    {
+      "p": 7,
+      "q": 16,
+      "line_index": 1795,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6180,
+        6195,
+        6214,
+        6229,
+        6248,
+        6263,
+        6282,
+        6297,
+        6316,
+        6331,
+        6350,
+        6365,
+        6384,
+        6399,
+        8980,
+        8998,
+        9016,
+        9034,
+        9052,
+        9070,
+        9088,
+        9892,
+        9908,
+        10340,
+        10372
+      ]
+    },
+    {
+      "p": 7,
+      "q": 24,
+      "line_index": 1571,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4388,
+        4403,
+        4422,
+        4437,
+        4456,
+        4471,
+        4490,
+        4505,
+        4524,
+        4539,
+        4558,
+        4573,
+        4592,
+        4607,
+        8084,
+        8102,
+        8120,
+        8138,
+        8156,
+        8174,
+        8192,
+        10020,
+        10100,
+        10196,
+        10260
+      ]
+    },
+    {
+      "p": 7,
+      "q": 32,
+      "line_index": 1923,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        7204,
+        7219,
+        7238,
+        7253,
+        7272,
+        7287,
+        7306,
+        7321,
+        7340,
+        7355,
+        7374,
+        7389,
+        7408,
+        7423,
+        9492,
+        9510,
+        9528,
+        9546,
+        9564,
+        9582,
+        9600,
+        10148,
+        10164,
+        10324,
+        10404
+      ]
+    },
+    {
+      "p": 7,
+      "q": 40,
+      "line_index": 1603,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4644,
+        4659,
+        4678,
+        4693,
+        4712,
+        4727,
+        4746,
+        4761,
+        4780,
+        4795,
+        4814,
+        4829,
+        4848,
+        4863,
+        8212,
+        8230,
+        8248,
+        8266,
+        8284,
+        8302,
+        8320,
+        10004,
+        10068,
+        10212,
+        10276
+      ]
+    },
+    {
+      "p": 7,
+      "q": 48,
+      "line_index": 1827,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        6436,
+        6451,
+        6470,
+        6485,
+        6504,
+        6519,
+        6538,
+        6553,
+        6572,
+        6587,
+        6606,
+        6621,
+        6640,
+        6655,
+        9108,
+        9126,
+        9144,
+        9162,
+        9180,
+        9198,
+        9216,
+        9956,
+        9972,
+        10356,
+        10388
+      ]
+    },
+    {
+      "p": 7,
+      "q": 56,
+      "line_index": 1635,
+      "meets_third_fixed_block": false,
+      "remaining_variables": [
+        4900,
+        4915,
+        4934,
+        4949,
+        4968,
+        4983,
+        5002,
+        5017,
+        5036,
+        5051,
+        5070,
+        5085,
+        5104,
+        5119,
+        8340,
+        8358,
+        8376,
+        8394,
+        8412,
+        8430,
+        8448,
+        10036,
+        10084,
+        10228,
+        10292
+      ]
+    }
+  ],
+  "new_unit_literals": [
+    7747,
+    -2,
+    -3,
+    -4,
+    -5,
+    -6,
+    -7,
+    -8,
+    -9,
+    -10,
+    -11,
+    -12,
+    -13,
+    -14,
+    -15,
+    -16,
+    -17,
+    -18,
+    -33,
+    -34,
+    -35,
+    -42,
+    -49,
+    -52,
+    -65,
+    -69,
+    -81,
+    -86,
+    -97,
+    -103,
+    -113,
+    -120,
+    -129,
+    -137,
+    -145,
+    -154,
+    -161,
+    -162,
+    -170,
+    -171,
+    -177,
+    -188,
+    -193,
+    -205,
+    -209,
+    -222,
+    -225,
+    -239,
+    -241,
+    -256,
+    -257,
+    -258,
+    -273,
+    -274,
+    -290,
+    -298,
+    -418,
+    -426,
+    -513,
+    -515,
+    -545,
+    -546,
+    -547,
+    -554,
+    -674,
+    -682,
+    -769,
+    -772,
+    -802,
+    -810,
+    -817,
+    -820,
+    -930,
+    -938,
+    -1025,
+    -1029,
+    -1058,
+    -1066,
+    -1089,
+    -1093,
+    -1186,
+    -1194,
+    -1281,
+    -1286,
+    -1314,
+    -1322,
+    -1361,
+    -1366,
+    -1442,
+    -1450,
+    -1537,
+    -1543,
+    -1570,
+    -1578,
+    -1633,
+    -1639,
+    -1698,
+    -1706,
+    -1793,
+    -1800,
+    -1826,
+    -1834,
+    -1905,
+    -1912,
+    -1954,
+    -1962,
+    -2049,
+    -2057,
+    -2082,
+    -2090,
+    -2177,
+    -2185,
+    -2210,
+    -2218,
+    -2305,
+    -2314,
+    -2338,
+    -2346,
+    -2449,
+    -2458,
+    -2466,
+    -2474,
+    -2561,
+    -2571,
+    -2594,
+    -2602,
+    -2721,
+    -2722,
+    -2730,
+    -2731,
+    -2817,
+    -2828,
+    -2850,
+    -2858,
+    -2978,
+    -2986,
+    -2993,
+    -3004,
+    -3073,
+    -3085,
+    -3106,
+    -3114,
+    -3234,
+    -3242,
+    -3265,
+    -3277,
+    -3329,
+    -3342,
+    -3362,
+    -3370,
+    -3490,
+    -3498,
+    -3537,
+    -3550,
+    -3585,
+    -3599,
+    -3618,
+    -3626,
+    -3746,
+    -3754,
+    -3809,
+    -3823,
+    -3841,
+    -3856,
+    -3874,
+    -3882,
+    -4002,
+    -4010,
+    -4081,
+    -4096,
+    -4097,
+    -4098,
+    -4113,
+    -4114,
+    -4129,
+    -4137,
+    -4257,
+    -4265,
+    -4353,
+    -4354,
+    -4369,
+    -4370,
+    -4387,
+    -4395,
+    -4515,
+    -4523,
+    -4609,
+    -4610,
+    -4625,
+    -4626,
+    -4645,
+    -4653,
+    -4773,
+    -4781,
+    -4865,
+    -4866,
+    -4881,
+    -4882,
+    -4903,
+    -4911,
+    -5031,
+    -5039,
+    -5121,
+    -5122,
+    -5137,
+    -5138,
+    -5153,
+    -5161,
+    -5281,
+    -5289,
+    -5377,
+    -5378,
+    -5393,
+    -5394,
+    -5411,
+    -5419,
+    -5539,
+    -5547,
+    -5633,
+    -5634,
+    -5649,
+    -5650,
+    -5669,
+    -5677,
+    -5797,
+    -5805,
+    -5889,
+    -5890,
+    -5905,
+    -5906,
+    -5927,
+    -5935,
+    -6055,
+    -6063,
+    -6145,
+    -6146,
+    -6147,
+    -6155,
+    -6161,
+    -6162,
+    -6275,
+    -6283,
+    -6401,
+    -6402,
+    -6417,
+    -6418,
+    -6467,
+    -6475,
+    -6595,
+    -6603,
+    -6657,
+    -6658,
+    -6659,
+    -6667,
+    -6673,
+    -6674,
+    -6787,
+    -6795,
+    -6913,
+    -6914,
+    -6929,
+    -6930,
+    -6979,
+    -6987,
+    -7107,
+    -7115,
+    -7169,
+    -7170,
+    -7185,
+    -7186,
+    -7235,
+    -7243,
+    -7363,
+    -7371,
+    -7425,
+    -7426,
+    -7441,
+    -7442,
+    -7491,
+    -7499,
+    -7619,
+    -7627,
+    -7681,
+    -7682,
+    -7683,
+    -7687,
+    -7697,
+    -7698,
+    -7699,
+    -7704,
+    -7715,
+    -7717,
+    -7731,
+    -7734,
+    -7745,
+    -7746,
+    -7748,
+    -7749,
+    -7750,
+    -7751,
+    -7752,
+    -7753,
+    -7754,
+    -7755,
+    -7756,
+    -7757,
+    -7758,
+    -7759,
+    -7760,
+    -7763,
+    -7764,
+    -7777,
+    -7779,
+    -7794,
+    -7795,
+    -7811,
+    -7823,
+    -7827,
+    -7840,
+    -7843,
+    -7853,
+    -7859,
+    -7870,
+    -7875,
+    -7883,
+    -7891,
+    -7900,
+    -7907,
+    -7913,
+    -7923,
+    -7930,
+    -7937,
+    -7938,
+    -8065,
+    -8066,
+    -8193,
+    -8194,
+    -8321,
+    -8322,
+    -8449,
+    -8450,
+    -8577,
+    -8578,
+    -8705,
+    -8706,
+    -8833,
+    -8834,
+    -8961,
+    -8962,
+    -9089,
+    -9090,
+    -9217,
+    -9218,
+    -9345,
+    -9346,
+    -9473,
+    -9474,
+    -9601,
+    -9602,
+    -9729,
+    -9730,
+    -9731,
+    -9736,
+    -9747,
+    -9752,
+    -9763,
+    -9768,
+    -9779,
+    -9784,
+    -9795,
+    -9800,
+    -9811,
+    -9816,
+    -9827,
+    -9832,
+    -9843,
+    -9848,
+    -9857,
+    -9858,
+    -9859,
+    -9860,
+    -9861,
+    -9862,
+    -9863,
+    -9864,
+    -9865,
+    -9866,
+    -9867,
+    -9868,
+    -9869,
+    -9870,
+    -9871,
+    -9872,
+    -9873,
+    -9874,
+    -9875,
+    -9876,
+    -9877,
+    -9878,
+    -9879,
+    -9880,
+    -9881,
+    -9882,
+    -9883,
+    -9884,
+    -9885,
+    -9886,
+    -9887,
+    -9888,
+    -9921,
+    -9922,
+    -9923,
+    -9924,
+    -9925,
+    -9926,
+    -9927,
+    -9928,
+    -9929,
+    -9930,
+    -9931,
+    -9932,
+    -9933,
+    -9934,
+    -9935,
+    -9936,
+    -9937,
+    -9938,
+    -9939,
+    -9940,
+    -9941,
+    -9942,
+    -9943,
+    -9944,
+    -9945,
+    -9946,
+    -9947,
+    -9948,
+    -9949,
+    -9950,
+    -9951,
+    -9952,
+    -10113,
+    -10114,
+    -10115,
+    -10116,
+    -10117,
+    -10118,
+    -10119,
+    -10120,
+    -10121,
+    -10122,
+    -10123,
+    -10124,
+    -10125,
+    -10126,
+    -10127,
+    -10128,
+    -10129,
+    -10130,
+    -10131,
+    -10132,
+    -10133,
+    -10134,
+    -10135,
+    -10136,
+    -10137,
+    -10138,
+    -10139,
+    -10140,
+    -10141,
+    -10142,
+    -10143,
+    -10144,
+    -10241,
+    -10246,
+    -10258,
+    -10261,
+    -10281,
+    -10286,
+    -10298,
+    -10301,
+    -10305,
+    -10306,
+    -10307,
+    -10308,
+    -10309,
+    -10310,
+    -10311,
+    -10312,
+    -10313,
+    -10314,
+    -10315,
+    -10316,
+    -10317,
+    -10318,
+    -10319,
+    -10320,
+    -10373,
+    -10374,
+    -10389,
+    -10398,
+    -10405,
+    -10414,
+    -10417,
+    -10481,
+    -10545,
+    -10609,
+    -10673,
+    -10737,
+    -10801,
+    -10865,
+    -10929,
+    -10993,
+    -11057,
+    -11121,
+    -11185,
+    -11249,
+    -11313,
+    -11315,
+    -11323,
+    -11331,
+    -11339,
+    -11347,
+    -11355,
+    -11363,
+    -11371,
+    -11377,
+    -11378,
+    -11379,
+    -11380,
+    -11381,
+    -11382,
+    -11383,
+    -11384,
+    -11385,
+    -11386,
+    -11387,
+    -11388,
+    -11389,
+    -11390,
+    -11391,
+    -11392,
+    -11409,
+    -11410,
+    -11411,
+    -11412,
+    -11413,
+    -11414,
+    -11415,
+    -11416,
+    -11417,
+    -11418,
+    -11419,
+    -11420,
+    -11421,
+    -11422,
+    -11423,
+    -11424,
+    -11505,
+    -11506,
+    -11507,
+    -11508,
+    -11509,
+    -11510,
+    -11511,
+    -11512,
+    -11513,
+    -11514,
+    -11515,
+    -11516,
+    -11517,
+    -11518,
+    -11519,
+    -11520,
+    -11571,
+    -11579,
+    -11587,
+    -11595,
+    -11601,
+    -11602,
+    -11603,
+    -11604,
+    -11605,
+    -11606,
+    -11607,
+    -11608,
+    -11633,
+    -11645,
+    -11653,
+    -11657,
+    -11658,
+    -11659,
+    -11660,
+    -11661,
+    -11662,
+    -11663,
+    -11664,
+    -11673,
+    -11674,
+    -11675,
+    -11676,
+    -11677,
+    -11678,
+    -11679,
+    -11680,
+    -11721,
+    -11722,
+    -11723,
+    -11724,
+    -11725,
+    -11726,
+    -11727,
+    -11728,
+    -11769,
+    -11770,
+    -11771,
+    -11772,
+    -11798,
+    -11799,
+    -11800,
+    -11801,
+    -11802,
+    -11803,
+    -11804,
+    -11805,
+    -11806,
+    -11807,
+    -11808,
+    -11809,
+    -11810,
+    -11811
+  ],
+  "binary_amo_clauses": 14493,
+  "new_cnf_clauses": 15124,
+  "order": "Unchanged old CNF, third-block unit, sorted forbidden units, then p/q ordered cross-line pairwise AMO."
+}

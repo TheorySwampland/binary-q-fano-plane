@@ -1,0 +1,50 @@
+{
+  "command": [
+    "/private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5",
+    "--threads",
+    "1",
+    "--verb",
+    "3",
+    "--maxtime",
+    "1",
+    "--maxmatrixrows",
+    "20000",
+    "--maxmatrixcols",
+    "40000",
+    "--autodisablegauss",
+    "0",
+    "--dumpresult",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cli-result",
+    "--maxconfl",
+    "1",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cnf"
+  ],
+  "elapsed_seconds": 0.126,
+  "external_stop_seconds": 1,
+  "finished_utc": "2026-09-05T21:10:03.525891+00:00",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "outer_limit_seconds": 2,
+  "peak_combined_rss_bytes": 44089344,
+  "process_group": 16756,
+  "process_usage": [
+    {
+      "cpu_percent": 33.7,
+      "pid": 16754,
+      "rss_bytes": 36143104
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 16756,
+      "rss_bytes": 7946240
+    }
+  ],
+  "return_code": 15,
+  "solver_pid": 16756,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 1,
+  "started_utc": "2026-09-05T21:10:03.400157+00:00",
+  "stop_reason": null,
+  "supervisor_pid": 16754,
+  "updated_utc": "2026-09-05T21:10:03.413400+00:00"
+}

@@ -1,0 +1,97 @@
+{
+  "children_cpu_seconds": 0.11604199999999999,
+  "command": [
+    "/private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5",
+    "--threads",
+    "1",
+    "--verb",
+    "3",
+    "--maxtime",
+    "1",
+    "--maxmatrixrows",
+    "20000",
+    "--maxmatrixcols",
+    "40000",
+    "--autodisablegauss",
+    "0",
+    "--dumpresult",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cli-result",
+    "--maxconfl",
+    "1",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cnf"
+  ],
+  "coverage_matrix_initialized": true,
+  "diagnostic_amendment": {
+    "corrected_parser_source_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a",
+    "executed_runner_snapshot_sha256": "f0d57782d74da1a4aaac3e78a4234c6fe565dd79dec81bba2a60d23368d5d894",
+    "log_sha256": "f4e71760d551ddb531e061b700ba6aff309bc2ecc325e7cecc1e904ed6289c1c",
+    "original_result_sha256": "e4a72ee099a6fe584f955c6f69807cdee99d07978a147681115e8d29f345a044",
+    "reason": "The literal CLI shape is 2646 x11178 with no padding after x; initial parser required whitespace. No solver rerun or input change.",
+    "recorded_utc": "2026-09-05T21:12:47.713653+00:00"
+  },
+  "elapsed_seconds": 0.126,
+  "external_stop_seconds": 1,
+  "finished_utc": "2026-09-05T21:10:03.525891+00:00",
+  "gaussian_activity": {
+    "column_cap_message": false,
+    "expected_matrix_selected_and_initialized": true,
+    "expected_matrix_shape": [
+      2646,
+      11178
+    ],
+    "initialized_matrix_ids": [
+      0
+    ],
+    "matrix_use_counts": [
+      1
+    ],
+    "positive_matrix_use_reported": true,
+    "row_cap_message": false,
+    "selected_matrices": [
+      {
+        "columns": 11178,
+        "literal_shape_context": [
+          "c [matrix] disabling SLS since matrix is found",
+          "   2646 x11178  density:0.0026  xorlen avg: 29.57"
+        ],
+        "matrix_id": 0,
+        "rows": 2646,
+        "source_line": 25
+      }
+    ]
+  },
+  "gaussian_activity_scope": "First matrix-initialization round only; IDs cannot link to later rounds.",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "native_state_retained": false,
+  "outer_limit_seconds": 2,
+  "peak_combined_rss_bytes": 44089344,
+  "probe_only": true,
+  "process_group": 16756,
+  "process_usage": [
+    {
+      "cpu_percent": 33.7,
+      "pid": 16754,
+      "rss_bytes": 36143104
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 16756,
+      "rss_bytes": 7946240
+    }
+  ],
+  "proof_enabled": false,
+  "resource_note": "Child CPU includes the solver and ps sampler children; separate peak sum is a conservative bound, not a simultaneous measurement.",
+  "return_code": 15,
+  "run_config_sha256": "0763f8618680947148cbe7730af5dc4fa369a3ab5759f78cf2bab15ac11a4383",
+  "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",
+  "separate_peak_sum_upper_bound_bytes": 110919680,
+  "solver_pid": 16756,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 1,
+  "started_utc": "2026-09-05T21:10:03.400157+00:00",
+  "status": "UNKNOWN; no existence or nonexistence conclusion",
+  "stop_reason": null,
+  "supervisor_pid": 16754,
+  "updated_utc": "2026-09-05T21:10:03.413400+00:00"
+}

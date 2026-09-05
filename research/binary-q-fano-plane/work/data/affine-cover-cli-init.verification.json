@@ -1,0 +1,51 @@
+{
+  "artifacts": {
+    "cli-result": {
+      "bytes": 16,
+      "sha256": "4a52c9a8b31d6fc86b80dd052c5c856427974d7b1f25c502df82270e6c3aa3ab"
+    },
+    "cnf": {
+      "bytes": 358274,
+      "sha256": "efb1be40d8e763fed043cdf23d1a546cf63a6eea3c26a3286c67fee07688aeb0"
+    },
+    "encoding.json": {
+      "bytes": 2794,
+      "sha256": "d3382fc7d76b33f0ee3e3f5c9d52340d25ddf287f08003b1d527135701b831b5"
+    },
+    "heartbeat.json": {
+      "bytes": 1311,
+      "sha256": "21019dcf5c12ea05644252ee2e5cf74751831b8ff98b8b25cc8b0ada68cb0e3f"
+    },
+    "log": {
+      "bytes": 13108,
+      "sha256": "b69282ac4904009d5bef100be003563558814670a64bae3e939c325f6240329f"
+    },
+    "result.json": {
+      "bytes": 2776,
+      "sha256": "7947f0a87ed734bbd41710bc08c8fdbbffbfcc5828112daf49ea1fd19646c881"
+    },
+    "termination.json": {
+      "bytes": 462,
+      "sha256": "ae8028edd3620ff2baf3b657d903ceb4f886c98761a40398e616c137ddfcc13f"
+    }
+  },
+  "exactly_one_find_and_initialization_round": true,
+  "existence_or_nonexistence_conclusion": false,
+  "matrix_id": 0,
+  "matrix_shape": [
+    1736,
+    5348
+  ],
+  "native_unknown_dump_verified": true,
+  "no_external_stop": true,
+  "normal_unknown_exit_code": 15,
+  "official_exit_code_lines": [
+    1291,
+    1292
+  ],
+  "official_exit_code_source": "https://raw.githubusercontent.com/msoos/cryptominisat/3c8e228e8a48e41276e8ab039f763daa08d61161/src/main.cpp",
+  "ordered_good_using_initialized_created_final_status_and_destructor_stat_verified": true,
+  "solver_reaped": true,
+  "status": "PASS actual target Gaussian matrix selection and initialization in a single normally completed UNKNOWN CLI probe",
+  "supervisor_and_solver_pids_absent": true
+}

@@ -1,0 +1,132 @@
+{
+  "scope": "Literal first-epoch coverage-matrix initialization and runtime statistics, plus final status; K/M suffixes retained as printed.",
+  "log_sha256": "39c4692a409f0ec56bcc6b42560c01411690d0f6ccabd3c982457b2e6570804a",
+  "result_sha256": "d0ae59ea648697285253eef618f8047fbb028b4448f9b9e7ccae98eedc6bc531",
+  "initial_shape": [
+    2646,
+    11178
+  ],
+  "first_runtime_size": [
+    2031,
+    11178
+  ],
+  "first_runtime_elim_called_literal": "281K",
+  "first_runtime_num_props_literal": "40K",
+  "first_runtime_num_conflicts": 12232,
+  "native_total_time_literal": "45.39",
+  "native_final_conflicts": 186365,
+  "selected_lines": [
+    {
+      "line": 23,
+      "text": "c [find&init matx] performing matrix init"
+    },
+    {
+      "line": 24,
+      "text": "c [clean] T: 0.00"
+    },
+    {
+      "line": 25,
+      "text": "c [matrix] Good   matrix  0c [matrix] disabling SLS since matrix is found"
+    },
+    {
+      "line": 26,
+      "text": "   2646 x11178  density:0.0026  xorlen avg: 29.57"
+    },
+    {
+      "line": 27,
+      "text": "c [matrix] Using 1 matrices recovered from 0 xors T: 0.00 T-out: N"
+    },
+    {
+      "line": 28,
+      "text": "c [gauss] initialized matrix 0"
+    },
+    {
+      "line": 619,
+      "text": "c [mat0] num_props       :   40K"
+    },
+    {
+      "line": 620,
+      "text": "c [mat0] num_conflicts   : 12232"
+    },
+    {
+      "line": 621,
+      "text": "c [g 0] truth-find satisfied    : 86K"
+    },
+    {
+      "line": 622,
+      "text": "c [g 0] truth-find prop checks  : 1304K"
+    },
+    {
+      "line": 623,
+      "text": "c [g 0] -> of which fnnewat     : 91.88 %"
+    },
+    {
+      "line": 624,
+      "text": "c [g 0] -> of which sat         :  3.38 %"
+    },
+    {
+      "line": 625,
+      "text": "c [g 0] -> of which prop        :  3.81 %"
+    },
+    {
+      "line": 626,
+      "text": "c [g 0] -> of which confl       :  0.93 %"
+    },
+    {
+      "line": 627,
+      "text": "c [g 0] elim called             : 281K"
+    },
+    {
+      "line": 628,
+      "text": "c [g 0] -> lead to xor rows     : 119M"
+    },
+    {
+      "line": 629,
+      "text": "c [g 0] --> lead to prop checks : 18922K"
+    },
+    {
+      "line": 630,
+      "text": "c [g 0] ---> of which satsified :  0.01 %"
+    },
+    {
+      "line": 631,
+      "text": "c [g 0] ---> of which prop      :  0.01 %"
+    },
+    {
+      "line": 632,
+      "text": "c [g 0] ---> of which fnnewat   : 99.98 %"
+    },
+    {
+      "line": 633,
+      "text": "c [g 0] ---> of which confl     :  0.00 %"
+    },
+    {
+      "line": 634,
+      "text": "c [g 0] size: 2031  x 11178"
+    },
+    {
+      "line": 635,
+      "text": "c [g 0] density before init: 0.0026"
+    },
+    {
+      "line": 636,
+      "text": "c [g 0] density after  init: 0.0868"
+    },
+    {
+      "line": 637,
+      "text": "c [g 0] density            : 0.2294"
+    },
+    {
+      "line": 10353,
+      "text": "c conflicts                : 186365      "
+    },
+    {
+      "line": 10380,
+      "text": "c Total time (this thread) : 45.39       "
+    },
+    {
+      "line": 10381,
+      "text": "s INDETERMINATE"
+    }
+  ]
+}

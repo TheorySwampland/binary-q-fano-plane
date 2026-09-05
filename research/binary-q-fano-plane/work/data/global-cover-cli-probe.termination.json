@@ -1,0 +1,11 @@
+{
+  "both_absent_at_check": true,
+  "native_status": "UNKNOWN",
+  "pids": [
+    16754,
+    16756
+  ],
+  "ps_exit_code": 1,
+  "solver_process_reaped": true,
+  "stdout": ""
+}

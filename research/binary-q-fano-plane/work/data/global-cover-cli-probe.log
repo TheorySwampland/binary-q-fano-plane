@@ -1,0 +1,231 @@
+c Outputting solution to console
+c CMS SHA1: 3c8e228e8a48e41276e8ab039f763daa08d61161
+c CryptoMiniSat version 5.14.7
+c CMS compilation env CMAKE_CXX_COMPILER = /usr/bin/c++ | CMAKE_CXX_FLAGS =  -fno-stack-protector -msse4.2 -mpopcnt -mpclmul -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic | COMPILE_DEFINES =  -DNDEBUG -D_FORTIFY_SOURCE=0 -DUSE_ZLIB | BUILD_SHARED_LIBS = OFF | ONLY_SIMPLE =  | STATS = OFF | SQLITE3_FOUND =  | ZLIB_FOUND = TRUE | VALGRIND_FOUND =  | ENABLE_TESTING = OFF | SLOW_DEBUG = OFF | ENABLE_ASSERTIONS = OFF | PYTHON_EXECUTABLE =  | PYTHON_LIBRARY =  | PYTHON_INCLUDE_DIRS =  | MY_TARGETS =  | LARGEMEM = OFF | LIMITMEM = OFF | BREAKID_LIBRARIES =  | BREAKID-VER = . | c c Using VMTF, picosat, CaDiCaL, and CadiBack code by Armin Biere
+c CMS is MIT licensed
+c Using code from 'When Boolean Satisfiability Meets Gauss-E. in a Simplex Way'
+c       by C.-S. Han and J.-H. Roland Jiang in CAV 2012. Fixes by M. Soos
+c Using CCAnr from 'CCAnr: A Conf. Checking Based Local Search Solver [...]'
+c       by Shaowei Cai, Chuan Luo, and Kaile Su, SAT 2015
+c Using Oracle code from 'Integrating Tree Decompositions [...]'
+c       by Tuukka Korhonen and Matti Jarvisalo, CP 2021
+c Executed with command line: /private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5 --threads 1 --verb 3 --maxtime 1 --maxmatrixrows 20000 --maxmatrixcols 40000 --autodisablegauss 0 --dumpresult /Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cli-result --maxconfl 1 /Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cnf
+c Reading file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cnf'
+c o -- header says num vars:          35419
+c o -- header says num clauses:      183014
+c -- clauses added: 180347
+c -- xor clauses added: 2667
+c -- vars added 35419
+c Parsing time: 0.03 s
+c clause size stats. size3: 70817 size4: 94376 size5: 0 larger: 0
+c [clean] T: 0.00
+c [gauss] clauses deleted that are represented by XORs: 0 xorclauses: 2646 GJ matrices: 0 T: 0.00
+c [find&init matx] performing matrix init
+c [clean] T: 0.00
+c [matrix] Good   matrix  0c [matrix] disabling SLS since matrix is found
+   2646 x11178  density:0.0026  xorlen avg: 29.57
+c [matrix] Using 1 matrices recovered from 0 xors T: 0.00 T-out: N
+c [gauss] initialized matrix 0
+c [gauss] matrix_created: 1
+c [branch] orig text: vmtf+vsids
+c [branch] selection: VMTF+VSIDS -- total: 2
+c [restart] adjusting strategy.  restart_strategy_change:36000 restart_strategy_at: 2 chosen: geometric
+c [restart] at confl 0 --  local restart type: geometric  budget: 110       branching: vsids   decay: 0.9500
+c [branch] adjusting to: vsids (from: vsids) var_decay:0.9500 descr: VSIDS
+c [polar] polar mode: stb polarity_strategy: 1
+c Over limit of confl for this restart, restarting asap
+c rst  geom  stb   vs     1     2   34455  158K 15552    3.56    3.42     2     0     0     0    3.00    3.00
+c search over max conflicts
+c ------ THIS ITERATION SOLVING STATS -------
+c restarts                 : 1           (2.00      confls per restart)
+c blocked restarts         : 0           (0.00      per normal restart)
+c time                     : 0.00        
+c decisions                : 1077        (0.00      % random)
+c propagations             : 1644        (12646K    props/s)
+c decisions/conflicts      : 538.50      
+c conflicts                : 2           
+c LEARNT stats
+c units learnt             : 0           (0.00      % of conflicts)
+c bins learnt              : 0           (0.00      % of conflicts)
+c long learnt              : 2           (100.00    % of conflicts)
+c red which0               : 2           (100.00    % of confl)
+c SEAMLESS HYPERBIN&TRANS-RED stats
+c advProp called           : 0           
+c hyper-bin add bin        : 0           (0.00      bin/call)
+c trans-red rem irred bin  : 0           (0.00      bin/call)
+c trans-red rem red bin    : 0           (0.00      bin/call)
+c CONFL LITS stats
+c orig                     : 6           (3.00      lit/confl)
+c recurs-min effective     : 0           (0.00      % attempt successful)
+c recurs-min lits          : 0           (0.00      % less overall)
+c permDiff call%           : 100.00      (0.00      % attempt successful)
+c permDiff lits-rem        : 0           (0.00      less lits/cl on attempts)
+c further-min call%        : 0.00        (0.00      % attempt successful)
+c bintri-min lits          : 0           (0.00      % less overall)
+c final avg                : 3.00        
+c all-threads sum CPU time : 0.00         s
+c PROP stats
+c Mbogo-props              : 0.00        (0.00      / sec)
+c MHyper-props             : 0.00        (0.00      / sec)
+c Mprops                   : 0.00        (12.65     / sec)
+c props/decision           : 1.53        
+c props/conflict           : 822.00      
+c ------ THIS ITERATION SOLVING STATS -------
+c Not finished running -- signal caught or some maximum reached
+c ------- FINAL TOTAL SEARCH STATS ---------
+c UIP search time          : 0.00        (0.12      % time)
+c All times are for this thread only except if explicitly specified
+c restarts                 : 1           (2.00      confls per restart)
+c blocked restarts         : 0           (0.00      per normal restart)
+c time                     : 0.00        
+c decisions                : 1077        (0.00      % random)
+c propagations             : 1644        (12646K    props/s)
+c decisions/conflicts      : 538.50      
+c conflicts                : 2           
+c LEARNT stats
+c units learnt             : 0           (0.00      % of conflicts)
+c bins learnt              : 0           (0.00      % of conflicts)
+c long learnt              : 2           (100.00    % of conflicts)
+c red which0               : 2           (100.00    % of confl)
+c SEAMLESS HYPERBIN&TRANS-RED stats
+c advProp called           : 0           
+c hyper-bin add bin        : 0           (0.00      bin/call)
+c trans-red rem irred bin  : 0           (0.00      bin/call)
+c trans-red rem red bin    : 0           (0.00      bin/call)
+c CONFL LITS stats
+c orig                     : 6           (3.00      lit/confl)
+c recurs-min effective     : 0           (0.00      % attempt successful)
+c recurs-min lits          : 0           (0.00      % less overall)
+c permDiff call%           : 100.00      (0.00      % attempt successful)
+c permDiff lits-rem        : 0           (0.00      less lits/cl on attempts)
+c further-min call%        : 0.00        (0.00      % attempt successful)
+c bintri-min lits          : 0           (0.00      % less overall)
+c final avg                : 3.00        
+c all-threads sum CPU time : 0.00         s
+c PROP stats
+c Mbogo-props              : 0.00        (0.00      / sec)
+c MHyper-props             : 0.00        (0.00      / sec)
+c Mprops                   : 0.00        (12.65     / sec)
+c -------- OccSimplifier STATS ----------
+c time                     : 0.00        (0.00      % var-elim)
+c called                   : 0           (0.00      s per call)
+c 0-depth assigns          : 0           (0.00      % vars)
+c -------- OccSimplifier STATS END ----------
+c -------- SubsumeStrengthen STATS ----------
+c cl-subs                  : 0            Clauses
+c cl-str rem lit           : 0            Lits
+c cl-sub T                 : 0.00         s
+c cl-str T                 : 0.00         s
+c -------- SubsumeStrengthen STATS END ----------
+c ----- SCC STATS --------
+c time                     : 0.00        (0.00      per call)
+c called                   : 0           (0.00      new found per call)
+c found                    : 0           (0.00      % of all found)
+c bogoprops                : 0           % of all found
+c ----- SCC STATS END --------
+c --------- VAR REPLACE STATS ----------
+c time                     : 0.00        (0.00      per call)
+c trees' crown             : 0           (0.00      % of vars)
+c 0-depth assigns          : 0           (0.00      % vars)
+c lits replaced            : 0           
+c bin cls removed          : 0           
+c long cls removed         : 0           
+c long lits removed        : 0           
+c bogoprops                : 0           
+c --------- VAR REPLACE STATS END ----------
+c vrep replace time        : 0.00        (0.00      % time)
+c vrep tree roots          : 0           
+c vrep trees' crown        : 0           (0.00      leafs/tree)
+c -------- DISTILL-BIN STATS --------
+c time                     : 0.00        (0.00      per call)
+c timed out                : 0           (0.00      % of calls)
+c distill/checked/potential: 0          /0/0
+c lits-rem                 : 0           
+c 0-depth-assigns          : 0           (0.00      % of vars)
+c -------- DISTILL STATS END --------
+c -------- STRENGTHEN STATS --------
+c --> watch-based on irred cls
+c time                     : 0.00        (0.00      s/call)
+c shrinked/tried/total     : 0          /0/0
+c subsumed/tried/total     : 0          /0/0
+c lits-rem                 : 0           (0.00      % of lits tried)
+c called                   : 0           (0.00      % ran out of time)
+c --> watch-based on red cls
+c time                     : 0.00        (0.00      s/call)
+c shrinked/tried/total     : 0          /0/0
+c subsumed/tried/total     : 0          /0/0
+c lits-rem                 : 0           (0.00      % of lits tried)
+c called                   : 0           (0.00      % ran out of time)
+c -------- STRENGTHEN STATS END --------
+c -------- IMPLICIT SUB  STATS --------
+c time                     : 0.00        (0.00      per call)
+c timed out                : 0           (0.00      % of calls)
+c rem bins                 : 0           
+c -------- IMPLICIT SUB STATS END --------
+c Mem used                 : 0           MB
+c Mem for longclauses      : 8           MB (0.00      %)
+c Mem for watch alloc      : 3           MB (0.00      %)
+c Mem for watch array      : 2           MB (0.00      %)
+c Mem for assings&vardata  : 1           MB (0.00      %)
+c Mem for search&solve     : 1           MB (0.00      %)
+c Mem for renumberer       : 0           MB (0.00      %)
+c Mem for occsimplifier    : 0           MB (0.00      %)
+c Mem for varReplacer&SCC  : 0           MB (0.00      %)
+c Mem for impl subsume     : 0           MB (0.00      %)
+c Mem for 3 distills       : 0           MB (0.00      %)
+c Accounted for mem (rss)  : 0.00        %
+c Accounted for mem (vm)   : 0.00        %
+c restarts                 : 1           (2.00      confls per restart)
+c blocked restarts         : 0           (0.00      per normal restart)
+c time                     : 0.00        
+c decisions                : 1077        (0.00      % random)
+c propagations             : 1644        (12646K    props/s)
+c decisions/conflicts      : 538.50      
+c conflicts                : 2           
+c conf lits non-minim      : 6           (3.00      lit/confl)
+c conf lits final          : 3.00        
+c red which0               : 2           (100.00    % of confl)
+c props/decision           : 0.00        
+c props/conflict           : 0.00        
+c 0-depth assigns          : 964         (2.72      % vars)
+c 0-depth assigns by CNF   : 964         (2.72      % vars)
+c reduceDB time            : 0.00        (0.00      % time)
+c OccSimplifier time       : 0.00        (0.00      % time)
+c [occur] 0.00 is overhead
+c [occur] link-in T: 0.00 cleanup T: 0.00
+c [occ-substr] long subBySub: 0 subByStr: 0 lits-rem-str: 0 T: 0.00
+c SCC time                 : 0.00        (0.00      % time)
+c [scc] new: 0 BP 0M T: 0.00
+c vrep replace time        : 0.00        (0.00      % time)
+c vrep tree roots          : 0           
+c vrep trees' crown        : 0           (0.00      leafs/tree)
+c distill long time        : 0.00        (0.00      % time)
+c distill bin time         : 0.00        (0.00      % time)
+c strength cache-irred time: 0.00        (0.00      % time)
+c strength cache-red time  : 0.00        (0.00      % time)
+c avg cls in red 0         : 0.50        
+c avg cls in red 1         : 0.00        
+c avg cls in red 2         : 0.00        
+c Conflicts in UIP         : 2           (18.98     confl/time_this_thread)
+c Mem used                 : 0.00        MB
+c Total time (this thread) : 0.11        
+s INDETERMINATE
+c [mat0] num_props       :     0
+c [mat0] num_conflicts   :     0
+c [g 0] truth-find satisfied    : 0
+c [g 0] truth-find prop checks  : 0
+c [g 0] -> of which fnnewat     :  0.00 %
+c [g 0] -> of which sat         :  0.00 %
+c [g 0] -> of which prop        :  0.00 %
+c [g 0] -> of which confl       :  0.00 %
+c [g 0] elim called             : 0
+c [g 0] -> lead to xor rows     : 0
+c [g 0] --> lead to prop checks : 0
+c [g 0] ---> of which satsified :  0.00 %
+c [g 0] ---> of which prop      :  0.00 %
+c [g 0] ---> of which fnnewat   :  0.00 %
+c [g 0] ---> of which confl     :  0.00 %
+c [g 0] size: 2031  x 11178
+c [g 0] density before init: 0.0026
+c [g 0] density after  init: 0.0868
+c [g 0] density            : 0.0868

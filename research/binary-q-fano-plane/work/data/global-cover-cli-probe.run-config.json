@@ -1,0 +1,44 @@
+{
+  "autodisablegauss": false,
+  "binary_path": "/private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5",
+  "binary_sha256": "b215aa202caf7ac0f172e940fe5c85b35709d53c9d77e3363d79ca453a8e4c3a",
+  "conflict_budget": 1,
+  "conversion": {
+    "bytes": 4674171,
+    "constraint_count": 183014,
+    "ordinary_clauses": 180347,
+    "sha256": "55992879ce401c006a9528f0d9cc654052a6277c7fd688cacd0c0c09121aa37f",
+    "variables": 35419,
+    "xor_rows": 2667
+  },
+  "expected_initial_coverage_shape": [
+    2646,
+    11178
+  ],
+  "extended_dimacs_sha256": "55992879ce401c006a9528f0d9cc654052a6277c7fd688cacd0c0c09121aa37f",
+  "maxmatrixcols": 40000,
+  "maxmatrixrows": 20000,
+  "native_cpu_seconds": 1,
+  "outer_seconds": 2,
+  "preflight_result_sha256": null,
+  "probe_only": true,
+  "proof_enabled": false,
+  "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",
+  "source_encoding_sha256": "3268ca66b5b252127161390455b9302421cded0df87913235e38e637cfd89206",
+  "source_sha256": {
+    "affine_cover_cli_probe.py": "7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d",
+    "affine_cover_search.py": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+    "affine_search.py": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+    "finite_geometry.py": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+    "global_cover_cli_search.py": "f0d57782d74da1a4aaac3e78a4234c6fe565dd79dec81bba2a60d23368d5d894"
+  },
+  "threads": 1,
+  "source_amendments": [
+    {
+      "file": "global_cover_cli_search.py",
+      "old_sha256": "0ef8cb8ab5edeed001fc9b8514c994f7e7539e791e9c4d3230bfa6b399853014",
+      "new_sha256": "f0d57782d74da1a4aaac3e78a4234c6fe565dd79dec81bba2a60d23368d5d894",
+      "reason": "Before any run: link formal preflight to exact input and configuration; restrict matrix-ID matching to first initialization round."
+    }
+  ]
+}

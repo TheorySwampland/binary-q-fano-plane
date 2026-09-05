@@ -18,7 +18,9 @@
 
 完整 Boolean 矩系统的常系数降阶分析现已完成：与上述二次空间合并后总维数为 **1911**，其中次数至多三、二、一的部分依次为 **1854、1574、0**。三次核恰由线性算子模标量生成；已有三次独立性又纯理论推出四次独立性，见 [精确矩生成器](work/affine-moment-calculation.md) 与 [核、证明和证据](work/affine-moment-cubic.md)。仍有 510 个自由位，任意多项式乘子的后果尚未穷尽。
 
-已建立直接覆盖全部 11811 个候选的完整奇数覆盖与 381 块计数模型，并独立审查几何关联、整数计数器与装载。其唯一三十秒搜索为 UNKNOWN；目标覆盖矩阵超过默认消元规模，见 [全空间模型与诊断](work/global-cover.md)。十八类截面均另有一个外部点完整星的明确证书；三个 packing 一般线性像的联合搜索仍未突破 314，见 [局部星](work/residual-star.md) 与 [三供体模型](work/construction-escape-next.md)。
+再合并此前的 13059 个局部乘子后，联合三次符号秩精确为 13339，没有新增混合降阶。完整指定族的维数及次数至多三、二、一的部分依次为 **14970、14913、1574、0**，见 [联合乘子核验](work/affine-moment-multiplier.md)。全空间另有三个不交块的无损坐标规范，立即排除 630 个候选；还证明了重量 383 奇覆盖的超额必集中在一个三维空间的七条线上，见 [三块规范](work/global-cover-structure.md) 和 [近最小奇覆盖](work/odd-cover-near-minimum.md)。两者均未判定完整设计存在性。
+
+已建立直接覆盖全部 11811 个候选的完整奇数覆盖与 381 块计数模型，并独立审查几何关联、整数计数器与装载。其唯一三十秒搜索为 UNKNOWN；目标覆盖矩阵超过默认消元规模，见 [全空间模型与诊断](work/global-cover.md)。三块规范后的新模型已用官方 CLI 成功初始化 2646×11178 覆盖矩阵并实际进行高斯推理，唯一四十五秒运行仍为 UNKNOWN，见 [完整编码与运行](work/global-cover-cut.md)。十八类截面均另有一个外部点完整星的明确证书；三个 packing 一般线性像的联合搜索仍未突破 314，见 [局部星](work/residual-star.md) 与 [三供体模型](work/construction-escape-next.md)。
 
 固定 geometric star 后，完整行列式投影族及一个沿超平面交换得到的混合投影族均有已检查的否定证书；允许全部 1080 个商候选的搜索仍为 UNKNOWN，见 [行列式投影](work/alpha-projection.md) 和 [混合投影](work/projection-mix.md)。这些受限结果没有排除完整设计。
 
@@ -56,10 +58,15 @@
 | [work/affine-moment.md](work/affine-moment.md) | 逐点奇数覆盖与次数至多四的完整 Boolean 矩模型 |
 | [work/affine-moment-calculation.md](work/affine-moment-calculation.md) | 共享偏移生成器与线性、二次层的通用短来源证书 |
 | [work/affine-moment-cubic.md](work/affine-moment-cubic.md) | 三次核的线性算子解释及完整矩系统的次数过滤 |
+| [work/affine-moment-multiplier.md](work/affine-moment-multiplier.md) | 新三次矩与旧局部乘子的联合三次秩 13339，没有新增低次后果 |
 | [work/affine-cover-parity.md](work/affine-cover-parity.md) | 5376 位选择变量的覆盖 parity 秩 1737 与重量 336 的完整扩张表述 |
 | [work/affine-cover-search.md](work/affine-cover-search.md) | 原生 XOR 的三十秒扩张搜索及默认消元规模限制 |
 | [work/affine-cover-basis-search.md](work/affine-cover-basis-search.md) | 1737 条等价稀疏原行及一次短诊断：仍被默认列数上限拒用 |
+| [work/affine-cover-cli-probe.md](work/affine-cover-cli-probe.md) | 官方 CLI 放开矩阵上限，单次短探测确认 1736×5348 矩阵初始化 |
 | [work/global-cover.md](work/global-cover.md) | 全空间奇数覆盖加 381 块的完整模型、独立审查与三十秒 UNKNOWN |
+| [work/global-cover-structure.md](work/global-cover-structure.md) | 三个不交块的无损规范与明确传播约束 |
+| [work/global-cover-cut.md](work/global-cover-cut.md) | 三块规范完整编码，大覆盖矩阵实际高斯推理后四十五秒 UNKNOWN |
+| [work/odd-cover-near-minimum.md](work/odd-cover-near-minimum.md) | 重量 383 奇覆盖的唯一七线超额结构，含纯理论证明 |
 | [work/forum-6-followup.md](work/forum-6-followup.md) | 并发论坛贡献：31 个非线性正规形与精确 Boolean 提升 |
 | [work/defect-bound.md](work/defect-bound.md) | 第一批 18/38 下界与仿射八点集合的计数路线 |
 | [work/source-structure.md](work/source-structure.md) | 锁定源文重建与不同算法的独立复核 |
