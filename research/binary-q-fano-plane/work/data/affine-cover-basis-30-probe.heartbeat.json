@@ -1,0 +1,38 @@
+{
+  "command": [
+    "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmpKIvblw/bin/python",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
+    "--worker-input",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30",
+    "--worker-output",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30-probe"
+  ],
+  "elapsed_seconds": 0.12,
+  "external_stop_seconds": 1,
+  "finished_utc": "2026-09-05T20:40:47.244283+00:00",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "outer_limit_seconds": 2,
+  "peak_combined_rss_bytes": 33947648,
+  "process_group": 6902,
+  "process_usage": [
+    {
+      "cpu_percent": 16.5,
+      "pid": 6900,
+      "rss_bytes": 33603584
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 6902,
+      "rss_bytes": 344064
+    }
+  ],
+  "return_code": 0,
+  "solver_pid": 6902,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 1,
+  "started_utc": "2026-09-05T20:40:47.124728+00:00",
+  "stop_reason": null,
+  "supervisor_pid": 6900,
+  "updated_utc": "2026-09-05T20:40:47.138285+00:00"
+}

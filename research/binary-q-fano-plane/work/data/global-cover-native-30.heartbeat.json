@@ -1,0 +1,36 @@
+{
+  "command": [
+    "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmpreSFeA/bin/python",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global_cover_search.py",
+    "--worker",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30"
+  ],
+  "elapsed_seconds": 30.745,
+  "external_stop_seconds": 33,
+  "finished_utc": "2026-09-05T20:25:14.143938+00:00",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "outer_limit_seconds": 35,
+  "peak_combined_rss_bytes": 409501696,
+  "process_group": 2031,
+  "process_usage": [
+    {
+      "cpu_percent": 0.1,
+      "pid": 2029,
+      "rss_bytes": 33505280
+    },
+    {
+      "cpu_percent": 98.6,
+      "pid": 2031,
+      "rss_bytes": 375996416
+    }
+  ],
+  "return_code": 0,
+  "solver_pid": 2031,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 30,
+  "started_utc": "2026-09-05T20:24:43.398942+00:00",
+  "stop_reason": null,
+  "supervisor_pid": 2029,
+  "updated_utc": "2026-09-05T20:25:14.023326+00:00"
+}

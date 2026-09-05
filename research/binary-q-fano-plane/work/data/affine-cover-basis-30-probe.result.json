@@ -1,0 +1,100 @@
+{
+  "automatic_30_second_search": false,
+  "basis_certificate_sha256": "59e7622a54caf76329e4d5c43681b3d23f9b5a0c873bc3cd8b180a7a41b23a7f",
+  "budget_observation": "The public API was set to one conflict and one CPU second; the completed log reports two conflicts before returning UNKNOWN. No subsequent solve call was made.",
+  "checkpoint_limit": "Only prepared inputs and diagnostic logs remain; no native search state or learned clauses are retained.",
+  "command": [
+    "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmpKIvblw/bin/python",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
+    "--worker-input",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30",
+    "--worker-output",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30-probe"
+  ],
+  "configured_conflict_limit": 1,
+  "elapsed_seconds": 0.12,
+  "external_stop_seconds": 1,
+  "finished_utc": "2026-09-05T20:40:47.244283+00:00",
+  "gaussian_activity": {
+    "column_cap_message": true,
+    "initialized_matrix_ids": [],
+    "matrix_use_counts": [
+      0
+    ],
+    "positive_initialization_reported": false,
+    "positive_matrix_use_reported": false,
+    "row_cap_message": false,
+    "selected_matrix_ids": [],
+    "shape_limit": "The first Good matrix line can be interrupted by SLS diagnostics; preserve matrix ID, initialization reports, and the raw log even when that shape is absent here.",
+    "skipped_matrix_shapes": [
+      [
+        1736,
+        5348
+      ]
+    ],
+    "used_matrix_records_with_uninterrupted_shape_lines": []
+  },
+  "matrix_diagnostic_lines": [
+    "c [gauss] clauses deleted that are represented by XORs: 105 xorclauses: 1736 GJ matrices: 0 T: 0.00",
+    "c [find&init matx] performing matrix init",
+    "c [matrix] Too many columns in matrix: 5348 -> set usage to NO",
+    "c [matrix] UNused matrix      1736 x 5348  density:0.0030  xorlen avg: 15.91",
+    "c [matrix] unused matrices: 1 of which too few rows: 0",
+    "c [matrix] Using 0 matrices recovered from 1736 xors T: 0.00 T-out: N",
+    "c [gauss] matrix_created: 1"
+  ],
+  "memory_limit_bytes": 1000000000,
+  "memory_measurement_note": "The 0.120-second run finished before a second half-second RSS sample. The combined sampled maximum is not an exact combined high-water mark; the worker separately reported its process peak RSS as 41385984 bytes.",
+  "memory_stop_bytes": 950000000,
+  "native_state_retained": false,
+  "native_worker": {
+    "cnf_clauses": 15133,
+    "input_load_wall_seconds": 0.024119417001202237,
+    "native_conflict_limit": 1,
+    "native_status": "UNKNOWN",
+    "native_time_limit_seconds": 1,
+    "native_xor_rows": 1737,
+    "probe_only": true,
+    "proof_enabled": false,
+    "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+    "pycryptosat_version": "5.14.7",
+    "scope": "Exact fixed-section full extension formulation using the same 336 direction EO and translation gauge CNF, plus 1737 independent original cover XOR rows equivalent to all 2352 augmented rows.",
+    "solve_cpu_seconds": 0.001119000000000002,
+    "solve_wall_seconds": 0.001120290999097051,
+    "solver_threads": 1,
+    "status": "UNKNOWN bounded initialization diagnostic; no existence or nonexistence conclusion",
+    "variables": 8064,
+    "worker_cpu_seconds": 0.025305,
+    "worker_peak_rss_bytes": 41385984,
+    "worker_pid": 6902,
+    "worker_wall_seconds": 0.025312917001429014
+  },
+  "outer_limit_seconds": 2,
+  "peak_combined_rss_bytes": 33947648,
+  "prepared_encoding_sha256": "c5c01cce569e13a7a06d5d6d1b77a2a7ac90f3d9623f296e2d8f0e9910332a98",
+  "probe_only": true,
+  "process_group": 6902,
+  "process_usage": [
+    {
+      "cpu_percent": 16.5,
+      "pid": 6900,
+      "rss_bytes": 33603584
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 6902,
+      "rss_bytes": 344064
+    }
+  ],
+  "proof_enabled": false,
+  "reported_conflicts": 2,
+  "return_code": 0,
+  "solver_pid": 6902,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 1,
+  "started_utc": "2026-09-05T20:40:47.124728+00:00",
+  "status": "UNKNOWN bounded initialization diagnostic; no existence or nonexistence conclusion",
+  "stop_reason": "native_probe_returned_unknown",
+  "supervisor_pid": 6900,
+  "updated_utc": "2026-09-05T20:40:47.138285+00:00"
+}

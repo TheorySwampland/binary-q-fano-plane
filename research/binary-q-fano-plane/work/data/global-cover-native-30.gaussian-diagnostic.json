@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-09-05T20:30:49.750878+00:00",
+  "source_log_sha256": "60edb0fa839ebefba0c9b98e56b04a8169e3d3fe58b7b540e1d3b9bb039dae01",
+  "status": "UNKNOWN; no existence or nonexistence conclusion",
+  "coverage_matrix_at_initialization": {
+    "rows": 2667,
+    "columns": 11809,
+    "accepted": false,
+    "reported_reason": "Too many rows"
+  },
+  "some_later_smaller_recovered_matrices_used": true,
+  "coverage_matrix_gaussian_elimination_confirmed": false,
+  "distinct_selected_log_lines": [
+    "c [matrix] Too many rows in matrix: 2667 -> set usage to NO",
+    "c [matrix] UNused matrix      2667 x11809  density:0.0026  xorlen avg: 30.99",
+    "c [matrix] Using 0 matrices recovered from 2667 xors T: 0.00 T-out: N",
+    "c [matrix] Too many rows in matrix: 8544 -> set usage to NO",
+    "c [matrix] Too many rows in matrix: 2439 -> set usage to NO",
+    "c [matrix] Too many columns in matrix: 3661 -> set usage to NO",
+    "c [matrix] Too many columns in matrix: 1315 -> set usage to NO",
+    "c [matrix] Good   matrix  0c [matrix] disabling SLS since matrix is found",
+    "c [matrix] Good   matrix  1    164 x  492  density:0.0081  xorlen avg:  3.99",
+    "c [matrix] Good   matrix  2    120 x  361  density:0.0111  xorlen avg:  4.00",
+    "c [matrix] Good   matrix  3     59 x  178  density:0.0225  xorlen avg:  4.00",
+    "c [matrix] Good   matrix  4     40 x  121  density:0.0331  xorlen avg:  4.00",
+    "c [matrix] Using 5 matrices recovered from 13608 xors T: 0.01 T-out: N",
+    "c [matrix] Too many rows in matrix: 2440 -> set usage to NO",
+    "c [matrix] Too many columns in matrix: 3664 -> set usage to NO",
+    "c [matrix] Good   matrix  0    266 x  799  density:0.0050  xorlen avg:  4.00",
+    "c [matrix] Good   matrix  1    168 x  504  density:0.0079  xorlen avg:  3.99",
+    "c [matrix] Good   matrix  4     43 x  129  density:0.0308  xorlen avg:  3.98",
+    "c [matrix] Using 5 matrices recovered from 13606 xors T: 0.01 T-out: N",
+    "c [matrix] Too many rows in matrix: 2454 -> set usage to NO",
+    "c [matrix] Good   matrix  4     44 x  132  density:0.0301  xorlen avg:  3.98",
+    "c [matrix] Good   matrix  4     45 x  135  density:0.0295  xorlen avg:  3.98"
+  ],
+  "scope": "Log diagnosis only; matrix caps do not affect formula correctness. UNKNOWN has no existence or exclusion conclusion."
+}

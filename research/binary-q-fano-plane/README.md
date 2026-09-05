@@ -16,6 +16,10 @@
 
 四维截面 Fourier 的二次层另增加 274 个独立二次方向，使联合秩达到 1574，但仍未产生线性或常数矛盾，见 [四次来源与独立验证](work/fourflat-obstruction.md)。十八类截面的两套线性系统也全部相容，见 [逐例筛选](work/section-parity.md)。
 
+完整 Boolean 矩系统的常系数降阶分析现已完成：与上述二次空间合并后总维数为 **1911**，其中次数至多三、二、一的部分依次为 **1854、1574、0**。三次核恰由线性算子模标量生成；已有三次独立性又纯理论推出四次独立性，见 [精确矩生成器](work/affine-moment-calculation.md) 与 [核、证明和证据](work/affine-moment-cubic.md)。仍有 510 个自由位，任意多项式乘子的后果尚未穷尽。
+
+已建立直接覆盖全部 11811 个候选的完整奇数覆盖与 381 块计数模型，并独立审查几何关联、整数计数器与装载。其唯一三十秒搜索为 UNKNOWN；目标覆盖矩阵超过默认消元规模，见 [全空间模型与诊断](work/global-cover.md)。十八类截面均另有一个外部点完整星的明确证书；三个 packing 一般线性像的联合搜索仍未突破 314，见 [局部星](work/residual-star.md) 与 [三供体模型](work/construction-escape-next.md)。
+
 固定 geometric star 后，完整行列式投影族及一个沿超平面交换得到的混合投影族均有已检查的否定证书；允许全部 1080 个商候选的搜索仍为 UNKNOWN，见 [行列式投影](work/alpha-projection.md) 和 [混合投影](work/projection-mix.md)。这些受限结果没有排除完整设计。
 
 ## 阅读入口
@@ -38,8 +42,10 @@
 | [work/general-local-trade.md](work/general-local-trade.md) | 全空间删至多四块的交换不可增益，含 DRAT |
 | [work/partial-pair-trade.md](work/partial-pair-trade.md) | 双 bundle 部分交换的完整排除与三 bundle 限时记录 |
 | [work/construction-escape.md](work/construction-escape.md) | 四个种子与坐标置换像的全部 80640 个双 packing 并集，最大值均为 314 |
+| [work/construction-escape-next.md](work/construction-escape-next.md) | 三个一般线性像的 923 候选完整联合模型，315 阈值仍为 UNKNOWN |
 | [work/section-diversity.md](work/section-diversity.md) | 全部 C9 不变正则截面的 18 个线性等价类 |
 | [work/section-parity.md](work/section-parity.md) | 18 类全部通过秩 834 的合并线性条件，含明确特解 |
+| [work/residual-star.md](work/residual-star.md) | 18 类全部存在一个外部点的完整星，含独立验证的 21 线证书 |
 | [work/affine-search.md](work/affine-search.md) | 编码比较、600 秒搜索及恢复范围 |
 | [work/affine-obstruction.md](work/affine-obstruction.md) | Fourier 二次式的 85 条线性后果、510 位闭包与范围 |
 | [work/affine-closure-search.md](work/affine-closure-search.md) | 完整扩张接入 85 条后果，三十秒结果 UNKNOWN |
@@ -48,6 +54,12 @@
 | [work/fiveflat-extension.md](work/fiveflat-extension.md) | 四陪集整数均衡的完整等价编码与三十秒搜索 |
 | [work/fourflat-obstruction.md](work/fourflat-obstruction.md) | 四次恒等式导出 274 个新二次方向，联合秩 1574 |
 | [work/affine-moment.md](work/affine-moment.md) | 逐点奇数覆盖与次数至多四的完整 Boolean 矩模型 |
+| [work/affine-moment-calculation.md](work/affine-moment-calculation.md) | 共享偏移生成器与线性、二次层的通用短来源证书 |
+| [work/affine-moment-cubic.md](work/affine-moment-cubic.md) | 三次核的线性算子解释及完整矩系统的次数过滤 |
+| [work/affine-cover-parity.md](work/affine-cover-parity.md) | 5376 位选择变量的覆盖 parity 秩 1737 与重量 336 的完整扩张表述 |
+| [work/affine-cover-search.md](work/affine-cover-search.md) | 原生 XOR 的三十秒扩张搜索及默认消元规模限制 |
+| [work/affine-cover-basis-search.md](work/affine-cover-basis-search.md) | 1737 条等价稀疏原行及一次短诊断：仍被默认列数上限拒用 |
+| [work/global-cover.md](work/global-cover.md) | 全空间奇数覆盖加 381 块的完整模型、独立审查与三十秒 UNKNOWN |
 | [work/forum-6-followup.md](work/forum-6-followup.md) | 并发论坛贡献：31 个非线性正规形与精确 Boolean 提升 |
 | [work/defect-bound.md](work/defect-bound.md) | 第一批 18/38 下界与仿射八点集合的计数路线 |
 | [work/source-structure.md](work/source-structure.md) | 锁定源文重建与不同算法的独立复核 |

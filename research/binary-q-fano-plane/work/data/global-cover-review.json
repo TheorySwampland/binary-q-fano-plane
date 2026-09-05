@@ -1,0 +1,85 @@
+{
+  "status": "PASS: exact unrestricted existence encoding, not a solution",
+  "imports_author_encoder_or_geometry": false,
+  "geometry": {
+    "all_2667_lines_independently_enumerated_from_point_pairs": true,
+    "11811_unique_valid_planes_exhaust_gaussian_binomial_count": true,
+    "all_82677_incidences_rebuilt_from_functional_kernels": true,
+    "line_degree": 31,
+    "plane_degree": 7,
+    "xor_rhs": true,
+    "xor_rank_low_pivot_independent_elimination": 2052
+  },
+  "counter": {
+    "variables": 35419,
+    "cnf_clauses": 165223,
+    "adder_clauses": 165207,
+    "full_adders": 11797,
+    "half_adders": 7,
+    "all_gates_normalized_and_checked": true,
+    "distinct_gate_templates": 2,
+    "all_local_truth_assignments_checked": 48,
+    "inputs_consumed_once_by_weight_conserving_compression": true,
+    "outputs_are_exactly_14_terminal_binary_digits": true,
+    "target": 381,
+    "target_unit_count": 14,
+    "fixed_block_variables": [
+      1,
+      11797
+    ],
+    "no_extra_clauses": true
+  },
+  "mathematics": {
+    "odd_cover_plus_381_blocks_is_exact_cover": true,
+    "point_degree": 21,
+    "other_blocks_meeting_a_fixed_block": 140,
+    "disjoint_partners_per_block": 240,
+    "two_disjoint_blocks_normalization_preserves_existence": true,
+    "normalization_does_not_preserve_raw_solution_count": true,
+    "hyperplane_or_group_invariance_assumed": false
+  },
+  "artifact_sha256": {
+    ".cnf": "5f623ff33e0e362b43440f42d7198153469e1c578cf1cf516881b73a38e54088",
+    ".xor.json": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f",
+    ".counter.json": "d9b3fbff0ec8f6428567c561420f82cbcac8c2fcb7cb2c4c6492b0984c8d53dd",
+    ".encoding.json": "579a41d8d5161101ea112554997234296b4426ba127d457a51bd32e0b85a335c"
+  },
+  "review_source_sha256": "33e8473cdc19f01783b85e6d53237de039d308310ed7b0d4766379020a4c1682",
+  "cpu_seconds": 0.430568,
+  "peak_rss_bytes": 104366080,
+  "solver_run": false,
+  "complete_design_found": false,
+  "loader_review": {
+    "status": "PASS: read-through and isolated fake-solver branch check",
+    "native_solver_loaded_or_called": false,
+    "author_input_or_source_modified": false,
+    "prepared_source_input_hashes_checked_before_mock": true,
+    "cnf_clauses_loaded_in_each_mock": 165223,
+    "native_xor_rows_loaded_in_each_mock": 2667,
+    "all_native_xor_right_sides": true,
+    "solve_calls_per_mock": 1,
+    "threads": 1,
+    "time_limit_seconds": 30,
+    "mock_status_checks": {
+      "UNKNOWN": "UNKNOWN; no existence or nonexistence conclusion",
+      "UNSAT": "UNSAT solver response without a checked proof; no nonexistence conclusion",
+      "invalid_SAT": "All-false fake model rejected; raw model retained before checks, no candidate saved."
+    },
+    "independent_geometry_validation_after_monitor_return": true,
+    "geometry_validation_include_sections": true,
+    "run_config_sha256": "cf892b821f080978b9421cb9c5af72248009173e3d20f9af31d8215bba2a9b39",
+    "source_sha256": {
+      "global_cover_search.py": "a94dbf783e87372e65df2f06e67a71c642b5c0275d5dd1fafeb134800d5f4e2d",
+      "affine_cover_search.py": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+      "affine_search.py": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+      "finite_geometry.py": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47"
+    },
+    "checker_source_sha256": "5fccf568f89f9e91a2d022a27f3e0e0351f50768ba53c90fc67b4c2c208af261",
+    "cpu_seconds": 0.77811,
+    "peak_rss_bytes": 116490240,
+    "pre_run_review_corrections_verified": [
+      "Reject pre-existing candidate and validation files.",
+      "Pin and check finite_geometry.py verifier source hash."
+    ]
+  }
+}

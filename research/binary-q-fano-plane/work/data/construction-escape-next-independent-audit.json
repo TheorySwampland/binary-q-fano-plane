@@ -1,0 +1,52 @@
+{
+  "method": "Independent polynomial-convolution GF128 multiplication, binary spans and RREF indexing, line-owner reconstruction, Dinic pair checks, and independent exact bitonic network.",
+  "solver_status": "UNKNOWN",
+  "scope": "CNF model correctness for this fixed three-donor union; UNKNOWN yields no exclusion.",
+  "field_modulus_binary": "10000011",
+  "field_multiplier_order_verified": 127,
+  "pair_checks": [
+    {
+      "parts": [
+        0,
+        1
+      ],
+      "union_size": 623,
+      "gain": 0
+    },
+    {
+      "parts": [
+        0,
+        2
+      ],
+      "union_size": 620,
+      "gain": 0
+    },
+    {
+      "parts": [
+        1,
+        2
+      ],
+      "union_size": 621,
+      "gain": 0
+    }
+  ],
+  "candidate_count": 923,
+  "conflict_pair_count": 5320,
+  "exclusive_clause_lengths": [
+    302,
+    303,
+    300
+  ],
+  "variable_count": 50731,
+  "clause_count": 154748,
+  "complete_clause_multiset_matches_saved_cnf": true,
+  "small_sorter_assignments_checked": 256,
+  "exact_comparator_truth_rows_checked": 16,
+  "production_sorter_314_and_315_boundary_checked": true,
+  "cnf_sha256": "a0af921ea2eb215ea1242ac5224d7d72ea6165011d483e2f1fcf7baa5e36d7ee",
+  "summary_sha256": "2ff656ae71d8c79117f624527e961facf95ffb93512a9ca77b697d176dd41de4",
+  "audited_source_sha256": "cf9abb1939bf511b99258670b5817ad547137897c4ccd5dba5d8638b8fd2a58a",
+  "all_assertions_passed": true,
+  "elapsed_wall_seconds": 0.19543712499944377,
+  "cpu_seconds": 0.195386
+}

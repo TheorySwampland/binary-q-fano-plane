@@ -1,0 +1,22 @@
+{
+  "cnf_clauses": 15133,
+  "input_load_wall_seconds": 0.024119417001202237,
+  "native_conflict_limit": 1,
+  "native_status": "UNKNOWN",
+  "native_time_limit_seconds": 1,
+  "native_xor_rows": 1737,
+  "probe_only": true,
+  "proof_enabled": false,
+  "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+  "pycryptosat_version": "5.14.7",
+  "scope": "Exact fixed-section full extension formulation using the same 336 direction EO and translation gauge CNF, plus 1737 independent original cover XOR rows equivalent to all 2352 augmented rows.",
+  "solve_cpu_seconds": 0.001119000000000002,
+  "solve_wall_seconds": 0.001120290999097051,
+  "solver_threads": 1,
+  "status": "UNKNOWN bounded initialization diagnostic; no existence or nonexistence conclusion",
+  "variables": 8064,
+  "worker_cpu_seconds": 0.025305,
+  "worker_peak_rss_bytes": 41385984,
+  "worker_pid": 6902,
+  "worker_wall_seconds": 0.025312917001429014
+}

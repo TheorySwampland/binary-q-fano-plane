@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-09-05T20:30:49.751718+00:00",
+  "supervisor_pid": 2029,
+  "worker_pid": 2031,
+  "solver_process_reaped": true,
+  "post_completion_check": {
+    "command": [
+      "ps",
+      "-p",
+      "2029,2031",
+      "-o",
+      "pid=,ppid=,rss=,command="
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "interpretation": "Neither PID existed at the check."
+  },
+  "native_status": "UNKNOWN",
+  "raw_result_sha256": "243ebbedaeccd4378daaad7928c5f3ff3b5dfc09d40646c8e17ae2300697d754",
+  "new_solver_started": false
+}

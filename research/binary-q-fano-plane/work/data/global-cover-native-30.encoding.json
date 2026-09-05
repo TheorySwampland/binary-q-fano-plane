@@ -1,0 +1,52 @@
+{
+  "scope": "All S_2(2,3,7) designs up to a lossless normalization of two disjoint blocks; no fixed hyperplane or group invariance",
+  "status": "prepared, not solved",
+  "original_variables": 11811,
+  "variables": 35419,
+  "xor_rows": 2667,
+  "xor_rank": 2052,
+  "xor_nullity": 9759,
+  "xor_consistent_all_one_witness": true,
+  "cnf_clauses": 165223,
+  "adder_cnf_clauses": 165207,
+  "gate_size_histogram": {
+    "3": 11797,
+    "2": 7
+  },
+  "output_bit_count": 14,
+  "target_unit_count": 14,
+  "fixed_unit_count": 2,
+  "checks": {
+    "complete_local_gate_truth_assignments": 48,
+    "small_counter_input_assignments": 1022
+  },
+  "real_counter_checked_weights": [
+    0,
+    1,
+    380,
+    381,
+    382,
+    11811
+  ],
+  "source_sha256": "4d8ee049e05d941e36219f2da9767d2338aa84be3c3f6683d51ec3f2e8d741d8",
+  "file": {
+    ".cnf": {
+      "name": "global-cover-native-30.cnf",
+      "bytes": 4032185,
+      "sha256": "5f623ff33e0e362b43440f42d7198153469e1c578cf1cf516881b73a38e54088"
+    },
+    ".xor.json": {
+      "name": "global-cover-native-30.xor.json",
+      "bytes": 578081,
+      "sha256": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f"
+    },
+    ".counter.json": {
+      "name": "global-cover-native-30.counter.json",
+      "bytes": 426766,
+      "sha256": "d9b3fbff0ec8f6428567c561420f82cbcac8c2fcb7cb2c4c6492b0984c8d53dd"
+    }
+  },
+  "cpu_seconds": 0.498943,
+  "peak_rss_bytes": 74072064,
+  "complete_design_found": false
+}

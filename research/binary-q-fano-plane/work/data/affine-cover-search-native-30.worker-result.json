@@ -1,0 +1,21 @@
+{
+  "cnf_clauses": 15133,
+  "input_load_wall_seconds": 0.021898208997299662,
+  "native_status": "UNKNOWN",
+  "proof_enabled": false,
+  "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+  "pycryptosat_version": "5.14.7",
+  "python_version": "3.13.2 (main, Mar 17 2025, 21:26:38) [Clang 20.1.0 ]",
+  "scope": "Exact full extension of the fixed 45-block section: direction EO plus all choice-cover XOR rows and full translation gauge. No invariant-solution assumption.",
+  "solve_cpu_seconds": 30.634159,
+  "solve_wall_seconds": 30.725788874999125,
+  "solver_threads": 1,
+  "solver_time_limit_seconds": 30,
+  "status": "UNKNOWN; no existence or nonexistence conclusion",
+  "variables": 8064,
+  "worker_cpu_seconds": 30.656119999999998,
+  "worker_peak_rss_bytes": 270729216,
+  "worker_pid": 99117,
+  "worker_wall_seconds": 30.747760749996814,
+  "xor_rows": 2352
+}

@@ -1,0 +1,7 @@
+{
+  "preflight_denial_launches_no_child": true,
+  "injected_monitor_exception_terminates_and_reaps_child": true,
+  "child_returncode": -15,
+  "solver_launched_during_test": false,
+  "cpu_seconds": 0.0030569999999999972
+}

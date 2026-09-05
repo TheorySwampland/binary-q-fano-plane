@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-09-05T20:19:24.166334+00:00",
+  "child_pid": 98787,
+  "child_return_code": -2,
+  "child_terminated_and_reaped": true,
+  "cpu_seconds": 0.0011670000000000014,
+  "injected_exception": "OSError on heartbeat write immediately after child launch",
+  "memory_sampler_stubbed_for_this_test": true,
+  "sat_solver_started": false,
+  "supervisor_exception_propagated": true
+}

@@ -1,0 +1,21 @@
+{
+  "input_load_wall_seconds": 0.1874940420020721,
+  "native_status": "UNKNOWN",
+  "native_xor_rows": 2667,
+  "ordinary_clauses": 165223,
+  "proof_enabled": false,
+  "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+  "pycryptosat_version": "5.14.7",
+  "python_version": "3.13.2 (main, Mar 17 2025, 21:26:38) [Clang 20.1.0 ]",
+  "scope": "All S_2(2,3,7) designs up to a lossless normalization of two disjoint blocks; no fixed hyperplane or group invariance",
+  "solve_cpu_seconds": 30.411399000000003,
+  "solve_wall_seconds": 30.47415566700147,
+  "solver_threads": 1,
+  "solver_time_limit_seconds": 30,
+  "status": "UNKNOWN; no existence or nonexistence conclusion",
+  "variables": 35419,
+  "worker_cpu_seconds": 30.598848999999998,
+  "worker_peak_rss_bytes": 376061952,
+  "worker_pid": 2031,
+  "worker_wall_seconds": 30.661726875001477
+}

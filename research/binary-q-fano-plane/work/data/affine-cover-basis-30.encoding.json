@@ -1,0 +1,46 @@
+{
+  "all_native_xor_right_sides": true,
+  "automatic_30_second_search": false,
+  "base_geometry_sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+  "basis_certificate_sha256": "59e7622a54caf76329e4d5c43681b3d23f9b5a0c873bc3cd8b180a7a41b23a7f",
+  "cnf_bytes": 220560,
+  "cnf_clauses": 15133,
+  "cnf_sha256": "e1d577a62fd31925e8ff8d617a2ef7a2f9b9bea409ff83b788a1c4f77b8fe93e",
+  "native_xor_rows": 1737,
+  "native_xor_weight_histogram": {
+    "16": 1737
+  },
+  "preparation_cpu_seconds": 0.078508,
+  "preparation_peak_rss_bytes": 40206336,
+  "preparation_wall_seconds": 0.079328,
+  "primary_variables": 5376,
+  "probe_conflict_limit": 1,
+  "probe_external_seconds": 2,
+  "probe_native_seconds": 1,
+  "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+  "pycryptosat_version": "5.14.7",
+  "runner_sha256": "b77deaff336ba29548728bb397d321a4fcb6d19da4dffc505cdb32ebfe947512",
+  "scope": "Exact fixed-section full extension formulation using the same 336 direction EO and translation gauge CNF, plus 1737 independent original cover XOR rows equivalent to all 2352 augmented rows.",
+  "source_amendments": [
+    {
+      "mathematical_inputs_unchanged": true,
+      "new_runner_sha256": "298c50aec53d1f2c8877b7fd9888452b88857c515f3a819cae12f40c40e85176",
+      "previous_runner_sha256": "c56e16494c108a2acdfdf3c12e7669c3c138c13fbce6841c6cc2571e0a0bc155",
+      "reason": "Use the actual CryptoMiniSat Good matrix / initialized matrix markers, including initialized matrix ID zero; label native probe UNKNOWN explicitly.",
+      "updated_utc": "2026-09-05T20:35:50.275125+00:00"
+    },
+    {
+      "mathematical_inputs_unchanged": true,
+      "new_runner_sha256": "b77deaff336ba29548728bb397d321a4fcb6d19da4dffc505cdb32ebfe947512",
+      "previous_runner_sha256": "298c50aec53d1f2c8877b7fd9888452b88857c515f3a819cae12f40c40e85176",
+      "reason": "Parse the actual Good matrix ID before rows and columns; retain selected IDs and raw diagnostics when first shape line is interrupted by SLS output.",
+      "updated_utc": "2026-09-05T20:38:35.131254+00:00"
+    }
+  ],
+  "source_encoding_sha256": "7d6f1a261ab20dd1d57c12c8ee883151ab0115dc5770f9056e0b202176a66643",
+  "source_matrix_sha256": "23f41d41c5582593cd4cf471b9bdaa633279376008654e8fcbd7a6f026c7f7a4",
+  "stable_runtime_sha256": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+  "variables": 8064,
+  "xor_bytes": 136016,
+  "xor_sha256": "f6b3993634d5ec91d3427b929eb788ab5f61aa83f25e7807bde161c09a988490"
+}

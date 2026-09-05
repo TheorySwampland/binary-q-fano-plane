@@ -1,0 +1,59 @@
+{
+  "base_encoder_sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+  "clauses": 15133,
+  "cnf_bytes": 220560,
+  "cnf_sha256": "e1d577a62fd31925e8ff8d617a2ef7a2f9b9bea409ff83b788a1c4f77b8fe93e",
+  "direction_component": {
+    "clauses": 15120,
+    "variables": 8064
+  },
+  "external_pair_exactly_one_clauses": 0,
+  "external_stop_seconds": 33,
+  "mode": "product-direction-eo-and-native-cover-xor",
+  "native_xor_row_weight": 16,
+  "native_xor_rows": 2352,
+  "outer_limit_seconds": 35,
+  "preparation_cpu_seconds": 0.031842,
+  "preparation_peak_rss_bytes": 38436864,
+  "preparation_wall_seconds": 0.032862,
+  "primary_variables": 5376,
+  "proof_enabled": false,
+  "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+  "pycryptosat_version": "5.14.7",
+  "runner_sha256": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+  "scope": "Exact full extension of the fixed 45-block section: direction EO plus all choice-cover XOR rows and full translation gauge. No invariant-solution assumption.",
+  "solver_threads": 1,
+  "solver_time_limit_seconds": 30,
+  "source_amendments": [
+    {
+      "mathematical_cnf_and_xor_inputs_unchanged": true,
+      "new_runner_sha256": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+      "previous_runner_sha256": "70e948a32917ea54cb06ab31b8ff6de405aa7bdc3a03ef3a8ea6c4bb35088acd",
+      "reason": "Add unconditional child termination and wait in supervisor finally, plus a 0.5-second timeout for each ps sample.",
+      "updated_utc": "2026-09-05T20:17:57.701394+00:00"
+    }
+  ],
+  "source_matrix_exactly_matches_original_geometry": true,
+  "source_parity_matrix": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-parity-linear.matrix.json",
+  "source_parity_matrix_sha256": "23f41d41c5582593cd4cf471b9bdaa633279376008654e8fcbd7a6f026c7f7a4",
+  "translation_normalization": {
+    "allowed_second_coset_indices": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "checked_translation_orbits": 256,
+    "clauses": 13,
+    "normalization": "full",
+    "second_direction": [
+      2,
+      12,
+      14
+    ],
+    "second_direction_index": 17
+  },
+  "variables": 8064,
+  "xor_bytes": 185154,
+  "xor_sha256": "0661ee702887827e5a4bc38d142ff4dbff565e65f6b4b8410d8c04cf068069df"
+}

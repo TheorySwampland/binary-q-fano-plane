@@ -1,0 +1,18 @@
+{
+  "base_io_sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+  "encoding_sha256": "579a41d8d5161101ea112554997234296b4426ba127d457a51bd32e0b85a335c",
+  "proof_enabled": false,
+  "pycryptosat_binary_sha256": "6b5a03f8f78b40ccb194f7d24cf89212757d94a65c82e25f869259c9befaf487",
+  "pycryptosat_version": "5.14.7",
+  "runner_sha256": "a94dbf783e87372e65df2f06e67a71c642b5c0275d5dd1fafeb134800d5f4e2d",
+  "runtime_sha256": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+  "threads": 1,
+  "time_limit_seconds": 30,
+  "source_amendments": [
+    {
+      "reason": "Pre-run independent review: also reject stale candidates and pin the geometric validator. No solver has run.",
+      "previous_runner_sha256": "691224fc3679162b13185c7f35de335cf66ec1afc8496935e94d8ad2ef9f9e97"
+    }
+  ],
+  "geometry_verifier_sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47"
+}

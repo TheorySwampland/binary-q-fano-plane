@@ -1,0 +1,23 @@
+{
+  "status": "PASS: final shared API and pinned source integration",
+  "all_1638_original_rows_and_labels_match_saved_model": true,
+  "all_315_cubic_polynomials_match_final_shared_generator": true,
+  "global_input_and_runtime_hashes_checked": true,
+  "python_syntax_checked": [
+    "affine_cover_parity.py",
+    "affine_cover_search.py",
+    "affine_moment.py",
+    "affine_moment_cubic.py",
+    "construction_escape_next.py",
+    "global_cover.py",
+    "global_cover_search.py",
+    "residual_star.py"
+  ],
+  "final_generator_sha256": "35459251e4e5020ccf9086c2564cf73fa8f653bf4b397ba99048915e391cbff3",
+  "historical_cubic_run_generator_sha256": "fea974f95826985a35749d9c03d6894440100ae386e16bdd3b4eba4663ee4fd9",
+  "historical_hash_difference_explained": "Only the later diagnostic entry point was added; exact current rows and labels checked above. No historical record rewritten.",
+  "new_solver_run": false,
+  "rank_computations_repeated": false,
+  "cpu_seconds": 0.15856199999999998,
+  "peak_rss_bytes": 48742400
+}

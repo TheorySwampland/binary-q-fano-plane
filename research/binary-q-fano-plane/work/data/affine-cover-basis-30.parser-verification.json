@@ -1,0 +1,12 @@
+{
+  "actual_good_matrix_sample": "c [matrix] Good   matrix  1    164 x  492  density:0.1",
+  "interrupted_good_shape_not_invented": true,
+  "parsed": [
+    "1",
+    "164",
+    "492"
+  ],
+  "regex_loaded_from_current_source_ast": true,
+  "solver_started": false,
+  "unused_not_accepted": true
+}

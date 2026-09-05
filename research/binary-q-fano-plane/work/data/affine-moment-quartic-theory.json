@@ -1,0 +1,32 @@
+{
+  "coordinate_scope": "The existing 510-dimensional affine parameter space X.",
+  "derived_conclusions": {
+    "affine_part_rank": 0,
+    "degree_at_most_three_part_rank": 1854,
+    "degree_at_most_two_part_rank": 1574,
+    "joint_full_constant_span_rank_on_X": 1911,
+    "new_lower_degree_consequences_from_constant_quartic_combinations": false,
+    "quartic_moment_symbol_kernel_dimension_on_X": 6,
+    "quartic_moment_symbol_rank_on_X": 57,
+    "single_direction_quartic_symbol_rank_on_X": 336
+  },
+  "independent_theory_review": "Passed local_multiplier and finite_model review, with section_audit checking for counterexamples and verifying the previously proved lower-degree filtration premises; no numerical recomputation.",
+  "limits": "This proves a constant-span filtration statement, not closure under nonconstant multipliers and not SAT or UNSAT.",
+  "premises": [
+    "X is a nonempty affine space with its existing 510-bit bijective parameterization; each original offset coordinate restricts to an affine-linear function, and differences use translations in T_X.",
+    "All 1344 single-direction cubic monomial symbols are independent on X, certified by the prior full-row-rank third-difference matrix.",
+    "The 63 quartic moments have raw degree-four coefficient rank 57 in the 336 single-direction quartic monomials.",
+    "Their raw six-dimensional top kernel has exact lower-moment source witnesses.",
+    "The prior joint quadratic space J has rank 1574 and no nonzero affine element.",
+    "Adding the 315 cubic moments gives rank 1854 and degree-at-most-two part exactly J."
+  ],
+  "proof_rule": "If a constant sum of local quartic monomials drops to degree <=3 on X, its finite difference along each homogeneous variation has degree <=2. Its cubic symbol is sum(c_L A_Li times the local cubic monomial omitting i). Cubic independence forces c_L A_Li=0. Every coordinate varies on X, since a constant coordinate would make some certified cubic symbol zero. Hence all c_L=0.",
+  "review_document": "../affine-moment-fourth-review.md",
+  "review_document_sha256": "13c35589a2f00193ca74f15ed908432a0ada183d9c03750dc4a946bf9911fba6",
+  "source_sha256": {
+    "affine-moment-cubic.json": "40474a555a4a25b5514d2839b7b49416e07ea135d7ded2cfff7bc0a63ffdf281",
+    "affine-moment-quartic-raw.json": "c848a5c7c1648aadc1b66e00cfb9c5724c241c19552e0777c0659aef8f83068a",
+    "fourflat-obstruction.json": "62139928b02b1789004c5c5583b9eeaecf00628c8b425a2c61a31f24463f6d1e"
+  },
+  "status": "pure mathematical consequence of existing exact certificates; no new rank computation"
+}
