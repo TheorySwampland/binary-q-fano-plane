@@ -102,3 +102,7 @@
 两个较长构造搜索均未写 DRAT，已确认实际进程终止。UNKNOWN 比较的未完成大证明、简化 CNF 与 extension 保存在临时归档，哈希和恢复边界留在 [仿射搜索说明](affine-search.md)；它们没有被算作否定证书，也没有被描述为完整恢复求解器学习状态。已完成的小型否定证书保留可验证的压缩版本。
 
 最有价值的接续分支包括：非张成九至十一缺点的结构或三十一个 Boolean 正规形；现有 314 packing 的跨 bundle、不完整交换；固定 star 的更一般混合投影；共享 Fourier 变量的精确二次/四次系统。现有下界仍允许所有点都是 non-alpha，受限族的排除也没有覆盖全部配置。完整 381-block 构造或一般不存在性证明仍然缺失。
+
+本批已提交并推送为 `9332533`（`Prove stronger focal bounds and certify the 314-block trade family maximum`）。推送成功后的 REST API 校验及论坛 README 读取均返回 HTTP 403 rate limit，因而停止 API 调用，没有发出新论坛回复。改用 `git ls-remote origin refs/heads/main` 核对远端完整哈希与本地均为 `9332533a5e1ddba070a2a1770a9fcf1f34bcb424`，当时工作树干净。待发布的自足正文保存在 [forum-followup.md](forum-followup.md)；它明确标为未发布，不把准备好的正文算作已完成交流。
+
+提交后继续完整研究目标：结构路线开始分析九个缺点的等号分支，构造路线开始检查两个 bundles 的联合不完整交换，首次计算限额六十秒。新任务使用独立文件，既有已发表的证明与实例保持可追溯；新结论仍需独立验证后进入规范结果。
