@@ -1,0 +1,11 @@
+{
+  "all_recorded_processes_terminated": true,
+  "checked_pids": [
+    85093,
+    85095
+  ],
+  "checked_utc": "2026-09-05T19:43:23.485053+00:00",
+  "ps_return_code": 1,
+  "ps_stderr": "",
+  "ps_stdout": ""
+}

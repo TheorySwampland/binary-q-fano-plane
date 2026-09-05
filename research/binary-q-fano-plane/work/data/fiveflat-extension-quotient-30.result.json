@@ -1,0 +1,87 @@
+{
+  "archive_scope": "Only equivalent simplified formula and reconstruction stack archived; original CNF, mapping, logs and result remain canonical. No learned clause database or heuristic state is preserved.",
+  "artifacts": {
+    "cnf": {
+      "bytes": 17608844,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf",
+      "sha256": "2929dae72d1b308a45e033e885ac388e47df5528f8eeeb922efcb8aab9b292f1"
+    },
+    "extension_stack": {
+      "bytes": 7739137,
+      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension",
+      "path": "/private/tmp/binary-q-fano-fiveflat-extension-quotient-30-archive/fiveflat-extension-quotient-30.extension",
+      "sha256": "5fcb90c6f6da4e3d515137e9c7b4d7a38f82505f695a1cc237b04d42cd5616d4",
+      "storage": "temporary archive; not canonical evidence"
+    },
+    "simplified_cnf": {
+      "bytes": 13005804,
+      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf",
+      "path": "/private/tmp/binary-q-fano-fiveflat-extension-quotient-30-archive/fiveflat-extension-quotient-30.simplified.cnf",
+      "sha256": "ca330d06a2f801be4bd849a69b48feca5d26b672c557bf27244b0708e0ce5795",
+      "storage": "temporary archive; not canonical evidence"
+    },
+    "witness": {
+      "bytes": 10,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
+    }
+  },
+  "checkpoint_limit": "Simplified CNF plus extension stack retain an equivalent residual problem, not the learned-clause database or search heuristic state. Any resumed SAT model must be reconstructed and globally verified.",
+  "command": [
+    "cadical",
+    "--report",
+    "--stats",
+    "--no-colors",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness",
+    "-o",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf",
+    "-e",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf"
+  ],
+  "elapsed_seconds": 30.152,
+  "encoding_sha256": "aedd40ef2b2664ea6726a0f8f7e85acf1b0fb3beab149c8aa053d4a5964246a3",
+  "experiment_scope": "Exact full extension of the fixed 45-block section using direction choices and all E4 quotient balances, with full translation gauge; no external-pair EO clauses, C9 lex encoding or invariant-solution assumption.",
+  "finished_utc": "2026-09-05T19:42:50.404248+00:00",
+  "mapping_sha256": "8adb40941aa5566d4b30665071484889844b1fa4779f9ef2e5841ef51ce368fd",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "peak_combined_rss_bytes": 559972352,
+  "process_group": 85095,
+  "process_usage": [
+    {
+      "cpu_percent": 0.4,
+      "pid": 85093,
+      "rss_bytes": 32849920
+    },
+    {
+      "cpu_percent": 97.9,
+      "pid": 85095,
+      "rss_bytes": 504233984
+    }
+  ],
+  "proof_bytes": 0,
+  "proof_enabled": false,
+  "proof_limit_bytes": 250000000,
+  "return_code": 0,
+  "solver_pid": 85095,
+  "started_utc": "2026-09-05T19:42:20.251898+00:00",
+  "statistics": {
+    "conflicts": 419000,
+    "decisions": 1992905,
+    "eliminated": 65577,
+    "fixed": 29692,
+    "learned": 403798,
+    "propagations": 301041946,
+    "restarts": 13398,
+    "status_lines": []
+  },
+  "status": "unknown; no existence or nonexistence conclusion",
+  "stop_reason": "solver_wall_limit",
+  "supervisor_pid": 85093,
+  "updated_utc": "2026-09-05T19:42:49.861367+00:00",
+  "wall_seconds": 30
+}

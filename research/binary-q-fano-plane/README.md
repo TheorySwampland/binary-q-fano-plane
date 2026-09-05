@@ -10,6 +10,12 @@
 
 该超平面的完整 Fourier 方程另导出 **85 条独立线性后果**，将模二初筛后的自由位从 595 降到 510；逐条多项式组合证据及独立复核见 [仿射代数诊断](work/affine-obstruction.md)。迭代降阶在 510 位处稳定，没有产生矛盾。将这些关系接入完整模型后的单次三十秒搜索仍为 UNKNOWN，见 [闭包约束扩张试验](work/affine-closure-search.md)。
 
+这 85 维关系现已全部解释为四维截面的偏移异或和；相应的四陪集均匀计数与完整扩张等价，见 [几何解释](work/affine-relation-symmetry.md)。由此构建的另一套完整模型经独立逐条 CNF 复核，唯一三十秒运行仍为 UNKNOWN，见 [五维交数模型](work/fiveflat-extension.md)。
+
+另已完整分类保留九阶线性变换的正则截面：在线性等价下恰有 **18 类**，全部无焦点，见 [分类与明确代表](work/section-diversity.md)。这一对称性只用于截面分类，没有要求七维扩张保持它；分类也没有覆盖一般截面。
+
+四维截面 Fourier 的二次层另增加 274 个独立二次方向，使联合秩达到 1574，但仍未产生线性或常数矛盾，见 [四次来源与独立验证](work/fourflat-obstruction.md)。十八类截面的两套线性系统也全部相容，见 [逐例筛选](work/section-parity.md)。
+
 固定 geometric star 后，完整行列式投影族及一个沿超平面交换得到的混合投影族均有已检查的否定证书；允许全部 1080 个商候选的搜索仍为 UNKNOWN，见 [行列式投影](work/alpha-projection.md) 和 [混合投影](work/projection-mix.md)。这些受限结果没有排除完整设计。
 
 ## 阅读入口
@@ -31,9 +37,17 @@
 | [work/construction-route.md](work/construction-route.md) | 314 块实例、完整交换族精确极值与局部交换 |
 | [work/general-local-trade.md](work/general-local-trade.md) | 全空间删至多四块的交换不可增益，含 DRAT |
 | [work/partial-pair-trade.md](work/partial-pair-trade.md) | 双 bundle 部分交换的完整排除与三 bundle 限时记录 |
+| [work/construction-escape.md](work/construction-escape.md) | 四个种子与坐标置换像的全部 80640 个双 packing 并集，最大值均为 314 |
+| [work/section-diversity.md](work/section-diversity.md) | 全部 C9 不变正则截面的 18 个线性等价类 |
+| [work/section-parity.md](work/section-parity.md) | 18 类全部通过秩 834 的合并线性条件，含明确特解 |
 | [work/affine-search.md](work/affine-search.md) | 编码比较、600 秒搜索及恢复范围 |
 | [work/affine-obstruction.md](work/affine-obstruction.md) | Fourier 二次式的 85 条线性后果、510 位闭包与范围 |
 | [work/affine-closure-search.md](work/affine-closure-search.md) | 完整扩张接入 85 条后果，三十秒结果 UNKNOWN |
+| [work/affine-relation-symmetry.md](work/affine-relation-symmetry.md) | 85 维关系的通用几何来源、短证书及最少十个轨道生成元 |
+| [work/affine-multiplier.md](work/affine-multiplier.md) | 同一 Fourier 行的全部一次字元乘子没有新增低次后果 |
+| [work/fiveflat-extension.md](work/fiveflat-extension.md) | 四陪集整数均衡的完整等价编码与三十秒搜索 |
+| [work/fourflat-obstruction.md](work/fourflat-obstruction.md) | 四次恒等式导出 274 个新二次方向，联合秩 1574 |
+| [work/affine-moment.md](work/affine-moment.md) | 逐点奇数覆盖与次数至多四的完整 Boolean 矩模型 |
 | [work/forum-6-followup.md](work/forum-6-followup.md) | 并发论坛贡献：31 个非线性正规形与精确 Boolean 提升 |
 | [work/defect-bound.md](work/defect-bound.md) | 第一批 18/38 下界与仿射八点集合的计数路线 |
 | [work/source-structure.md](work/source-structure.md) | 锁定源文重建与不同算法的独立复核 |

@@ -1,0 +1,803 @@
+{
+  "all_consistent_assignments_checked_on_every_original_row": true,
+  "complete_design_found": false,
+  "cpu_seconds": 1.910434,
+  "full_direction_operator": {
+    "combined": {
+      "augmented_rank": 834,
+      "coefficient_rank": 834,
+      "consistent": true,
+      "ordered_augmented_rows_sha256": "39474a23949ce43678be782577ea28fc7d4e0ed74d10d35dd99c23e2ea4d3dc2",
+      "particular_original_assignment_hex": "0xd6039e38635645f86e4306493ddc5b9eedc782a849c8e3844b6434a0e280ef0058482104fa08628494a040403dc0a0001b800000406000000f8040000000000003848808c74880087d60800020c080000c60c000c04080007ee00000000000004040400000000000b640c00080000000c9a00000000000006b40000080000000ee48008088008080800088885820008080000000000080800900c0008000000080000000ee40c0000000000000000000e6e0800000000000000000000dc04000000000000000000054c08000000000000000000005a0c00000000000000000003ca0400080000000000000000000eec0c00000000000800000000000bdc08000000000000000000000000f400000800000008000000000003b8080000000000000000000000000bd40400000000000000000000000002b00c00000000000000000000000000"
+    },
+    "geometric": {
+      "augmented_rank": 441,
+      "coefficient_rank": 441,
+      "consistent": true,
+      "ordered_augmented_rows_sha256": "e6215bb6ebe379b4ff4bf03fdee66d7c249ff166779b9b2602e3a1ee79e8cb8b",
+      "particular_original_assignment_hex": "0x0"
+    },
+    "parity": {
+      "augmented_rank": 749,
+      "coefficient_rank": 749,
+      "consistent": true,
+      "ordered_augmented_rows_sha256": "6c2aa132205b19f61f8f9b50e22e36615d2c3d7756b64dbebca19daa9d13f9c2",
+      "particular_original_assignment_hex": "0x8ff899b8dc1617f8442566c9b5dc7f9ef49252a80dc8b384cf60b0a0a2c0eb005bc09284e8084084b4a0c0c01dc0a00083800000506000000f8040000000000056c08808d64880083d208000608080004c20c000800080007ee00000000000004040400000000000b640c00080000000c9a00000000000006b40000080000000ee48008088008080800088885820008080000000000080800900c0008000000080000000ee40c0000000000000000000e6e0800000000000000000000dc04000000000000000000054c08000000000000000000005a0c00000000000000000003ca0400080000000000000000000eec0c00000000000800000000000bdc08000000000000000000000000f400000800000008000000000003b8080000000000000000000000000bd40400000000000000000000000002b00c00000000000000000000000000"
+    },
+    "variables": 2604
+  },
+  "input_claimed_scope": "all regular 45-block sections invariant under multiplication by g^7 in GF(64)",
+  "input_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/section-diversity.json",
+  "input_sha256": "d41fb5287a31e91aed36df66c4f94621e27e01080b35416552d4510ad8e62c09",
+  "maximum_rss_bytes": 35454976,
+  "rank_consistency_histogram": [
+    [
+      749,
+      441,
+      834,
+      true,
+      18
+    ]
+  ],
+  "representative_count": 18,
+  "representatives": [
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "7ed4774ab2685892626ae2a8b1364bdbe639976507436f2f5b4cbb1ab9fbf036",
+        "particular_original_assignment_hex": "0x46b026aa9a5cb4bedbfa5667552747e7ed100040d0b2c0e8d11470824a25172654aa5996bd7406ba60c0e535eff859c0b8aee59285f6bec18b816e08d92d5eae7ecedacaa4888a6c44800088cf40c480888894040040008086e880600000980488000000ede8000000008a50040000009ee808000000000002ec0000008000008b01000000000000c5880800008000001181100000000000bd40400000000000922c000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "327aa9a89fd8b4233ce8200c710b8e1c58405875365054bfc624352d1c4cf83a",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        8,
+        15,
+        56,
+        62
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "9260c19880418a90398e00a6f75c9e04fded941f99aa7c3bc799a58d88aeb1c1",
+        "particular_original_assignment_hex": "0xff80400f7d6c4dac9ec7f390e543310f56da069b4669af434a063573df1f5e64fd14eb0022ed81e6194b31773e7909a4c28492e075335dbb8d1c3110000d4a00c1888c9880080a6c408008807502a08888089ac30040000006ee08000000980488000000ede8000000008a50040000009ee808000000000002ec0000008000008b01000000000000c5880800008000001181100000000000bd40400000000000922c000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 63,
+        "6": 441,
+        "8": 1134,
+        "10": 315
+      },
+      "representative_index": 0,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "7b46c741c387982c300bd65c4f430a337bfc77d92ee93c36cc2c40619b8d0ac4",
+        "particular_original_assignment_hex": "0x3895c61918202a838d63a687cab2a0ebb0888398e94c22953b6dee704c8f9a3442005a44fbf9268665ea70936c197fc0c7f0c9a65446e945e7f1cfef720041743655ff316ac45310ad280084b3ac0fc40002dce18808089c40e840408893480040c8004ec4080000000e090180000000a22080400000000088000000008000009022000000800000881c040000000000508c0800000000009990c0000000000004e0880000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "cc2a97db1aef6c0fb0f46ea9c6e0e106fd47ec06b70adb06568ce929dc09d578",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        8,
+        58,
+        75,
+        79
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "0ebe2a5047ecd1a94edaed7e6315f42a21db8c57f2d9ab5ab3127aeccf55c21a",
+        "particular_original_assignment_hex": "0xa4c3b2f62ec02a77bca2017c2770be76c499656d6895438bb24dcd12157cf12ec889a1f955c3089141414fac87f58385d2968bb44ff043505e6dd48032000000560010008008d118c0880008dae448088081fe60080000a080c8008080865c004000004ec4080000000e090180000000626040000000000088000000008000009022000000800000881c040000000000508c0800000000009990c0000000000004e0880000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 54,
+        "6": 468,
+        "8": 1107,
+        "10": 324
+      },
+      "representative_index": 1,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "930ff3260882f67b832e25c9eacbe1691101d871f6119f4b194b34a3a6ad251d",
+        "particular_original_assignment_hex": "0x684004ba1045f21c0aacb78f1d115103f3b8595b7029a95a4956556f5c8adbea14c2a7cf745ed3dc22f3719153db1433a28f64033350ef66a89fd13be99fae7d2a0a6ac24501cfdd7888803884070808888b0dc05a8808cf6088400880824c0800800806f66040000000e2a0002000006c584000000000004be040000080000024cc000000800000868c80000000000074ec00000080000093280000008000002a20280000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "d6776999ad38cd8fde92663eee0bd3140fd608fc627db0b1cb883489b66eee60",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        8,
+        64,
+        86,
+        92
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "12e17e4c8b2d16902c56aa2bdd878ae4306e8b9e7673171fa3dc07b28366ce9b",
+        "particular_original_assignment_hex": "0x29daa95070b33223fff0259b03c6eabdc2798091b5e080769749db22a5fdbffe10ab6588fddddb32de6c21ba8d2d030043517f8454e6eaac4b6f6c1d00800000c64c3808880051ec800008d9c8040800880fe1c09880087de4088080806ac408000000047e4040000000e2a000200000bcc80000000000004be040000080000024cc000000800000868c80000000000074ec00000080000093280000008000002a20280000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 45,
+        "6": 495,
+        "8": 1080,
+        "10": 333
+      },
+      "representative_index": 2,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "5118a5fc587b87f175a3af3eb88bf341391ab98aa5ad331785f145c49bb23756",
+        "particular_original_assignment_hex": "0x1d06d394d87fca11e1e40f14bc9dacacf03db0b2e3e79824423dac4b3973d45c8b479e83a947bfb2298c890b591f0463b07c13d39419114473998995fc05c0a62cc42315badcc64a262000880750e048000026a8c88a000086366e880808f4c2004000004aa8040000086600000000005c6c0400008000003cc040800080000033cc08000000000083a808000080000005aa800000000000476c080000800000c62c080000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "0a9287bd28e87f99b5ff25c105e71c496d10d244f722149a1ed24e1e4ff4ca37",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        9,
+        18,
+        39,
+        93
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "8cdf63077793e767193ea8b6e3a8df8a0413b03e0fd584984caece221cb11b62",
+        "particular_original_assignment_hex": "0xfdc32bd9c2399772670ade2cc53e111d035886d338dea14247057d35cf2393812738d5d5e3fcff1285cf67d8aadc815d6b89d85119f84730b697f270cd640000ef88288088888c42f08080806b28188088006460c00a00800ac2c80800005c48004000008aa0000000086600000000009c200000008000003cc040800080000033cc08000000000083a808000080000005aa800000000000476c080000800000c62c080000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 54,
+        "6": 468,
+        "8": 1107,
+        "10": 324
+      },
+      "representative_index": 3,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "9b174d5e52cf36bc3b077ef8a610795cd0fb3be48d0f1fd0562e22943d9bab1e",
+        "particular_original_assignment_hex": "0x9372982226c904cd596878f7a9688a15fed2ae9c842331d4fba796640b16304135c141bcc49078f745dde6309a451cd78a18889bbfc1b2820d5f43ab6e92b8ab412a696e2753af1abb380840a8894a808eb64000888083c8808888888608488080086f0480000000002202000000000014cc08000000000079420000008000006d8808000080000034cc0000008000009aec0080008000006c4080000000000071aa800000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "57e67598c2b364ca4e53cbc78341b793bbd8424330e069cee779984a85b4d95c",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        9,
+        50,
+        63,
+        91
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "0b0be159381640e9689eef77842d8585e57d16b354efc426c533ba7c2e572c75",
+        "particular_original_assignment_hex": "0xe69eac18f10e840d748588265644a11a8cc3c785440ef0915c079be4d48dfa0109b384c10dc2b00f825f0e5b6997aec4ba6eadc38d33c7dcb3578222688000035080880808cf0502800886a6407080088108a8000880cac008808805a28000000006f0480000000002202000000000014cc08000000000079420000008000006d8808000080000034cc0000008000009aec0080008000006c4080000000000071aa800000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 27,
+        "6": 549,
+        "8": 1026,
+        "10": 351
+      },
+      "representative_index": 4,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "28a3ffa88fa39215fbdb4156caff7a4f666c69f3ded6f734e11d230492aa053c",
+        "particular_original_assignment_hex": "0x7c82c56d72fdbb5ff1b6c50bc6af8db6c0c733a78e91d95b7245708ceaac53ec62ec1948d0529a40eb41491502d29e8aaa925da51a1f349492025431ef768a9ba122c04cd4fe881c0aa0880886a408e8c880534a688888eec8c8000000748c208000000ad040000008008da800000000688a800000000000a70c0000008000001108080000800000088800000080000010c8080000000000a0ac080000800000ca8a000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "c541187a45c9806a8527cdc804c9a21beabf3daa810a12cd74e1a0118bccd235",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        9,
+        54,
+        66,
+        91
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "5191ea0542891d244f42d80cbd37b7b9eb6f07c1d9168c827b1df58bcff76c1a",
+        "particular_original_assignment_hex": "0xb080386d1f6d91cc21be3bd26cd8276ebfda54e6e40d7c1aba03c6f2336102f867012cc8646565d83adbcc3971d32e59938e3231be8fd41840e312007f088008a323480000888f4ca8008808b26088500080674a208000ee0080800000f880200000000ad040000008008da800000000688a800000000000a70c0000008000001108080000800000088800000080000010c8080000000000a0ac080000800000ca8a000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 54,
+        "6": 468,
+        "8": 1107,
+        "10": 324
+      },
+      "representative_index": 5,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "1a318a3e39b320b40ae253c74763f447f0a80030f793006258d7e825edaf84f9",
+        "particular_original_assignment_hex": "0x2a0927924847d23d68e6d73ec5627d1391e856dc1219f966d1cb228efead3caa7c7993e2bd0a78822705e000d23e5f4a3ca3305634d22707c06c395359b991464e7b9246a2080e1078280808916ac68080083f404888000000c4a600800001fdc0000000dac8a00000000a5200000000044000000000000088e8008000800000800000000000000068ec080000800000540c8000000000005960808000800000d8cc008000800000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "e6da6160eb018d55c504ddfdea9f6d0dedb39e4f15ecb0574678b4ec6a9d1bdb",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        12,
+        15,
+        51,
+        57
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "9594a03946983434b584766b6f012e54ab27bb7350e977239cb68db953819528",
+        "particular_original_assignment_hex": "0xc419738341c78360deba239f33b78f34f4e2033b1b8512edf95cb443c75c92777c7fc0132a281f69123487329803f178b8229c502697c0b74e7d6518c29b80002d08480480080d32c0280808d860d00880083f40488800000084aa00000001fdc0000000d8c2200000000a5200000000044000000000000088e8008000800000800000000000000068ec080000800000540c8000000000005960808000800000d8cc008000800000"
+      },
+      "point_row_length_histogram": {
+        "4": 45,
+        "6": 495,
+        "8": 1080,
+        "10": 333
+      },
+      "representative_index": 6,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "3b410b54de50e6b6df2f8303e42b47bc5049cd560e4dc6ab5a2c704b7bff8239",
+        "particular_original_assignment_hex": "0xc54077beb1cd5d2d2a5b9a01e4c1671ad905cc52ebbe9df9d386f02b0fe0c114db4362f353b0c3b3e4d25ce279a522e246442a0ffb3d9e581aaaa6e3a7884d30c592cde3c28744ce42a820088e1a8bc281019c00808000807ecca8008085e22080808efa44000000009032800000000067640000008000009120280000800000a8dc0000000000009cec00800080000084e808000080000042c0000000000000908c800000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "5b210283085040e592b0baac622a7d4c2c67631796d1c1d500cc9f881e6cead2",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        12,
+        18,
+        50,
+        87
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "aa0715a29edb2d5dcfeb7c74280e8ab912900d102f5e2411c06864080ce6dc32",
+        "particular_original_assignment_hex": "0x8ce0ce98b38eb33d21ee46eed24951dd57a7d358c30be743ee262566e99b88dd637d78a5076edc52e606e8b675b5f0372a0aba29f377d93954778b2606844000ec08000108888b5348888808820e08880885dc00c0800800f2cc00800043002080000efa44000000009032800000000067640000008000009120280000800000a8dc0000000000009cec00800080000084e808000080000042c0000000000000908c800000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 18,
+        "6": 576,
+        "8": 999,
+        "10": 360
+      },
+      "representative_index": 7,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "76335ed4bc48964a30235148a8c7b7a449b4b7bf485f69a130365d525d53842b",
+        "particular_original_assignment_hex": "0x6d8a9d45b7e587a50f210e1a27b9a55a6d6aec047a41b938351bd4b69c5ef1393ec0543f101960b9171ed6e5dfece8ee0f4c155805ab611cd1b1ba09dc7435cf5c52175710be3e8dcca080088083bfc008880062420880000ee280400000edc0c08000000e4aa00000009c4004000000036c40800000000002ec000000800000b8604000000000008668008000800000558c0080000000008900400000000000922c000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "74d1e07d31290a42cf78f9e29889c4182ffcac93960104bc798e5d0d7546eb8b",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        15,
+        26,
+        54,
+        56
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "95f009b8d100ad782c48ed20b7a4d1500b2ab35974c8b1688fee8b822a18d138",
+        "particular_original_assignment_hex": "0x7a4489d8e2b4089238d67548328bab434959d4a1ff29630f45b43c00c4a257639d6e78d2c873d7e9674aa095da37a04b2a55b08791fead99594b043008c6dc487bca20008880007664d8000808140c8000800c6a4e08000006ee08000000ed40480000000e4aa00000009c4004000000432880000000000002ec000000800000b8604000000000008668008000800000558c0080000000008900400000000000922c000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 63,
+        "6": 441,
+        "8": 1134,
+        "10": 315
+      },
+      "representative_index": 8,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "f8f2ba0221cb98e6437766fe2d3589014d6889d4703509b72ba92612d6bb2cc4",
+        "particular_original_assignment_hex": "0x18abab3d767af6fe38e1f53c8963eb268f7ecd26ea39425f5ae7a64ec45c37e5efa96be47beda410ca414264ee2f5b7ed15740c7dff92edc88f100cf3d08d9c313dee4e4b13abd86be20800be7e888568a5ca0023888808d7810080000628e88000000aec8080000000ee880000008004c50800000000000e98c0000008000007c0c00000080000083a0200000800000dc0040000000000085648000000000006324000000800000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "69d93e167953edfd10bc1cb6e7b2c42798c00a721d1073080165ee1eec2e230c",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        15,
+        40,
+        58,
+        91
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "2a4de1f2e94ddaf63e09795250fc874519312c15b82151b6d4bad35fcb642224",
+        "particular_original_assignment_hex": "0x5041c7906ce1ec04d65ab96220fadaecab70a5a8c8301cc2f62d7b0885270aa4da90ab4f300d7470b5f5d7148cf1b5283dfc40977489b1bd5e079d048ac440008fa488a080801c88880080c38220880000cf808888888802a964800000e28600000000aec8080000000ee880000008004c50800000000000e98c0000008000007c0c00000080000083a0200000800000dc0040000000000085648000000000006324000000800000"
+      },
+      "point_row_length_histogram": {
+        "4": 45,
+        "6": 495,
+        "8": 1080,
+        "10": 333
+      },
+      "representative_index": 9,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "2ce5daea30614ae30a9e17d0c84502ea029641d9d924aca4f79aabd5ed089edb",
+        "particular_original_assignment_hex": "0xabedbf9aae8f2f8f0914c972ab0ce2f78093352d016037fcfd8f39db6a0b0c040fe284447e9ee8eb6f24896b5792c9cd834647b89cdff3be30a342fd5f37c8b7b7ac7c680087c55420080189688400088eeca060c888086e8b8008000d528000000008584080000000ee880000008009909c00000000000e98c000000800000768800800080000062910000008000003cc00800000000003f848000000000006324000000800000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "52461d9a771bb0e4a79d757acd1ea9902099a51f6131b9af72a47b63cbf88108",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        15,
+        58,
+        91,
+        96
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "93e94248fecd23927a84b2e2d5506ecb782c2cca6a786894477f20ca5467bae8",
+        "particular_original_assignment_hex": "0x115ecc4c8780ccd83f3d5d5d54dbbc7db560a35b4061b606b6d280766cfcfac5fae747d1f205a912a3bd36c45c30de9c5311dbdad68c244c1b64b780e720c800428a68808080c4104000807c6008400000b080060888880171c8008000d528000000008584080000000ee880000008005dc9800000000000e98c000000800000768800800080000062910000008000003cc00800000000003f848000000000006324000000800000"
+      },
+      "point_row_length_histogram": {
+        "4": 45,
+        "6": 495,
+        "8": 1080,
+        "10": 333
+      },
+      "representative_index": 10,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "9913f4b13b1adb0ef7abaeb5978634083ff15916849d5dcf29c6ec6970fd998c",
+        "particular_original_assignment_hex": "0xe9a28875061ffed5ff672768808116c4f8cbc14ee9b828010b77266ab791e53f0ccbab370d43be985152f072d9d7d7dab8c1b359baedac0e0a767f3bfd343171c2d331446008093568400894c45000808095288000000892c888888000113408000088086a4008000046a280000000005c810800000000000b880008008000009a004000008000008c420800000000002dcc08000080000045c20000008000004c0c080000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "b30539bbecc4a406fff2e8bb189627957af5e9a5e25c4d7dbbe6f03069b35822",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        23,
+        52,
+        86,
+        91
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "7b2ea69fdaec75d55c6058279a1b55f64952e221314cb4c2fa134d4df1005342",
+        "particular_original_assignment_hex": "0xcac4d988f864d3b426d1f658676f6d82d4a14e3b35e5a93d985270966752d0f199e031007f5299908e3b7cf008bc1a583aaa8faf03baade71d356e160f0000046c888e8088080efc428800d0c460008008f5a800000080d28408080808729c08008800086a4008000046a280000000005c8108000000000043040000008000009a004000008000008c420800000000002dcc08000080000045c20000008000004c0c080000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 18,
+        "6": 576,
+        "8": 999,
+        "10": 360
+      },
+      "representative_index": 11,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "0ed2693c12c650d77c95451eb075dfb334a536779cd0860e04c2c8099fe84f1e",
+        "particular_original_assignment_hex": "0x4a6f35b8b859343a575c3a38155109c5ba9d21740cf9e3cf9e4561461a973c9a26705c580d937210fecb94c860fdd11a88d63623248e01a043b501568fee7fa37edc8da22103ec04705080807a20580000a18800008806918788000001022040808800419880000080df10000000000056cc000000800000c3e04080008000005d890000008000005d51800000000000e8880080008000003d0080000000000074a4400000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "afc0a0faa2317710ce1c087b714b3c39d9b2c44dc83a70e33cd7c4cad8b0e5b1",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        0,
+        27,
+        58,
+        75,
+        92
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "e18e162b1aad05bc38e5aad8fdef5fb03d3d469a8d144f1fd0c51803adbab812",
+        "particular_original_assignment_hex": "0xc287933a5f849097ec759246bf7e409d1d338f8861ff0355c980a5503743ddf2f95180b0fbfa8a2447c9a75addab57849bfbde2f3508feae71ff30e0f7a40000e2f60880000082688080808002a0a088003b8b00008809800088000003402080008800419880000080df10000000000056cc000000800000c3e04080008000005d890000008000005d51800000000000e8880080008000003d0080000000000074a4400000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 27,
+        "6": 549,
+        "8": 1026,
+        "10": 351
+      },
+      "representative_index": 12,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "cf0732dd92954e902eef3766b3e7513e48f36acaad5e5d03b381442b14e5f79f",
+        "particular_original_assignment_hex": "0x798dffca78760ac56bc86d4467c975d8d8f0759d0dd0c8b6c72d565af93aa79f3d19dee861023076bd0b278eb4875d8793e5c6c41597ca5f8f59068915f266affa18f08c999c8080ca808022c08000048f808808080edc88800080504880c8008800e8e86040000000846a000000000e24800000007ca480000080019100080000000e9cc0000000000a9a000000080000314200800000000c80100000080000a9cc000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "d98d81ec9f2f4ab94604637d565e83f6ed3ad2cf2d356c1ec3ce145a1b3c0b13",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        2,
+        6,
+        18,
+        40,
+        52
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "d68dff028a550bb77baf03f37141a17fda6bdb94eafae4eaa25e476f33740222",
+        "particular_original_assignment_hex": "0xa5328b99be0c1cc7503d19314ce78d961ec62138c640c0100b83a3bfdb97de4e5b15f570ae21ff8aa4e2d72ccee3a35c32b8b683f8c1e1985e1f9504c0000000f5820880f4088800d48000c8808880cac140880000085c0888000010c4800080800060606040000000846a000000000e24800000007ca480000080019100080000000e9cc0000000000a9a000000080000314200800000000c80100000080000a9cc000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 63,
+        "6": 441,
+        "8": 1134,
+        "10": 315
+      },
+      "representative_index": 13,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "bc0fab841ee1e54a666434f3d5a0eeece5e0e07af54b7b780f4fe1d96d166422",
+        "particular_original_assignment_hex": "0x6054e5e21edf5f15cfce5d7e86517a0ad602d52673fe4a218b55f2dfcb0d89800a4eaeb442b0e3473a6360fc0ccae33c5c811db7701f986cce6c8003bf9fb7f516987817fc4c00000d2008a88808808a15640800088c4e800c00000bc6000800000012a4800800000fc42080000000c4a400000000d941c00000800038908000000002f480800000000a420a00000800008bc480000000000214100000000000fea4000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "c38af1e2f6ca0b34f9f41df55d7cea65e64eb34f3617662d7e7c8824c1e0447d",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        2,
+        6,
+        18,
+        50,
+        96
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "93a01a8250a8bedbcccb37aeb7e23d69d81316d6d6f226db9c7aa2746270aa78",
+        "particular_original_assignment_hex": "0xb50db0800ffce6bf78337334780a915ad6a0ab26a31cf59aab06038b1d3a4caf479c716397b74c044db8c27dae2d98ce493cdf07df072537c177eee0bd100000ba88084080880880cd40ce0808080007914c8800000082000800000b4680800000009224000000000fc42080000000c4a4000000005dc1800000800038908000000002f480800000000a420a00000800008bc480000000000214100000000000fea4000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 27,
+        "6": 549,
+        "8": 1026,
+        "10": 351
+      },
+      "representative_index": 14,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "76feeb99295068086f3285658e7faa4611ef8feb8879220bf18e880e6805e1ab",
+        "particular_original_assignment_hex": "0x7e0f6ef62186103f5a6251082fa3ae1fdffc753f4f74671c812399e5821f3ac88a2c8adf932471b8db523dc9eeedbf4be175e9e06b2ab6763742b0b722310604db70f8250000248cc8880c8000b5a28808808cd00e00808808040088080888008cc80800808006c4880000080a282008000030488c040000000734000000000000c95c040000000000ce0c080000800000f4e000000000000f46800000080000eda8000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "de5d4f08c3a5846ff9e70dc7b604f43d266a7b62a25dd6769b5542c6fe5a5f18",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        2,
+        6,
+        22,
+        58,
+        98
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "1866b76cf46907e2a718bbe462d074bf8c7ebe83695bbf61a8797a4d7f62d9d6",
+        "particular_original_assignment_hex": "0xa45fb41a53a0ce2847337d2a16b64c701950bc1e1a861da28136744019c9ce085dde70883cb23fd05b79e97af16ba8a3684df89bd781524eaad9fe084aa400009baad800088095880890808888a5088c08000f90020000000f040000080008000c480000008006c4880000080a2820080000700888000000000734000000000000c95c040000000000ce0c080000800000f4e000000000000f46800000080000eda8000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 72,
+        "6": 414,
+        "8": 1161,
+        "10": 306
+      },
+      "representative_index": 15,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "da009e06a26d5218f9aaccda717220b17c48b2209e7af84f0829eff047f4da54",
+        "particular_original_assignment_hex": "0xc581c565ae1fbd8ab27082c60d653ebf01e57cee7667e3ac0f737aa03d6b7618893b34d09f7b616ea601ccad45dae477ae6000445db4e45774d985a25b34336ce9828e9642882434002e0888888da201c8000f50820000088808800400008080b58008000000060c800000000c6a020000000190c0c000000007340000000000004a94000000800000440800000080000aa6200800000000f46800000080000eda8000000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "3c8070e91c4e00c84e22e50710291637ff36c7b7e4c434859ce61985c0f8cc28",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        2,
+        6,
+        58,
+        91,
+        98
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "a93c38dc90764e7400b75798dd167ca0f5c05727fc1b9423d885afcd7a704e2b",
+        "particular_original_assignment_hex": "0x76ce4bea8c0e7edbe7a07c4d99bfad87a2ab7db27232a2a833693391c27963f5c80962abd10c33dca403bc0b1ba629a10513dc3d46082f2fe7d7ab26ec00000420ca0e888088824e80058088888b088048880809082200888875c000000000000b58008000000060c800000000c6a020000000d58008000000007340000000000004a94000000800000440800000080000aa6200800000000f46800000080000eda8000000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 72,
+        "6": 414,
+        "8": 1161,
+        "10": 306
+      },
+      "representative_index": 16,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    },
+    {
+      "combined": {
+        "augmented_rank": 834,
+        "coefficient_rank": 834,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "6e3d248685c222f4da58353a582e5898dd27ddec94f49cc7f8b9894bdc78fb84",
+        "particular_original_assignment_hex": "0xefba1cc545c3817a8a69fabe230de2f4df71190c9982620c7c278daf5bbd317feb107ca705858287021252391a2897994155ba1779b3a7c788e51aa63fe29b41854a000025e0803c4048031e3d086a6880e3d9fc088cd394805980c09d50048000000fb4c0000000a402000800d34280000000c02020c0000000fac8080040000003cc84000000000c4c2000000000001d410800008000003860c080008000002884008000000000"
+      },
+      "combined_free_bits": 510,
+      "geometric": {
+        "augmented_rank": 441,
+        "coefficient_rank": 441,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "157eefa682d1cbbc572c9128db7a4ae430fdac0390df68676530a807b09dcb1e",
+        "particular_original_assignment_hex": "0x0"
+      },
+      "geometric_rank_added_to_parity": 85,
+      "orbit_representative": [
+        4,
+        11,
+        28,
+        37,
+        53
+      ],
+      "parity": {
+        "augmented_rank": 749,
+        "coefficient_rank": 749,
+        "consistent": true,
+        "ordered_augmented_rows_sha256": "b8143618ebc6eb0fb78e195bd0fa767b7684cc5ee2a4e591061027ef41fb9146",
+        "particular_original_assignment_hex": "0x88bf90de62f02454cd34311968e02f676559186f81481f4eae36d1dedecbe1b46df5c39550d396dad19a068a204b4ae2d1433bba5aee69207950008e8000007ba8080000102880508080002c2140080880e451c88088d20088808080dd50080000000fb4c0000000a40200080039a880000000c2a0c480000000b280080000000003cc84000000000c4c2000000000001d410800008000003860c080008000002884008000000000"
+      },
+      "point_row_length_histogram": {
+        "4": 54,
+        "6": 468,
+        "8": 1107,
+        "10": 324
+      },
+      "representative_index": 17,
+      "rows_each_family": 1953,
+      "section_packing_and_degree_independently_checked": true,
+      "variables": 1344
+    }
+  ],
+  "row_encoding": "bit0 RHS; bit(4*j+i+1) quotient coordinate i of residual direction j",
+  "scope": "Exact E1 and four-space affine parity on 18 saved C9 section representatives; no SAT"
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "Independent complete rebuild for cyclic C9-invariant regular 45-block sections in F2^6; no user search code imported.",
+  "input_sha256": "d41fb5287a31e91aed36df66c4f94621e27e01080b35416552d4510ad8e62c09",
+  "source_sha256": "0a6083b84372d7022edae5186c188fc5bb38f89710a669cb307f3c205c53f9e0",
+  "independent_plane_enumeration": "Spans of every unordered independent triple of nonzero vectors, deduplicated as point sets.",
+  "plane_count": 1395,
+  "plane_orbit_count": 155,
+  "legal_orbit_count": 99,
+  "all_compatible_five_orbit_clique_count": 12726,
+  "regular_five_orbit_clique_count": 756,
+  "normalizer_orbit_count": 18,
+  "normalizer_orbit_size_histogram": {
+    "42": 18
+  },
+  "normalizer_rebuild": "BFS with generators scalar multiplication by 2 and Frobenius squaring, independent of the 42 direct actions.",
+  "all_756_sections_equal_saved_list": true,
+  "all_representative_plane_sets_and_invariants_equal_saved": true,
+  "point_graph_invariant_distinct_count": 18,
+  "fiveflat_invariant_distinct_count": 10,
+  "block_graph_invariant_distinct_count": 12,
+  "group_theory_scope": "All cyclic subgroups of order 9 in GL(6,2) are conjugate; this does not cover arbitrary C3 x C3-invariant sections.",
+  "all_assertions_passed": true,
+  "cpu_seconds": 0.15359,
+  "complete_design_found": false
+}

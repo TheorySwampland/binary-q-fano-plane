@@ -1,0 +1,299 @@
+{
+  "base_encoder_sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+  "clauses": 896146,
+  "cnf_bytes": 17608844,
+  "cnf_sha256": "2929dae72d1b308a45e033e885ac388e47df5528f8eeeb922efcb8aab9b292f1",
+  "counter_component": {
+    "clauses_added": 645813,
+    "counter_size_target_histogram": {
+      "16,4": 945,
+      "20,5": 1008
+    },
+    "exact_counters": 1953,
+    "omitted_redundant_counters": 651,
+    "variables_added": 171990
+  },
+  "counter_source_sha256": "30643f3f3492b8860e539356cd3e6defacd638f08a7e878a81fbc97d2ee0662f",
+  "direction_component": {
+    "clauses": 15120,
+    "variables": 8064
+  },
+  "direction_exactly_one_objects": 336,
+  "encoder_checks": {
+    "counter_canonical_threshold_cases": 516,
+    "counter_exhaustive_auxiliary_cases": 20,
+    "full_size_counter_weight_cases": 38,
+    "projection_or_truth_table_cases": 32
+  },
+  "external_pair_exactly_one_clauses": 0,
+  "four_space_internal_block_histogram": {
+    "0": 336,
+    "1": 315
+  },
+  "four_spaces": 651,
+  "mapping_bytes": 2255467,
+  "mapping_checks": {
+    "all_11760_direction_projections_partition_16_choices_into_four_groups_of_four": true,
+    "all_63_internal_five_flats_contain_five_blocks": true,
+    "all_E4_independently_enumerated": true,
+    "each_residual_direction_in_35_E4": true
+  },
+  "mapping_sha256": "8adb40941aa5566d4b30665071484889844b1fa4779f9ef2e5841ef51ce368fd",
+  "mode": "five-flat-quotient-balance-only",
+  "preparation_cpu_seconds": 0.96927,
+  "preparation_peak_rss_bytes": 48988160,
+  "preparation_wall_seconds": 0.976423,
+  "primary_variables": 5376,
+  "projection_component": {
+    "clauses_added": 235200,
+    "variables_added": 47040
+  },
+  "residual_directions": 336,
+  "runner_sha256": "b6bcd4eb152e7cbeb415081d16034a8dcf277738ff854f23424112eb0cd7b40f",
+  "scope": "Exact full extension of the fixed 45-block section using direction choices and all E4 quotient balances, with full translation gauge; no external-pair EO clauses, C9 lex encoding or invariant-solution assumption.",
+  "section_bases": [
+    [
+      1,
+      2,
+      16
+    ],
+    [
+      41,
+      10,
+      12
+    ],
+    [
+      51,
+      20,
+      40
+    ],
+    [
+      25,
+      34,
+      44
+    ],
+    [
+      49,
+      36,
+      56
+    ],
+    [
+      29,
+      22,
+      32
+    ],
+    [
+      5,
+      50,
+      8
+    ],
+    [
+      42,
+      4,
+      48
+    ],
+    [
+      33,
+      38,
+      24
+    ],
+    [
+      2,
+      4,
+      32
+    ],
+    [
+      17,
+      20,
+      24
+    ],
+    [
+      37,
+      54,
+      40
+    ],
+    [
+      41,
+      50,
+      28
+    ],
+    [
+      33,
+      18,
+      56
+    ],
+    [
+      57,
+      58,
+      44
+    ],
+    [
+      45,
+      10,
+      16
+    ],
+    [
+      35,
+      52,
+      8
+    ],
+    [
+      1,
+      14,
+      48
+    ],
+    [
+      3,
+      4,
+      8
+    ],
+    [
+      34,
+      40,
+      48
+    ],
+    [
+      9,
+      26,
+      60
+    ],
+    [
+      17,
+      54,
+      56
+    ],
+    [
+      1,
+      50,
+      36
+    ],
+    [
+      49,
+      42,
+      44
+    ],
+    [
+      25,
+      20,
+      32
+    ],
+    [
+      5,
+      46,
+      16
+    ],
+    [
+      33,
+      2,
+      28
+    ],
+    [
+      6,
+      8,
+      16
+    ],
+    [
+      35,
+      36,
+      48
+    ],
+    [
+      41,
+      18,
+      52
+    ],
+    [
+      17,
+      34,
+      28
+    ],
+    [
+      9,
+      2,
+      44
+    ],
+    [
+      33,
+      58,
+      12
+    ],
+    [
+      49,
+      50,
+      40
+    ],
+    [
+      21,
+      10,
+      32
+    ],
+    [
+      1,
+      4,
+      56
+    ],
+    [
+      12,
+      16,
+      32
+    ],
+    [
+      5,
+      38,
+      40
+    ],
+    [
+      17,
+      58,
+      36
+    ],
+    [
+      37,
+      34,
+      56
+    ],
+    [
+      9,
+      18,
+      4
+    ],
+    [
+      1,
+      54,
+      24
+    ],
+    [
+      33,
+      50,
+      52
+    ],
+    [
+      41,
+      42,
+      20
+    ],
+    [
+      49,
+      2,
+      8
+    ]
+  ],
+  "translation_normalization": {
+    "allowed_second_coset_indices": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "checked_translation_orbits": 256,
+    "clauses": 13,
+    "normalization": "full",
+    "second_direction": [
+      2,
+      12,
+      14
+    ],
+    "second_direction_index": 17
+  },
+  "variables": 227094
+}

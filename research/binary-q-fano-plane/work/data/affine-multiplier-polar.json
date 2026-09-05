@@ -1,0 +1,87 @@
+{
+  "closure_sha256": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
+  "cpu_seconds": 7.464466,
+  "elapsed_seconds": 7.522955,
+  "evaluation_convention": "Each column is one triple of homogeneous variations A,B,C; SHAKE256(seed+label+uint32 free index), low bits first.",
+  "evaluation_points": 16384,
+  "evaluation_seed": "binary-q-fano-affine-multiplier-polar-v1",
+  "free_bits": 510,
+  "local_exhaustive_check": [
+    {
+      "exhaustive_assignments": 8,
+      "independent_cubic_multipliers": 1,
+      "k": 2,
+      "local_free_bits": 3,
+      "span_dimension": 2
+    },
+    {
+      "exhaustive_assignments": 32,
+      "independent_cubic_multipliers": 5,
+      "k": 3,
+      "local_free_bits": 5,
+      "span_dimension": 6
+    },
+    {
+      "exhaustive_assignments": 128,
+      "independent_cubic_multipliers": 7,
+      "k": 4,
+      "local_free_bits": 7,
+      "span_dimension": 8
+    },
+    {
+      "exhaustive_assignments": 512,
+      "independent_cubic_multipliers": 9,
+      "k": 5,
+      "local_free_bits": 9,
+      "span_dimension": 10
+    }
+  ],
+  "matrix_sha256": "9ba909ffaea55fe739f5109b956f1b717e112d298d68763a33eae3538bf68e35",
+  "no_new_quadratic_consequence_certified": true,
+  "peak_rss_bytes": 230653952,
+  "phase": "completed",
+  "rank_bound_reason": "Finite third-difference evaluation rank <= cubic-symbol coefficient rank <= number of selected multiplier rows.",
+  "rank_metadata_note": "Explicit rank bounds added from recorded row counts and the previously certified base rank after the completed run; all measured fields and evaluation matrix hashes are unchanged.",
+  "scope": "Local character multipliers of Q on the certified 510-bit affine space; no SAT.",
+  "stage": [
+    {
+      "cubic_symbol_rank_upper_bound": 54,
+      "cubic_symbols": 54,
+      "exact_cubic_symbol_rank": 54,
+      "independent_cubic_symbols_certified": true,
+      "largest_k_with_multiplier": 2,
+      "multipliers_added": 54,
+      "third_difference_evaluation_rank": 54
+    },
+    {
+      "cubic_symbol_rank_upper_bound": 2394,
+      "cubic_symbols": 2394,
+      "exact_cubic_symbol_rank": 2394,
+      "independent_cubic_symbols_certified": true,
+      "largest_k_with_multiplier": 3,
+      "multipliers_added": 2340,
+      "third_difference_evaluation_rank": 2394
+    },
+    {
+      "cubic_symbol_rank_upper_bound": 10143,
+      "cubic_symbols": 10143,
+      "exact_cubic_symbol_rank": 10143,
+      "independent_cubic_symbols_certified": true,
+      "largest_k_with_multiplier": 4,
+      "multipliers_added": 7749,
+      "third_difference_evaluation_rank": 10143
+    },
+    {
+      "cubic_symbol_rank_upper_bound": 13059,
+      "cubic_symbols": 13059,
+      "exact_cubic_symbol_rank": 13059,
+      "independent_cubic_symbols_certified": true,
+      "largest_k_with_multiplier": 5,
+      "multipliers_added": 2916,
+      "third_difference_evaluation_rank": 13059
+    }
+  ],
+  "status": "completed cubic-symbol diagnostic; full rank certifies no lower-degree consequence from these local multipliers",
+  "third_difference_cube_vertices": 8,
+  "wall_limit_seconds": 18
+}
