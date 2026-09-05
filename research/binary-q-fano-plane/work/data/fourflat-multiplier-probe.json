@@ -1,0 +1,1238 @@
+{
+  "cpu_seconds": 0.188557,
+  "elapsed_seconds": 0.188689,
+  "geometry": {
+    "all_new_plus_prior_symbol_rank_upper_bound": 46666,
+    "by_internal_count": {
+      "0": 336,
+      "1": 315
+    },
+    "c9_scalar": 6,
+    "fourflat_orbits": [
+      {
+        "fourflat_indices": [
+          0,
+          201,
+          551,
+          617,
+          436,
+          591,
+          634,
+          467,
+          412
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          1,
+          389,
+          165,
+          217,
+          644,
+          232,
+          333,
+          472,
+          446
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          2,
+          224,
+          647,
+          489,
+          335,
+          600,
+          458,
+          124,
+          53
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          3,
+          637,
+          487,
+          334,
+          108,
+          374,
+          137,
+          465,
+          167
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          4,
+          528,
+          307,
+          409,
+          500,
+          598,
+          586,
+          351,
+          514
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          5,
+          408,
+          455,
+          138,
+          580,
+          157,
+          218,
+          279,
+          480
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          6,
+          517,
+          265,
+          537,
+          235,
+          589,
+          506,
+          462,
+          111
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          7,
+          60,
+          194,
+          585,
+          564,
+          594,
+          287,
+          464,
+          315
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          8,
+          143,
+          631,
+          163,
+          212,
+          73,
+          490,
+          327,
+          616
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          9,
+          339,
+          21,
+          457,
+          136,
+          601,
+          164,
+          207,
+          650
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          10,
+          274,
+          535,
+          355,
+          516,
+          257,
+          538,
+          459,
+          363
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          11,
+          603,
+          439,
+          505,
+          628,
+          595,
+          356,
+          69,
+          267
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          12,
+          562,
+          290,
+          288,
+          312,
+          299,
+          410,
+          470,
+          582
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          13,
+          442,
+          471,
+          633,
+          19,
+          588,
+          81,
+          473,
+          548
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          14,
+          483,
+          332,
+          82,
+          452,
+          128,
+          618,
+          153,
+          219
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          15,
+          90,
+          503,
+          553,
+          612,
+          349,
+          522,
+          255,
+          531
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          16,
+          116,
+          382,
+          109,
+          385,
+          597,
+          241,
+          461,
+          243
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          17,
+          316,
+          407,
+          425,
+          50,
+          186,
+          570,
+          466,
+          291
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          18,
+          297,
+          240,
+          309,
+          404,
+          590,
+          110,
+          375,
+          565
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          20,
+          577,
+          567,
+          242,
+          285,
+          592,
+          310,
+          95,
+          387
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          22,
+          468,
+          599
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      },
+      {
+        "fourflat_indices": [
+          23,
+          29,
+          423,
+          51,
+          192,
+          596,
+          602,
+          474,
+          463
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          24,
+          174,
+          215,
+          649,
+          484,
+          324,
+          52,
+          182,
+          139
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          25,
+          366,
+          519,
+          263,
+          532,
+          587,
+          426,
+          39,
+          195
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          26,
+          247,
+          357,
+          521,
+          262,
+          99,
+          379,
+          469,
+          497
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          27,
+          622,
+          107,
+          380,
+          80,
+          593,
+          554,
+          231,
+          429
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          28,
+          543,
+          615,
+          441,
+          420,
+          43,
+          191,
+          460,
+          83
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          30,
+          502,
+          583,
+          569,
+          362,
+          282,
+          264,
+          303,
+          395
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          31,
+          175,
+          645,
+          481,
+          345,
+          239,
+          445,
+          144,
+          414
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          32,
+          197,
+          170,
+          222,
+          639,
+          479,
+          340,
+          424,
+          38
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          33,
+          183,
+          475,
+          342,
+          504,
+          447,
+          140,
+          365,
+          152
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          34,
+          189,
+          320,
+          398,
+          118,
+          383,
+          581,
+          561,
+          418
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          35,
+          179,
+          272,
+          534,
+          571,
+          559,
+          498,
+          298,
+          416
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          36,
+          193,
+          449,
+          142,
+          245,
+          161,
+          220,
+          638,
+          96
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          37,
+          199,
+          630,
+          579,
+          556,
+          77,
+          292,
+          544,
+          300
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          40,
+          177,
+          536,
+          443,
+          146,
+          495,
+          168,
+          223,
+          348
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          41,
+          187,
+          296,
+          496,
+          322,
+          399,
+          364,
+          518,
+          252
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          42,
+          185,
+          434,
+          294,
+          624,
+          311,
+          396,
+          89,
+          422
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          44,
+          181,
+          344,
+          632,
+          451,
+          132,
+          84,
+          173,
+          204
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          45,
+          200,
+          494,
+          114,
+          391,
+          359,
+          513,
+          273,
+          228
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          46,
+          61,
+          392,
+          549,
+          609,
+          431,
+          244,
+          621,
+          419
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          47,
+          196,
+          248,
+          413,
+          58,
+          190,
+          112,
+          390,
+          421
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          48,
+          178,
+          400,
+          318,
+          406,
+          575,
+          566,
+          578,
+          276
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          49,
+          188,
+          86,
+          246,
+          541,
+          607,
+          430,
+          115,
+          372
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          54,
+          202,
+          415
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      },
+      {
+        "fourflat_indices": [
+          55,
+          176,
+          509,
+          270,
+          526,
+          103,
+          388,
+          501,
+          417
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          56,
+          198,
+          368,
+          511,
+          268,
+          527,
+          411,
+          59,
+          180
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          57,
+          184,
+          611,
+          428,
+          87,
+          623,
+          547,
+          604,
+          68
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          62,
+          221,
+          156,
+          208,
+          325,
+          488,
+          326,
+          135,
+          444
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          63,
+          640,
+          304,
+          323,
+          440,
+          454,
+          130,
+          563,
+          160
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          64,
+          525,
+          539,
+          606,
+          97,
+          394,
+          629,
+          361,
+          508
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          65,
+          405,
+          545,
+          614,
+          229,
+          557,
+          626,
+          286,
+          104
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          66,
+          520,
+          254,
+          127,
+          427,
+          171,
+          209,
+          643,
+          476
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          67,
+          145,
+          550,
+          158,
+          205,
+          642,
+          280,
+          336,
+          308
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          70,
+          346,
+          552,
+          350,
+          125,
+          269,
+          155,
+          211,
+          636
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          71,
+          555,
+          546,
+          281,
+          432,
+          319,
+          347,
+          515,
+          260
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          72,
+          610,
+          277,
+          608,
+          301,
+          403,
+          620,
+          79,
+          572
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          74,
+          435,
+          540
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      },
+      {
+        "fourflat_indices": [
+          75,
+          117,
+          377,
+          613,
+          433,
+          369,
+          234,
+          261,
+          524
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          76,
+          88,
+          542,
+          100,
+          373,
+          437,
+          625,
+          627,
+          236
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          78,
+          321,
+          227,
+          605,
+          438,
+          574,
+          101,
+          386,
+          284
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          85,
+          367,
+          354,
+          258,
+          253,
+          523,
+          619,
+          499,
+          492
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          91,
+          371,
+          485,
+          337,
+          584,
+          230,
+          133,
+          293,
+          162
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          92,
+          381,
+          453,
+          134,
+          113,
+          148,
+          213,
+          641,
+          478
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          93,
+          378,
+          259,
+          529,
+          491,
+          250,
+          493,
+          370,
+          510
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          94,
+          384,
+          313,
+          401,
+          249,
+          237,
+          573,
+          558,
+          106
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          98,
+          121,
+          533,
+          159,
+          225,
+          233,
+          477,
+          343,
+          358
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          102,
+          376,
+          338,
+          289,
+          448,
+          120,
+          397,
+          172,
+          214
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          105,
+          393,
+          238
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      },
+      {
+        "fourflat_indices": [
+          119,
+          648,
+          154
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      },
+      {
+        "fourflat_indices": [
+          122,
+          512,
+          149,
+          203,
+          635,
+          486,
+          329,
+          568,
+          450
+        ],
+        "internal_blocks": 1,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 405
+      },
+      {
+        "fourflat_indices": [
+          123,
+          341,
+          166,
+          206,
+          129,
+          482,
+          150,
+          216,
+          302
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          126,
+          141,
+          169,
+          147,
+          210,
+          256,
+          328,
+          331,
+          456
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          131,
+          317,
+          151,
+          226,
+          646,
+          352,
+          330,
+          266,
+          278
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          251,
+          530,
+          283,
+          576,
+          305,
+          402,
+          295,
+          360,
+          306
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 9,
+        "selected_multiplier_rows": 513
+      },
+      {
+        "fourflat_indices": [
+          271,
+          353,
+          507
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      },
+      {
+        "fourflat_indices": [
+          275,
+          560,
+          314
+        ],
+        "internal_blocks": 0,
+        "orbit_length": 3,
+        "selected_multiplier_rows": 171
+      }
+    ],
+    "fourflat_rows": 1953,
+    "free_bits": 510,
+    "full_matrix_suggested_evaluation_columns": 65536,
+    "orbit_type_histogram": {
+      "(3, 0)": 7,
+      "(9, 0)": 35,
+      "(9, 1)": 35
+    },
+    "selected_multiplier_rows": 33327,
+    "short_orbit_multiplier_rows": 1197,
+    "short_orbit_plus_prior_symbol_rank_upper_bound": 14536
+  },
+  "local_probe": [
+    {
+      "characters_in_one_row": 16,
+      "free_bits_after_local_parity": 15,
+      "one_character_cubic_rank": 15,
+      "one_character_full_span_rank": 16,
+      "quadratic_constant": 0,
+      "three_character_cubic_rank": 45,
+      "three_character_multiplier_rows": 45
+    },
+    {
+      "characters_in_one_row": 20,
+      "free_bits_after_local_parity": 19,
+      "one_character_cubic_rank": 19,
+      "one_character_full_span_rank": 20,
+      "quadratic_constant": 1,
+      "three_character_cubic_rank": 57,
+      "three_character_multiplier_rows": 57
+    }
+  ],
+  "peak_rss_bytes": 31768576,
+  "scope": "Local symbolic ranks and C9 fourflat geometry only; no global matrix or SAT.",
+  "status": "completed small exact probe"
+}

@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-09-05T22:07:49.081955+00:00",
+  "result_sha256": "1f57367c0c01fa44fd77c0898a4266ab8b62442cddb5935c6fad272073455f8f",
+  "log_sha256": "013f981ebbc3e09762f698d16007f0299f3e46deeb1616681cc69c55ebe3c488",
+  "solver_pid": 35851,
+  "supervisor_pid": 35849,
+  "native_exit_code": 0,
+  "wrapper_exit_code": 0,
+  "solver_process_reaped": true,
+  "post_completion_check": {
+    "command": "ps -p 35849,35851 -o pid=,ppid=,state=,rss=,comm=",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "",
+    "both_pids_absent": true
+  },
+  "solver_invocations": 1,
+  "checker_invocations": 0,
+  "outcome": "UNKNOWN bounded local-section search; no mathematical exclusion",
+  "partial_drat_is_not_a_certificate": true
+}

@@ -1,0 +1,592 @@
+{
+  "added_block_labels": [
+    {
+      "basis": [
+        1,
+        8,
+        16
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        1,
+        2
+      ]
+    },
+    {
+      "basis": [
+        1,
+        10,
+        20
+      ],
+      "coset_representative": 4,
+      "quotient_basis": [
+        1,
+        2
+      ]
+    },
+    {
+      "basis": [
+        5,
+        40,
+        16
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        5,
+        2
+      ]
+    },
+    {
+      "basis": [
+        17,
+        42,
+        20
+      ],
+      "coset_representative": 1,
+      "quotient_basis": [
+        5,
+        2
+      ]
+    },
+    {
+      "basis": [
+        3,
+        8,
+        48
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        1,
+        6
+      ]
+    },
+    {
+      "basis": [
+        9,
+        10,
+        52
+      ],
+      "coset_representative": 2,
+      "quotient_basis": [
+        1,
+        6
+      ]
+    },
+    {
+      "basis": [
+        7,
+        40,
+        48
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        5,
+        6
+      ]
+    },
+    {
+      "basis": [
+        25,
+        42,
+        52
+      ],
+      "coset_representative": 1,
+      "quotient_basis": [
+        5,
+        6
+      ]
+    },
+    {
+      "basis": [
+        2,
+        8,
+        32
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        1,
+        4
+      ]
+    },
+    {
+      "basis": [
+        9,
+        2,
+        36
+      ],
+      "coset_representative": 2,
+      "quotient_basis": [
+        1,
+        4
+      ]
+    },
+    {
+      "basis": [
+        6,
+        24,
+        32
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        3,
+        4
+      ]
+    },
+    {
+      "basis": [
+        25,
+        34,
+        36
+      ],
+      "coset_representative": 1,
+      "quotient_basis": [
+        3,
+        4
+      ]
+    },
+    {
+      "basis": [
+        4,
+        16,
+        32
+      ],
+      "coset_representative": 0,
+      "quotient_basis": [
+        2,
+        4
+      ]
+    },
+    {
+      "basis": [
+        17,
+        34,
+        4
+      ],
+      "coset_representative": 1,
+      "quotient_basis": [
+        2,
+        4
+      ]
+    }
+  ],
+  "added_blocks": [
+    [
+      1,
+      8,
+      16
+    ],
+    [
+      1,
+      10,
+      20
+    ],
+    [
+      5,
+      40,
+      16
+    ],
+    [
+      17,
+      42,
+      20
+    ],
+    [
+      3,
+      8,
+      48
+    ],
+    [
+      9,
+      10,
+      52
+    ],
+    [
+      7,
+      40,
+      48
+    ],
+    [
+      25,
+      42,
+      52
+    ],
+    [
+      2,
+      8,
+      32
+    ],
+    [
+      9,
+      2,
+      36
+    ],
+    [
+      6,
+      24,
+      32
+    ],
+    [
+      25,
+      34,
+      36
+    ],
+    [
+      4,
+      16,
+      32
+    ],
+    [
+      17,
+      34,
+      4
+    ]
+  ],
+  "added_distinct_lines": 98,
+  "all_singular_lines": 105,
+  "all_singular_planes": 30,
+  "ambient_dimension": 7,
+  "checked_ambient_lines_in_support": 651,
+  "coordinate_convention": "B=Lambda^2(F) uses bits 0,1,2 for e1^e2,e1^e3,e2^e3; F uses bits 3,4,5.",
+  "cpu_seconds": 0.004577,
+  "defect_basis": [
+    1,
+    2,
+    4
+  ],
+  "first_ruling": [
+    [
+      8,
+      16,
+      32
+    ],
+    [
+      17,
+      34,
+      8
+    ],
+    [
+      9,
+      36,
+      16
+    ],
+    [
+      17,
+      38,
+      24
+    ],
+    [
+      10,
+      20,
+      32
+    ],
+    [
+      21,
+      34,
+      40
+    ],
+    [
+      11,
+      36,
+      48
+    ],
+    [
+      21,
+      38,
+      56
+    ],
+    [
+      1,
+      2,
+      8
+    ],
+    [
+      1,
+      4,
+      16
+    ],
+    [
+      1,
+      6,
+      24
+    ],
+    [
+      2,
+      4,
+      32
+    ],
+    [
+      5,
+      2,
+      40
+    ],
+    [
+      3,
+      4,
+      48
+    ],
+    [
+      5,
+      6,
+      56
+    ]
+  ],
+  "geometry_source_sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+  "global_consequence": "If a 383-block odd cover with defect B contains all 16 removed blocks, replacing them by these 14 blocks yields a full 381-block design. No such odd cover is supplied.",
+  "graph_blocks_by_t": [
+    [
+      8,
+      16,
+      32
+    ],
+    [
+      17,
+      34,
+      8
+    ],
+    [
+      9,
+      36,
+      16
+    ],
+    [
+      17,
+      38,
+      24
+    ],
+    [
+      10,
+      20,
+      32
+    ],
+    [
+      21,
+      34,
+      40
+    ],
+    [
+      11,
+      36,
+      48
+    ],
+    [
+      21,
+      38,
+      56
+    ]
+  ],
+  "line_incidence_difference": "I(removed)-I(added)=2*I(B) on every line; all blocks lie in the six-space",
+  "neighbor_blocks_by_nonzero_p": [
+    [
+      1,
+      2,
+      8
+    ],
+    [
+      1,
+      4,
+      16
+    ],
+    [
+      1,
+      6,
+      24
+    ],
+    [
+      2,
+      4,
+      32
+    ],
+    [
+      5,
+      2,
+      40
+    ],
+    [
+      3,
+      4,
+      48
+    ],
+    [
+      5,
+      6,
+      56
+    ]
+  ],
+  "peak_rss_bytes": 25870336,
+  "quadratic_form": "q(b,x)=b0*x2+b1*x1+b2*x0 over F2",
+  "removed_blocks": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      8,
+      16,
+      32
+    ],
+    [
+      17,
+      34,
+      8
+    ],
+    [
+      9,
+      36,
+      16
+    ],
+    [
+      17,
+      38,
+      24
+    ],
+    [
+      10,
+      20,
+      32
+    ],
+    [
+      21,
+      34,
+      40
+    ],
+    [
+      11,
+      36,
+      48
+    ],
+    [
+      21,
+      38,
+      56
+    ],
+    [
+      1,
+      2,
+      8
+    ],
+    [
+      1,
+      4,
+      16
+    ],
+    [
+      1,
+      6,
+      24
+    ],
+    [
+      2,
+      4,
+      32
+    ],
+    [
+      5,
+      2,
+      40
+    ],
+    [
+      3,
+      4,
+      48
+    ],
+    [
+      5,
+      6,
+      56
+    ]
+  ],
+  "removed_line_multiplicity_histogram": {
+    "1": 98,
+    "2": 7
+  },
+  "second_ruling": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      8,
+      16
+    ],
+    [
+      1,
+      10,
+      20
+    ],
+    [
+      5,
+      40,
+      16
+    ],
+    [
+      17,
+      42,
+      20
+    ],
+    [
+      3,
+      8,
+      48
+    ],
+    [
+      9,
+      10,
+      52
+    ],
+    [
+      7,
+      40,
+      48
+    ],
+    [
+      25,
+      42,
+      52
+    ],
+    [
+      2,
+      8,
+      32
+    ],
+    [
+      9,
+      2,
+      36
+    ],
+    [
+      6,
+      24,
+      32
+    ],
+    [
+      25,
+      34,
+      36
+    ],
+    [
+      4,
+      16,
+      32
+    ],
+    [
+      17,
+      34,
+      4
+    ]
+  ],
+  "solver_called": false,
+  "source_sha256": "f968ba510deb3f11d9c80f35603a47f592e32744683b9d08207e8e4a8ac62c45",
+  "status": "PASS: exact local incidence identity, not a global design",
+  "support_basis": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "wall_seconds": 0.004582
+}

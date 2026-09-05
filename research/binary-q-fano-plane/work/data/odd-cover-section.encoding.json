@@ -1,0 +1,103 @@
+{
+  "status": "prepared, not solved",
+  "solver_started": false,
+  "scope": "Six-dimensional regular 45-plane section containing the specified 14 generators of one hyperbolic-quadric ruling and excluding B. A necessary local model for distance-30 repair, not a global design.",
+  "created_utc": "2026-09-05T21:48:22.909302+00:00",
+  "primary_variables": 1395,
+  "auxiliary_variables": 18900,
+  "variables": 20295,
+  "cnf_clauses": 199851,
+  "native_xor_rows": 0,
+  "line_count": 651,
+  "line_candidate_count": 15,
+  "line_at_most_one_clauses": 68355,
+  "line_exactly_one_imposed": false,
+  "point_count": 63,
+  "point_candidate_count": 155,
+  "point_target": 5,
+  "point_adder_clauses": 130977,
+  "point_target_units": 504,
+  "forced_positive_units": [
+    1185,
+    137,
+    1195,
+    171,
+    1202,
+    394,
+    1212,
+    428,
+    1369,
+    258,
+    1374,
+    292,
+    1393,
+    35
+  ],
+  "forced_negative_unit": -1,
+  "total_fixed_plane_units": 15,
+  "total_selected_planes_implied_by_point_counts": 45,
+  "covered_lines_implied_by_model": 315,
+  "uncovered_lines_implied_by_model": 336,
+  "gate_size_histogram": {
+    "3": 9261,
+    "2": 189
+  },
+  "local_adder_checks": {
+    "complete_local_gate_truth_assignments": 48,
+    "small_counter_input_assignments": 1022
+  },
+  "155_input_counter_checked_weights": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    154,
+    155
+  ],
+  "forced_degree_histogram": {
+    "2": 7,
+    "3": 28,
+    "0": 28
+  },
+  "forced_line_count": 98,
+  "conflicting_candidate_count": 743,
+  "unforced_compatible_candidate_count": 637,
+  "unforced_candidates_selected_in_any_solution": 31,
+  "source_sha256": "d75e90c10fc1815ad1f67781c9a7f9d9f813c04a6352c3227b91485dd4b72ed5",
+  "counter_source_sha256": "4d8ee049e05d941e36219f2da9767d2338aa84be3c3f6683d51ec3f2e8d741d8",
+  "geometry_source_sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+  "preparation_cpu_limit_seconds": 2,
+  "preparation_memory_limit_bytes": 300000000,
+  "peak_rss_bytes": 61784064,
+  "solver_budget_estimate": {
+    "recommendation_only_no_run_authorized_here": true,
+    "threads": 1,
+    "initial_cpu_seconds": 2,
+    "suggested_total_search_cpu_seconds": 10,
+    "proof_check_separate_cpu_seconds": 10,
+    "outer_wall_seconds_including_cleanup": 25,
+    "memory_limit_bytes": 300000000,
+    "proof_file_stop_bytes": 50000000,
+    "note": "Estimates are based on formula size, not a measured solve. Root coordinates any unique run and proof-check budget. SAT requires the direct 45-plane verifier; UNSAT requires an independent checked proof."
+  },
+  "file": {
+    ".cnf": {
+      "name": "odd-cover-section.cnf",
+      "bytes": 3778650,
+      "sha256": "b334fe068a43abf7f339e3c5ea6926c71a927fed5f5300abea8c10fbb99f70d9"
+    },
+    ".geometry.json": {
+      "name": "odd-cover-section.geometry.json",
+      "bytes": 156758,
+      "sha256": "c2056f4a8a499a30653d391c5144bcc5b55f02c0a3715176f49a7f1e1a78c7de"
+    },
+    ".counter.json": {
+      "name": "odd-cover-section.counter.json",
+      "bytes": 324614,
+      "sha256": "cf702342071dfcd0a755f6b0d031a0f8369023c9753018fb070f3a3e5e6ee60e"
+    }
+  },
+  "cpu_seconds": 0.198825,
+  "wall_seconds": 0.19964379199882387
+}

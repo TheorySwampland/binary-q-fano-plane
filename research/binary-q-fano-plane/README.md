@@ -20,6 +20,12 @@
 
 再合并此前的 13059 个局部乘子后，联合三次符号秩精确为 13339，没有新增混合降阶。完整指定族的维数及次数至多三、二、一的部分依次为 **14970、14913、1574、0**，见 [联合乘子核验](work/affine-moment-multiplier.md)。全空间另有三个不交块的无损坐标规范，立即排除 630 个候选；还证明了重量 383 奇覆盖的超额必集中在一个三维空间的七条线上，见 [三块规范](work/global-cover-structure.md) 和 [近最小奇覆盖](work/odd-cover-near-minimum.md)。两者均未判定完整设计存在性。
 
+七线超额还有一个精确的修复分类：任何 383 奇覆盖与完整设计的对称差至少为 **30**；等号交换必集中在一个六维空间，是双曲二次曲面的两个十五块族所给出的 **删 16、添 14** 模板。该模板逐线恰消去缺陷空间的两次额外覆盖，若实际包含于奇覆盖便能修复为设计；尚未构造满足前提的奇覆盖，见 [距离界](work/odd-cover-distance.md) 和 [完整修复分类](work/odd-cover-defect.md)。
+
+上述修复所需的六维正则 45 块截面已有完整模型，固定新十四块并排除缺陷块；单次十秒搜索返回 UNKNOWN。十八类 C9 截面均没有所需的十四块两两相交子集，故不能作为该次最短修复的支撑截面；这不排除它们的一般扩张，见 [局部模型与证据](work/odd-cover-section.md)。
+
+新截面二次式的一次字元乘子可无损表示为 **33327** 行，纯理论平移论证保证至少 **274** 个三次方向超出上述旧空间；是否带来新的低次后果仍未检查，见 [新乘子](work/fourflat-multiplier.md)。四个未变换构造种子的 **409** 块并集则有 314 个冲突团的完整分割，故任意混合仍精确最多 314 块，见 [多供体证书](work/construction-hybrid.md)。
+
 已建立直接覆盖全部 11811 个候选的完整奇数覆盖与 381 块计数模型，并独立审查几何关联、整数计数器与装载。其唯一三十秒搜索为 UNKNOWN；目标覆盖矩阵超过默认消元规模，见 [全空间模型与诊断](work/global-cover.md)。三块规范后的新模型已用官方 CLI 成功初始化 2646×11178 覆盖矩阵并实际进行高斯推理，唯一四十五秒运行仍为 UNKNOWN，见 [完整编码与运行](work/global-cover-cut.md)。十八类截面均另有一个外部点完整星的明确证书；三个 packing 一般线性像的联合搜索仍未突破 314，见 [局部星](work/residual-star.md) 与 [三供体模型](work/construction-escape-next.md)。
 
 固定 geometric star 后，完整行列式投影族及一个沿超平面交换得到的混合投影族均有已检查的否定证书；允许全部 1080 个商候选的搜索仍为 UNKNOWN，见 [行列式投影](work/alpha-projection.md) 和 [混合投影](work/projection-mix.md)。这些受限结果没有排除完整设计。
@@ -66,6 +72,11 @@
 | [work/global-cover.md](work/global-cover.md) | 全空间奇数覆盖加 381 块的完整模型、独立审查与三十秒 UNKNOWN |
 | [work/global-cover-structure.md](work/global-cover-structure.md) | 三个不交块的无损规范与明确传播约束 |
 | [work/global-cover-cut.md](work/global-cover-cut.md) | 三块规范完整编码，大覆盖矩阵实际高斯推理后四十五秒 UNKNOWN |
+| [work/odd-cover-distance.md](work/odd-cover-distance.md) | 383 奇覆盖与设计的距离至少30，等号交换集中于唯一六维空间 |
+| [work/odd-cover-defect.md](work/odd-cover-defect.md) | 最短修复的完整16换14模板、两个十五块族与逐线证书 |
+| [work/odd-cover-section.md](work/odd-cover-section.md) | 包含修复模板新14块且排除缺陷块的完整45截面模型 |
+| [work/fourflat-multiplier.md](work/fourflat-multiplier.md) | 新33327个乘子的局部关系及至少274个新三次方向 |
+| [work/construction-hybrid.md](work/construction-hybrid.md) | 四种子409块池精确最大314，含314个冲突团分割 |
 | [work/odd-cover-near-minimum.md](work/odd-cover-near-minimum.md) | 重量 383 奇覆盖的唯一七线超额结构，含纯理论证明 |
 | [work/forum-6-followup.md](work/forum-6-followup.md) | 并发论坛贡献：31 个非线性正规形与精确 Boolean 提升 |
 | [work/defect-bound.md](work/defect-bound.md) | 第一批 18/38 下界与仿射八点集合的计数路线 |

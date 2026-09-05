@@ -1,0 +1,39 @@
+{
+  "command": [
+    "/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical",
+    "-t",
+    "10",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.model",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.drat"
+  ],
+  "elapsed_seconds": 10.018,
+  "external_stop_seconds": 14,
+  "finished_utc": "2026-09-05T22:05:20.908209+00:00",
+  "memory_limit_bytes": 300000000,
+  "memory_stop_bytes": 285000000,
+  "outer_limit_seconds": 15,
+  "peak_combined_rss_bytes": 92307456,
+  "process_group": 35851,
+  "process_usage": [
+    {
+      "cpu_percent": 0.1,
+      "pid": 35849,
+      "rss_bytes": 34619392
+    },
+    {
+      "cpu_percent": 99.3,
+      "pid": 35851,
+      "rss_bytes": 57688064
+    }
+  ],
+  "return_code": 0,
+  "solver_pid": 35851,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 10,
+  "started_utc": "2026-09-05T22:05:10.890269+00:00",
+  "stop_reason": null,
+  "supervisor_pid": 35849,
+  "updated_utc": "2026-09-05T22:05:20.442628+00:00"
+}

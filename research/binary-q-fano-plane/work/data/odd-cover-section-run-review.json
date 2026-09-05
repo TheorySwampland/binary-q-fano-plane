@@ -1,0 +1,128 @@
+{
+  "status": "PASS: prepared wrapper and isolated result branches; no solver run",
+  "wrapper_sha256": "026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065",
+  "config_sha256": "31e0a2938999f05501b20ac3b30c045e53cc458c7d89c4f18335111f5dd344e1",
+  "checks": [
+    "actual config binds every consumed source and input",
+    "exact CLI commands and budgets",
+    "all current output paths absent",
+    "all binary and input hashes match",
+    "normal stage restores sampler and memory constants",
+    "proof threshold exception preserves reap evidence and restores shared state",
+    "seven UNKNOWN and UNSAT outcome cases",
+    "second invocation always rejected before fake stage",
+    "invalid SAT rejected by actual original-CNF verifier; raw model retained"
+  ],
+  "outcome_fixture": [
+    {
+      "solver_rc": 0,
+      "solver_stop": null,
+      "checker_rc": null,
+      "checker_stop": null,
+      "checker_log": "",
+      "certified": false
+    },
+    {
+      "solver_rc": 20,
+      "solver_stop": "memory_limit",
+      "checker_rc": null,
+      "checker_stop": null,
+      "checker_log": "",
+      "certified": false
+    },
+    {
+      "solver_rc": 20,
+      "solver_stop": null,
+      "checker_rc": 0,
+      "checker_stop": null,
+      "checker_log": "s VERIFIED\n",
+      "certified": true
+    },
+    {
+      "solver_rc": 20,
+      "solver_stop": null,
+      "checker_rc": 0,
+      "checker_stop": null,
+      "checker_log": "s NOT VERIFIED\n",
+      "certified": false
+    },
+    {
+      "solver_rc": 20,
+      "solver_stop": null,
+      "checker_rc": 1,
+      "checker_stop": null,
+      "checker_log": "s VERIFIED\n",
+      "certified": false
+    },
+    {
+      "solver_rc": 20,
+      "solver_stop": null,
+      "checker_rc": 0,
+      "checker_stop": "external_wall_limit",
+      "checker_log": "s VERIFIED\n",
+      "certified": false
+    },
+    {
+      "solver_rc": 20,
+      "solver_stop": null,
+      "checker_rc": 0,
+      "checker_stop": null,
+      "checker_log": "s VERIFIED but extra text\n",
+      "certified": false
+    }
+  ],
+  "native_processes_launched": 0,
+  "cpu_seconds": 0.039868,
+  "checker_source_sha256": "8c419d64be591615369a4c8ea0cc88e9f620a855f849e962cf8076d3be1a8aef",
+  "static_cleanup_review": {
+    "separate_reviewer": "gauge_review",
+    "proof_exception_ordinary_path_reaps_before_propagation": true,
+    "sampler_memory_time_signal_settings_restored": true,
+    "rss_stop_bytes": 285000000,
+    "memory_budget_metadata_bytes": 300000000,
+    "memory_and_proof_caps_are_sampled_not_hard": true,
+    "watchdog_seconds": 14,
+    "alarm_seconds": 14.5,
+    "outer_target_seconds": 15,
+    "outer_target_is_not_strict_hard_bound": true,
+    "asynchronous_alarm_during_cleanup_may_leave_incomplete_heartbeat": true,
+    "scope": "Prepared runner only; no native result reviewed."
+  },
+  "completed_run_review": {
+    "status": "PASS: completed single bounded run is UNKNOWN, with no local or global mathematical conclusion",
+    "all_configuration_sources_inputs_binaries_and_six_output_hashes_rechecked": true,
+    "result_stage_and_heartbeat_agree": true,
+    "claim_and_configuration_bound": true,
+    "solver_invocations": 1,
+    "checker_invocations": 0,
+    "native_return_code": 0,
+    "stop_reason": null,
+    "model_exact_contents": "c UNKNOWN\n",
+    "partial_drat_bytes": 31759731,
+    "partial_drat_is_not_certificate": true,
+    "candidate_and_validation_and_checker_outputs_absent": true,
+    "wall_seconds": 10.021165334001125,
+    "supervisor_cpu_seconds": 0.038458,
+    "child_cpu_seconds_including_ps_samples": 10.118988,
+    "sampled_combined_peak_rss_bytes": 92307456,
+    "conservative_separate_peak_sum_bytes": 92340224,
+    "recorded_terminal_reap_and_post_ps_pid_absence_agree": true,
+    "post_ps_was_performed_by_root_and_read_by_this_audit": true,
+    "resource_record_matches_configuration_and_log": true,
+    "log_statistics_match": {
+      "conflicts": 142100,
+      "decisions": 779612,
+      "eliminated": 2248,
+      "fixed": 9870,
+      "learned": 137284,
+      "propagations": 92284706,
+      "restarts": 12397,
+      "status_lines": []
+    },
+    "result_sha256": "1f57367c0c01fa44fd77c0898a4266ab8b62442cddb5935c6fad272073455f8f",
+    "log_sha256": "013f981ebbc3e09762f698d16007f0299f3e46deeb1616681cc69c55ebe3c488",
+    "termination_sha256": "d7992e9b0be282fc200b7524443052f2d9ac94584860c42010acc1bf5f69a15b",
+    "checker_or_solver_rerun": false,
+    "cpu_seconds": 0.024009
+  }
+}

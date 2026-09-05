@@ -1,0 +1,109 @@
+{
+  "artifacts": {
+    "odd-cover-section-solve.drat": {
+      "bytes": 31759731,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.drat",
+      "sha256": "e2a0b530b49f78d24522725b7c220d1721898d078635ae37cdaeb49c549598e7"
+    },
+    "odd-cover-section-solve.heartbeat.json": {
+      "bytes": 1219,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.heartbeat.json",
+      "sha256": "74edb607e33e0176f3371dd6c9a657242019ed7627e1d6af44246e1b4e3a86a3"
+    },
+    "odd-cover-section-solve.log": {
+      "bytes": 56645,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.log",
+      "sha256": "013f981ebbc3e09762f698d16007f0299f3e46deeb1616681cc69c55ebe3c488"
+    },
+    "odd-cover-section-solve.model": {
+      "bytes": 10,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.model",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
+    },
+    "odd-cover-section-solve.result.json": {
+      "bytes": 2283,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.result.json",
+      "sha256": "969a85faedb15365fffe2fcf879dbf929579200600678882eb7bece49dcd7d7e"
+    },
+    "odd-cover-section.run-started.json": {
+      "bytes": 595,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.run-started.json",
+      "sha256": "3d6b988fe82ea3ef7da7e946d1f6d67ef0d6c4c4a056c678427073fbed5d0ba0"
+    }
+  },
+  "checker_invocations": 0,
+  "child_cpu_seconds_including_ps_samples": 10.118988,
+  "complete_global_design_verified": false,
+  "config_sha256": "31e0a2938999f05501b20ac3b30c045e53cc458c7d89c4f18335111f5dd344e1",
+  "finished_utc": "2026-09-05T22:05:20.911395+00:00",
+  "local_nonexistence_certified": false,
+  "native_state_retained": false,
+  "scope": "Six-dimensional regular 45-plane section containing the specified 14 generators of one hyperbolic-quadric ruling and excluding B. A necessary local model for distance-30 repair, not a global design.",
+  "solver": {
+    "all_reaped_children_peak_rss_bytes": 57720832,
+    "child_cpu_seconds_including_ps_samples": 10.118988,
+    "command": [
+      "/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical",
+      "-t",
+      "10",
+      "-w",
+      "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.model",
+      "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.cnf",
+      "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-solve.drat"
+    ],
+    "elapsed_seconds": 10.018,
+    "external_stop_seconds": 14,
+    "final_proof_bytes": 31759731,
+    "finished_utc": "2026-09-05T22:05:20.908209+00:00",
+    "largest_sampled_proof_bytes": 29188096,
+    "log_sha256": "013f981ebbc3e09762f698d16007f0299f3e46deeb1616681cc69c55ebe3c488",
+    "memory_limit_bytes": 300000000,
+    "memory_measurement_note": "Sampled combined RSS is not an exact peak. Sum of self and all-reaped-child high-water marks is a conservative bound; in the checker stage the child maximum also includes the earlier solver and all ps samples.",
+    "memory_stop_bytes": 285000000,
+    "native_state_retained": false,
+    "outer_limit_seconds": 15,
+    "peak_combined_rss_bytes": 92307456,
+    "process_group": 35851,
+    "process_usage": [
+      {
+        "cpu_percent": 0.1,
+        "pid": 35849,
+        "rss_bytes": 34619392
+      },
+      {
+        "cpu_percent": 99.3,
+        "pid": 35851,
+        "rss_bytes": 57688064
+      }
+    ],
+    "proof_limit_triggered": false,
+    "return_code": 0,
+    "shared_memory_constants_and_sampler_restored": true,
+    "solver_pid": 35851,
+    "solver_process_reaped": true,
+    "solver_time_limit_seconds": 10,
+    "stage_wall_seconds_including_monitor_setup": 10.01869733300191,
+    "started_utc": "2026-09-05T22:05:10.890269+00:00",
+    "statistics": {
+      "conflicts": 142100,
+      "decisions": 779612,
+      "eliminated": 2248,
+      "fixed": 9870,
+      "learned": 137284,
+      "propagations": 92284706,
+      "restarts": 12397,
+      "status_lines": []
+    },
+    "stop_reason": null,
+    "supervisor_cpu_seconds": 0.035990999999999995,
+    "supervisor_peak_rss_bytes": 34619392,
+    "supervisor_pid": 35849,
+    "supervisor_plus_child_peak_upper_bound_bytes": 92340224,
+    "updated_utc": "2026-09-05T22:05:20.442628+00:00"
+  },
+  "solver_invocations": 1,
+  "started_utc": "2026-09-05T22:05:10.889892+00:00",
+  "status": "UNKNOWN bounded local-section search; no mathematical exclusion",
+  "supervisor_cpu_seconds": 0.038458,
+  "wall_seconds": 10.021165334001125
+}

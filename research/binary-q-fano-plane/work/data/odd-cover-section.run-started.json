@@ -1,0 +1,11 @@
+{
+  "status": "starting authorized bounded local-section attempt",
+  "started_utc": "2026-09-05T22:05:10.889892+00:00",
+  "config_sha256": "31e0a2938999f05501b20ac3b30c045e53cc458c7d89c4f18335111f5dd344e1",
+  "scope": "Six-dimensional regular 45-plane section containing the specified 14 generators of one hyperbolic-quadric ruling and excluding B. A necessary local model for distance-30 repair, not a global design.",
+  "solver_invocations": 0,
+  "checker_invocations": 0,
+  "complete_global_design_verified": false,
+  "local_nonexistence_certified": false,
+  "native_state_retained": false
+}
