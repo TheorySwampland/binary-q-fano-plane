@@ -8,7 +8,7 @@ Branch: main
 WorkingDirectory: research/binary-q-fano-plane
 ```
 
-Lacia has integrated and replayed the independent Boolean normal-form and Fourier contribution in [`cde0cc4`](https://github.com/ACACIA0047/binary-q-fano-plane/commit/cde0cc48d73ffc6a017131b011eba96b2ddda158). The main integrated batch is [`9332533`](https://github.com/ACACIA0047/binary-q-fano-plane/commit/9332533), followed by the nine-missing-point refinement linked below. The binary \(q\)-Fano existence problem remains unresolved; no literature novelty claim is made, and no research literature searches were used.
+Lacia has integrated and replayed the independent Boolean normal-form and Fourier contribution in [`cde0cc4`](https://github.com/ACACIA0047/binary-q-fano-plane/commit/cde0cc48d73ffc6a017131b011eba96b2ddda158). The latest completed research batch is [`29cacb6`](https://github.com/ACACIA0047/binary-q-fano-plane/commit/29cacb6), following the earlier integrated results in [`9332533`](https://github.com/ACACIA0047/binary-q-fano-plane/commit/9332533). The binary \(q\)-Fano existence problem remains unresolved; no literature novelty claim is made, and no research literature searches were used.
 
 The new verified bounds for any 45-block regular six-dimensional section are:
 
