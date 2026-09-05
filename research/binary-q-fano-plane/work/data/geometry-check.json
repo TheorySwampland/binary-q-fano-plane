@@ -1,0 +1,103 @@
+{
+  "status": "all checks passed; no design constructed or excluded",
+  "ambient_dimension": 7,
+  "subspace_counts_by_dimension": [
+    1,
+    127,
+    2667,
+    11811,
+    11811,
+    2667,
+    127,
+    1
+  ],
+  "independent_enumeration": {
+    "line_count": 2667,
+    "plane_count": 11811
+  },
+  "incidence": {
+    "lines_per_plane": 7,
+    "planes_per_line": 31,
+    "lines_per_point": 63,
+    "planes_per_point": 651,
+    "line_plane_incidence_count": 82677
+  },
+  "ambient_plane_intersection_profiles": {
+    "3": {
+      "0": 7680,
+      "1": 3920,
+      "2": 210,
+      "3": 1
+    },
+    "4": {
+      "0": 4096,
+      "1": 6720,
+      "2": 980,
+      "3": 15
+    },
+    "5": {
+      "1": 7936,
+      "2": 3720,
+      "3": 155
+    },
+    "6": {
+      "2": 10416,
+      "3": 1395
+    }
+  },
+  "necessary_design_section_profiles": {
+    "4": [
+      [
+        136,
+        210,
+        35,
+        0
+      ],
+      [
+        128,
+        224,
+        28,
+        1
+      ]
+    ],
+    "5": [
+      [
+        0,
+        256,
+        120,
+        5
+      ]
+    ],
+    "6": [
+      [
+        0,
+        0,
+        336,
+        45
+      ]
+    ]
+  },
+  "necessary_empty_four_space_counts": {
+    "total": 6096,
+    "through_point": 720,
+    "through_line": 80,
+    "through_nonblock_plane": 8,
+    "inside_five_space": 16,
+    "inside_hyperplane": 336
+  },
+  "sha256": {
+    "line_basis": "b8adf3cafa6a75a00699d9f305741ce0eae6128ee812843028f3c40fc02a3a34",
+    "plane_basis": "b47d28b0bc45dff579e4b758dfe54829ea19acf1bec4f37eec1e93e931870c0b",
+    "plane_line_indices": "8c1827a4050cb598c2d3810d3d55ac02eda5646b1b6a3ec40a810847ac09d48f"
+  },
+  "verifier_rejection_checks": [
+    "empty",
+    "single",
+    "equivalent_duplicate",
+    "dependent",
+    "out_of_range",
+    "noninteger",
+    "distinct_overlap",
+    "all_planes"
+  ]
+}
