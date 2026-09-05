@@ -1,0 +1,54 @@
+{
+  "family_scope": "one determinant class only, with one prescribed geometric alpha star",
+  "determinant_histogram": {
+    "0": 315,
+    "1": 360,
+    "2": 360,
+    "3": 360
+  },
+  "projected_planes": 360,
+  "derived_spread_lines": 21,
+  "other_quotient_lines": 630,
+  "planes_per_other_line": 4,
+  "functional_bit_variables": 1080,
+  "parity_equations": 1260,
+  "parity_rank": 810,
+  "parity_nullity": 270,
+  "normalized_projected_plane_indices": [
+    0,
+    132
+  ],
+  "normalized_plane_bases": [
+    [
+      49,
+      2,
+      4
+    ],
+    [
+      17,
+      18,
+      8
+    ]
+  ],
+  "search": {
+    "variables": 2880,
+    "clauses": 83522,
+    "time_limit_seconds": 30,
+    "elapsed_seconds": 0.7230436249992636,
+    "return_code": 20,
+    "limit_reason": null,
+    "status": "UNSAT_VERIFIED for determinant-class construction family",
+    "proof_check": {
+      "verified": true,
+      "return_code": 0,
+      "elapsed_seconds": 0.4549485839997942
+    },
+    "proof_bytes": 1353759,
+    "compressed_proof_bytes": 511395,
+    "sha256": {
+      "alpha-projection-det1.cnf": "79867a74ed4085ae399d333834b7784ec817e6d6d618d49b7233e554078e2fdd",
+      "alpha-projection-det1.drat": "46d6d2ed8dea2a6ce9843119fd2a7a2a775ddcfb97b6b3c5d2662e1a05d7d060",
+      "alpha-projection-det1.drat.gz": "12e439f5e0f8912bdce784c7f5c6b2dfc0dda627df1413bc721a966277b5cf04"
+    }
+  }
+}

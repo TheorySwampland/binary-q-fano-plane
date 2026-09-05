@@ -1,0 +1,163 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2026
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 3.0.1
+c Apple clang version 21.0.0 (clang-2100.0.123.102) -Wall -Wextra -O3 -DNDEBUG -DNCLOSEFROM
+c Sun Jul 19 15:40:55 UTC 2026 Darwin Tahoe-arm64.local 25.4.0 arm64
+c 
+c --- [ limit ] --------------------------------------------------------------
+c 
+c setting time limit to 30 seconds real time (due to '-t 30')
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/alpha-projection-det1.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/alpha-projection-det1.drat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/alpha-projection-det1.cnf'
+c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/alpha-projection-det1.cnf'
+c found 'p cnf 2880 83522' header
+c parsed 83522 clauses in 0.01 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c   --elimeffort=10                (different from default '1e3')
+c   --stabilizeonly=true           (different from default 'false')
+c   --subsumeeffort=60             (different from default '1e3')
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reduction conflicts       size tier2      variables
+c         MB    restarts   redundant    glue  trail        remaining
+c          level     rate       size/glu tier1  irredundant
+c 
+c *  0.01  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 80022 2780 97%
+c )  0.01  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 80022 2780 97%
+c [  0.01  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 80022 2780 97%
+c -  0.02  0 10 1   0  1  301  149 2.1 13 6 2 6 19% 78520 2780 97%
+c -  0.03  0 11 2   0  1  735  337 2.0 15 7 2 6 20% 78520 2780 97%
+c I  0.03  0 10 2   0  1 1002  520 2.0 15 7 2 6 20% 78520 2780 97%
+c -  0.04  0 15 3   1  1 1412  467 1.8 18 10 2 6 19% 78520 2780 97%
+c -  0.06  0 17 4   2  1 2354  612 1.8 20 11 2 6 19% 78520 2780 97%
+c 2  0.07  0 17 4   2  1 2406  652 1.8 20 11 2 6 19% 69042 2780 97%
+c B  0.11  0 15 4   2  1 3004 1032 1.8 18 10 2 6 19% 69042 2780 97%
+c -  0.12  0 15 5   2  1 3567  833 1.8 18 10 2 6 19% 69042 2780 97%
+c -  0.15  0 16 6   3  1 5060 1116 1.8 19 11 5 9 18% 69042 2780 97%
+c W  0.17  0 15 6   4  1 6007 1831 1.9 19 10 5 9 18% 69042 2780 97%
+c -  0.18  0 14 7   5  1 6842 1350 1.8 18 10 5 9 18% 69042 2780 97%
+c i  0.19  0 14 7   5  1 7070 1457 1.8 18 10 5 8 18% 69042 2779 96%
+c -  0.27  0 14 8   6  1 8909 1217 1.8 18 10 5 8 18% 68997 2779 96%
+c i  0.27  0 14 8   6  1 9179 1333 1.8 17 10 4 7 18% 68997 2778 96%
+c s  0.30  0 14 8   6  1 9698 1713 1.8 18 10 4 7 18% 68997 2778 96%
+c s  0.32  0 14 8   6  1 9698 1705 1.8 18 10 4 7 18% 68949 2778 96%
+c ^  0.32  0 14 8   6  1 9698 1705 1.8 18 10 4 7 18% 68949 2778 96%
+c 
+c  seconds  reductions conflicts       size   tier2      variables
+c         MB    restarts    redundant     glue   trail        remaining
+c          level     rate        size/glue  tier1  irredundant
+c 
+c F  0.33  0 14 8   6  1 10009 1933 1.8 18 10 4 7 18% 68949 2778 96%
+c -  0.35  0 13 9   6  1 11269 1398 1.8 17 10 4 7 18% 68949 2778 96%
+c i  0.36  0 13 9   6  1 11431 1472 1.8 17 9 4 7 18% 68949 2777 96%
+c -  0.40  0 14 10   8  1 13922 1698 1.8 18 10 4 7 17% 68901 2777 96%
+c B  0.42  0 14 10   9  1 15010 2429 1.8 18 10 4 7 17% 68901 2777 96%
+c 2  0.44  0 14 10   9  1 15861 3007 1.8 18 10 4 7 17% 68901 2776 96%
+c i  0.47  0 13 10   9  1 16297 3210 1.8 17 10 4 7 17% 68856 2775 96%
+c -  0.48  0 13 11  10  1 16871 1822 1.8 18 10 4 7 17% 68811 2775 96%
+c i  0.52  0 13 11  12  1 18737 3035 1.8 17 10 4 7 17% 68811 2727 95%
+c i  0.52  0 13 11  12  1 18983 3190 1.8 17 9 4 7 17% 68811 2681 93%
+c i  0.52  0 13 11  12  1 19042 3228 1.8 17 9 4 7 17% 68811 2639 92%
+c i  0.52  0 13 11  12  1 19052 3232 1.8 17 9 4 7 17% 68811 2601 90%
+c ]  0.52  0 13 11  12  1 19057 3234 1.8 17 9 4 7 17% 68811 2423 84%
+c 0  0.52  0 13 11  12  1 19057 3234 1.8 17 9 4 7 17% 68811 2423 84%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/alpha-projection-det1.drat' closed
+c DRAT 21575 added clauses 39.83%
+c DRAT 32594 deleted clauses 60.17%
+c DRAT 1353759 bytes (1.29 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/alpha-projection-det1.model'
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c         0.36   71.08% search
+c         0.36   70.07% stable
+c         0.15   28.92% simplify
+c         0.07   13.59% congruence
+c         0.02    4.59% sweep
+c         0.01    2.74% elim
+c         0.01    2.62% parse
+c         0.01    2.26% subsume
+c         0.00    0.90% backbone
+c         0.00    0.87% walk
+c         0.00    0.42% probe
+c         0.00    0.13% lucky
+c   =================================
+c         0.51   97.28% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c chronological:              1724         9.05 %  of conflicts
+c conflicts:                 19057     37302.67    per second
+c backbone:                 166114      5767.85 %  of vars
+c decisions:                 20201     39541.96    per second
+c fixed:                       457        15.87 %  of all variables
+c learned:                   18813        98.72 %  per conflict
+c learned_lits:             530614       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                 162429        30.61 %  learned literals
+c minishrunken:              43731         8.24 %  learned literals
+c otfs:                         90         0.47 %  of conflict
+c propagations:            2428702         4.75 M  per second
+c reduced:                    7907        41.49 %  per conflict
+c rephased:                      5      3811.40    interval
+c restarts:                     12      1588.08    interval
+c subsumed:                  14708        14.88 %  of all clauses
+c strengthened:                558         0.56 %  of all clauses
+c ticks:                  17517944         7.93    propagation
+c walked:                        1     19057.00    interval
+c congruence:                    3      6352.33    interval
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 2 used 0 clauses 0.000% accumulated 0.000% tier1
+c focused glue 3 used 0 clauses 0.000% accumulated 0.000%
+c focused glue 4 used 0 clauses 0.000% accumulated 0.000%
+c focused glue 5 used 0 clauses 0.000% accumulated 0.000%
+c focused glue 6 used 0 clauses 0.000% accumulated 0.000% tier2
+c 
+c stable glue 4 used 10299 clauses 12.22% accumulated 61.24% tier1
+c stable glue 5 used 7466 clauses 8.862% accumulated 70.11%
+c stable glue 6 used 5255 clauses 6.237% accumulated 76.34%
+c stable glue 7 used 4165 clauses 4.943% accumulated 81.29% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.53    seconds
+c total real time since initialization:            0.66    seconds
+c maximum resident set size of process:           35.59    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20
