@@ -4,9 +4,11 @@
 
 ## 当前结果
 
-若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **41 个 non-alpha 点**，全空间至少含 **95 个**，即 alpha 点至多 **32 个**。局部证明针对超平面内部的非焦点集：不张成分支的焦点至多二十二个，见 [五维限制型](work/nonspanning-focus.md)、[缺点计数的细化](work/nonspanning-refinement.md) 及 [二十三点等号排除](work/nonspanning-next.md)；张成分支至多十八个，见 [十九点等号的排除](work/spanning-refinement.md)。最大 alpha 截面的几何论证与 [码论细化](work/alpha-code-refinement.md) 给出全局界。这不依赖候选的对称性，也不主张文献新颖性。
+若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **42 个 non-alpha 点**，全空间至少含 **95 个**，即 alpha 点至多 **32 个**。局部证明针对超平面内部的非焦点集：不张成分支的焦点至多二十一个，见 [五维限制型](work/nonspanning-focus.md)、[缺点计数的细化](work/nonspanning-refinement.md)、[八缺点排除](work/nonspanning-next.md) 及 [九缺点排除](work/nonspanning-nine.md)；张成分支至多十八个，见 [十九点等号的排除](work/spanning-refinement.md)。最大 alpha 截面的几何论证与 [码论细化](work/alpha-code-refinement.md) 给出全局界。这不依赖候选的对称性，也不主张文献新颖性。
 
 已有一个逐线验证的 **314-block packing**，尚余 469 条线未覆盖。其所属的完整八换十四交换族最大值恰为 314，见 [显式构造与局部交换](work/construction-route.md)。另外已完成精确覆盖验证器、空四维空间的等价极值表述、无对称假设的仿射陪集扩张形式及两个局部辛空间极值问题。显式超平面候选的改进编码经 600 秒搜索仍返回 UNKNOWN，见 [仿射编码比较](work/affine-search.md)。
+
+该超平面的完整 Fourier 方程另导出 **85 条独立线性后果**，将模二初筛后的自由位从 595 降到 510；逐条多项式组合证据及独立复核见 [仿射代数诊断](work/affine-obstruction.md)。迭代降阶在 510 位处稳定，没有产生矛盾。将这些关系接入完整模型后的单次三十秒搜索仍为 UNKNOWN，见 [闭包约束扩张试验](work/affine-closure-search.md)。
 
 固定 geometric star 后，完整行列式投影族及一个沿超平面交换得到的混合投影族均有已检查的否定证书；允许全部 1080 个商候选的搜索仍为 UNKNOWN，见 [行列式投影](work/alpha-projection.md) 和 [混合投影](work/projection-mix.md)。这些受限结果没有排除完整设计。
 
@@ -23,10 +25,15 @@
 | [work/nonspanning-focus.md](work/nonspanning-focus.md) | 非张成焦点至多 25、统一非焦点至少 38 |
 | [work/nonspanning-refinement.md](work/nonspanning-refinement.md) | 排除六、七缺点，统一非焦点至少 40 |
 | [work/nonspanning-next.md](work/nonspanning-next.md) | 排除八缺点，统一非焦点至少 41 |
+| [work/nonspanning-nine.md](work/nonspanning-nine.md) | 排除九缺点，统一非焦点至少 42 |
 | [work/alpha-projection.md](work/alpha-projection.md) | 固定 star 的完整行列式投影族不可提升，含 DRAT |
 | [work/projection-mix.md](work/projection-mix.md) | 明确混合四重覆盖及其提升否定证书 |
 | [work/construction-route.md](work/construction-route.md) | 314 块实例、完整交换族精确极值与局部交换 |
+| [work/general-local-trade.md](work/general-local-trade.md) | 全空间删至多四块的交换不可增益，含 DRAT |
+| [work/partial-pair-trade.md](work/partial-pair-trade.md) | 双 bundle 部分交换的完整排除与三 bundle 限时记录 |
 | [work/affine-search.md](work/affine-search.md) | 编码比较、600 秒搜索及恢复范围 |
+| [work/affine-obstruction.md](work/affine-obstruction.md) | Fourier 二次式的 85 条线性后果、510 位闭包与范围 |
+| [work/affine-closure-search.md](work/affine-closure-search.md) | 完整扩张接入 85 条后果，三十秒结果 UNKNOWN |
 | [work/forum-6-followup.md](work/forum-6-followup.md) | 并发论坛贡献：31 个非线性正规形与精确 Boolean 提升 |
 | [work/defect-bound.md](work/defect-bound.md) | 第一批 18/38 下界与仿射八点集合的计数路线 |
 | [work/source-structure.md](work/source-structure.md) | 锁定源文重建与不同算法的独立复核 |

@@ -1,0 +1,87 @@
+{
+  "archive_scope": "Only equivalent simplified formula and reconstruction stack archived; original CNF, basis certificate, logs and result remain canonical. No learned clause database or heuristic state is preserved.",
+  "artifacts": {
+    "cnf": {
+      "bytes": 2978382,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf",
+      "sha256": "243f16544ef34e2a394316a552b1ab19e8dbba747912d9e8fcc3aa267bb33ad1"
+    },
+    "extension_stack": {
+      "bytes": 3078215,
+      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension",
+      "path": "/private/tmp/binary-q-fano-affine-closure-search-sparse-30-archive/affine-closure-search-sparse-30.extension",
+      "sha256": "2b50da08653dd0d732093657e55a196227c0ebbad42cb2816d1ee02129034e8e",
+      "storage": "temporary archive; not canonical evidence"
+    },
+    "simplified_cnf": {
+      "bytes": 5880056,
+      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf",
+      "path": "/private/tmp/binary-q-fano-affine-closure-search-sparse-30-archive/affine-closure-search-sparse-30.simplified.cnf",
+      "sha256": "ed658d82e1c795d3ffcbc8791f21ae4fe9d7a108860397e0ba96a6d436f67e05",
+      "storage": "temporary archive; not canonical evidence"
+    },
+    "witness": {
+      "bytes": 10,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
+    }
+  },
+  "basis_certificate_sha256": "583fba20f8642c27897c09b1b692bd9aebc2763568582bf6e30b7e87d6662192",
+  "checkpoint_limit": "Simplified CNF plus extension stack retain an equivalent residual problem, not the learned-clause database or search heuristic state. Any resumed SAT model must be reconstructed and globally verified.",
+  "command": [
+    "cadical",
+    "--report",
+    "--stats",
+    "--no-colors",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness",
+    "-o",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf",
+    "-e",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf"
+  ],
+  "elapsed_seconds": 30.172,
+  "encoding_sha256": "d6ff09055917756f5109516694670f43d3ab6d5ee520cbcaab90dd962abc7851",
+  "experiment_scope": "Exact full extension of the fixed 45-block section, with translation gauge and 85 necessary affine consequences; no C9 lex encoding or invariance assumption.",
+  "finished_utc": "2026-09-05T19:07:03.394423+00:00",
+  "memory_limit_bytes": 1000000000,
+  "memory_stop_bytes": 950000000,
+  "peak_combined_rss_bytes": 404946944,
+  "process_group": 74887,
+  "process_usage": [
+    {
+      "cpu_percent": 0.1,
+      "pid": 74885,
+      "rss_bytes": 34373632
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 74887,
+      "rss_bytes": 0
+    }
+  ],
+  "proof_bytes": 0,
+  "proof_enabled": false,
+  "proof_limit_bytes": 250000000,
+  "return_code": 0,
+  "solver_pid": 74887,
+  "started_utc": "2026-09-05T19:06:33.221904+00:00",
+  "statistics": {
+    "conflicts": 515606,
+    "decisions": 1781593,
+    "eliminated": 16927,
+    "fixed": 205,
+    "learned": 501582,
+    "propagations": 308689223,
+    "restarts": 16435,
+    "status_lines": []
+  },
+  "status": "unknown; no existence or nonexistence conclusion",
+  "stop_reason": "solver_wall_limit",
+  "supervisor_pid": 74885,
+  "updated_utc": "2026-09-05T19:07:03.284153+00:00",
+  "wall_seconds": 30
+}

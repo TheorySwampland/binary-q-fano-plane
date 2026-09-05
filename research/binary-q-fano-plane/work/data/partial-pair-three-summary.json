@@ -1,0 +1,171 @@
+{
+  "self_test_bruteforce_count": 200,
+  "tuple_arity": 3,
+  "tuple_order": {
+    "seed": 3142026,
+    "offset": 11643833,
+    "step": 4488029,
+    "modulus": 18316960,
+    "definition": "Lexicographic combination unrank of (offset + step * visit) mod modulus; visit starts at zero"
+  },
+  "orbits": [
+    {
+      "orbit": 0,
+      "status": "TIME_LIMIT",
+      "completed_tuple_count": 3390651,
+      "total_tuple_count": 18316960,
+      "relaxed_positive_tuple_count": 0,
+      "largest_relaxed_bound": 0,
+      "exact_branch_node_count": 0,
+      "elapsed_wall_seconds": 10,
+      "bundle_indices": [],
+      "last_completed_tuple": [
+        13,
+        35,
+        69
+      ],
+      "first_unresolved_tuple": [
+        58,
+        278,
+        422
+      ],
+      "added_plane_indices": [],
+      "removed_old_positions": [],
+      "seed": "construction-residual-orbit0-k34.json",
+      "seed_sha256": "73549f4d781a938e90c49acd3461488c041dbda52001358a4291b29dc4e9d077",
+      "verification": {
+        "partial_packing_valid": true,
+        "block_count": 314,
+        "covered_line_count": 2198,
+        "uncovered_line_count": 469,
+        "projection_rank_histogram": {
+          "1": 34,
+          "2": 56,
+          "3": 224
+        },
+        "is_complete_design": false
+      }
+    },
+    {
+      "orbit": 1,
+      "status": "TIME_LIMIT",
+      "completed_tuple_count": 3385512,
+      "total_tuple_count": 18316960,
+      "relaxed_positive_tuple_count": 0,
+      "largest_relaxed_bound": 0,
+      "exact_branch_node_count": 0,
+      "elapsed_wall_seconds": 10,
+      "bundle_indices": [],
+      "last_completed_tuple": [
+        272,
+        333,
+        452
+      ],
+      "first_unresolved_tuple": [
+        27,
+        356,
+        404
+      ],
+      "added_plane_indices": [],
+      "removed_old_positions": [],
+      "seed": "construction-residual-orbit1-k34.json",
+      "seed_sha256": "7acc483a5b60386d3e6fabee00c6b2e574a6712a3e131575302c9d01d528721a",
+      "verification": {
+        "partial_packing_valid": true,
+        "block_count": 314,
+        "covered_line_count": 2198,
+        "uncovered_line_count": 469,
+        "projection_rank_histogram": {
+          "1": 34,
+          "2": 56,
+          "3": 224
+        },
+        "is_complete_design": false
+      }
+    },
+    {
+      "orbit": 2,
+      "status": "TIME_LIMIT",
+      "completed_tuple_count": 3356385,
+      "total_tuple_count": 18316960,
+      "relaxed_positive_tuple_count": 0,
+      "largest_relaxed_bound": 0,
+      "exact_branch_node_count": 0,
+      "elapsed_wall_seconds": 10,
+      "bundle_indices": [],
+      "last_completed_tuple": [
+        36,
+        105,
+        301
+      ],
+      "first_unresolved_tuple": [
+        87,
+        331,
+        396
+      ],
+      "added_plane_indices": [],
+      "removed_old_positions": [],
+      "seed": "construction-residual-orbit2-k34.json",
+      "seed_sha256": "074131c018d2f6038713f3a1d0a6cdfe304a6f4666139d338a3c6781090491c1",
+      "verification": {
+        "partial_packing_valid": true,
+        "block_count": 314,
+        "covered_line_count": 2198,
+        "uncovered_line_count": 469,
+        "projection_rank_histogram": {
+          "1": 34,
+          "2": 56,
+          "3": 224
+        },
+        "is_complete_design": false
+      }
+    },
+    {
+      "orbit": 3,
+      "status": "TIME_LIMIT",
+      "completed_tuple_count": 3347153,
+      "total_tuple_count": 18316960,
+      "relaxed_positive_tuple_count": 2,
+      "largest_relaxed_bound": 2,
+      "exact_branch_node_count": 10,
+      "elapsed_wall_seconds": 10,
+      "bundle_indices": [],
+      "last_completed_tuple": [
+        31,
+        40,
+        438
+      ],
+      "first_unresolved_tuple": [
+        81,
+        117,
+        367
+      ],
+      "added_plane_indices": [],
+      "removed_old_positions": [],
+      "seed": "construction-residual-orbit3-k34.json",
+      "seed_sha256": "b80aee21639787c5b9b8d715f293e030e3e4d8b0d422c682f802ec4a86b48a73",
+      "verification": {
+        "partial_packing_valid": true,
+        "block_count": 314,
+        "covered_line_count": 2198,
+        "uncovered_line_count": 469,
+        "projection_rank_histogram": {
+          "1": 34,
+          "2": 56,
+          "3": 224
+        },
+        "is_complete_design": false
+      }
+    }
+  ],
+  "method": "Hall-deficiency relaxation and exhaustive conflict branching",
+  "candidate_family": "Arbitrary partial subsets of any 3 distinct complete 14-plane bundles",
+  "bundle_count": 480,
+  "distinct_candidate_count": 6720,
+  "per_orbit_wall_limit_seconds": 10.0,
+  "temporary_directory": "/tmp/partial-pair-trade-w4exh6fn",
+  "is_complete_design": false,
+  "elapsed_wall_seconds": 41.672716958997626,
+  "total_process_cpu_seconds": 41.042804,
+  "peak_rss_bytes": 154370048
+}

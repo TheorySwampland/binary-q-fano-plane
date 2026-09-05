@@ -1,0 +1,1114 @@
+{
+  "method": "Independent GF16/span/line-owner model and Dinic maximum closure; independent subtractive combination unranking.",
+  "random_seed": 314202603,
+  "sample_count": 100,
+  "tuple_order": {
+    "seed": 3142026,
+    "offset": 11643833,
+    "step": 4488029,
+    "modulus": 18316960,
+    "definition": "Lexicographic combination unrank of (offset + step * visit) mod modulus; visit starts at zero"
+  },
+  "affine_step_modulus_gcd": 1,
+  "affine_order_is_permutation": true,
+  "permutation_reason": "Coprime affine step permutes all combination ranks; subtractive unranking bijects ranks with strictly increasing triples.",
+  "signed_64_bit_rank_arithmetic_safe": true,
+  "maximum_candidate_bit_index": 41,
+  "static_bit_width_review_passed": true,
+  "source_sha256": "c1ad682a31732870e316ab89d499b0b5cd81506ecdb0038d91df7cbd05cd84a9",
+  "summary_sha256": "3c82449183c506dbcd143b9994b109ecc1b8cf317bbc00be927ebe6ab9d83f7e",
+  "scope_limit": "Samples 25 completed-prefix triples per fixed seed. Does not rerun full prefixes or independently replay the two positive-relaxation triples recorded for orbit 3. Timeout prefixes are not full-family exclusions.",
+  "orbits": [
+    {
+      "orbit": 0,
+      "seed": "construction-residual-orbit0-k34.json",
+      "seed_sha256": "73549f4d781a938e90c49acd3461488c041dbda52001358a4291b29dc4e9d077",
+      "completed_prefix_length": 3390651,
+      "last_completed_boundary_verified": [
+        13,
+        35,
+        69
+      ],
+      "first_unresolved_boundary_verified": [
+        58,
+        278,
+        422
+      ],
+      "sample_count": 25,
+      "dinic_upper_bound_histogram": {
+        "0": 25
+      },
+      "samples": [
+        {
+          "visit": 278715,
+          "bundle_indices": [
+            98,
+            194,
+            468
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 299547,
+          "bundle_indices": [
+            182,
+            360,
+            377
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 557191,
+          "bundle_indices": [
+            199,
+            294,
+            392
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 739388,
+          "bundle_indices": [
+            191,
+            376,
+            394
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 745897,
+          "bundle_indices": [
+            132,
+            323,
+            421
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 786742,
+          "bundle_indices": [
+            94,
+            105,
+            462
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 860187,
+          "bundle_indices": [
+            0,
+            248,
+            380
+          ],
+          "active_candidate_count": 28,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 998782,
+          "bundle_indices": [
+            128,
+            227,
+            312
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1220264,
+          "bundle_indices": [
+            37,
+            236,
+            292
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1600317,
+          "bundle_indices": [
+            313,
+            380,
+            457
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1645926,
+          "bundle_indices": [
+            15,
+            190,
+            327
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1843585,
+          "bundle_indices": [
+            121,
+            165,
+            255
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2142565,
+          "bundle_indices": [
+            191,
+            390,
+            470
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2190262,
+          "bundle_indices": [
+            104,
+            293,
+            391
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2377120,
+          "bundle_indices": [
+            110,
+            390,
+            413
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2422250,
+          "bundle_indices": [
+            57,
+            109,
+            248
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2495567,
+          "bundle_indices": [
+            93,
+            192,
+            477
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2689971,
+          "bundle_indices": [
+            80,
+            333,
+            416
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2729550,
+          "bundle_indices": [
+            14,
+            173,
+            288
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2744178,
+          "bundle_indices": [
+            43,
+            94,
+            375
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2907263,
+          "bundle_indices": [
+            75,
+            80,
+            345
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2942208,
+          "bundle_indices": [
+            137,
+            292,
+            396
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3096792,
+          "bundle_indices": [
+            238,
+            259,
+            451
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3134895,
+          "bundle_indices": [
+            246,
+            297,
+            455
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3323279,
+          "bundle_indices": [
+            203,
+            300,
+            315
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        }
+      ]
+    },
+    {
+      "orbit": 1,
+      "seed": "construction-residual-orbit1-k34.json",
+      "seed_sha256": "7acc483a5b60386d3e6fabee00c6b2e574a6712a3e131575302c9d01d528721a",
+      "completed_prefix_length": 3385512,
+      "last_completed_boundary_verified": [
+        272,
+        333,
+        452
+      ],
+      "first_unresolved_boundary_verified": [
+        27,
+        356,
+        404
+      ],
+      "sample_count": 25,
+      "dinic_upper_bound_histogram": {
+        "0": 25
+      },
+      "samples": [
+        {
+          "visit": 288984,
+          "bundle_indices": [
+            129,
+            407,
+            425
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 298508,
+          "bundle_indices": [
+            32,
+            37,
+            201
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 361462,
+          "bundle_indices": [
+            34,
+            251,
+            259
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 517626,
+          "bundle_indices": [
+            117,
+            154,
+            237
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 784767,
+          "bundle_indices": [
+            116,
+            165,
+            358
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 798349,
+          "bundle_indices": [
+            82,
+            201,
+            247
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1021371,
+          "bundle_indices": [
+            69,
+            129,
+            387
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1283102,
+          "bundle_indices": [
+            203,
+            355,
+            477
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1303071,
+          "bundle_indices": [
+            132,
+            386,
+            415
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1347511,
+          "bundle_indices": [
+            59,
+            297,
+            303
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1395240,
+          "bundle_indices": [
+            263,
+            310,
+            349
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1637228,
+          "bundle_indices": [
+            262,
+            270,
+            441
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1736402,
+          "bundle_indices": [
+            114,
+            398,
+            441
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1743250,
+          "bundle_indices": [
+            89,
+            113,
+            258
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1872105,
+          "bundle_indices": [
+            116,
+            145,
+            430
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2093337,
+          "bundle_indices": [
+            272,
+            361,
+            364
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2334961,
+          "bundle_indices": [
+            169,
+            334,
+            402
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2474667,
+          "bundle_indices": [
+            112,
+            215,
+            427
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2540244,
+          "bundle_indices": [
+            44,
+            293,
+            459
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2650996,
+          "bundle_indices": [
+            179,
+            254,
+            457
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2748282,
+          "bundle_indices": [
+            203,
+            449,
+            466
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2890975,
+          "bundle_indices": [
+            100,
+            304,
+            402
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2955488,
+          "bundle_indices": [
+            101,
+            137,
+            392
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2959623,
+          "bundle_indices": [
+            147,
+            254,
+            400
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3073457,
+          "bundle_indices": [
+            58,
+            88,
+            181
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        }
+      ]
+    },
+    {
+      "orbit": 2,
+      "seed": "construction-residual-orbit2-k34.json",
+      "seed_sha256": "074131c018d2f6038713f3a1d0a6cdfe304a6f4666139d338a3c6781090491c1",
+      "completed_prefix_length": 3356385,
+      "last_completed_boundary_verified": [
+        36,
+        105,
+        301
+      ],
+      "first_unresolved_boundary_verified": [
+        87,
+        331,
+        396
+      ],
+      "sample_count": 25,
+      "dinic_upper_bound_histogram": {
+        "0": 25
+      },
+      "samples": [
+        {
+          "visit": 5734,
+          "bundle_indices": [
+            121,
+            131,
+            373
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 283800,
+          "bundle_indices": [
+            81,
+            127,
+            205
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 363387,
+          "bundle_indices": [
+            234,
+            254,
+            346
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 496824,
+          "bundle_indices": [
+            142,
+            371,
+            427
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 613253,
+          "bundle_indices": [
+            22,
+            229,
+            275
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 710380,
+          "bundle_indices": [
+            40,
+            159,
+            272
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 877959,
+          "bundle_indices": [
+            100,
+            279,
+            413
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 933756,
+          "bundle_indices": [
+            265,
+            294,
+            421
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1419488,
+          "bundle_indices": [
+            27,
+            230,
+            441
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1428440,
+          "bundle_indices": [
+            122,
+            139,
+            233
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1835692,
+          "bundle_indices": [
+            137,
+            210,
+            327
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1850495,
+          "bundle_indices": [
+            149,
+            233,
+            363
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1869691,
+          "bundle_indices": [
+            14,
+            52,
+            343
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1929897,
+          "bundle_indices": [
+            191,
+            394,
+            432
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2091547,
+          "bundle_indices": [
+            60,
+            214,
+            445
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2173956,
+          "bundle_indices": [
+            38,
+            68,
+            152
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2199851,
+          "bundle_indices": [
+            3,
+            278,
+            392
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2373199,
+          "bundle_indices": [
+            209,
+            238,
+            464
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2609149,
+          "bundle_indices": [
+            71,
+            408,
+            415
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2622665,
+          "bundle_indices": [
+            13,
+            153,
+            253
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2725937,
+          "bundle_indices": [
+            213,
+            295,
+            322
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3030187,
+          "bundle_indices": [
+            51,
+            151,
+            400
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3111925,
+          "bundle_indices": [
+            184,
+            205,
+            294
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3166540,
+          "bundle_indices": [
+            113,
+            263,
+            373
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3180882,
+          "bundle_indices": [
+            137,
+            382,
+            407
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        }
+      ]
+    },
+    {
+      "orbit": 3,
+      "seed": "construction-residual-orbit3-k34.json",
+      "seed_sha256": "b80aee21639787c5b9b8d715f293e030e3e4d8b0d422c682f802ec4a86b48a73",
+      "completed_prefix_length": 3347153,
+      "last_completed_boundary_verified": [
+        31,
+        40,
+        438
+      ],
+      "first_unresolved_boundary_verified": [
+        81,
+        117,
+        367
+      ],
+      "sample_count": 25,
+      "dinic_upper_bound_histogram": {
+        "0": 25
+      },
+      "samples": [
+        {
+          "visit": 95940,
+          "bundle_indices": [
+            251,
+            464,
+            474
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 123215,
+          "bundle_indices": [
+            211,
+            234,
+            394
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 130871,
+          "bundle_indices": [
+            158,
+            353,
+            407
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 401135,
+          "bundle_indices": [
+            254,
+            292,
+            299
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 774979,
+          "bundle_indices": [
+            54,
+            343,
+            464
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 801852,
+          "bundle_indices": [
+            173,
+            176,
+            334
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 889054,
+          "bundle_indices": [
+            1,
+            117,
+            216
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 907641,
+          "bundle_indices": [
+            34,
+            361,
+            475
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 948043,
+          "bundle_indices": [
+            103,
+            178,
+            350
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1083027,
+          "bundle_indices": [
+            64,
+            209,
+            266
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1265003,
+          "bundle_indices": [
+            31,
+            259,
+            306
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1345789,
+          "bundle_indices": [
+            76,
+            84,
+            290
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1483087,
+          "bundle_indices": [
+            37,
+            142,
+            252
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1944239,
+          "bundle_indices": [
+            234,
+            353,
+            369
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 1984092,
+          "bundle_indices": [
+            146,
+            257,
+            278
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2114759,
+          "bundle_indices": [
+            176,
+            199,
+            335
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2151676,
+          "bundle_indices": [
+            28,
+            41,
+            285
+          ],
+          "active_candidate_count": 28,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2192670,
+          "bundle_indices": [
+            107,
+            138,
+            453
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2386157,
+          "bundle_indices": [
+            196,
+            393,
+            422
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2468597,
+          "bundle_indices": [
+            49,
+            122,
+            352
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2927779,
+          "bundle_indices": [
+            41,
+            218,
+            350
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 2940353,
+          "bundle_indices": [
+            20,
+            352,
+            380
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3031279,
+          "bundle_indices": [
+            225,
+            230,
+            324
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3170637,
+          "bundle_indices": [
+            76,
+            96,
+            220
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        },
+        {
+          "visit": 3232053,
+          "bundle_indices": [
+            119,
+            309,
+            335
+          ],
+          "active_candidate_count": 42,
+          "dinic_upper_bound": 0
+        }
+      ]
+    }
+  ],
+  "all_assertions_passed": true,
+  "elapsed_wall_seconds": 0.12684358399928897,
+  "cpu_seconds": 0.126811
+}

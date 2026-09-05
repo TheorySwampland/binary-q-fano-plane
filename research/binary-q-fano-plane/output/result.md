@@ -4,11 +4,11 @@
 
 ## 必要结构
 
-若存在 \(S_2(2,3,7)\)，则每个六维超平面至少含 **41 个 non-alpha 点**，全空间至少含 **95 个 non-alpha 点**，即 alpha 点至多 **32 个**。alpha 点是派生 line spread 具有 geometric 性质的点。
+若存在 \(S_2(2,3,7)\)，则每个六维超平面至少含 **42 个 non-alpha 点**，全空间至少含 **95 个 non-alpha 点**，即 alpha 点至多 **32 个**。alpha 点是派生 line spread 具有 geometric 性质的点。
 
-更精确地，对任意六维空间内的 45-block、每点度五且任意两块至多交一点的配置，令 beta flat 为内部五块共点的五维空间。不是任何 beta flat 焦点的点至少有 41 个。在完整设计的每个超平面内，这些点必为 non-alpha。若焦点集合张成整个六维截面，则焦点数至多为 18；若不张成，则至多为 22。
+更精确地，对任意六维空间内的 45-block、每点度五且任意两块至多交一点的配置，令 beta flat 为内部五块共点的五维空间。不是任何 beta flat 焦点的点至少有 42 个。在完整设计的每个超平面内，这些点必为 non-alpha。若焦点集合张成整个六维截面，则焦点数至多为 18；若不张成，则至多为 21。
 
-局部 41 的证明见 [非张成焦点集](../work/nonspanning-focus.md)、[六七缺点细化](../work/nonspanning-refinement.md) 及 [八缺点排除](../work/nonspanning-next.md)：五维限制交替型给出内部 beta 结构，外点的商方向重数、全缺点截线的正交补覆盖及十线图的连通性产生关联矛盾。张成分支的 [十九点等号排除](../work/spanning-refinement.md) 用局部星的二阶矩阵描述及二次型的奇异线覆盖，给出纯理论矛盾。最大 alpha 截面的几何引理保留于 [原全局证明](../work/global-alpha-bound.md)，新的 [码论细化](../work/alpha-code-refinement.md) 以 residual、Hamming 球与重量矩排除 33/34 列的 projective 码，得到 alpha 至多 32。
+局部 42 的证明见 [非张成焦点集](../work/nonspanning-focus.md)、[六七缺点细化](../work/nonspanning-refinement.md)、[八缺点排除](../work/nonspanning-next.md) 及 [九缺点排除](../work/nonspanning-nine.md)：五维限制交替型给出内部 beta 结构，外点的商方向重数、全缺点截线的正交补覆盖及十线图的连通性产生关联矛盾。九缺点边界另用 singleton 关联数、九点集合的线数等号，以及两个正交非退化商分量的计次平衡。张成分支的 [十九点等号排除](../work/spanning-refinement.md) 用局部星的二阶矩阵描述及二次型的奇异线覆盖，给出纯理论矛盾。最大 alpha 截面的几何引理保留于 [原全局证明](../work/global-alpha-bound.md)，新的 [码论细化](../work/alpha-code-refinement.md) 以 residual、Hamming 球与重量矩排除 33/34 列的 projective 码，得到 alpha 至多 32。
 
 主证明的有限计算依赖仍仅为四维辛空间六个完整各向同性 spreads 的完整列表；其两种独立枚举见 [来源审查](../work/source-structure.md) 和 [枚举程序](../work/spread_obstruction.py)。新推导均给出直接证明，轻量枚举及整数脚本仅作旁证。主结论不依赖限时 SAT 的成败。此前 18/38、32/92 等下界及其仍有效的推导按历史批次保留。
 
@@ -28,9 +28,15 @@
 
 并发论坛贡献把非张成且至少二十焦点的法向 Boolean 数据归约到 31 个非线性正规形，并把完整整数 Fourier 平衡精确写为一次、二次和四次 Boolean 方程。轨道、Burnside 和小输入等价式已重跑验证；这些归约尚未完成所有子问题求解，见 [论坛后续证明](../work/forum-6-followup.md)。
 
+对当前显式超平面，1953 条 Fourier 二次式在模二初筛后的 595 位上张成秩 1385 的空间，其齐次二次部分秩 1300，因而导出 **85 条独立仿射线性后果**。每条后果均保存了原二次式的组合证据，并经独立核验；加入后把自由位降到 **510**。第二轮完整二次秩和齐次二次秩都为 1300，此种降阶因此稳定，没有矛盾。全部二次与四次生成式的常系数组合也不能得到常数一；这没有排除使用非恒定多项式乘子的更强证书，更没有证明扩张可行。详见 [仿射代数诊断](../work/affine-obstruction.md) 与 [独立审查](../work/affine-obstruction-review.md)。
+
+将 85 条后果经可逆行 XOR 稀疏化并接入完整扩张，得到 35414 个变量、172415 个子句的模型。映射、行变换和 CNF 经独立审查；唯一三十秒运行仍为 UNKNOWN，没有候选或否定证书，见 [加入闭包后的搜索](../work/affine-closure-search.md)。
+
 ## 明确 packing 与受限构造
 
 已得到并独立验证 **314 个 blocks**，覆盖 **2198 条不同线**，尚余 **469 条线**。构造从 256 个线性化多项式图块开始，使用四个完整八换十四交换及 34 个低投影秩补块。完整 480 个交换单位的兼容图最多容纳四个；全部四团归约到四个核心轨道，并逐类检查补全，证明这个受限构造族的精确最大值是 314。实例、轨道论证与小型否定证书见 [构造路线](../work/construction-route.md)。这不是一般 packing 上界。
+
+当前选定的 314 实例即使允许全部三维候选，也不能通过删至多四个旧块后补入更多新块来改进；其中四删除有已检查 DRAT，见 [全空间小交换](../work/general-local-trade.md)。四个轨道种子的任意双 bundle 联合部分交换也都无增益；三 bundle 仅完成限时前缀，尚未穷尽，见 [联合部分交换](../work/partial-pair-trade.md)。这些都是明确实例的局部交换边界。
 
 固定 geometric star 后，一个完整行列式投影类别和一个沿超平面混合的投影族均不能提升为完整设计。二者都有经独立检查的 DRAT，且候选图像的七维线关联分别重建了相同 CNF。混合族给出了合法的 360 平面商空间四重覆盖，说明投影覆盖本身不能迫使单一行列式类别。允许全部 1080 个商投影、8640 个图像的完整模型经 60 秒搜索仍为 UNKNOWN。详见 [行列式投影](../work/alpha-projection.md) 及 [混合投影](../work/projection-mix.md)。
 

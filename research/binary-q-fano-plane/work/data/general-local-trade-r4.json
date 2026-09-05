@@ -1,0 +1,70 @@
+{
+  "source": "construction-residual-0-k34.json",
+  "source_sha256": "af4ff22419ede70540e40e386f845f3a3e6d4ef21b1a6c3b1db89ce9d73a5776",
+  "source_blocks": 314,
+  "max_deleted_blocks": 4,
+  "new_candidate_count": 1951,
+  "variables": 13570,
+  "clauses": 111880,
+  "cnf_sha256": "debd63bb8c52fb33bcedd3cec18b09d001141d2a1004b0d8e564cc5e7ea71ec1",
+  "scope": "all positive-gain exchanges deleting at most the stated radius from this input packing",
+  "solver": {
+    "command": [
+      "cadical",
+      "--sat",
+      "-t",
+      "30",
+      "-w",
+      "research/binary-q-fano-plane/work/data/general-local-trade-r4.witness",
+      "research/binary-q-fano-plane/work/data/general-local-trade-r4.cnf",
+      "research/binary-q-fano-plane/work/data/general-local-trade-r4.drat"
+    ],
+    "started_utc": "2026-09-05T18:51:24.391287+00:00",
+    "wall_seconds": 30,
+    "supervisor_pid": 70652,
+    "memory_limit_bytes": 1000000000,
+    "memory_stop_bytes": 950000000,
+    "proof_limit_bytes": 250000000,
+    "solver_pid": 70654,
+    "process_group": 70654,
+    "process_usage": [
+      {
+        "pid": 70652,
+        "rss_bytes": 49807360,
+        "cpu_percent": 0.1
+      },
+      {
+        "pid": 70654,
+        "rss_bytes": 69910528,
+        "cpu_percent": 99.4
+      }
+    ],
+    "elapsed_seconds": 22.694,
+    "peak_combined_rss_bytes": 136232960,
+    "proof_bytes": 23746445,
+    "updated_utc": "2026-09-05T18:51:46.758743+00:00",
+    "return_code": 20,
+    "finished_utc": "2026-09-05T18:51:47.085701+00:00",
+    "stop_reason": null
+  },
+  "statistics": {
+    "conflicts": 119732,
+    "decisions": 210608,
+    "propagations": 251755298,
+    "restarts": 48,
+    "learned": 118091,
+    "fixed": 5197,
+    "eliminated": 3888,
+    "status_lines": []
+  },
+  "status": "UNSAT_VERIFIED within deletion radius",
+  "proof_check": {
+    "verified": true,
+    "return_code": 0,
+    "elapsed_seconds": 16.863370166000095
+  },
+  "proof_sha256": "66af1c09f36aeab9396013f586e77dd742a30c7d3b2929e8b247476f3d60d64d",
+  "proof_bytes": 23746445,
+  "compressed_proof_bytes": 5832095,
+  "compressed_proof_sha256": "a6a63a3636dde5181a0f38be90099a887e11bb0f1e7b1846e12998047dc59fc3"
+}
