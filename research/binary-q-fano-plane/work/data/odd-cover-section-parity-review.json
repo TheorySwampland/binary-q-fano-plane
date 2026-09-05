@@ -1,0 +1,71 @@
+{
+  "status": "PASS: independent full-row reconstruction and reverse-pivot audit",
+  "scope": "Only the saved explicit regular 45-block section's linear necessary conditions",
+  "input_sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+  "section_sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+  "review_source_sha256": "42641a9676b17c4db7ac7e4543321450cafaadb9308285a99c00485b115122fa",
+  "generator_imported": false,
+  "independent_span_and_complete_line_enumeration": true,
+  "source_and_dependency_hashes_checked": true,
+  "regular_section_blocks": 45,
+  "point_degree": 5,
+  "ambient_lines": 651,
+  "covered_lines": 315,
+  "residual_directions_and_complements_checked": 336,
+  "ordered_original_rows_reconstructed": 3906,
+  "elimination": "reverse row order; least variable bit pivot; constant last",
+  "systems": {
+    "parity": {
+      "rows": 1953,
+      "coefficient_rank": 733,
+      "augmented_rank": 733,
+      "consistent": true,
+      "saved_assignment_checked_on_every_row": true,
+      "independent_assignment_checked_on_every_row": true,
+      "independent_particular_assignment_hex": "0x2222000000000000000033330000000022222222333300001111000000002222000000001111000000000000",
+      "ordered_augmented_rows_sha256": "b5e49c0ac1c39ed8f0c52d394944e8346580ace19196cea0356cff79126325c0"
+    },
+    "geometric": {
+      "rows": 1953,
+      "coefficient_rank": 440,
+      "augmented_rank": 440,
+      "consistent": true,
+      "saved_assignment_checked_on_every_row": true,
+      "independent_assignment_checked_on_every_row": true,
+      "independent_particular_assignment_hex": "0x0",
+      "ordered_augmented_rows_sha256": "42d268f988a5837ae3f5ab37e01b36d2662bea3a78d0f772d74d6464c1edd0ea"
+    },
+    "combined": {
+      "rows": 3906,
+      "coefficient_rank": 811,
+      "augmented_rank": 811,
+      "consistent": true,
+      "saved_assignment_checked_on_every_row": true,
+      "independent_assignment_checked_on_every_row": true,
+      "independent_particular_assignment_hex": "0x22222222000000000000333333330000222200002222222200002222000000002222222200001111000011110000",
+      "ordered_augmented_rows_sha256": "6f405cc0b0b3c73dfac0ab050179464d410806855a1cd1a6b371b563f3424dcd"
+    }
+  },
+  "variables": 1344,
+  "combined_free_bits": 533,
+  "point_row_direction_count_histogram": {
+    "8": 1458,
+    "0": 15,
+    "4": 96,
+    "6": 192,
+    "10": 192
+  },
+  "cpu_seconds_including_imports_at_report": 0.239755,
+  "audit_cpu_seconds_at_report": 0.22155,
+  "wall_seconds_at_report": 0.22166275000199676,
+  "peak_rss_bytes": 28639232,
+  "cpu_limit_seconds": 0.5,
+  "peak_rss_limit_bytes": 100000000,
+  "cpu_guard": "ITIMER_PROF at total process CPU 0.48 seconds; RLIMIT_CPU backup",
+  "memory_guard": "Process RSS high-water assertions at every stage; inputs and matrices are only a few MB",
+  "initialization_failure_record": "odd-cover-section-parity-review.initialization-failure.json",
+  "actual_audit_runs": 1,
+  "solver_called": false,
+  "global_cover_checked": false,
+  "complete_design_found": false
+}

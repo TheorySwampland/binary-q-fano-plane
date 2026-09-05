@@ -1,0 +1,15 @@
+{
+  "status": "STOPPED BEFORE RESEARCH INPUT WAS READ",
+  "failure_phase": "Installing a macOS data-segment resource limit",
+  "error_type": "ValueError",
+  "error": "current limit exceeds maximum limit",
+  "rejected_call": "resource.setrlimit(resource.RLIMIT_DATA, (80000000, 80000000))",
+  "research_input_read": false,
+  "geometry_or_linear_algebra_executed": false,
+  "audit_result_written": false,
+  "process_cpu_seconds": null,
+  "peak_rss_bytes": null,
+  "resource_measurement_note": "The process exited during initialization before resource measurements were emitted.",
+  "followup_authorization": "Parent authorized a corrected initialization and one actual bounded audit; this early initialization failure was not counted as a research audit.",
+  "corrected_guard": "ITIMER_PROF at total process CPU 0.48 seconds and RSS high-water assertions below 100000000 bytes at every stage; no RLIMIT_DATA or RLIMIT_AS retry"
+}

@@ -1,0 +1,3064 @@
+{
+  "status": "PASS: syntax, JSON, listed local links, and frozen evidence bindings",
+  "scope": "Integration of the fixed75-file batch only; no new mathematical or solver result",
+  "created_utc": "2026-09-05T23:26:53.752523+00:00",
+  "source_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/section-construction-integration.py",
+  "source_sha256": "043aef5322964d9c08c0961cbcddca10d51fb6510033b46403932dd9187609ed",
+  "input_path_list": "/private/tmp/binary-q-fano-section-batch-paths.txt",
+  "input_path_list_sha256": "dbbca26e084ef728650d7c35580cb29a1ee7111597d0fb73bf14a2c03334ef65",
+  "batch_paths": [
+    "research/binary-q-fano-plane/README.md",
+    "research/binary-q-fano-plane/output/result.md",
+    "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+    "research/binary-q-fano-plane/work/construction-shared-deletion.py",
+    "research/binary-q-fano-plane/work/data/construction-shared-deletion.json",
+    "research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel-project.json",
+    "research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction.model",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction.validation.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.drat",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.log",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.model",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.actual-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.base.cnf",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.geometry.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-started.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.termination.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor-chain.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.execution.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.initialization-failure.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-shear.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.py",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.started.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.execution.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.started.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.started.json",
+    "research/binary-q-fano-plane/work/data/section-clique-probe.json",
+    "research/binary-q-fano-plane/work/focal-fourspace-structure.md",
+    "research/binary-q-fano-plane/work/forum-followup.md",
+    "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+    "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+    "research/binary-q-fano-plane/work/fourflat_multiplier_kernel.py",
+    "research/binary-q-fano-plane/work/fourflat_multiplier_kernel_project.py",
+    "research/binary-q-fano-plane/work/journal.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-construction-review.py",
+    "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-structure-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+    "research/binary-q-fano-plane/work/odd-cover-shear.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+    "research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_parity.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_parity_review.py",
+    "research/binary-q-fano-plane/work/odd_cover_shear.py",
+    "research/binary-q-fano-plane/work/section-clique-structure.md",
+    "research/binary-q-fano-plane/work/section_clique_probe.py"
+  ],
+  "python_syntax_paths": [
+    "research/binary-q-fano-plane/work/construction-shared-deletion.py",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.py",
+    "research/binary-q-fano-plane/work/fourflat_multiplier_kernel.py",
+    "research/binary-q-fano-plane/work/fourflat_multiplier_kernel_project.py",
+    "research/binary-q-fano-plane/work/odd-cover-section-construction-review.py",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+    "research/binary-q-fano-plane/work/odd-cover-unselected.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_parity.py",
+    "research/binary-q-fano-plane/work/odd_cover_section_parity_review.py",
+    "research/binary-q-fano-plane/work/odd_cover_shear.py",
+    "research/binary-q-fano-plane/work/section_clique_probe.py",
+    "research/binary-q-fano-plane/work/data/section-construction-integration.py"
+  ],
+  "json_syntax_paths": [
+    "research/binary-q-fano-plane/work/data/construction-shared-deletion.json",
+    "research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel-project.json",
+    "research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-construction.validation.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.actual-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.geometry.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-started.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.termination.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor-chain.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.execution.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.initialization-failure.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-shear.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.started.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.execution.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.started.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+    "research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.started.json",
+    "research/binary-q-fano-plane/work/data/section-clique-probe.json"
+  ],
+  "markdown_paths": [
+    "research/binary-q-fano-plane/README.md",
+    "research/binary-q-fano-plane/output/result.md",
+    "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+    "research/binary-q-fano-plane/work/focal-fourspace-structure.md",
+    "research/binary-q-fano-plane/work/forum-followup.md",
+    "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+    "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+    "research/binary-q-fano-plane/work/journal.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-structure-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+    "research/binary-q-fano-plane/work/odd-cover-shear.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected-review.md",
+    "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+    "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+    "research/binary-q-fano-plane/work/section-clique-structure.md"
+  ],
+  "local_markdown_links": [
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "ENTRY.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/ENTRY.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-focus.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-focus.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-nine.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-nine.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/spanning-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/spanning-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/alpha-code-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-code-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-route.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-route.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-closure-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-closure-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-relation-symmetry.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-symmetry.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fiveflat-extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fiveflat-extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/section-diversity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-diversity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/section-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment-calculation.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-calculation.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment-cubic.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-cubic.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-cover-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-near-minimum.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-near-minimum.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-distance.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-distance.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-defect.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-unselected-coupling.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-unselected-coupling-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/data/odd-cover-unselected-coupling-result-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-section-construction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-section.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-section-parity-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-parity-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-shear.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-shear.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd_cover_section_extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/data/odd-cover-section-extension.actual-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.actual-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/focal-fourspace-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/focal-fourspace-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/section-clique-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-clique-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-multiplier-kernel.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-multiplier-kernel-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-hybrid.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-hybrid.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-shared-deletion.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-shared-deletion.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-cover.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-cover-cut.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/residual-star.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/residual-star.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-escape-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/alpha-projection.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-projection.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/projection-mix.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/projection-mix.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "output/result.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/output/result.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/journal.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/journal.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/polarity-extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/polarity-extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-alpha-bound.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-alpha-bound.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/spanning-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/spanning-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/alpha-code-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-code-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-focus.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-focus.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/nonspanning-nine.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-nine.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/alpha-projection.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-projection.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/projection-mix.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/projection-mix.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-route.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-route.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/general-local-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/general-local-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/partial-pair-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/partial-pair-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-escape.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-escape-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/section-diversity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-diversity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/section-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/residual-star.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/residual-star.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-closure-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-closure-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-relation-symmetry.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-symmetry.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fiveflat-extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fiveflat-extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment-calculation.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-calculation.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment-cubic.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-cubic.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-moment-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-cover-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-cover-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-cover-basis-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-basis-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/affine-cover-cli-probe.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-cli-probe.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-cover.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-cover-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/global-cover-cut.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-distance.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-distance.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-defect.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-unselected-coupling.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-section.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd_cover_section_extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/focal-fourspace-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/focal-fourspace-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/section-clique-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-clique-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-shear.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-shear.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/fourflat-multiplier-kernel.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-hybrid.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-hybrid.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/construction-shared-deletion.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-shared-deletion.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/odd-cover-near-minimum.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-near-minimum.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/forum-6-followup.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-6-followup.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/defect-bound.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/defect-bound.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/source-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/source-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/finite-model.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite-model.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/independent-route.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent-route.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/symplectic-packing.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/symplectic-packing.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "input/README.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/input/README.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/README.md",
+      "destination": "work/finite-model.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite-model.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/nonspanning-focus.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-focus.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/nonspanning-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/nonspanning-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/nonspanning-nine.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-nine.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/spanning-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/spanning-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/global-alpha-bound.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-alpha-bound.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/alpha-code-refinement.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-code-refinement.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/source-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/source-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/spread_obstruction.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/spread_obstruction.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/defect-bound.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/defect-bound.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/global-cover.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/global-cover-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/global-cover-cut.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/global-cover-cut-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/global-cover-cut.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-near-minimum.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-near-minimum.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-unselected-coupling.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-unselected-coupling-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/data/odd-cover-unselected-coupling-result-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-distance.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-distance.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-defect.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section-structure-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section-construction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/section-clique-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-clique-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/focal-fourspace-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/focal-fourspace-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/finite-model.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite-model.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-moment.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/symplectic-packing.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/symplectic-packing.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/independent-route.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent-route.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/forum-6-followup.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-6-followup.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-obstruction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-obstruction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-closure-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-closure-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-relation-symmetry.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-symmetry.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/fiveflat-extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fiveflat-extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/section-diversity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-diversity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/section-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-section-parity-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-parity-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd_cover_section_extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/data/odd-cover-section-extension.actual-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.actual-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/odd-cover-shear.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-shear.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/residual-star.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/residual-star.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/fourflat-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-moment-calculation.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-calculation.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-moment-cubic.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-cubic.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-moment-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-cover-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-cover-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-cover-parity-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-parity-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/affine-cover-basis-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-basis-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/fourflat-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/fourflat-multiplier-kernel.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/fourflat-multiplier-kernel-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/construction-route.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-route.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/general-local-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/general-local-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/partial-pair-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/partial-pair-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/construction-escape.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/construction-hybrid.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-hybrid.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/construction-escape-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/construction-shared-deletion.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-shared-deletion.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/alpha-projection.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-projection.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/projection-mix.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/projection-mix.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/output/result.md",
+      "destination": "../work/journal.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/journal.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+      "destination": "construction-escape-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+      "destination": "general-local-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/general-local-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+      "destination": "construction-hybrid.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-hybrid.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+      "destination": "construction-shared-deletion.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-shared-deletion.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/construction-shared-deletion.md",
+      "destination": "data/construction-shared-deletion.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-shared-deletion.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/forum-followup.md",
+      "destination": "../HUMAN_STEER_MESSAGE.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/HUMAN_STEER_MESSAGE.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+      "destination": "fourflat-multiplier-kernel.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+      "destination": "fourflat_multiplier_kernel.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+      "destination": "data/fourflat-multiplier-kernel.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+      "destination": "fourflat_multiplier_kernel_project.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel_project.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md",
+      "destination": "data/fourflat-multiplier-kernel-project.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel-project.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "affine-moment-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "affine-moment-cubic.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-cubic.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "affine-relation-symmetry.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-symmetry.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat_multiplier_kernel.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat_multiplier_kernel_project.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel_project.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat_multiplier_kernel.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "data/fourflat-multiplier-kernel.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat_multiplier_kernel_project.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel_project.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "data/fourflat-multiplier-kernel-project.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel-project.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md",
+      "destination": "fourflat-multiplier-kernel-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-alpha-bound.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-alpha-bound.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "polarity-extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/polarity-extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "forum-post.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-post.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "nonspanning-focus.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-focus.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "alpha-projection.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-projection.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "alpha-projection-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/alpha-projection-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "forum-6-followup.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-6-followup.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "forum-followup.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-followup.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "nonspanning-nine.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-nine.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "nonspanning-nine-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/nonspanning-nine-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "partial-pair-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/partial-pair-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "general-local-trade.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/general-local-trade.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "../HUMAN_STEER_MESSAGE.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/HUMAN_STEER_MESSAGE.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "forum-followup.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-followup.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-obstruction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-obstruction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-closure-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-closure-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-relation-symmetry.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-symmetry.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-relation-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "fiveflat-extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fiveflat-extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "fourflat-obstruction.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "fourflat-obstruction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-obstruction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "section-diversity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-diversity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "section-diversity-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-diversity-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "section-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "construction-escape.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-moment.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-moment-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "forum-followup.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/forum-followup.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-moment-calculation.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-calculation.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-moment-cubic.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-cubic.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-cover-parity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-parity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-cover-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-cover.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "residual-star.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/residual-star.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "construction-escape-next.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-escape-next.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "data/moment-cover-integration.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/moment-cover-integration.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-cover-basis-search.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-basis-search.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-moment-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-moment-multiplier-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment-multiplier-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-cover-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-cover-cut.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-cover-cut-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-near-minimum.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-near-minimum.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-near-minimum-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-near-minimum-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "affine-cover-cli-probe.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-cover-cli-probe.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-cover-cut.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cut.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "global-cover-cli-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global-cover-cli-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "data/moment-global-cut-integration.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/moment-global-cut-integration.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-distance.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-distance.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-defect.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd_cover_template.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_template.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "data/odd-cover-template.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-template.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-defect-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-section.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "data/odd-cover-section-clique.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-clique.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "fourflat-multiplier.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "construction-hybrid.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-hybrid.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "data/odd-cover-section.termination.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.termination.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "data/odd-cover-repair-integration.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-repair-integration.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-section-construction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-section-parity-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-parity-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd_cover_section_extension.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-shear.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-shear.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "section-clique-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-clique-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "focal-fourspace-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/focal-fourspace-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "fourflat-multiplier-kernel.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat-multiplier-kernel.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "construction-shared-deletion.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-shared-deletion.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-unselected-coupling.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/journal.md",
+      "destination": "odd-cover-unselected-coupling-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+      "destination": "odd-cover-section-construction-review.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+      "destination": "data/odd-cover-section-construction-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+      "destination": "data/odd-cover-section-construction.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+      "destination": "data/odd-cover-section-construction.model",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.model"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-construction-review.md",
+      "destination": "data/odd-cover-section.cnf",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.cnf"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "odd-cover-section-structure.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "data/odd-cover-section-parity.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "data/odd-cover-section-construction.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "odd_cover_section_parity_review.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity_review.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "data/odd-cover-section-parity-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "data/odd-cover-section-parity-review.initialization-failure.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.initialization-failure.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-parity-review.md",
+      "destination": "data/odd-cover-section-parity-review.execution.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.execution.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure-review.md",
+      "destination": "odd-cover-defect.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section-structure-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-structure-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-defect.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section-construction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "section-diversity.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section-diversity.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-clique.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-clique.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd_cover_section_construction.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_construction.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-construction.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-construction.model",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.model"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-construction.validation.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.validation.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section-construction-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section-construction-review.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-construction-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd_cover_section_parity.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-parity.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "odd-cover-section-parity-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-parity-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-parity-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-section-structure.md",
+      "destination": "data/odd-cover-section-parity-review.execution.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity-review.execution.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-shear.md",
+      "destination": "data/odd-cover-section-construction.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-shear.md",
+      "destination": "odd_cover_shear.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_shear.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-shear.md",
+      "destination": "data/odd-cover-shear.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-shear.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "odd-cover-unselected-coupling-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling-result-review.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling-result-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "odd-cover-unselected-coupling.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling.started.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.started.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling.execution.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.execution.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling-result-review.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md",
+      "destination": "data/odd-cover-unselected-coupling-result-review.started.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.started.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "../ENTRY.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/ENTRY.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "odd-cover-unselected.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "data/odd-cover-unselected-35.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "odd-cover-unselected-coupling.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "data/odd-cover-unselected-35.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "odd-cover-unselected-lift.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "data/odd-cover-unselected-lift.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "odd-cover-unselected.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md",
+      "destination": "odd-cover-unselected-coupling-result-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "odd-cover-unselected.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "data/odd-cover-unselected-35.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "odd-cover-unselected-coupling.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "odd-cover-unselected-coupling-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "data/odd-cover-unselected-coupling.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "data/odd-cover-unselected-coupling.execution.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.execution.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md",
+      "destination": "odd-cover-unselected-coupling-result-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-review.md",
+      "destination": "odd-cover-unselected.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected-review.md",
+      "destination": "odd-cover-defect-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-unselected-coupling.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-unselected-coupling-result-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling-result-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-defect-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-defect-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-near-minimum.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-near-minimum.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-unselected-review.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-review.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-unselected.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "data/odd-cover-unselected-lift.started.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.started.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "data/odd-cover-unselected-lift.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "odd-cover-unselected-lift.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd-cover-unselected.md",
+      "destination": "data/odd-cover-unselected-35.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-construction.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "odd_cover_section_extension.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-parity.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "affine-relation-symmetry.md",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-relation-symmetry.md"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.cnf",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.base.cnf",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.base.cnf"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.basis-certificate.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.xor.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.xor-chain.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor-chain.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.geometry.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.geometry.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.encoding.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "odd_cover_section_extension_run.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension_run.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.run-config.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.run-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.run-result.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension-solve.result.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension-solve.heartbeat.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension-solve.log",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.log"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension-solve.drat",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.drat"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.termination.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.termination.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/odd_cover_section_extension.md",
+      "destination": "data/odd-cover-section-extension.actual-review.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.actual-review.json"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/section-clique-structure.md",
+      "destination": "section_clique_probe.py",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section_clique_probe.py"
+    },
+    {
+      "source": "research/binary-q-fano-plane/work/section-clique-structure.md",
+      "destination": "data/section-clique-probe.json",
+      "target": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/section-clique-probe.json"
+    }
+  ],
+  "hash_checks": [
+    {
+      "label": "new45:source_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+      "sha256": "78a0ab76cde4e187dc973aad06d55e648639e9d29332b7991168194ad2d47230",
+      "bytes": 9467
+    },
+    {
+      "label": "new45:geometry_source_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite_geometry.py",
+      "sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+      "bytes": 8800
+    },
+    {
+      "label": "new45:template_source_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_template.py",
+      "sha256": "f968ba510deb3f11d9c80f35603a47f592e32744683b9d08207e8e4a8ac62c45",
+      "bytes": 6360
+    },
+    {
+      "label": "new45:template_input_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-template.json",
+      "sha256": "121aa97ab79ec7b7c2c8d62b17a307cac6c103b3c10b5041185af9b4b5c6397b",
+      "bytes": 6685
+    },
+    {
+      "label": "new45-validation:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+      "sha256": "78a0ab76cde4e187dc973aad06d55e648639e9d29332b7991168194ad2d47230",
+      "bytes": 9467
+    },
+    {
+      "label": "new45-validation:model",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.model",
+      "sha256": "d8bb05803a8a67484adda060be37706d25e3e4d7fe643bbaaaca815f507f0c5d",
+      "bytes": 132002
+    },
+    {
+      "label": "new45-validation:odd-cover-section.geometry.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.geometry.json",
+      "sha256": "c2056f4a8a499a30653d391c5144bcc5b55f02c0a3715176f49a7f1e1a78c7de",
+      "bytes": 156758
+    },
+    {
+      "label": "new45-validation:odd-cover-section.counter.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.counter.json",
+      "sha256": "cf702342071dfcd0a755f6b0d031a0f8369023c9753018fb070f3a3e5e6ee60e",
+      "bytes": 324614
+    },
+    {
+      "label": "new45-validation:odd-cover-section.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.cnf",
+      "sha256": "b334fe068a43abf7f339e3c5ea6926c71a927fed5f5300abea8c10fbb99f70d9",
+      "bytes": 3778650
+    },
+    {
+      "label": "new45-independent-review:odd-cover-section-construction.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "new45-independent-review:odd-cover-section.geometry.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.geometry.json",
+      "sha256": "c2056f4a8a499a30653d391c5144bcc5b55f02c0a3715176f49a7f1e1a78c7de",
+      "bytes": 156758
+    },
+    {
+      "label": "new45-independent-review:odd-cover-section-construction.model",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.model",
+      "sha256": "d8bb05803a8a67484adda060be37706d25e3e4d7fe643bbaaaca815f507f0c5d",
+      "bytes": 132002
+    },
+    {
+      "label": "new45-independent-review:odd-cover-section.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section.cnf",
+      "sha256": "b334fe068a43abf7f339e3c5ea6926c71a927fed5f5300abea8c10fbb99f70d9",
+      "bytes": 3778650
+    },
+    {
+      "label": "new45-review:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section-construction-review.py",
+      "sha256": "a112df6320fc1ce6889e241dd126acf84afd017e1d0cf142338a4b231463f136",
+      "bytes": 9927
+    },
+    {
+      "label": "new45-parity:section",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "new45-parity:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity.py",
+      "sha256": "403f11526e3a83b62302648dec325e0b430d13fc506cc4f4bfa2c5168f5a6a48",
+      "bytes": 3223
+    },
+    {
+      "label": "new45-parity:dependency:section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section_parity.py",
+      "sha256": "5b720cb0f287ee323cf5fefdb79aacc34ce7d2c59bb27ff4cd0f5c9c59c8ee99",
+      "bytes": 8982
+    },
+    {
+      "label": "new45-parity:dependency:affine_relation_symmetry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_relation_symmetry.py",
+      "sha256": "5da3f0451b7ffa0849a6afbcd2205091a6d29f4508f4ee4ad1b281532807721f",
+      "bytes": 19677
+    },
+    {
+      "label": "new45-parity:dependency:finite_geometry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite_geometry.py",
+      "sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+      "bytes": 8800
+    },
+    {
+      "label": "new45-parity:dependency:independent_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent_probe.py",
+      "sha256": "4c5311950cbb305c27405379117ff2f3345102b6dbd55816b4966e769e44a560",
+      "bytes": 9281
+    },
+    {
+      "label": "parity-review:input",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "parity-review:section",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "parity-review:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity_review.py",
+      "sha256": "42641a9676b17c4db7ac7e4543321450cafaadb9308285a99c00485b115122fa",
+      "bytes": 11759
+    },
+    {
+      "label": "extension-encoding:source:odd_cover_section_extension.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+      "sha256": "76cf027dec40fa142e08275827d23d27a661718c6ee630f3787bfac08bffb7ff",
+      "bytes": 17721
+    },
+    {
+      "label": "extension-encoding:source:affine_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_search.py",
+      "sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+      "bytes": 25075
+    },
+    {
+      "label": "extension-encoding:source:finite_geometry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite_geometry.py",
+      "sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+      "bytes": 8800
+    },
+    {
+      "label": "extension-encoding:source:odd_cover_section_construction.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+      "sha256": "78a0ab76cde4e187dc973aad06d55e648639e9d29332b7991168194ad2d47230",
+      "bytes": 9467
+    },
+    {
+      "label": "extension-encoding:source:odd_cover_section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity.py",
+      "sha256": "403f11526e3a83b62302648dec325e0b430d13fc506cc4f4bfa2c5168f5a6a48",
+      "bytes": 3223
+    },
+    {
+      "label": "extension-encoding:source:section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section_parity.py",
+      "sha256": "5b720cb0f287ee323cf5fefdb79aacc34ce7d2c59bb27ff4cd0f5c9c59c8ee99",
+      "bytes": 8982
+    },
+    {
+      "label": "extension-encoding:source:affine_relation_symmetry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_relation_symmetry.py",
+      "sha256": "5da3f0451b7ffa0849a6afbcd2205091a6d29f4508f4ee4ad1b281532807721f",
+      "bytes": 19677
+    },
+    {
+      "label": "extension-encoding:source:independent_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent_probe.py",
+      "sha256": "4c5311950cbb305c27405379117ff2f3345102b6dbd55816b4966e769e44a560",
+      "bytes": 9281
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:section_input",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:parity_input",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:artifacts:.base.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.base.cnf",
+      "sha256": "8a9f39f7beb3a17b80c632a98b87e387d70592e8b6dcab1cea744517f55f09f4",
+      "bytes": 2126324
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:artifacts:.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+      "sha256": "6dbd2fa55106883f7a2010a081304b9e12f230631de6d340df3cb3b428bc3ea2",
+      "bytes": 2256116
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:artifacts:.geometry.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.geometry.json",
+      "sha256": "b77cc4c346eec4eba429ab67f090da34f9dc9d432de7a0b4ac7daf441ecf47c8",
+      "bytes": 300691
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:artifacts:.basis-certificate.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+      "sha256": "359e643f3a7259010dd0d5f9f874723d2f3deee789b31724f7087e0425de2223",
+      "bytes": 786003
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:artifacts:.xor.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+      "sha256": "c87d1e84612492b8cc2b29dc9b8d9068bc9307b47a3a1f21f02d84721e7f2ce6",
+      "bytes": 13811
+    },
+    {
+      "label": "odd-cover-section-extension.encoding.json:artifacts:.xor-chain.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor-chain.json",
+      "sha256": "ad7ed700062f527ee4c3b69d54d197e9bf15b4395dbea27254dd02085e4654f4",
+      "bytes": 9299
+    },
+    {
+      "label": "odd-cover-section-extension.review.json:bindings:basis_certificate",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+      "sha256": "359e643f3a7259010dd0d5f9f874723d2f3deee789b31724f7087e0425de2223",
+      "bytes": 786003
+    },
+    {
+      "label": "odd-cover-section-extension.review.json:bindings:encoder_source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+      "sha256": "76cf027dec40fa142e08275827d23d27a661718c6ee630f3787bfac08bffb7ff",
+      "bytes": 17721
+    },
+    {
+      "label": "odd-cover-section-extension.review.json:bindings:encoding_manifest",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
+      "sha256": "a79e46e6524403314327900ca39c20d25159e62a66be0cc46ce31260693b6522",
+      "bytes": 4266
+    },
+    {
+      "label": "odd-cover-section-extension.review.json:bindings:native_xor",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+      "sha256": "c87d1e84612492b8cc2b29dc9b8d9068bc9307b47a3a1f21f02d84721e7f2ce6",
+      "bytes": 13811
+    },
+    {
+      "label": "odd-cover-section-extension.review.json:bindings:original_parity",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "odd-cover-section-extension.review.json:bindings:pure_cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+      "sha256": "6dbd2fa55106883f7a2010a081304b9e12f230631de6d340df3cb3b428bc3ea2",
+      "bytes": 2256116
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:binaries:cadical",
+      "path": "/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical",
+      "sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa",
+      "bytes": 1250184
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:binaries:drat_trim",
+      "path": "/Users/Reiko/.local/bin/drat-trim",
+      "sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+      "bytes": 70120
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.base.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.base.cnf",
+      "sha256": "8a9f39f7beb3a17b80c632a98b87e387d70592e8b6dcab1cea744517f55f09f4",
+      "bytes": 2126324
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.basis-certificate.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+      "sha256": "359e643f3a7259010dd0d5f9f874723d2f3deee789b31724f7087e0425de2223",
+      "bytes": 786003
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+      "sha256": "6dbd2fa55106883f7a2010a081304b9e12f230631de6d340df3cb3b428bc3ea2",
+      "bytes": 2256116
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.encoding.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
+      "sha256": "a79e46e6524403314327900ca39c20d25159e62a66be0cc46ce31260693b6522",
+      "bytes": 4266
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.geometry.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.geometry.json",
+      "sha256": "b77cc4c346eec4eba429ab67f090da34f9dc9d432de7a0b4ac7daf441ecf47c8",
+      "bytes": 300691
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.review.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.review.json",
+      "sha256": "351d2ca79107568747dceeaf88c00611d0ed6d7685e4d7fa4376a76463d5a062",
+      "bytes": 5385
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.xor-chain.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor-chain.json",
+      "sha256": "ad7ed700062f527ee4c3b69d54d197e9bf15b4395dbea27254dd02085e4654f4",
+      "bytes": 9299
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:.xor.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+      "sha256": "c87d1e84612492b8cc2b29dc9b8d9068bc9307b47a3a1f21f02d84721e7f2ce6",
+      "bytes": 13811
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:new_parity",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:inputs:new_section",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:affine_cover_basis_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
+      "sha256": "b77deaff336ba29548728bb397d321a4fcb6d19da4dffc505cdb32ebfe947512",
+      "bytes": 16460
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:affine_cover_cli_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_cli_probe.py",
+      "sha256": "7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d",
+      "bytes": 13986
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:affine_cover_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_search.py",
+      "sha256": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+      "bytes": 16484
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:affine_relation_symmetry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_relation_symmetry.py",
+      "sha256": "5da3f0451b7ffa0849a6afbcd2205091a6d29f4508f4ee4ad1b281532807721f",
+      "bytes": 19677
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:affine_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_search.py",
+      "sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+      "bytes": 25075
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:finite_geometry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite_geometry.py",
+      "sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+      "bytes": 8800
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:global_cover.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global_cover.py",
+      "sha256": "4d8ee049e05d941e36219f2da9767d2338aa84be3c3f6683d51ec3f2e8d741d8",
+      "bytes": 9240
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:independent_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent_probe.py",
+      "sha256": "4c5311950cbb305c27405379117ff2f3345102b6dbd55816b4966e769e44a560",
+      "bytes": 9281
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:odd-cover-section.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.py",
+      "sha256": "d75e90c10fc1815ad1f67781c9a7f9d9f813c04a6352c3227b91485dd4b72ed5",
+      "bytes": 15140
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:odd_cover_section_construction.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+      "sha256": "78a0ab76cde4e187dc973aad06d55e648639e9d29332b7991168194ad2d47230",
+      "bytes": 9467
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:odd_cover_section_extension.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+      "sha256": "76cf027dec40fa142e08275827d23d27a661718c6ee630f3787bfac08bffb7ff",
+      "bytes": 17721
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:odd_cover_section_extension_run.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
+      "sha256": "c41942d214fcdb05d188cef7e7a4d86e9cc4d5ca3c5f379a19ba13d17e686139",
+      "bytes": 15404
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:odd_cover_section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity.py",
+      "sha256": "403f11526e3a83b62302648dec325e0b430d13fc506cc4f4bfa2c5168f5a6a48",
+      "bytes": 3223
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:odd_cover_section_run.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_run.py",
+      "sha256": "026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065",
+      "bytes": 15225
+    },
+    {
+      "label": "odd-cover-section-extension.run-config.json:sources:section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section_parity.py",
+      "sha256": "5b720cb0f287ee323cf5fefdb79aacc34ce7d2c59bb27ff4cd0f5c9c59c8ee99",
+      "bytes": 8982
+    },
+    {
+      "label": "odd-cover-section-extension.run-result.json:artifacts:odd-cover-section-extension-solve.drat",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.drat",
+      "sha256": "936c8fce80b7dd2bb2d63a914524dda473feb484c8637872188c61ceaff47c14",
+      "bytes": 50581775
+    },
+    {
+      "label": "odd-cover-section-extension.run-result.json:artifacts:odd-cover-section-extension-solve.heartbeat.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+      "sha256": "db2d52a36b51aa12e7ddf57da2f02b8ba6388a85121074a7dd3a78814d27f235",
+      "bytes": 1374
+    },
+    {
+      "label": "odd-cover-section-extension.run-result.json:artifacts:odd-cover-section-extension-solve.log",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.log",
+      "sha256": "80919832ebb670a44d45f7de35dcf96fd9d3030971eae83cf51b831971792172",
+      "bytes": 17751
+    },
+    {
+      "label": "odd-cover-section-extension.run-result.json:artifacts:odd-cover-section-extension-solve.model",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.model",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb",
+      "bytes": 10
+    },
+    {
+      "label": "odd-cover-section-extension.run-result.json:artifacts:odd-cover-section-extension-solve.result.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+      "sha256": "f1e6ee4645b64c27d2cbcb90d9c04a469f5568dbd1e4edd2ff797a9692fa485c",
+      "bytes": 2631
+    },
+    {
+      "label": "odd-cover-section-extension.run-result.json:artifacts:odd-cover-section-extension.run-started.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-started.json",
+      "sha256": "124acfeda23463e97a31eec842b15b281ed26b4effe28445cf8e09211f5afaf7",
+      "bytes": 670
+    },
+    {
+      "label": "odd-cover-section-extension.run-review.json:configuration_binding",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+      "sha256": "e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1",
+      "bytes": 11643
+    },
+    {
+      "label": "odd-cover-section-extension.run-review.json:source_binding",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
+      "sha256": "c41942d214fcdb05d188cef7e7a4d86e9cc4d5ca3c5f379a19ba13d17e686139",
+      "bytes": 15404
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:binaries:cadical",
+      "path": "/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical",
+      "sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa",
+      "bytes": 1250184
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:binaries:drat_trim",
+      "path": "/Users/Reiko/.local/bin/drat-trim",
+      "sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+      "bytes": 70120
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.base.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.base.cnf",
+      "sha256": "8a9f39f7beb3a17b80c632a98b87e387d70592e8b6dcab1cea744517f55f09f4",
+      "bytes": 2126324
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.basis-certificate.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+      "sha256": "359e643f3a7259010dd0d5f9f874723d2f3deee789b31724f7087e0425de2223",
+      "bytes": 786003
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.cnf",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+      "sha256": "6dbd2fa55106883f7a2010a081304b9e12f230631de6d340df3cb3b428bc3ea2",
+      "bytes": 2256116
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.encoding.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
+      "sha256": "a79e46e6524403314327900ca39c20d25159e62a66be0cc46ce31260693b6522",
+      "bytes": 4266
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.geometry.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.geometry.json",
+      "sha256": "b77cc4c346eec4eba429ab67f090da34f9dc9d432de7a0b4ac7daf441ecf47c8",
+      "bytes": 300691
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.review.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.review.json",
+      "sha256": "351d2ca79107568747dceeaf88c00611d0ed6d7685e4d7fa4376a76463d5a062",
+      "bytes": 5385
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.xor-chain.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor-chain.json",
+      "sha256": "ad7ed700062f527ee4c3b69d54d197e9bf15b4395dbea27254dd02085e4654f4",
+      "bytes": 9299
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:.xor.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+      "sha256": "c87d1e84612492b8cc2b29dc9b8d9068bc9307b47a3a1f21f02d84721e7f2ce6",
+      "bytes": 13811
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:new_parity",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:inputs:new_section",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:affine_cover_basis_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
+      "sha256": "b77deaff336ba29548728bb397d321a4fcb6d19da4dffc505cdb32ebfe947512",
+      "bytes": 16460
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:affine_cover_cli_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_cli_probe.py",
+      "sha256": "7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d",
+      "bytes": 13986
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:affine_cover_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_search.py",
+      "sha256": "c072a540df153d5a87fc6167df6efafc697c299245eef23a09558bc7321d00fb",
+      "bytes": 16484
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:affine_relation_symmetry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_relation_symmetry.py",
+      "sha256": "5da3f0451b7ffa0849a6afbcd2205091a6d29f4508f4ee4ad1b281532807721f",
+      "bytes": 19677
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:affine_search.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_search.py",
+      "sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
+      "bytes": 25075
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:finite_geometry.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/finite_geometry.py",
+      "sha256": "b6e752e1f48b71fc6dc97ba926d8a7328d6c11a2ddc37a164bcb090ff930cc47",
+      "bytes": 8800
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:global_cover.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global_cover.py",
+      "sha256": "4d8ee049e05d941e36219f2da9767d2338aa84be3c3f6683d51ec3f2e8d741d8",
+      "bytes": 9240
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:independent_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent_probe.py",
+      "sha256": "4c5311950cbb305c27405379117ff2f3345102b6dbd55816b4966e769e44a560",
+      "bytes": 9281
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:odd-cover-section.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-section.py",
+      "sha256": "d75e90c10fc1815ad1f67781c9a7f9d9f813c04a6352c3227b91485dd4b72ed5",
+      "bytes": 15140
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:odd_cover_section_construction.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_construction.py",
+      "sha256": "78a0ab76cde4e187dc973aad06d55e648639e9d29332b7991168194ad2d47230",
+      "bytes": 9467
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:odd_cover_section_extension.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+      "sha256": "76cf027dec40fa142e08275827d23d27a661718c6ee630f3787bfac08bffb7ff",
+      "bytes": 17721
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:odd_cover_section_extension_run.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
+      "sha256": "c41942d214fcdb05d188cef7e7a4d86e9cc4d5ca3c5f379a19ba13d17e686139",
+      "bytes": 15404
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:odd_cover_section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_parity.py",
+      "sha256": "403f11526e3a83b62302648dec325e0b430d13fc506cc4f4bfa2c5168f5a6a48",
+      "bytes": 3223
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:odd_cover_section_run.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_run.py",
+      "sha256": "026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065",
+      "bytes": 15225
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_configuration_bindings_checked:sources:section_parity.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/section_parity.py",
+      "sha256": "5b720cb0f287ee323cf5fefdb79aacc34ce7d2c59bb27ff4cd0f5c9c59c8ee99",
+      "bytes": 8982
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_run_artifacts_checked:odd-cover-section-extension-solve.drat",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.drat",
+      "sha256": "936c8fce80b7dd2bb2d63a914524dda473feb484c8637872188c61ceaff47c14",
+      "bytes": 50581775
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_run_artifacts_checked:odd-cover-section-extension-solve.heartbeat.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+      "sha256": "db2d52a36b51aa12e7ddf57da2f02b8ba6388a85121074a7dd3a78814d27f235",
+      "bytes": 1374
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_run_artifacts_checked:odd-cover-section-extension-solve.log",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.log",
+      "sha256": "80919832ebb670a44d45f7de35dcf96fd9d3030971eae83cf51b831971792172",
+      "bytes": 17751
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_run_artifacts_checked:odd-cover-section-extension-solve.model",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.model",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb",
+      "bytes": 10
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_run_artifacts_checked:odd-cover-section-extension-solve.result.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+      "sha256": "f1e6ee4645b64c27d2cbcb90d9c04a469f5568dbd1e4edd2ff797a9692fa485c",
+      "bytes": 2631
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:all_run_artifacts_checked:odd-cover-section-extension.run-started.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-started.json",
+      "sha256": "124acfeda23463e97a31eec842b15b281ed26b4effe28445cf8e09211f5afaf7",
+      "bytes": 670
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:configuration",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+      "sha256": "e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1",
+      "bytes": 11643
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:pre_run_wrapper_review",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-review.json",
+      "sha256": "3d2d7e76237cbe886ef78aa4d00d8e6fb100cb472f4d21ca15ef08ef4d10e396",
+      "bytes": 7099
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:run_result",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
+      "sha256": "8b323ed0769fd690c436a52e899ea8b826396cb3bb1160766e62d213b2f31222",
+      "bytes": 5809
+    },
+    {
+      "label": "odd-cover-section-extension.actual-review.json:termination",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.termination.json",
+      "sha256": "e84c9e2b568e4252b09375c3de3b0a02ef86b1d666ac123caf7131249e4e52f7",
+      "bytes": 1859
+    },
+    {
+      "label": "odd-cover-section-extension.termination.json:heartbeat",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+      "sha256": "db2d52a36b51aa12e7ddf57da2f02b8ba6388a85121074a7dd3a78814d27f235",
+      "bytes": 1374
+    },
+    {
+      "label": "odd-cover-section-extension.termination.json:run_result",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
+      "sha256": "8b323ed0769fd690c436a52e899ea8b826396cb3bb1160766e62d213b2f31222",
+      "bytes": 5809
+    },
+    {
+      "label": "odd-cover-section-extension.termination.json:stage_result",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+      "sha256": "f1e6ee4645b64c27d2cbcb90d9c04a469f5568dbd1e4edd2ff797a9692fa485c",
+      "bytes": 2631
+    },
+    {
+      "label": "extension:run:config",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+      "sha256": "e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1",
+      "bytes": 11643
+    },
+    {
+      "label": "extension:claim:config",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+      "sha256": "e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1",
+      "bytes": 11643
+    },
+    {
+      "label": "extension:.basis-certificate.json:parity",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "extension:.geometry.json:parity",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce",
+      "bytes": 1166273
+    },
+    {
+      "label": "extension:geometry:section",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "extension:stage:log",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.log",
+      "sha256": "80919832ebb670a44d45f7de35dcf96fd9d3030971eae83cf51b831971792172",
+      "bytes": 17751
+    },
+    {
+      "label": "119-review:artifact:data/odd-cover-unselected-35.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+      "sha256": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+      "bytes": 7492
+    },
+    {
+      "label": "119-review:artifact:data/odd-cover-unselected-coupling.execution.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.execution.json",
+      "sha256": "0cd79a4cd4de7daa8666e95a3a96b9c0c393a1dca465dc69c370e31b1fb87e3e",
+      "bytes": 1439
+    },
+    {
+      "label": "119-review:artifact:data/odd-cover-unselected-coupling.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json",
+      "sha256": "22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c",
+      "bytes": 717913
+    },
+    {
+      "label": "119-review:artifact:data/odd-cover-unselected-coupling.started.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.started.json",
+      "sha256": "b2eaa1dcda966c8a2f1f409387e425b153fb9ec80c6755d5e4d24f8b746de1d9",
+      "bytes": 1133
+    },
+    {
+      "label": "119-review:artifact:data/odd-cover-unselected-lift.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+      "sha256": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
+      "bytes": 4439
+    },
+    {
+      "label": "119-review:artifact:odd-cover-unselected-coupling.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py",
+      "sha256": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08",
+      "bytes": 15727
+    },
+    {
+      "label": "119-review:artifact:odd-cover-unselected-lift.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+      "sha256": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
+      "bytes": 7351
+    },
+    {
+      "label": "119-review:artifact:odd-cover-unselected.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py",
+      "sha256": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",
+      "bytes": 10733
+    },
+    {
+      "label": "119-review:reviewer-source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.py",
+      "sha256": "8a86f3b5b6e67ea8d2608e24bb1281b4358edd4c785bbcb98eeb94308480249a",
+      "bytes": 11093
+    },
+    {
+      "label": "119-review:reviewer-claim",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.started.json",
+      "sha256": "b5d50a5057748870b2a3b91aec1edb0f36a88277e376e6af227d636c583c372b",
+      "bytes": 310
+    },
+    {
+      "label": "119-review-claim:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling-result-review.py",
+      "sha256": "8a86f3b5b6e67ea8d2608e24bb1281b4358edd4c785bbcb98eeb94308480249a",
+      "bytes": 11093
+    },
+    {
+      "label": "119.json:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py",
+      "sha256": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08",
+      "bytes": 15727
+    },
+    {
+      "label": "119.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+      "sha256": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+      "bytes": 7492
+    },
+    {
+      "label": "119.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+      "sha256": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
+      "bytes": 4439
+    },
+    {
+      "label": "119.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+      "sha256": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
+      "bytes": 7351
+    },
+    {
+      "label": "119.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py",
+      "sha256": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",
+      "bytes": 10733
+    },
+    {
+      "label": "119.started.json:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py",
+      "sha256": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08",
+      "bytes": 15727
+    },
+    {
+      "label": "119.started.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-35.json",
+      "sha256": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+      "bytes": 7492
+    },
+    {
+      "label": "119.started.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+      "sha256": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
+      "bytes": 4439
+    },
+    {
+      "label": "119.started.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-lift.py",
+      "sha256": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
+      "bytes": 7351
+    },
+    {
+      "label": "119.started.json:input:/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py",
+      "sha256": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",
+      "bytes": 10733
+    },
+    {
+      "label": "119:claim",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.started.json",
+      "sha256": "b2eaa1dcda966c8a2f1f409387e425b153fb9ec80c6755d5e4d24f8b746de1d9",
+      "bytes": 1133
+    },
+    {
+      "label": "kernel:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel.py",
+      "sha256": "a96c99ca24a1dd8f36101522bbaa9c4e9a996916f29db41570d14086e0a5f69a",
+      "bytes": 7236
+    },
+    {
+      "label": "kernel:dependency:affine_multiplier.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_multiplier.py",
+      "sha256": "ec64496d2301ede2106ac5e15cc84b5f95578478329edb130a559a0ea2467f7b",
+      "bytes": 15056
+    },
+    {
+      "label": "kernel:dependency:affine_obstruction.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_obstruction.py",
+      "sha256": "2823909133c51efcab656cde5b54fc1f83b2a498ac4991bf0af0cffbd756dae9",
+      "bytes": 24323
+    },
+    {
+      "label": "kernel:dependency:fourflat_obstruction.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_obstruction.py",
+      "sha256": "5caa440589a653225aebaaaf36610fa6e5b9e27d353ba745c9960ac411841320",
+      "bytes": 8182
+    },
+    {
+      "label": "kernel:dependency:independent_probe.py",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/independent_probe.py",
+      "sha256": "4c5311950cbb305c27405379117ff2f3345102b6dbd55816b4966e769e44a560",
+      "bytes": 9281
+    },
+    {
+      "label": "kernel:linear_closure_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json",
+      "sha256": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
+      "bytes": 83425
+    },
+    {
+      "label": "kernel:prior_quadratic_certificate_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-obstruction.json",
+      "sha256": "62139928b02b1789004c5c5583b9eeaecf00628c8b425a2c61a31f24463f6d1e",
+      "bytes": 782148
+    },
+    {
+      "label": "kernel-project:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/fourflat_multiplier_kernel_project.py",
+      "sha256": "f90cc72cc6283fff67c46cf9064ff8f3c245ad80672c961710df01f1107d95b6",
+      "bytes": 5722
+    },
+    {
+      "label": "kernel-project:input:fourflat-multiplier-kernel.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-multiplier-kernel.json",
+      "sha256": "4bcb7ab3e938b921df3839d4c161241959c3d025daf87b7ffef200a33910679f",
+      "bytes": 595574
+    },
+    {
+      "label": "kernel-project:input:fourflat-obstruction.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-obstruction.json",
+      "sha256": "62139928b02b1789004c5c5583b9eeaecf00628c8b425a2c61a31f24463f6d1e",
+      "bytes": 782148
+    },
+    {
+      "label": "shear:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_shear.py",
+      "sha256": "547b9ce5bd0bfa245d13cafb2caf3acbf1a3afe949ffdc9071590e3d108c7c67",
+      "bytes": 15458
+    },
+    {
+      "label": "shear:new45",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-construction.json",
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b",
+      "bytes": 25143
+    },
+    {
+      "label": "shared-deletion:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/construction-shared-deletion.py",
+      "sha256": "50669ff8ff2e7be1f9127d4a7a423f2d3deba3b72911b54bbf756f46691c2c60",
+      "bytes": 16223
+    },
+    {
+      "label": "shared-deletion:donor:construction-residual-orbit0-k34.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.json",
+      "sha256": "73549f4d781a938e90c49acd3461488c041dbda52001358a4291b29dc4e9d077",
+      "bytes": 13944
+    },
+    {
+      "label": "shared-deletion:donor:construction-residual-orbit1-k34.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit1-k34.json",
+      "sha256": "7acc483a5b60386d3e6fabee00c6b2e574a6712a3e131575302c9d01d528721a",
+      "bytes": 13947
+    },
+    {
+      "label": "shared-deletion:donor:construction-residual-orbit2-k34.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit2-k34.json",
+      "sha256": "074131c018d2f6038713f3a1d0a6cdfe304a6f4666139d338a3c6781090491c1",
+      "bytes": 13944
+    },
+    {
+      "label": "shared-deletion:original_pool_record_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.json",
+      "sha256": "2ff656ae71d8c79117f624527e961facf95ffb93512a9ca77b697d176dd41de4",
+      "bytes": 25435
+    },
+    {
+      "label": "shared-deletion:neutral_complete_record_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-hybrid-singer-neutral.json",
+      "sha256": "0bfb91d16ad33122ab969dc1a7a79ff3a0cd39ffa7d1114051cbb2ea0c1a3b72",
+      "bytes": 104152
+    },
+    {
+      "label": "shared-deletion:radius_four_verified_record_sha256",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/general-local-trade-r4.json",
+      "sha256": "aa7e40d560e6f41283e8605c4e4e9c078e5070874273a677413e8a181ff57aab",
+      "bytes": 2166
+    },
+    {
+      "label": "shared-deletion:old-base-alias",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-0-k34.json",
+      "sha256": "af4ff22419ede70540e40e386f845f3a3e6d4ef21b1a6c3b1db89ce9d73a5776",
+      "bytes": 13944
+    },
+    {
+      "label": "radius-four:source",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-0-k34.json",
+      "sha256": "af4ff22419ede70540e40e386f845f3a3e6d4ef21b1a6c3b1db89ce9d73a5776",
+      "bytes": 13944
+    },
+    {
+      "label": "neutral:source:construction-residual-orbit0-k34.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.json",
+      "sha256": "73549f4d781a938e90c49acd3461488c041dbda52001358a4291b29dc4e9d077",
+      "bytes": 13944
+    },
+    {
+      "label": "neutral:source:construction-residual-orbit1-k34.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit1-k34.json",
+      "sha256": "7acc483a5b60386d3e6fabee00c6b2e574a6712a3e131575302c9d01d528721a",
+      "bytes": 13947
+    },
+    {
+      "label": "neutral:source:construction-residual-orbit2-k34.json",
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit2-k34.json",
+      "sha256": "074131c018d2f6038713f3a1d0a6cdfe304a6f4666139d338a3c6781090491c1",
+      "bytes": 13944
+    }
+  ],
+  "issues": [],
+  "only_new_output": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/section-construction-integration.json",
+  "check_invocations": 1,
+  "subprocesses_started": 0,
+  "project_modules_imported": [],
+  "solver_invocations": 0,
+  "checker_invocations": 0,
+  "geometry_or_matrix_computation_performed": false,
+  "markdown_policy": "Check listed Markdown local target existence at this snapshot only; fragments are not checked and future journal/forum integration and commit appendices remain allowed",
+  "non_file_digest_exclusions": [
+    "kernel quadratic_evaluation_matrix_sha256",
+    "kernel tensor_matrix_sha256",
+    "parity ordered augmented-row content digests are compared as saved metadata, not regenerated"
+  ],
+  "cpu_budget_seconds": 1,
+  "rss_budget_bytes": 100000000,
+  "cpu_seconds_before_report_serialization": 0.146748,
+  "peak_rss_bytes": 47185920,
+  "unique_files_stream_hashed": 74,
+  "batch_path_count": 75,
+  "checked_utc": "2026-09-05T23:26:53.887212+00:00"
+}

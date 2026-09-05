@@ -1,0 +1,13 @@
+{
+  "record_type": "Post-run transcription of the unique root execution tool response",
+  "command": "/usr/bin/time -l env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py",
+  "tool_chunk_id": "735eb9",
+  "outer_exit_code": 1,
+  "combined_tool_output": "{\n  \"outcome\": \"SAT: explicit 119-block partial configuration verified\",\n  \"decision_complete\": true,\n  \"variant_enumeration_complete\": true,\n  \"compatibility_graph_complete\": true,\n  \"exhaustive_search_complete\": false,\n  \"search_nodes\": 8,\n  \"cpu_seconds_before_report_write\": 0.027625999999999998,\n  \"peak_rss_bytes\": 25624576\n}\n        0.06 real         0.05 user         0.00 sys\ntime: sysctl kern.clockrate: Operation not permitted\n",
+  "stdout_stderr_separately_captured": false,
+  "research_program_result_written": true,
+  "outer_resource_report_complete": false,
+  "resource_boundary": "The research program completed and wrote its certificate. The outer time utility then failed to read kern.clockrate under the sandbox; its extended RSS report is unavailable. The saved internal CPU and RSS fields precede final report serialization and are not whole-process upper bounds.",
+  "repeated_execution": false,
+  "mathematical_scope": "An explicit 119-block partial configuration; no complete 383-block odd cover or 381-block design."
+}

@@ -1,0 +1,116 @@
+{
+  "status": "PASS: independent raw geometry and complete frozen CNF model audit",
+  "scope": "Raw six-dimensional 45-block section and saved complete assignment; no global design",
+  "solver_invocations": 0,
+  "project_modules_imported": [],
+  "cpu_budget_seconds": 0.5,
+  "cpu_stop_seconds": 0.46,
+  "resident_memory_budget_bytes": 100000000,
+  "resident_memory_stop_bytes": 95000000,
+  "checks": [
+    "raw XOR spans, all point pairs, all 63 point degrees, and independent fixed-fourteen formula",
+    "complete saved assignment and all 199851 frozen CNF clauses",
+    "raw 47-block reverse section and identical 336-line leave"
+  ],
+  "input": {
+    "odd-cover-section-construction.json": {
+      "bytes": 25143,
+      "sha256": "740bb02d94fc11851cdb546544e3344e6a26072f1731e0285ebee5898233296b"
+    },
+    "odd-cover-section.geometry.json": {
+      "bytes": 156758,
+      "sha256": "c2056f4a8a499a30653d391c5144bcc5b55f02c0a3715176f49a7f1e1a78c7de"
+    },
+    "odd-cover-section-construction.model": {
+      "bytes": 132002,
+      "sha256": "d8bb05803a8a67484adda060be37706d25e3e4d7fe643bbaaaca815f507f0c5d"
+    },
+    "odd-cover-section.cnf": {
+      "bytes": 3778650,
+      "sha256": "b334fe068a43abf7f339e3c5ea6926c71a927fed5f5300abea8c10fbb99f70d9"
+    }
+  },
+  "geometry": {
+    "distinct_blocks": 45,
+    "distinct_covered_lines": 315,
+    "line_multiplicity_histogram": {
+      "1": 315
+    },
+    "point_degree_histogram": {
+      "5": 63
+    },
+    "independently_rebuilt_fixed_blocks": 14,
+    "B_selected": false
+  },
+  "model": {
+    "assigned_variables": 20295,
+    "selected_primary_variables": [
+      5,
+      17,
+      35,
+      55,
+      65,
+      104,
+      116,
+      137,
+      171,
+      208,
+      217,
+      254,
+      258,
+      280,
+      292,
+      310,
+      326,
+      359,
+      371,
+      394,
+      428,
+      479,
+      493,
+      512,
+      534,
+      636,
+      661,
+      763,
+      798,
+      829,
+      856,
+      883,
+      988,
+      1007,
+      1054,
+      1069,
+      1185,
+      1195,
+      1202,
+      1212,
+      1344,
+      1351,
+      1369,
+      1374,
+      1393
+    ],
+    "checked_clauses": 199851,
+    "satisfied_clauses": 199851,
+    "primary_assignment_matches_raw_45_blocks": true
+  },
+  "reverse_section": {
+    "distinct_blocks": 47,
+    "line_multiplicity_histogram": {
+      "1": 308,
+      "3": 7
+    },
+    "tripled_lines_are_exactly_B_lines": true,
+    "same_315_covered_lines": true,
+    "same_336_uncovered_lines": true,
+    "point_degree_histogram": {
+      "5": 56,
+      "7": 7
+    }
+  },
+  "cpu_seconds_including_interpreter_startup": 0.120057,
+  "wall_seconds_after_guard_setup": 0.10120545799873071,
+  "peak_rss_bytes": 34390016,
+  "audit_source_sha256": "a112df6320fc1ce6889e241dd126acf84afd017e1d0cf142338a4b231463f136"
+}

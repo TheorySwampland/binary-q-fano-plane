@@ -1,0 +1,10 @@
+{
+  "cpu_budget_seconds": 1,
+  "created_utc": "2026-09-05T22:39:52.464193+00:00",
+  "maximum_attempts": 1,
+  "maximum_candidates": 192,
+  "memory_budget_bytes": 100000000,
+  "scope": "Fixed eta=0, P0 and fourteen-line prototype only",
+  "search_cpu_stop_seconds": 0.8,
+  "source_sha256": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893"
+}

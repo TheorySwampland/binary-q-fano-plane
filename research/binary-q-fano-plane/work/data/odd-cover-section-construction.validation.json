@@ -1,0 +1,27 @@
+{
+  "status": "PASS: complete explicit assignment satisfies every frozen original CNF clause",
+  "assigned_variables": 20295,
+  "checked_clauses": 199851,
+  "selected_primary_planes": 45,
+  "solver_called": false,
+  "model_sha256": "d8bb05803a8a67484adda060be37706d25e3e4d7fe643bbaaaca815f507f0c5d",
+  "source_sha256": "78a0ab76cde4e187dc973aad06d55e648639e9d29332b7991168194ad2d47230",
+  "input": {
+    "odd-cover-section.geometry.json": {
+      "bytes": 156758,
+      "sha256": "c2056f4a8a499a30653d391c5144bcc5b55f02c0a3715176f49a7f1e1a78c7de"
+    },
+    "odd-cover-section.counter.json": {
+      "bytes": 324614,
+      "sha256": "cf702342071dfcd0a755f6b0d031a0f8369023c9753018fb070f3a3e5e6ee60e"
+    },
+    "odd-cover-section.cnf": {
+      "bytes": 3778650,
+      "sha256": "b334fe068a43abf7f339e3c5ea6926c71a927fed5f5300abea8c10fbb99f70d9"
+    }
+  },
+  "scope": "Local six-dimensional section only; neither a 381-block design nor a 383-block ambient odd cover.",
+  "cpu_seconds": 0.200123,
+  "wall_seconds": 0.20135462500184076,
+  "peak_rss_bytes": 41484288
+}

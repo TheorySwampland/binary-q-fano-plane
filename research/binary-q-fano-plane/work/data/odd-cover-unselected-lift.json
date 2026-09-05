@@ -1,0 +1,328 @@
+{
+  "candidate_count": 144,
+  "candidate_count_by_group": [
+    8,
+    16,
+    16,
+    8,
+    8,
+    8,
+    8,
+    16,
+    16,
+    16,
+    16,
+    8
+  ],
+  "candidate_enumeration_complete": true,
+  "claim_sha256": "749994decf260da715ed8e81c246d8c10aaf9881132a594db97c2e99af69d264",
+  "cpu_budget_seconds": 1,
+  "cpu_seconds": 0.0009639999999999996,
+  "created_utc": "2026-09-05T22:39:52.464193+00:00",
+  "decision_complete": true,
+  "exhaustive_search_complete": false,
+  "maximum_attempts": 1,
+  "maximum_candidates": 192,
+  "memory_budget_bytes": 100000000,
+  "native_solver_invocations": 0,
+  "neighbor_lines": [
+    {
+      "kind": "double_zero",
+      "label_a": 1,
+      "points": [
+        2,
+        36,
+        38
+      ]
+    },
+    {
+      "kind": "double_one",
+      "label_a": 1,
+      "points": [
+        2,
+        37,
+        39
+      ]
+    },
+    {
+      "kind": "single_eta_zero",
+      "label_a": 1,
+      "points": [
+        2,
+        8,
+        10
+      ]
+    },
+    {
+      "kind": "double_zero",
+      "label_a": 2,
+      "points": [
+        1,
+        40,
+        41
+      ]
+    },
+    {
+      "kind": "double_one",
+      "label_a": 2,
+      "points": [
+        1,
+        42,
+        43
+      ]
+    },
+    {
+      "kind": "single_eta_zero",
+      "label_a": 2,
+      "points": [
+        1,
+        16,
+        17
+      ]
+    },
+    {
+      "kind": "double_zero",
+      "label_a": 3,
+      "points": [
+        3,
+        44,
+        47
+      ]
+    },
+    {
+      "kind": "double_one",
+      "label_a": 3,
+      "points": [
+        3,
+        45,
+        46
+      ]
+    },
+    {
+      "kind": "single_eta_zero",
+      "label_a": 3,
+      "points": [
+        3,
+        24,
+        27
+      ]
+    }
+  ],
+  "outcome": "SAT: one explicit local point-quotient lift",
+  "peak_rss_bytes": 22069248,
+  "prototype": [
+    {
+      "multiplicity": 1,
+      "u": 8,
+      "v": 4
+    },
+    {
+      "multiplicity": 2,
+      "u": 8,
+      "v": 5
+    },
+    {
+      "multiplicity": 1,
+      "u": 8,
+      "v": 7
+    },
+    {
+      "multiplicity": 1,
+      "u": 6,
+      "v": 7
+    },
+    {
+      "multiplicity": 1,
+      "u": 4,
+      "v": 7
+    },
+    {
+      "multiplicity": 1,
+      "u": 5,
+      "v": 6
+    },
+    {
+      "multiplicity": 1,
+      "u": 5,
+      "v": 7
+    },
+    {
+      "multiplicity": 1,
+      "u": 12,
+      "v": 13
+    },
+    {
+      "multiplicity": 2,
+      "u": 14,
+      "v": 15
+    },
+    {
+      "multiplicity": 1,
+      "u": 12,
+      "v": 15
+    },
+    {
+      "multiplicity": 1,
+      "u": 13,
+      "v": 14
+    },
+    {
+      "multiplicity": 1,
+      "u": 12,
+      "v": 14
+    }
+  ],
+  "remaining_points": [
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "scope": "Fixed eta=0, P0 and fourteen-line prototype only",
+  "search_cpu_stop_seconds": 0.8,
+  "search_nodes": 15,
+  "selected_candidate_indices": [
+    64,
+    137,
+    0,
+    52,
+    13,
+    22,
+    62,
+    46,
+    35,
+    119,
+    92,
+    78,
+    90,
+    134
+  ],
+  "selected_lines": [
+    [
+      9,
+      20,
+      29
+    ],
+    [
+      11,
+      48,
+      59
+    ],
+    [
+      18,
+      32,
+      50
+    ],
+    [
+      15,
+      19,
+      28
+    ],
+    [
+      21,
+      33,
+      52
+    ],
+    [
+      22,
+      35,
+      53
+    ],
+    [
+      14,
+      23,
+      25
+    ],
+    [
+      4,
+      26,
+      30
+    ],
+    [
+      31,
+      34,
+      61
+    ],
+    [
+      12,
+      51,
+      63
+    ],
+    [
+      5,
+      57,
+      60
+    ],
+    [
+      7,
+      49,
+      54
+    ],
+    [
+      6,
+      56,
+      62
+    ],
+    [
+      13,
+      55,
+      58
+    ]
+  ],
+  "source_sha256": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",
+  "stop_reason": "verified_witness_found",
+  "validation": {
+    "Q_line_not_selected": true,
+    "Q_point_degree": 3,
+    "Q_points": [
+      1,
+      2,
+      3
+    ],
+    "all_fourteen_lifted_lines_avoid_Q": true,
+    "all_other_60_point_degrees": 1,
+    "distinct_lines": 23,
+    "original_ambient_dimension": 6,
+    "prototype_projection_multiplicity_verified": true,
+    "scope": "One local point quotient V/P0 only; no compatible global 383-block lift.",
+    "valid": true
+  }
+}

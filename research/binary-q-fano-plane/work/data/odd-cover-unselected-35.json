@@ -1,0 +1,442 @@
+{
+  "B_basis": [
+    1,
+    2,
+    4
+  ],
+  "B_intersection_dimension_histogram": {
+    "1": 14,
+    "2": 21
+  },
+  "B_line_count": 7,
+  "B_line_multiplicity": 3,
+  "B_not_selected": true,
+  "P0": 4,
+  "P0_block_degree": 23,
+  "all_fourteen_new_block_quotients_match_original_certificate": true,
+  "ambient_dimension": 7,
+  "blocks": [
+    {
+      "basis": [
+        2,
+        4,
+        72
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 1
+    },
+    {
+      "basis": [
+        2,
+        4,
+        73
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 1
+    },
+    {
+      "basis": [
+        2,
+        4,
+        16
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 1
+    },
+    {
+      "basis": [
+        1,
+        4,
+        80
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 2
+    },
+    {
+      "basis": [
+        1,
+        4,
+        82
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 2
+    },
+    {
+      "basis": [
+        1,
+        4,
+        32
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 2
+    },
+    {
+      "basis": [
+        3,
+        4,
+        88
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 3
+    },
+    {
+      "basis": [
+        3,
+        4,
+        89
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 3
+    },
+    {
+      "basis": [
+        3,
+        4,
+        48
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 3
+    },
+    {
+      "basis": [
+        1,
+        2,
+        96
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 4
+    },
+    {
+      "basis": [
+        1,
+        2,
+        100
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 4
+    },
+    {
+      "basis": [
+        1,
+        2,
+        24
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 4
+    },
+    {
+      "basis": [
+        2,
+        5,
+        104
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 5
+    },
+    {
+      "basis": [
+        2,
+        5,
+        105
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 5
+    },
+    {
+      "basis": [
+        2,
+        5,
+        8
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 5
+    },
+    {
+      "basis": [
+        1,
+        6,
+        112
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 6
+    },
+    {
+      "basis": [
+        1,
+        6,
+        114
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 6
+    },
+    {
+      "basis": [
+        1,
+        6,
+        56
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 6
+    },
+    {
+      "basis": [
+        3,
+        5,
+        120
+      ],
+      "epsilon": 0,
+      "kind": "double_neighbor",
+      "label_a": 7
+    },
+    {
+      "basis": [
+        3,
+        5,
+        121
+      ],
+      "epsilon": 1,
+      "kind": "double_neighbor",
+      "label_a": 7
+    },
+    {
+      "basis": [
+        3,
+        5,
+        40
+      ],
+      "kind": "single_neighbor_eta_zero",
+      "label_a": 7
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        17,
+        40
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        9,
+        20,
+        29
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        19,
+        96
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        11,
+        48,
+        59
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        34,
+        64
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        18,
+        32,
+        50
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        27,
+        35
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        15,
+        19,
+        28
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        41,
+        65
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        21,
+        33,
+        52
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        42,
+        67
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        22,
+        35,
+        53
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        26,
+        43
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        14,
+        23,
+        25
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        8,
+        50
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        4,
+        26,
+        30
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        59,
+        66
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        31,
+        34,
+        61
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        24,
+        99
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        12,
+        51,
+        63
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        9,
+        113
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        5,
+        57,
+        60
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        11,
+        97
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        7,
+        49,
+        54
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        10,
+        112
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        6,
+        56,
+        62
+      ]
+    },
+    {
+      "B_intersection_point": 4,
+      "basis": [
+        4,
+        25,
+        107
+      ],
+      "kind": "point_block",
+      "quotient_points": [
+        13,
+        55,
+        58
+      ]
+    }
+  ],
+  "cpu_budget_seconds": 0.01,
+  "cpu_seconds_before_report_write": 0.0005600000000000015,
+  "distinct_three_dimensional_blocks": 35,
+  "input_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-lift.json",
+  "input_sha256": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
+  "input_source_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected.py",
+  "input_source_sha256": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",
+  "lift_source_sha256": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
+  "nine_containing_P0_neighbor_quotients_match_original_certificate": true,
+  "original_line_incidences_checked": 245,
+  "other_six_B_point_degrees": 9,
+  "outside_B_line_count": 224,
+  "outside_B_line_multiplicity": 1,
+  "outside_B_point_degree_histogram": {
+    "1": 72,
+    "2": 48
+  },
+  "peak_rss_bytes": 21708800,
+  "quotient_coordinate_map": "pi(v)=(v&3)|((v>>3)<<2)",
+  "quotient_section_map": "j(x)=(x&3)|((x>>2)<<3)",
+  "scope": "One explicit partial configuration; 84 other point blocks and 264 disjoint blocks remain unconstructed.",
+  "search_performed": false,
+  "status": "PASS: explicit 35-block partial odd cover, not a 383-block cover"
+}

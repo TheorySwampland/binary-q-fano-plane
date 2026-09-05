@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "command": "uv run --no-project --offline --cache-dir /private/tmp/binary-q-fano-plane-review-uv python research/binary-q-fano-plane/work/odd_cover_section_parity_review.py",
+  "exit_code": 0,
+  "actual_audit_runs": 1,
+  "captured_final_stdout": {
+    "status": "PASS: independent full-row reconstruction and reverse-pivot audit",
+    "ranks": [733, 440, 811],
+    "combined_free_bits": 533,
+    "total_cpu_seconds": 0.240001,
+    "peak_rss_bytes": 28655616
+  },
+  "measurement_note": "The main review JSON records the pre-serialization snapshot; these are the process's final printed measurements after report writing.",
+  "prior_initialization_failure": "odd-cover-section-parity-review.initialization-failure.json"
+}

@@ -1,0 +1,7753 @@
+{
+  "all_fourth_line_candidates": [
+    14,
+    15,
+    20,
+    22,
+    23,
+    28,
+    30,
+    31,
+    34,
+    35,
+    38,
+    39,
+    42,
+    43,
+    46,
+    47,
+    50,
+    51,
+    52,
+    55,
+    58,
+    59,
+    60,
+    62,
+    83,
+    87,
+    91,
+    93,
+    95,
+    107,
+    109,
+    111,
+    129,
+    131,
+    133,
+    134,
+    135,
+    141,
+    142,
+    143
+  ],
+  "all_line_bases": [
+    [
+      1,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      29,
+      2
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      17,
+      6
+    ],
+    [
+      21,
+      6
+    ],
+    [
+      25,
+      6
+    ],
+    [
+      29,
+      6
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      13,
+      10
+    ],
+    [
+      17,
+      10
+    ],
+    [
+      21,
+      10
+    ],
+    [
+      25,
+      10
+    ],
+    [
+      29,
+      10
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      17,
+      14
+    ],
+    [
+      21,
+      14
+    ],
+    [
+      25,
+      14
+    ],
+    [
+      29,
+      14
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      21,
+      18
+    ],
+    [
+      25,
+      18
+    ],
+    [
+      29,
+      18
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      5,
+      22
+    ],
+    [
+      9,
+      22
+    ],
+    [
+      13,
+      22
+    ],
+    [
+      17,
+      22
+    ],
+    [
+      21,
+      22
+    ],
+    [
+      25,
+      22
+    ],
+    [
+      29,
+      22
+    ],
+    [
+      1,
+      26
+    ],
+    [
+      5,
+      26
+    ],
+    [
+      9,
+      26
+    ],
+    [
+      13,
+      26
+    ],
+    [
+      17,
+      26
+    ],
+    [
+      21,
+      26
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      29,
+      26
+    ],
+    [
+      1,
+      30
+    ],
+    [
+      5,
+      30
+    ],
+    [
+      9,
+      30
+    ],
+    [
+      13,
+      30
+    ],
+    [
+      17,
+      30
+    ],
+    [
+      21,
+      30
+    ],
+    [
+      25,
+      30
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      17,
+      4
+    ],
+    [
+      19,
+      4
+    ],
+    [
+      25,
+      4
+    ],
+    [
+      27,
+      4
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      17,
+      12
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      25,
+      12
+    ],
+    [
+      27,
+      12
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      3,
+      20
+    ],
+    [
+      9,
+      20
+    ],
+    [
+      11,
+      20
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      25,
+      20
+    ],
+    [
+      27,
+      20
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      3,
+      28
+    ],
+    [
+      9,
+      28
+    ],
+    [
+      11,
+      28
+    ],
+    [
+      17,
+      28
+    ],
+    [
+      19,
+      28
+    ],
+    [
+      25,
+      28
+    ],
+    [
+      27,
+      28
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      17,
+      8
+    ],
+    [
+      19,
+      8
+    ],
+    [
+      21,
+      8
+    ],
+    [
+      23,
+      8
+    ],
+    [
+      1,
+      24
+    ],
+    [
+      3,
+      24
+    ],
+    [
+      5,
+      24
+    ],
+    [
+      7,
+      24
+    ],
+    [
+      17,
+      24
+    ],
+    [
+      19,
+      24
+    ],
+    [
+      21,
+      24
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      5,
+      16
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      18,
+      4
+    ],
+    [
+      26,
+      4
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      26,
+      12
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      18,
+      20
+    ],
+    [
+      26,
+      20
+    ],
+    [
+      2,
+      28
+    ],
+    [
+      10,
+      28
+    ],
+    [
+      18,
+      28
+    ],
+    [
+      26,
+      28
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      18,
+      8
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      2,
+      24
+    ],
+    [
+      6,
+      24
+    ],
+    [
+      18,
+      24
+    ],
+    [
+      22,
+      24
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      20,
+      8
+    ],
+    [
+      4,
+      24
+    ],
+    [
+      20,
+      24
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      8,
+      16
+    ]
+  ],
+  "all_three_space_bases": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      9,
+      2,
+      4
+    ],
+    [
+      17,
+      2,
+      4
+    ],
+    [
+      25,
+      2,
+      4
+    ],
+    [
+      1,
+      10,
+      4
+    ],
+    [
+      9,
+      10,
+      4
+    ],
+    [
+      17,
+      10,
+      4
+    ],
+    [
+      25,
+      10,
+      4
+    ],
+    [
+      1,
+      18,
+      4
+    ],
+    [
+      9,
+      18,
+      4
+    ],
+    [
+      17,
+      18,
+      4
+    ],
+    [
+      25,
+      18,
+      4
+    ],
+    [
+      1,
+      26,
+      4
+    ],
+    [
+      9,
+      26,
+      4
+    ],
+    [
+      17,
+      26,
+      4
+    ],
+    [
+      25,
+      26,
+      4
+    ],
+    [
+      1,
+      2,
+      12
+    ],
+    [
+      9,
+      2,
+      12
+    ],
+    [
+      17,
+      2,
+      12
+    ],
+    [
+      25,
+      2,
+      12
+    ],
+    [
+      1,
+      10,
+      12
+    ],
+    [
+      9,
+      10,
+      12
+    ],
+    [
+      17,
+      10,
+      12
+    ],
+    [
+      25,
+      10,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      9,
+      18,
+      12
+    ],
+    [
+      17,
+      18,
+      12
+    ],
+    [
+      25,
+      18,
+      12
+    ],
+    [
+      1,
+      26,
+      12
+    ],
+    [
+      9,
+      26,
+      12
+    ],
+    [
+      17,
+      26,
+      12
+    ],
+    [
+      25,
+      26,
+      12
+    ],
+    [
+      1,
+      2,
+      20
+    ],
+    [
+      9,
+      2,
+      20
+    ],
+    [
+      17,
+      2,
+      20
+    ],
+    [
+      25,
+      2,
+      20
+    ],
+    [
+      1,
+      10,
+      20
+    ],
+    [
+      9,
+      10,
+      20
+    ],
+    [
+      17,
+      10,
+      20
+    ],
+    [
+      25,
+      10,
+      20
+    ],
+    [
+      1,
+      18,
+      20
+    ],
+    [
+      9,
+      18,
+      20
+    ],
+    [
+      17,
+      18,
+      20
+    ],
+    [
+      25,
+      18,
+      20
+    ],
+    [
+      1,
+      26,
+      20
+    ],
+    [
+      9,
+      26,
+      20
+    ],
+    [
+      17,
+      26,
+      20
+    ],
+    [
+      25,
+      26,
+      20
+    ],
+    [
+      1,
+      2,
+      28
+    ],
+    [
+      9,
+      2,
+      28
+    ],
+    [
+      17,
+      2,
+      28
+    ],
+    [
+      25,
+      2,
+      28
+    ],
+    [
+      1,
+      10,
+      28
+    ],
+    [
+      9,
+      10,
+      28
+    ],
+    [
+      17,
+      10,
+      28
+    ],
+    [
+      25,
+      10,
+      28
+    ],
+    [
+      1,
+      18,
+      28
+    ],
+    [
+      9,
+      18,
+      28
+    ],
+    [
+      17,
+      18,
+      28
+    ],
+    [
+      25,
+      18,
+      28
+    ],
+    [
+      1,
+      26,
+      28
+    ],
+    [
+      9,
+      26,
+      28
+    ],
+    [
+      17,
+      26,
+      28
+    ],
+    [
+      25,
+      26,
+      28
+    ],
+    [
+      1,
+      2,
+      8
+    ],
+    [
+      5,
+      2,
+      8
+    ],
+    [
+      17,
+      2,
+      8
+    ],
+    [
+      21,
+      2,
+      8
+    ],
+    [
+      1,
+      6,
+      8
+    ],
+    [
+      5,
+      6,
+      8
+    ],
+    [
+      17,
+      6,
+      8
+    ],
+    [
+      21,
+      6,
+      8
+    ],
+    [
+      1,
+      18,
+      8
+    ],
+    [
+      5,
+      18,
+      8
+    ],
+    [
+      17,
+      18,
+      8
+    ],
+    [
+      21,
+      18,
+      8
+    ],
+    [
+      1,
+      22,
+      8
+    ],
+    [
+      5,
+      22,
+      8
+    ],
+    [
+      17,
+      22,
+      8
+    ],
+    [
+      21,
+      22,
+      8
+    ],
+    [
+      1,
+      2,
+      24
+    ],
+    [
+      5,
+      2,
+      24
+    ],
+    [
+      17,
+      2,
+      24
+    ],
+    [
+      21,
+      2,
+      24
+    ],
+    [
+      1,
+      6,
+      24
+    ],
+    [
+      5,
+      6,
+      24
+    ],
+    [
+      17,
+      6,
+      24
+    ],
+    [
+      21,
+      6,
+      24
+    ],
+    [
+      1,
+      18,
+      24
+    ],
+    [
+      5,
+      18,
+      24
+    ],
+    [
+      17,
+      18,
+      24
+    ],
+    [
+      21,
+      18,
+      24
+    ],
+    [
+      1,
+      22,
+      24
+    ],
+    [
+      5,
+      22,
+      24
+    ],
+    [
+      17,
+      22,
+      24
+    ],
+    [
+      21,
+      22,
+      24
+    ],
+    [
+      1,
+      2,
+      16
+    ],
+    [
+      5,
+      2,
+      16
+    ],
+    [
+      9,
+      2,
+      16
+    ],
+    [
+      13,
+      2,
+      16
+    ],
+    [
+      1,
+      6,
+      16
+    ],
+    [
+      5,
+      6,
+      16
+    ],
+    [
+      9,
+      6,
+      16
+    ],
+    [
+      13,
+      6,
+      16
+    ],
+    [
+      1,
+      10,
+      16
+    ],
+    [
+      5,
+      10,
+      16
+    ],
+    [
+      9,
+      10,
+      16
+    ],
+    [
+      13,
+      10,
+      16
+    ],
+    [
+      1,
+      14,
+      16
+    ],
+    [
+      5,
+      14,
+      16
+    ],
+    [
+      9,
+      14,
+      16
+    ],
+    [
+      13,
+      14,
+      16
+    ],
+    [
+      1,
+      4,
+      8
+    ],
+    [
+      3,
+      4,
+      8
+    ],
+    [
+      17,
+      4,
+      8
+    ],
+    [
+      19,
+      4,
+      8
+    ],
+    [
+      1,
+      20,
+      8
+    ],
+    [
+      3,
+      20,
+      8
+    ],
+    [
+      17,
+      20,
+      8
+    ],
+    [
+      19,
+      20,
+      8
+    ],
+    [
+      1,
+      4,
+      24
+    ],
+    [
+      3,
+      4,
+      24
+    ],
+    [
+      17,
+      4,
+      24
+    ],
+    [
+      19,
+      4,
+      24
+    ],
+    [
+      1,
+      20,
+      24
+    ],
+    [
+      3,
+      20,
+      24
+    ],
+    [
+      17,
+      20,
+      24
+    ],
+    [
+      19,
+      20,
+      24
+    ],
+    [
+      1,
+      4,
+      16
+    ],
+    [
+      3,
+      4,
+      16
+    ],
+    [
+      9,
+      4,
+      16
+    ],
+    [
+      11,
+      4,
+      16
+    ],
+    [
+      1,
+      12,
+      16
+    ],
+    [
+      3,
+      12,
+      16
+    ],
+    [
+      9,
+      12,
+      16
+    ],
+    [
+      11,
+      12,
+      16
+    ],
+    [
+      1,
+      8,
+      16
+    ],
+    [
+      3,
+      8,
+      16
+    ],
+    [
+      5,
+      8,
+      16
+    ],
+    [
+      7,
+      8,
+      16
+    ],
+    [
+      2,
+      4,
+      8
+    ],
+    [
+      18,
+      4,
+      8
+    ],
+    [
+      2,
+      20,
+      8
+    ],
+    [
+      18,
+      20,
+      8
+    ],
+    [
+      2,
+      4,
+      24
+    ],
+    [
+      18,
+      4,
+      24
+    ],
+    [
+      2,
+      20,
+      24
+    ],
+    [
+      18,
+      20,
+      24
+    ],
+    [
+      2,
+      4,
+      16
+    ],
+    [
+      10,
+      4,
+      16
+    ],
+    [
+      2,
+      12,
+      16
+    ],
+    [
+      10,
+      12,
+      16
+    ],
+    [
+      2,
+      8,
+      16
+    ],
+    [
+      6,
+      8,
+      16
+    ],
+    [
+      4,
+      8,
+      16
+    ]
+  ],
+  "ambient_dimension": 5,
+  "candidate_pairs_examined": 780,
+  "candidate_pairs_expected": 780,
+  "complete": true,
+  "cpu_limit_seconds": 1.0,
+  "cpu_seconds_total_before_write": 0.043665,
+  "different_actual_blocks_require_different_projected_three_spaces": true,
+  "every_pair_intersection_zero": true,
+  "every_three_lines_span_dimension_five": true,
+  "five_line_configuration_count": 360,
+  "five_line_configurations": [
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        34
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        21,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        39
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        21,
+        31,
+        67,
+        120,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        43
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        31,
+        69,
+        124,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        47
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        31,
+        67,
+        69,
+        120,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        51
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        31,
+        67,
+        69,
+        124
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        52
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        31,
+        69,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        58
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        21,
+        67,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        59
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        124,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        60
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        31,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        87
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        21,
+        31,
+        124,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        91
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        19,
+        67,
+        69,
+        120,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        109
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        69,
+        120,
+        124,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        111
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        19,
+        21,
+        31,
+        67,
+        120,
+        124,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        129
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        67,
+        124,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        31,
+        69,
+        124,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        134
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        19,
+        69,
+        120,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        21,
+        67,
+        120,
+        124,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        14,
+        143
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        19,
+        31,
+        69,
+        120,
+        124,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        35
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        67,
+        69,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        38
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        19,
+        69,
+        79,
+        120,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        42
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        67,
+        79,
+        116,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        46
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        19,
+        21,
+        79,
+        120,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        50
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        116,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        51
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        67,
+        69,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        52
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        79,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        58
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        21,
+        67,
+        79,
+        116
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        60
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        79,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        83
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        67,
+        69,
+        79,
+        116,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        91
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        19,
+        67,
+        69,
+        79,
+        116,
+        120,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        93
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        21,
+        116,
+        120,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        111
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        19,
+        21,
+        67,
+        120,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        67,
+        79,
+        116,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        131
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        69,
+        116,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        133
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        21,
+        67,
+        79,
+        116,
+        120,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        19,
+        69,
+        116,
+        120,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        15,
+        142
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        21,
+        67,
+        120,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        35
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        67,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        39
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        21,
+        65,
+        67,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        42
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        21,
+        67,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        46
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        19,
+        21,
+        65,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        47
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        67,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        51
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        65,
+        67,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        55
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        67,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        58
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        21,
+        67,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        59
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        65,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        62
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        19,
+        65,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        91
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        19,
+        67,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        93
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        21,
+        65,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        107
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        67,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        111
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        19,
+        21,
+        65,
+        67,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        134
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        19,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        135
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        20,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        19,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        35
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        65,
+        67,
+        124,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        39
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        21,
+        31,
+        65,
+        67,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        43
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        31,
+        65,
+        124,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        47
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        67,
+        120,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        51
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        19,
+        31,
+        65,
+        67,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        55
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        31,
+        65,
+        67,
+        120,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        58
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        19,
+        21,
+        67,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        60
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        21,
+        31,
+        65,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        83
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        67,
+        124,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        87
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        21,
+        31,
+        65,
+        124,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        91
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        19,
+        67,
+        120,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        95
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        19,
+        65,
+        120,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        107
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        65,
+        67,
+        120,
+        124,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        111
+      ],
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        19,
+        21,
+        31,
+        65,
+        67,
+        120,
+        124,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        31,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        141
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        21,
+        120,
+        124,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        22,
+        143
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        31,
+        120,
+        124,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        34
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        21,
+        116,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        38
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        79,
+        120,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        43
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        65,
+        79,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        46
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        21,
+        65,
+        79,
+        120
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        50
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        21,
+        116,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        52
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        79,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        59
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        65,
+        79,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        60
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        21,
+        65,
+        79,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        62
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        19,
+        65,
+        79,
+        120,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        87
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        21,
+        65,
+        116,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        93
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        21,
+        65,
+        116,
+        120,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        95
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        19,
+        65,
+        116,
+        120,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        109
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        79,
+        120,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        131
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        116,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        134
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        116,
+        120,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        21,
+        116,
+        120,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        141
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        21,
+        79,
+        120,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        23,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        79,
+        120,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        34
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        19,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        38
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        17,
+        19,
+        69,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        43
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        19,
+        69,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        46
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        19,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        47
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        17,
+        67,
+        69,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        50
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        17,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        51
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        67,
+        69,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        55
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        67,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        58
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        17,
+        19,
+        67,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        62
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        19,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        91
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        17,
+        19,
+        67,
+        69,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        95
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        19,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        109
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        17,
+        69,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        111
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        19,
+        67,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        67,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        141
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        28,
+        142
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        67,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        35
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        67,
+        69,
+        124,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        39
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        67,
+        120,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        42
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        31,
+        67,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        47
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        17,
+        31,
+        67,
+        69,
+        120
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        50
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        17,
+        31,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        52
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        17,
+        31,
+        69,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        55
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        17,
+        31,
+        67,
+        120,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        59
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        69,
+        124,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        60
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        31,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        83
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        67,
+        69,
+        124,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        93
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        31,
+        120,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        107
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        17,
+        67,
+        120,
+        124,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        109
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        17,
+        69,
+        120,
+        124,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        129
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        67,
+        124,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        67,
+        120,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        135
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        31,
+        69,
+        120,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        69,
+        120,
+        124,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        30,
+        142
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        67,
+        120,
+        124,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        34
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        19,
+        116,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        38
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        17,
+        19,
+        69,
+        79,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        42
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        67,
+        79,
+        116,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        46
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        79,
+        120,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        51
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        19,
+        67,
+        69,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        52
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        17,
+        69,
+        79,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        58
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        17,
+        19,
+        67,
+        79,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        62
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        17,
+        19,
+        79,
+        120,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        83
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        67,
+        69,
+        79,
+        116,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        87
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        116,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        91
+      ],
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        17,
+        19,
+        67,
+        69,
+        79,
+        116,
+        120,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        95
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        17,
+        19,
+        116,
+        120,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        107
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        17,
+        67,
+        120,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        111
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        19,
+        67,
+        120,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        67,
+        79,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        133
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        67,
+        79,
+        116,
+        120,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        135
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        69,
+        116,
+        120,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        31,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        67,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        46
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        19,
+        21,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        47
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        17,
+        116,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        55
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        116,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        60
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        21,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        83
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        116,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        93
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        21,
+        116,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        107
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        111
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        21,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        116,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        131
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        19,
+        116,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        133
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        21,
+        116,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        116,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        141
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        34,
+        143
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        17,
+        19,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        46
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        65,
+        124,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        47
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        67,
+        69,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        52
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        69,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        62
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        124,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        87
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        124,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        91
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        67,
+        69,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        95
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        109
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        69,
+        124,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        129
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        67,
+        124,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        124,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        133
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        65,
+        67,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        135
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        124,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        35,
+        143
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        69,
+        124,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        42
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        17,
+        31,
+        79,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        43
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        19,
+        31,
+        69,
+        79,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        51
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        31,
+        69,
+        124,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        59
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        69,
+        79,
+        124,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        87
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        31,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        93
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        107
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        120,
+        124,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        111
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        31,
+        120,
+        124,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        79,
+        124,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        131
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        19,
+        31,
+        69,
+        124,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        133
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        31,
+        79,
+        120,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        31,
+        69,
+        120,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        141
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        69,
+        79,
+        120,
+        124,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        38,
+        143
+      ],
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        17,
+        19,
+        31,
+        69,
+        79,
+        120,
+        124,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        42
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        21,
+        31,
+        67,
+        79,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        43
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        31,
+        65,
+        79,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        50
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        21,
+        31,
+        116,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        58
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        21,
+        67,
+        79,
+        116,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        83
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        67,
+        79,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        91
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        67,
+        79,
+        116,
+        120,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        95
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        65,
+        116,
+        120,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        109
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        79,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        129
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        21,
+        65,
+        67,
+        79,
+        116,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        31,
+        116,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        133
+      ],
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        21,
+        31,
+        65,
+        67,
+        79,
+        116,
+        120,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        135
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        21,
+        31,
+        116,
+        120,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        21,
+        79,
+        120,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        39,
+        143
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        31,
+        79,
+        120,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        52
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        31,
+        79,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        55
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        31,
+        67,
+        79,
+        116
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        60
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        21,
+        31,
+        79,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        62
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        31,
+        79,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        87
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        31,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        95
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        116,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        109
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        79,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        111
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        21,
+        31,
+        67,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        131
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        31,
+        116,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        17,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        141
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        79,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        42,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        21,
+        67,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        52
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        31,
+        69,
+        79,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        55
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        31,
+        65,
+        79,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        60
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        31,
+        65,
+        79,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        62
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        19,
+        31,
+        65,
+        79,
+        124
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        83
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        79,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        91
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        69,
+        79,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        93
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        31,
+        65,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        107
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        124,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        129
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        79,
+        124,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        19,
+        69,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        135
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        31,
+        69,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        43,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        65,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        58
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        21,
+        79,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        59
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        65,
+        79,
+        124,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        83
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        79,
+        124,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        91
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        79,
+        120,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        95
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        19,
+        65,
+        120,
+        133
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        107
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        65,
+        120,
+        124,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        109
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        79,
+        120,
+        124,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        21,
+        65,
+        79,
+        124,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        134
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        19,
+        120,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        21,
+        79,
+        120,
+        124,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        46,
+        142
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        21,
+        65,
+        120,
+        124,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        50
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        31,
+        116,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        51
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        31,
+        67,
+        69,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        87
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        31,
+        116,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        93
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        116,
+        120,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        95
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        116,
+        120,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        107
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        67,
+        120,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        111
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        67,
+        120,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        31,
+        69,
+        116,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        134
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        17,
+        69,
+        116,
+        120,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        31,
+        69,
+        116,
+        120,
+        132,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        47,
+        142
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        67,
+        120,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        60
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        31,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        62
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        31,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        83
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        116,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        87
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        31,
+        116,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        91
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        17,
+        116,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        95
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        116,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        107
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        111
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        21,
+        31,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        129
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        116,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        134
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        116,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        50,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        31,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        60
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        31,
+        65,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        62
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        31,
+        65,
+        124,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        83
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        67,
+        69,
+        124,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        93
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        31,
+        65,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        95
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        65,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        109
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        69,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        67,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        31,
+        65,
+        67,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        134
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        19,
+        69,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        51,
+        141
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        124,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        58
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        17,
+        79,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        59
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        79,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        93
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        31,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        95
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        132,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        107
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        111
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        31,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        31,
+        79,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        17,
+        69,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        141
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        79,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        52,
+        143
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        17,
+        31,
+        69,
+        79,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        58
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        67,
+        79,
+        116,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        59
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        79,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        83
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        67,
+        79,
+        116,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        87
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        31,
+        65,
+        116,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        91
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        17,
+        67,
+        79,
+        116,
+        120,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        93
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        31,
+        65,
+        116,
+        120,
+        129,
+        132
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        109
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        17,
+        79,
+        120,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        129
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        67,
+        79,
+        116,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        133
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        10,
+        31,
+        65,
+        67,
+        79,
+        116,
+        120,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        116,
+        120,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        55,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        31,
+        79,
+        120,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        87
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        21,
+        116,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        93
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        21,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        107
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        67,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        109
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        17,
+        79,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        19,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        135
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        116,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        142
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        21,
+        67,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        58,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        17,
+        19,
+        79,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        83
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        79,
+        124,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        87
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        124,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        91
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        69,
+        79,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        95
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        107
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        124,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        111
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        65,
+        124,
+        129,
+        133,
+        137
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        131
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        124,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        8,
+        65,
+        79,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        69,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        59,
+        142
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        8,
+        65,
+        124,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        91
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        79,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        95
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        107
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        65,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        109
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        79,
+        133,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        133
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        21,
+        31,
+        65,
+        79,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        135
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        31,
+        132,
+        133,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        21,
+        65,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        60,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        10,
+        31,
+        79,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        83
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        79,
+        124,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        87
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        19,
+        31,
+        65,
+        124,
+        129
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        93
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        31,
+        65,
+        120,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        109
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        17,
+        79,
+        120,
+        124,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        111
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        19,
+        31,
+        65,
+        120,
+        124,
+        129,
+        136
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        131
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        19,
+        31,
+        124,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        31,
+        65,
+        79,
+        120,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        65,
+        120,
+        124,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        62,
+        143
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        19,
+        31,
+        79,
+        120,
+        124,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        83,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        69,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        83,
+        135
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        83,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        69,
+        79,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        83,
+        142
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        67,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        83,
+        143
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        69,
+        79,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        87,
+        133
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        21,
+        31,
+        65,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        87,
+        134
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        19,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        87,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        31,
+        116,
+        133,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        87,
+        141
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        21,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        87,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        21,
+        65,
+        124,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        91,
+        131
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        19,
+        69,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        91,
+        141
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        69,
+        79,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        91,
+        142
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        67,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        91,
+        143
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        17,
+        19,
+        69,
+        79,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        93,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        21,
+        65,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        93,
+        131
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        31,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        93,
+        141
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        21,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        93,
+        142
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        21,
+        65,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        93,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        31,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        95,
+        129
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        95,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        19,
+        116,
+        129,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        95,
+        142
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        65,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        95,
+        143
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        19,
+        120,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        107,
+        129
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        12,
+        65,
+        67,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        107,
+        131
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        12,
+        17,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        107,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        10,
+        65,
+        67,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        107,
+        134
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        10,
+        17,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        109,
+        129
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        4,
+        79,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        109,
+        131
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        17,
+        69,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        109,
+        133
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        79,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        109,
+        134
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        17,
+        69,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        109,
+        135
+      ],
+      "transversal_three_space_count": 5,
+      "transversal_three_space_indices": [
+        2,
+        69,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        111,
+        129
+      ],
+      "transversal_three_space_count": 7,
+      "transversal_three_space_indices": [
+        4,
+        21,
+        65,
+        67,
+        124,
+        129,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        111,
+        133
+      ],
+      "transversal_three_space_count": 9,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        21,
+        31,
+        65,
+        67,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        111,
+        134
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        19,
+        120,
+        133,
+        152
+      ]
+    },
+    {
+      "fourth_and_fifth_lines": [
+        111,
+        135
+      ],
+      "transversal_three_space_count": 6,
+      "transversal_three_space_indices": [
+        2,
+        21,
+        31,
+        120,
+        133,
+        152
+      ]
+    }
+  ],
+  "four_line_configuration_count": 40,
+  "four_line_configurations": [
+    {
+      "fourth_line": 14,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        21,
+        31,
+        67,
+        69,
+        120,
+        124,
+        133,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_line": 15,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        19,
+        21,
+        67,
+        69,
+        79,
+        116,
+        120,
+        132,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_line": 20,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        10,
+        12,
+        19,
+        21,
+        65,
+        67,
+        132,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_line": 22,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        19,
+        21,
+        31,
+        65,
+        67,
+        120,
+        124,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_line": 23,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        19,
+        21,
+        65,
+        79,
+        116,
+        120,
+        129,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_line": 28,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        10,
+        12,
+        17,
+        19,
+        67,
+        69,
+        132,
+        133,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_line": 30,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        17,
+        31,
+        67,
+        69,
+        120,
+        124,
+        129,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_line": 31,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        17,
+        19,
+        67,
+        69,
+        79,
+        116,
+        120,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_line": 34,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        12,
+        17,
+        19,
+        21,
+        116,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 35,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        12,
+        65,
+        67,
+        69,
+        124,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 38,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        17,
+        19,
+        31,
+        69,
+        79,
+        120,
+        124,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 39,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        21,
+        31,
+        65,
+        67,
+        79,
+        116,
+        120,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 42,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        12,
+        17,
+        21,
+        31,
+        67,
+        79,
+        116,
+        133,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_line": 43,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        8,
+        10,
+        12,
+        19,
+        31,
+        65,
+        69,
+        79,
+        124,
+        132,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_line": 46,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        19,
+        21,
+        65,
+        79,
+        120,
+        124,
+        133,
+        136,
+        148
+      ]
+    },
+    {
+      "fourth_line": 47,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        17,
+        31,
+        67,
+        69,
+        116,
+        120,
+        132,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_line": 50,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        12,
+        17,
+        21,
+        31,
+        116,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_line": 51,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        12,
+        19,
+        31,
+        65,
+        67,
+        69,
+        124,
+        129,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_line": 52,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        10,
+        12,
+        17,
+        31,
+        69,
+        79,
+        132,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_line": 55,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        31,
+        65,
+        67,
+        79,
+        116,
+        120,
+        129,
+        132,
+        152
+      ]
+    },
+    {
+      "fourth_line": 58,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        12,
+        17,
+        19,
+        21,
+        67,
+        79,
+        116,
+        129,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_line": 59,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        8,
+        12,
+        65,
+        69,
+        79,
+        124,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_line": 60,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        10,
+        12,
+        21,
+        31,
+        65,
+        79,
+        132,
+        133,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_line": 62,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        19,
+        31,
+        65,
+        79,
+        120,
+        124,
+        129,
+        136,
+        150
+      ]
+    },
+    {
+      "fourth_line": 83,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        12,
+        17,
+        67,
+        69,
+        79,
+        116,
+        124,
+        129,
+        133,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_line": 87,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        12,
+        19,
+        21,
+        31,
+        65,
+        116,
+        124,
+        129,
+        133,
+        137,
+        148
+      ]
+    },
+    {
+      "fourth_line": 91,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        17,
+        19,
+        67,
+        69,
+        79,
+        116,
+        120,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_line": 93,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        21,
+        31,
+        65,
+        116,
+        120,
+        129,
+        132,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_line": 95,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        19,
+        65,
+        116,
+        120,
+        129,
+        132,
+        133,
+        137,
+        150
+      ]
+    },
+    {
+      "fourth_line": 107,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        10,
+        12,
+        17,
+        65,
+        67,
+        120,
+        124,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_line": 109,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        17,
+        69,
+        79,
+        120,
+        124,
+        129,
+        133,
+        136,
+        152
+      ]
+    },
+    {
+      "fourth_line": 111,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        2,
+        4,
+        8,
+        19,
+        21,
+        31,
+        65,
+        67,
+        120,
+        124,
+        129,
+        133,
+        136,
+        137,
+        152
+      ]
+    },
+    {
+      "fourth_line": 129,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        12,
+        21,
+        65,
+        67,
+        79,
+        116,
+        124,
+        129,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 131,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        12,
+        17,
+        19,
+        31,
+        69,
+        116,
+        124,
+        129,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 133,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        21,
+        31,
+        65,
+        67,
+        79,
+        116,
+        120,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 134,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        17,
+        19,
+        69,
+        116,
+        120,
+        132,
+        133,
+        148,
+        152
+      ]
+    },
+    {
+      "fourth_line": 135,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        31,
+        69,
+        116,
+        120,
+        132,
+        133,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 141,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        2,
+        12,
+        21,
+        69,
+        79,
+        120,
+        124,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    },
+    {
+      "fourth_line": 142,
+      "transversal_three_space_count": 12,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        21,
+        65,
+        67,
+        120,
+        124,
+        136,
+        137,
+        148,
+        150
+      ]
+    },
+    {
+      "fourth_line": 143,
+      "transversal_three_space_count": 15,
+      "transversal_three_space_indices": [
+        4,
+        8,
+        10,
+        17,
+        19,
+        31,
+        69,
+        79,
+        120,
+        124,
+        136,
+        137,
+        148,
+        150,
+        152
+      ]
+    }
+  ],
+  "fourth_and_fifth_are_unordered": true,
+  "line_index_convention": "Zero-based deterministic RREF order",
+  "maximum_transversal_count_five_lines": 15,
+  "maximum_transversal_count_four_lines": 15,
+  "memory_limit_bytes": 64000000,
+  "normalized_first_three_bases": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      16
+    ]
+  ],
+  "normalized_first_three_indices": [
+    0,
+    148,
+    114
+  ],
+  "peak_rss_bytes_before_write": 25001984,
+  "simultaneous_lifts_examined": false,
+  "solver_called": false,
+  "status": "Complete normalized quotient enumeration; no simultaneous lifting conclusion",
+  "three_space_index_convention": "Zero-based deterministic RREF order",
+  "transversal_intersection_dimension_exactly_one": true,
+  "wall_seconds_enumeration": 0.015443415999470744
+}

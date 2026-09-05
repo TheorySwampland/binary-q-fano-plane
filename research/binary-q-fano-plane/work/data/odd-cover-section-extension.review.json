@@ -1,0 +1,111 @@
+{
+  "bindings": {
+    "basis_certificate": {
+      "bytes": 786003,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.basis-certificate.json",
+      "sha256": "359e643f3a7259010dd0d5f9f874723d2f3deee789b31724f7087e0425de2223"
+    },
+    "encoder_source": {
+      "bytes": 17721,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension.py",
+      "sha256": "76cf027dec40fa142e08275827d23d27a661718c6ee630f3787bfac08bffb7ff"
+    },
+    "encoding_manifest": {
+      "bytes": 4266,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
+      "sha256": "a79e46e6524403314327900ca39c20d25159e62a66be0cc46ce31260693b6522"
+    },
+    "native_xor": {
+      "bytes": 13811,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.xor.json",
+      "sha256": "c87d1e84612492b8cc2b29dc9b8d9068bc9307b47a3a1f21f02d84721e7f2ce6"
+    },
+    "original_parity": {
+      "bytes": 1166273,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-parity.json",
+      "sha256": "922fdd5d2d4715aa4a2628b45893cbd5990e66bfc568efa184d73fad286848ce"
+    },
+    "pure_cnf": {
+      "bytes": 2256116,
+      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+      "sha256": "6dbd2fa55106883f7a2010a081304b9e12f230631de6d340df3cb3b428bc3ea2"
+    }
+  },
+  "created_utc": "2026-09-05T22:50:55.610813+00:00",
+  "frozen_source_or_data_modified": false,
+  "independent_augmented_identity_verification": {
+    "attempt_count": 1,
+    "cpu_budget_seconds": 0.5,
+    "cpu_seconds": 0.13704,
+    "full_augmented_identities_checked": 1953,
+    "method": "Read original P and G augmented rows; XOR original P rows selected by each saved p_mask and the selected original G rows selected by each saved selected_g_mask; compare the entire integer with the corresponding original G row, including RHS bit zero.",
+    "native_xor_original_indices_variables_and_rhs_checked": 78,
+    "original_g_row_count": 1953,
+    "original_p_row_count": 1953,
+    "peak_rss_bytes": 25640960,
+    "rss_budget_bytes": 100000000,
+    "selected_original_g_indices_distinct": true,
+    "selected_rows_match_saved_original_augmented_rows": true,
+    "source_mask_bounds_checked": true,
+    "status": "PASS",
+    "verification_wrote_files": false
+  },
+  "not_performed": [
+    "linear elimination",
+    "geometry regeneration",
+    "model regeneration",
+    "solver call",
+    "UNSAT proof verification"
+  ],
+  "review_file_is_additional_to_frozen_manifest_artifacts": true,
+  "saved_artifact_review": {
+    "all_eight_source_bindings_match": true,
+    "all_six_manifest_artifact_hashes_and_byte_counts_match": true,
+    "base_cnf": {
+      "counted_clauses": 132733,
+      "declared_clauses": 132733,
+      "malformed_rows": 0,
+      "maximum_literal_variable": 25536,
+      "variables": 25536
+    },
+    "both_input_hashes_match": true,
+    "chain_auxiliary_variable_count": 1482,
+    "chain_clause_count": 6084,
+    "manifest_solver_called": false,
+    "manifest_status": "PREPARED: no solver invoked",
+    "pure_cnf": {
+      "counted_clauses": 138817,
+      "declared_clauses": 138817,
+      "malformed_rows": 0,
+      "maximum_literal_variable": 27018,
+      "variables": 27018
+    },
+    "pure_cnf_initial_clauses_equal_base_body_byte_for_byte": true,
+    "reported_preparation_cpu_seconds": 0.4433,
+    "reported_preparation_peak_rss_bytes": 45350912,
+    "saved_geometry_schema": {
+      "cosets_per_direction": 16,
+      "exact_cover_cells": 2352,
+      "residual_directions": 336,
+      "section_bases": 45
+    },
+    "saved_original_g_expansion_count": 1953,
+    "selected_original_g_count": 78,
+    "thirteen_serialized_translation_units_match_gauge": true
+  },
+  "scope": "Encoding preparation for the fixed explicit new 45-plane section only; no SAT or UNSAT conclusion.",
+  "static_review": {
+    "actual_section_geometry_and_quotient_order": "PASS",
+    "fresh_output_and_source_binding": "PASS",
+    "lossless_translation_gauge": "PASS: actual directions [1,32,33] and [2,16,18] intersect only at zero",
+    "original_g_necessary_for_arbitrary_fixed_section_extension": "PASS: each H/E coset occurs 5-c_E times",
+    "original_g_translation_invariance": "PASS: translation contribution (20-4*c_E)*a(t) is zero over F2",
+    "original_p_implied_by_exact_cover": "PASS: perfect-matching character-sum argument",
+    "product_exactly_one_and_bidirectional_offset_links": "PASS",
+    "resource_statement": "CPU hard limit is 2 seconds; 150 MB is a preparation budget with phase-boundary RSS guards, not an OS resident-memory cap",
+    "sat_validation_boundary": "All 2352 original cells, then independent verification of 381 reconstructed original seven-dimensional planes",
+    "selected_g_independence_modulo_p": "Encoder algorithm and provenance invariant reviewed; elimination not independently rerun",
+    "xor_gate_chain_equivalence_and_coordinate_indices": "PASS"
+  },
+  "status": "PASS: independent static, saved-artifact, and augmented-certificate review"
+}

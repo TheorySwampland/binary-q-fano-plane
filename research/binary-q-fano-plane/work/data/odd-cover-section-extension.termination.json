@@ -1,0 +1,46 @@
+{
+  "heartbeat": {
+    "bytes": 1374,
+    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+    "sha256": "db2d52a36b51aa12e7ddf57da2f02b8ba6388a85121074a7dd3a78814d27f235"
+  },
+  "post_run_process_query": {
+    "command": [
+      "ps",
+      "-o",
+      "pid=,ppid=,rss=,comm=",
+      "-p",
+      "82661,82663"
+    ],
+    "evidence_source": "Research lead supplied the completed post-run tool result; this reviewer did not repeat the process query",
+    "exact_query_timestamp_not_supplied": true,
+    "exit_code": 1,
+    "observed_after_run_finished_utc": "2026-09-05T23:08:37.148236+00:00",
+    "output": "",
+    "reported_by": "Root research lead",
+    "sandbox_permissions": "require_escalated",
+    "solver_absent": true,
+    "supervisor_absent": true,
+    "tool_chunk_id": "b030d4"
+  },
+  "process_group": 82663,
+  "recorded_utc": "2026-09-05T23:13:05.254732+00:00",
+  "reviewer_launched_processes": false,
+  "run_result": {
+    "bytes": 5809,
+    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
+    "sha256": "8b323ed0769fd690c436a52e899ea8b826396cb3bb1160766e62d213b2f31222"
+  },
+  "solver_or_checker_repeated": false,
+  "solver_pid": 82663,
+  "solver_process_reaped": true,
+  "solver_return_code": -2,
+  "solver_return_signal": "SIGINT (2)",
+  "stage_result": {
+    "bytes": 2631,
+    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+    "sha256": "f1e6ee4645b64c27d2cbcb90d9c04a469f5568dbd1e4edd2ff797a9692fa485c"
+  },
+  "status": "PASS: solver reaped; supervisor and solver absent in the research lead post-run process query",
+  "supervisor_pid": 82661
+}

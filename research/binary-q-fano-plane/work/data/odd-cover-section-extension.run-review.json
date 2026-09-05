@@ -1,0 +1,205 @@
+{
+  "actual_configuration_checks": [
+    "actual_config_all_expected_path_hashes_and_policy_pass",
+    "source_path_drift_rejected",
+    "input_path_drift_rejected",
+    "binary_path_drift_rejected",
+    "policy_drift_rejected",
+    "command_drift_rejected",
+    "scope_drift_rejected",
+    "default_execution_flag_drift_rejected",
+    "existing_preparation_config_rejected"
+  ],
+  "actual_reserved_run_outputs_remain_absent": true,
+  "configuration_binding": {
+    "bytes": 11643,
+    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
+    "sha256": "e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1"
+  },
+  "created_utc": "2026-09-05T23:07:37.939503+00:00",
+  "fake_branch_batch": {
+    "all_twelve_reserved_outputs_individually_rejected": true,
+    "attempt_count": 1,
+    "cases": [
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "unknown_normal",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "unknown_stopped",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "unsat_without_proof",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "unsat_externally_stopped",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "unsat_unreaped",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": true,
+        "name": "unsat_verified_fixed_section_only",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "checker_nonzero",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "checker_stopped",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "checker_inexact_status",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "checker_unreaped",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "proof_changed_during_check",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "input_changed_after_check",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": true,
+        "fixedsection_nonextendible": false,
+        "name": "sat_verified",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "sat_validation_failure",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "sat_raw_model_changed",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "sat_wrong_original_block_count",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 0,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "solver_exception_heartbeat_recovered",
+        "solver_stages": 1,
+        "status": "PASS"
+      },
+      {
+        "checker_stages": 1,
+        "complete_global_design_verified": false,
+        "fixedsection_nonextendible": false,
+        "name": "checker_exception_heartbeat_recovered",
+        "solver_stages": 1,
+        "status": "PASS"
+      }
+    ],
+    "cpu_budget_seconds": 1,
+    "cpu_seconds": 0.114855,
+    "global_design_validator_replaced_by_fake": true,
+    "old_monitor_retested": false,
+    "old_run_stage_replaced_by_fake": true,
+    "peak_rss_bytes": 36634624,
+    "permanent_subprocess_popen_forbidden": true,
+    "six_legacy_settings_restored_after_all_normal_and_exceptional_cases": true,
+    "subprocess_popen_calls": 0,
+    "temporary_artifact_directory": "/private/tmp/new45-extension-run-review-q01fba19"
+  },
+  "frozen_source_and_config_modified": false,
+  "real_checker_invocations": 0,
+  "real_solver_invocations": 0,
+  "reporting_limits": [
+    "A launch preceding the first durable heartbeat can leave stage_attempts=1 with no observed PID count.",
+    "An output I/O failure during final artifact hashing can prevent aggregate result publication; the exclusive claim remains.",
+    "Fake branches do not measure actual process timing, RSS, proof growth, or independently retest the frozen monitor."
+  ],
+  "scope": "Wrapper preparation only; no actual solver/checker, geometry, model generation, or mathematical existence decision.",
+  "source_binding": {
+    "bytes": 15404,
+    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
+    "sha256": "c41942d214fcdb05d188cef7e7a4d86e9cc4d5ca3c5f379a19ba13d17e686139"
+  },
+  "static_review": {
+    "exact_operative_source_input_binary_path_bindings": "PASS",
+    "exclusive_claim_and_reserved_outputs": "PASS",
+    "fixed_section_only_negative_scope": "PASS",
+    "native_20_second_and_outer_25_second_commands": "PASS",
+    "normal_unsat_only_conditional_proof_check": "PASS",
+    "sampled_380MB_RSS_and_50MB_proof_stops": "PASS",
+    "sat_original_model_hash_and_2352_cell_381_block_boundary": "PASS",
+    "six_setting_adapter_and_finally": "PASS"
+  },
+  "status": "PASS: frozen wrapper static review and one subprocess-forbidden fake-branch batch"
+}
