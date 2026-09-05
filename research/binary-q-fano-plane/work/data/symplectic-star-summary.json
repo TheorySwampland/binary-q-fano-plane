@@ -1,0 +1,101 @@
+{
+  "ambient_dimension": 6,
+  "lagrangian_count": 135,
+  "isotropic_line_count": 315,
+  "conflict_edge_count": 945,
+  "conflict_degree": 14,
+  "cardinality_small_exhaustive_check": true,
+  "fixed_star_indices": [
+    103,
+    119,
+    109,
+    93,
+    101
+  ],
+  "total_elapsed_wall_seconds": 0.49171704199943633,
+  "runs": [
+    {
+      "target": 34,
+      "time_limit_seconds": 30,
+      "elapsed_wall_seconds": 0.23791233299925807,
+      "solver_returncode": 20,
+      "status": "UNSAT_VERIFIED",
+      "variable_count": 4164,
+      "clause_count": 16898,
+      "command": [
+        "cadical",
+        "--sat",
+        "-t",
+        "30",
+        "-w",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.model",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat"
+      ],
+      "proof_bytes": 648294,
+      "fixed_star_indices": [
+        103,
+        119,
+        109,
+        93,
+        101
+      ],
+      "proof_check": {
+        "returncode": 0,
+        "verified": true,
+        "elapsed_wall_seconds": 0.18225620799967146
+      }
+    },
+    {
+      "target": 33,
+      "time_limit_seconds": 30,
+      "elapsed_wall_seconds": 0.037033165999673656,
+      "solver_returncode": 10,
+      "status": "SAT",
+      "variable_count": 4062,
+      "clause_count": 16491,
+      "command": [
+        "cadical",
+        "--sat",
+        "-t",
+        "30",
+        "-w",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.model",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.cnf",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.drat"
+      ],
+      "proof_bytes": 86823,
+      "fixed_star_indices": [
+        103,
+        119,
+        109,
+        93,
+        101
+      ],
+      "independent_verification": {
+        "valid": true,
+        "selected_count": 33,
+        "covered_isotropic_line_count": 231,
+        "maximum_pairwise_intersection_dimension": 1
+      }
+    }
+  ],
+  "retained_unsat_proof": {
+    "path": "symplectic-star-k34.drat.gz",
+    "compression": "gzip",
+    "compressed_bytes": 309808,
+    "compressed_sha256": "c835760d98e5a84901c110a7b1bf46daaee2ed22be662a0ed31ca44d20f90c55",
+    "uncompressed_bytes": 648294,
+    "uncompressed_sha256": "5d5388acebc6f5942d942fa9df0210e730469bf8c541edc6c149639e904d94ae",
+    "lossless_roundtrip_checked": true
+  },
+  "star_orbit_verification": {
+    "symplectic_basis_count": 720,
+    "full_isotropic_spread_count": 6,
+    "fixed_spread_orbit_size": 6,
+    "orbit_fibre_size_histogram": {
+      "120": 6
+    }
+  },
+  "sat_drat_retained": false
+}

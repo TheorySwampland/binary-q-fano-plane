@@ -1,0 +1,36 @@
+{
+  "ambient_dimension": 6,
+  "target_degree_five_points": 25,
+  "lagrangian_plane_count": 135,
+  "line_conflict_count": 945,
+  "point_count": 63,
+  "complete_stars_per_point": 6,
+  "variable_count": 1851,
+  "clause_count": 8289,
+  "symmetry_breaking": "none",
+  "plane_cardinality_restriction": "none",
+  "counter_small_exhaustive_check": true,
+  "solver_command": [
+    "cadical",
+    "--sat",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/star-count-25.model",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/star-count-25.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/star-count-25.drat"
+  ],
+  "solver_time_limit_seconds": 30,
+  "solver_elapsed_wall_seconds": 1.2182922499996494,
+  "solver_returncode": 20,
+  "status": "UNSAT_VERIFIED",
+  "proof_check": {
+    "returncode": 0,
+    "verified": true,
+    "time_limit_seconds": 30,
+    "elapsed_wall_seconds": 1.3828404169998976
+  },
+  "proof_bytes": 3486189,
+  "compressed_proof_bytes": 1294235,
+  "total_elapsed_wall_seconds": 2.827742916000716
+}

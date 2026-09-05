@@ -1,0 +1,178 @@
+{
+  "target": 30,
+  "time_limit_seconds": 30,
+  "elapsed_wall_seconds": 0.019361791000847006,
+  "solver_returncode": 10,
+  "status": "SAT",
+  "variable_count": 3750,
+  "clause_count": 15242,
+  "command": [
+    "cadical",
+    "--sat",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k30.model",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k30.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k30.drat"
+  ],
+  "proof_bytes": 18038,
+  "blocks": [
+    [
+      33,
+      18,
+      4
+    ],
+    [
+      49,
+      34,
+      12
+    ],
+    [
+      41,
+      18,
+      20
+    ],
+    [
+      17,
+      58,
+      20
+    ],
+    [
+      17,
+      42,
+      28
+    ],
+    [
+      33,
+      26,
+      36
+    ],
+    [
+      25,
+      34,
+      44
+    ],
+    [
+      25,
+      42,
+      52
+    ],
+    [
+      41,
+      26,
+      60
+    ],
+    [
+      49,
+      18,
+      8
+    ],
+    [
+      33,
+      50,
+      8
+    ],
+    [
+      53,
+      22,
+      40
+    ],
+    [
+      37,
+      50,
+      56
+    ],
+    [
+      5,
+      14,
+      16
+    ],
+    [
+      9,
+      6,
+      48
+    ],
+    [
+      13,
+      10,
+      48
+    ],
+    [
+      13,
+      6,
+      32
+    ],
+    [
+      9,
+      14,
+      32
+    ],
+    [
+      3,
+      36,
+      24
+    ],
+    [
+      3,
+      52,
+      40
+    ],
+    [
+      1,
+      20,
+      56
+    ],
+    [
+      3,
+      4,
+      16
+    ],
+    [
+      1,
+      4,
+      48
+    ],
+    [
+      3,
+      12,
+      32
+    ],
+    [
+      1,
+      8,
+      16
+    ],
+    [
+      3,
+      8,
+      48
+    ],
+    [
+      2,
+      52,
+      24
+    ],
+    [
+      2,
+      36,
+      56
+    ],
+    [
+      2,
+      12,
+      48
+    ],
+    [
+      2,
+      8,
+      32
+    ]
+  ],
+  "independent_verification": {
+    "valid": true,
+    "selected_count": 30,
+    "covered_isotropic_line_count": 210,
+    "maximum_pairwise_intersection_dimension": 1
+  }
+}

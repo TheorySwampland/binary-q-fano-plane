@@ -1,0 +1,35 @@
+{
+  "target": 37,
+  "time_limit_seconds": 30,
+  "elapsed_wall_seconds": 4.3094661659997655,
+  "solver_returncode": 20,
+  "status": "UNSAT_VERIFIED",
+  "variable_count": 4464,
+  "clause_count": 18091,
+  "command": [
+    "cadical",
+    "--sat",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k37.model",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k37.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k37.drat"
+  ],
+  "proof_bytes": 9022252,
+  "proof_check": {
+    "returncode": 0,
+    "verified": true,
+    "elapsed_wall_seconds": 4.166870957998981
+  },
+  "retained_unsat_proof": {
+    "path": "symplectic-k37.drat.gz",
+    "compression": "gzip",
+    "compressed_bytes": 3843731,
+    "compressed_sha256": "b122430849b376a02bad623bbb702ecbf09182cffefa52409b455fb0321bd3f6",
+    "uncompressed_bytes": 9022252,
+    "uncompressed_sha256": "b4d6cb37f70d279b4010f0bbe0108d0c01bc47a5b3f5e230a7c52401bbfd5b25",
+    "lossless_roundtrip_checked": true
+  },
+  "sat_drat_retained": false
+}

@@ -1,0 +1,5 @@
+# Preserve raw solver output, including its original line padding.
+*.log whitespace=-trailing-space linguist-generated=true
+*.cnf linguist-generated=true
+*.model linguist-generated=true
+*.drat.gz binary linguist-generated=true

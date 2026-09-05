@@ -4,9 +4,9 @@
 
 ## 当前结果
 
-若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 18 个 non-alpha 点，全空间至少含 38 个。更强的局部表述针对超平面内部的非焦点集，完整证明与可重跑枚举见 [焦点缺陷下界](work/defect-bound.md)。这不依赖候选的对称性，也不主张文献新颖性。
+若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **32 个 non-alpha 点**，全空间至少含 **92 个**。局部证明针对超平面内部的非焦点集，见 [部分极性延拓](work/polarity-extension.md)；更强的全局计数见 [全局 alpha 点上界](work/global-alpha-bound.md)。这不依赖候选的对称性，也不主张文献新颖性。
 
-另外已完成全体二维、三维子空间的独立双枚举、精确覆盖候选验证器，以及用空四维子空间表述的等价极值问题。已知局部必要结构仍未闭合为全局设计。
+另外已完成精确覆盖验证器、空四维空间的等价极值表述、无对称假设的仿射陪集扩张形式，以及两个有明确实例和可检查否定证书的局部辛空间极值问题。显式超平面候选仍未完成扩张，120 秒完整扩张搜索超时，没有可行性结论。
 
 ## 阅读入口
 
@@ -14,9 +14,13 @@
 | --- | --- |
 | [output/result.md](output/result.md) | 当前可引用结果、证据与缺口 |
 | [work/journal.md](work/journal.md) | 自然批次、计算预算与接续方向 |
-| [work/defect-bound.md](work/defect-bound.md) | 超平面 18、全局 38 下界的完整证明 |
+| [work/polarity-extension.md](work/polarity-extension.md) | 超平面非焦点 32 下界与进一步局部约束 |
+| [work/global-alpha-bound.md](work/global-alpha-bound.md) | 张成截面的焦点至多 19、全局 alpha 至多 35 |
+| [work/defect-bound.md](work/defect-bound.md) | 第一批 18/38 下界与仿射八点集合的计数路线 |
 | [work/source-structure.md](work/source-structure.md) | 锁定源文重建与不同算法的独立复核 |
 | [work/finite-model.md](work/finite-model.md) | 有限模型、截面恒等式和等价极值问题 |
+| [work/independent-route.md](work/independent-route.md) | 仿射扩张、Fourier 条件与模二筛选的局限 |
+| [work/symplectic-packing.md](work/symplectic-packing.md) | 局部极值 36、含完整星时 33，含实例与 DRAT |
 | [input/README.md](input/README.md) | 输入版本与来源边界 |
 
 ## 复现
@@ -26,6 +30,7 @@
 ```sh
 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python work/check_geometry.py
 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python work/spread_obstruction.py
+UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python work/independent_probe.py --full-rank
 ```
 
 候选验证命令及其数据格式见 [有限模型](work/finite-model.md)。验证器没有现成的有效全局候选；通过基础检查不代表设计存在。

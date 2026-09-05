@@ -2,6 +2,8 @@
 
 本文给出一个以小规模完整枚举为证据的必要条件。没有构造或排除二元 \(q\)-Fano plane；也不主张该必要条件在既有文献中首次出现。来源与权限边界见 [ENTRY.md](../ENTRY.md)，输入论文的独立重建见 [source-structure.md](source-structure.md)。所有维数均为向量空间维数。
 
+本文保留第一批得到的 18/38 下界及其独立计数机制。当前更强结果是超平面 32、全局 92，见 [部分极性延拓](polarity-extension.md) 与 [全局 alpha 点上界](global-alpha-bound.md)。
+
 ## 结论
 
 **定理。** 设 \(H=\mathbb F_2^6\)，\(\mathcal B\) 是其中 45 个三维子空间的集合，任意两块至多交一点，且每点恰在五块中。称五维子空间为 beta flat，若其中五块共点；称这个点为焦点。则 \(H\) 中不是任何 beta flat 焦点的点至少有 18 个。

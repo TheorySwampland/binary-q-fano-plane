@@ -1,0 +1,18 @@
+{
+  "seed": [
+    1,
+    2,
+    3,
+    16,
+    17,
+    18,
+    19
+  ],
+  "extension": {
+    "variables": 5376,
+    "clauses": 284593,
+    "limit_seconds": 120,
+    "status": "timeout; no existence or nonexistence conclusion",
+    "elapsed_seconds": 120.010518
+  }
+}

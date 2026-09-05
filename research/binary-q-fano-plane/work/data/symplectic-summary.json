@@ -1,0 +1,98 @@
+{
+  "ambient_dimension": 6,
+  "lagrangian_count": 135,
+  "isotropic_line_count": 315,
+  "conflict_edge_count": 945,
+  "conflict_degree": 14,
+  "cardinality_small_exhaustive_check": true,
+  "total_elapsed_wall_seconds": 8.988924458999463,
+  "runs": [
+    {
+      "target": 30,
+      "time_limit_seconds": 30,
+      "elapsed_wall_seconds": 0.019361791000847006,
+      "solver_returncode": 10,
+      "status": "SAT",
+      "variable_count": 3750,
+      "clause_count": 15242,
+      "command": [
+        "cadical",
+        "--sat",
+        "-t",
+        "30",
+        "-w",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k30.model",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k30.cnf",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k30.drat"
+      ],
+      "proof_bytes": 18038,
+      "independent_verification": {
+        "valid": true,
+        "selected_count": 30,
+        "covered_isotropic_line_count": 210,
+        "maximum_pairwise_intersection_dimension": 1
+      }
+    },
+    {
+      "target": 37,
+      "time_limit_seconds": 30,
+      "elapsed_wall_seconds": 4.3094661659997655,
+      "solver_returncode": 20,
+      "status": "UNSAT_VERIFIED",
+      "variable_count": 4464,
+      "clause_count": 18091,
+      "command": [
+        "cadical",
+        "--sat",
+        "-t",
+        "30",
+        "-w",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k37.model",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k37.cnf",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k37.drat"
+      ],
+      "proof_bytes": 9022252,
+      "proof_check": {
+        "returncode": 0,
+        "verified": true,
+        "elapsed_wall_seconds": 4.166870957998981
+      }
+    },
+    {
+      "target": 36,
+      "time_limit_seconds": 30,
+      "elapsed_wall_seconds": 0.44456129199897987,
+      "solver_returncode": 10,
+      "status": "SAT",
+      "variable_count": 4365,
+      "clause_count": 17696,
+      "command": [
+        "cadical",
+        "--sat",
+        "-t",
+        "30",
+        "-w",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.model",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.cnf",
+        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat"
+      ],
+      "proof_bytes": 901085,
+      "independent_verification": {
+        "valid": true,
+        "selected_count": 36,
+        "covered_isotropic_line_count": 252,
+        "maximum_pairwise_intersection_dimension": 1
+      }
+    }
+  ],
+  "retained_unsat_proof": {
+    "path": "symplectic-k37.drat.gz",
+    "compression": "gzip",
+    "compressed_bytes": 3843731,
+    "compressed_sha256": "b122430849b376a02bad623bbb702ecbf09182cffefa52409b455fb0321bd3f6",
+    "uncompressed_bytes": 9022252,
+    "uncompressed_sha256": "b4d6cb37f70d279b4010f0bbe0108d0c01bc47a5b3f5e230a7c52401bbfd5b25",
+    "lossless_roundtrip_checked": true
+  },
+  "sat_drat_retained": false
+}

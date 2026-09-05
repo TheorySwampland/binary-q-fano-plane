@@ -1,0 +1,218 @@
+{
+  "target": 33,
+  "time_limit_seconds": 30,
+  "elapsed_wall_seconds": 0.037033165999673656,
+  "solver_returncode": 10,
+  "status": "SAT",
+  "variable_count": 4062,
+  "clause_count": 16491,
+  "command": [
+    "cadical",
+    "--sat",
+    "-t",
+    "30",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.model",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.drat"
+  ],
+  "proof_bytes": 86823,
+  "fixed_star_indices": [
+    103,
+    119,
+    109,
+    93,
+    101
+  ],
+  "blocks": [
+    [
+      33,
+      18,
+      4
+    ],
+    [
+      49,
+      34,
+      4
+    ],
+    [
+      17,
+      34,
+      12
+    ],
+    [
+      33,
+      50,
+      12
+    ],
+    [
+      41,
+      58,
+      20
+    ],
+    [
+      17,
+      42,
+      28
+    ],
+    [
+      25,
+      34,
+      36
+    ],
+    [
+      33,
+      58,
+      36
+    ],
+    [
+      57,
+      34,
+      44
+    ],
+    [
+      41,
+      50,
+      52
+    ],
+    [
+      41,
+      26,
+      60
+    ],
+    [
+      25,
+      50,
+      60
+    ],
+    [
+      49,
+      18,
+      8
+    ],
+    [
+      17,
+      38,
+      24
+    ],
+    [
+      21,
+      54,
+      40
+    ],
+    [
+      49,
+      22,
+      56
+    ],
+    [
+      13,
+      10,
+      16
+    ],
+    [
+      9,
+      6,
+      48
+    ],
+    [
+      5,
+      14,
+      48
+    ],
+    [
+      13,
+      6,
+      32
+    ],
+    [
+      5,
+      10,
+      32
+    ],
+    [
+      1,
+      52,
+      24
+    ],
+    [
+      3,
+      52,
+      40
+    ],
+    [
+      3,
+      20,
+      56
+    ],
+    [
+      1,
+      36,
+      56
+    ],
+    [
+      1,
+      4,
+      16
+    ],
+    [
+      1,
+      12,
+      48
+    ],
+    [
+      3,
+      4,
+      32
+    ],
+    [
+      3,
+      8,
+      16
+    ],
+    [
+      1,
+      8,
+      32
+    ],
+    [
+      2,
+      20,
+      40
+    ],
+    [
+      2,
+      12,
+      16
+    ],
+    [
+      2,
+      8,
+      48
+    ]
+  ],
+  "independent_verification": {
+    "valid": true,
+    "selected_count": 33,
+    "covered_isotropic_line_count": 231,
+    "maximum_pairwise_intersection_dimension": 1
+  },
+  "second_independent_verification": {
+    "valid": true,
+    "basis_rank_histogram": {
+      "3": 33
+    },
+    "pairwise_intersection_dimension_histogram": {
+      "0": 212,
+      "1": 316
+    },
+    "point_multiplicity_histogram": {
+      "3": 22,
+      "4": 40,
+      "5": 1
+    },
+    "point_1_multiplicity": 5,
+    "fixed_star_present": true,
+    "method": "Independent elimination, explicit spans and alternating form; no original verifier or object generator imported."
+  }
+}
