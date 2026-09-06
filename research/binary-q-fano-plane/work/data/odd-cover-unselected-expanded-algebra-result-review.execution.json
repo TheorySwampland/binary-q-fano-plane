@@ -1,0 +1,32 @@
+{
+  "source_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra-result-review.py",
+  "source_sha256": "fba9be5b31192437c16c5231f2c8df828a70c9c009f53dfb65f5df31f316d4d1",
+  "claim_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra-result-review.started.json",
+  "claim_sha256": "a5894847bcb7344e8c0aebdd256ca7cfd53fe3ac7317c7d2eb5d81b3c32b50ce",
+  "result_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra-result-review.json",
+  "result_sha256": "40ff6ac026a68734bef70eda7b8e4d4fac58001774ada4460bee2a43a5664194",
+  "command": "env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra-result-review.py",
+  "invocations": 1,
+  "exit_code": 0,
+  "tool_wall_time_seconds": 0.170437083,
+  "stdout_json": {
+    "all_128_branch_certificates_verified": true,
+    "all_compatible_tuple_count": 192,
+    "audit_complete": true,
+    "compatible_normalized_tuple_count": 6,
+    "complete": true,
+    "direct_gray_candidates_verified": 104,
+    "exit_code": 0,
+    "family_GL_class_count": 3,
+    "original_subtype_entries_verified": 86016,
+    "output": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra-result-review.json",
+    "output_sha256": "40ff6ac026a68734bef70eda7b8e4d4fac58001774ada4460bee2a43a5664194",
+    "postwrite_peak_rss_bytes": 35782656,
+    "postwrite_process_cpu_seconds": 0.153715,
+    "resource_boundary": "Total process CPU includes imports, input/source final hashes, report serialization/write and final report hash; excludes this footer serialization and printing",
+    "verdict": "PASS",
+    "within_budget": true
+  },
+  "source_mutated_after_run": false,
+  "note": "Root's unique actual independent certificate replay. Fixed original rows, complete kernels and all 104 candidate certificates were replayed without new pivot selection, geometry generation, or solver invocation."
+}

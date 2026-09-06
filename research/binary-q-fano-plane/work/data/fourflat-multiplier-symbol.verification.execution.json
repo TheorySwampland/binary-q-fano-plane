@@ -1,0 +1,23 @@
+{
+  "source_path": "research/binary-q-fano-plane/work/fourflat_multiplier_symbol_verify.py",
+  "source_sha256": "7db0aa75237feb23c2b5024e81766a6efa059af7a27cab8cba76a3bde56250d8",
+  "result_path": "research/binary-q-fano-plane/work/data/fourflat-multiplier-symbol.verification.json",
+  "result_sha256": "0bf95641d420210fae291da3d7ecaf34193ed9da86e38d79403b12ff95840dfb",
+  "command": "env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/fourflat_multiplier_symbol_verify.py",
+  "invocations": 1,
+  "exit_code": 0,
+  "tool_wall_time_seconds": 0.653793,
+  "stdout": {
+    "status": "independent full-vertex cubic separation certificate verified",
+    "complete": true,
+    "cpu_seconds": 0.733172,
+    "elapsed_seconds": 0.750445,
+    "peak_rss_bytes": 56197120,
+    "cpu_seconds_total": 0.733543,
+    "elapsed_seconds_total": 0.750809,
+    "peak_rss_bytes_postwrite": 56197120,
+    "within_budget": true,
+    "resource_total_scope": "From CPU_STARTED after importing time through JSON close; excludes interpreter startup, time import, and final stdout serialization and printing."
+  },
+  "note": "Root's unique actual independent certificate replay. All 1486 original source traces and all 765 target terms were evaluated at the saved full cube vertices. No second function-space elimination, new cube set, or candidate tensor computation."
+}

@@ -1,0 +1,24 @@
+{
+  "source_path": "research/binary-q-fano-plane/work/fourflat_multiplier_symbol.py",
+  "source_sha256": "2c1bf236bae935556cc821d87d35370b99c5adc739d939787b243ef3d1193cb8",
+  "result_path": "research/binary-q-fano-plane/work/data/fourflat-multiplier-symbol.json",
+  "result_sha256": "25dc3c087ab94ef8579eda081aaffd2422da171868eaaac1c7d78b2b9022dddf",
+  "command": "env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/fourflat_multiplier_symbol.py",
+  "invocations": 1,
+  "exit_code": 0,
+  "tool_wall_time_seconds": 0.995473041,
+  "stdout": {
+    "status": "certified new cubic symbol in the trivial component",
+    "complete": true,
+    "cpu_seconds": 1.043857,
+    "elapsed_seconds": 1.089582,
+    "peak_rss_bytes": 56672256,
+    "cpu_seconds_total": 1.049434,
+    "elapsed_seconds_total": 1.095154,
+    "peak_rss_bytes_postwrite": 56672256,
+    "within_budget": true,
+    "resource_total_scope": "From CPU_STARTED after importing time through JSON close; excludes interpreter startup, time import, and final stdout serialization and printing."
+  },
+  "source_mutated_after_run": false,
+  "note": "Root's unique actual process result. Exact full-function cube checks completed within the producer; a separate independent certificate replay is pending. No exact candidate tensor or second elimination was run."
+}
