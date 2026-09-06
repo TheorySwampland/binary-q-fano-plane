@@ -4,29 +4,29 @@
 
 ## 当前结果
 
-若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **46 个 non-alpha 点**，全空间至少含 **98 个**，即 alpha 点至多 **29 个**。局部结论是：任意正则四十五块六维截面的焦点至多 **17 个**；若焦点集不张成该截面，则至多 **16 个**，所以恰有十七焦点时必须张成。非张成分支先由 [十八点支型归约](work/nonspanning-eighteen.md) 与 [截线拼接矛盾](work/nonspanning-eighteen-residue.md) 降到十七，再由 [十七点的两分支排除](work/nonspanning-seventeen-nonbeta-obstruction.md#合并后的非张成界与范围) 降到十六；张成分支则由 [完整星、二次型与点度计数](work/spanning-eighteen.md) 排除全部十八点等号。新的 [全局二十九点证明](work/alpha-seventeen-bound.md) 将十七点截面条件转为 projective 二元码，依次以残余、重量矩及奇偶列短化排除三十点。全部推导没有假定四维全焦点空间或候选对称性，不主张文献新颖性。
+若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **47 个 non-alpha 点**，全空间至少含 **99 个**，即 alpha 点至多 **28 个**。局部结论是：**任意正则四十五块六维截面的焦点至多 16 个**，不要求焦点预先张成。旧的非张成十七点排除与张成十八点排除先给统一十七点界；新的 [四星边界](work/spanning-seventeen-four-star-boundary.md) 将十七焦点压为两个入口，再由 [已选中心排除](work/spanning-seventeen-selected-centre-obstruction.md) 和 [仿射四星排除](work/spanning-seventeen-affine-obstruction.md) 全部关闭。全局二十八点界随之由一般点集的十一点截面定理推出。全部推导没有假定四维全焦点空间或候选对称性，不主张文献新颖性。
 
-单独的点集条件已有精确界：七维二元空间中，每个超平面至多含十七点的互异非零点集，**最多有二十九点，且可达到**。一个明确的二十八点二次型集合再加一点即达到该界。它只是点集，不是设计或焦点配置；进一步降低 alpha 上界需要使用实际块与焦点的共同关联，见 [锐界构造与范围](work/alpha-seventeen-bound.md#点集条件的二十九点锐界)。
+当前点集条件也有精确界：七维二元空间中，每个超平面至多含十六点的互异非零点集，**最多有二十八点，且可达到**。明确集合 \(S=\{(1,x,y):x,y\in\mathbb F_2^3,\ x\cdot y=1\}\) 的超平面交数为零、十二或十六；其评价码是 projective \([28,7,12]\)，非零重量谱为 \(12^{63}16^{63}28^1\)，指数表示码字数。删去任一点还得到 projective \([27,7,11]\) 码。它们只是点集与码，不是设计或焦点配置；十六焦点截面与二十八 alpha 点设计是否可实现仍未判定，见 [二十八点锐界与分布](work/alpha-sixteen-bound.md)。
 
-这样的二十九点集**必有五维空间恰含其中十一点**。反设没有这种截面，[最小字五元 circuit 归约](work/alpha-twenty-nine-minimum-circuit.md) 使其 projective \([29,7,12]\) 评价码含支撑为二十五或二十六的最小字 circuit；[二十五支撑排除](work/alpha-twenty-nine-twenty-five-obstruction.md) 与 [二十六支撑排除及截面定理](work/alpha-twenty-nine-eleven-section.md) 已把两种形态全部排除。这是一般点集定理，不需要实际设计；二十九点锐界实例仍只是点集。
+上界证明使用仍然有效的一般定理：二十九点集若每个超平面至多含十七点，必有五维空间恰含其中十一点；其 [最小字 circuit 归约](work/alpha-twenty-nine-minimum-circuit.md) 的两种支撑形态已由 [二十五支撑排除](work/alpha-twenty-nine-twenty-five-obstruction.md) 与 [二十六支撑排除](work/alpha-twenty-nine-eleven-section.md) 关闭。若超平面界加强为十六，取任意二十九点子集及该五维空间，三个包含超平面的交数便同时满足 \(51=29+2\cdot11\le3\cdot16=48\)，矛盾。旧的 [二十九点锐界实例](work/alpha-seventeen-bound.md#点集条件的二十九点锐界) 仍适用于超平面至多十七点的较弱点集条件。
 
-恰有十七焦点时，它们必张成六维截面，其唯一关联交替型非退化；**全部非各向同性块的根均为焦点，块数为偶数且至多 26 个，全各向同性块至少 19 个**。原三十块边界经 [两星](work/spanning-seventeen-two-star-obstruction.md)、[三个以上完整星](work/spanning-seventeen-three-star-obstruction.md) 与 [二十九块排除](work/spanning-seventeen-radical-sum.md) 降为二十八；[二十八块完整星边界](work/spanning-seventeen-twenty-eight-star-boundary.md) 先只留下三个完整星，再由 [剩余二十八块排除](work/spanning-seventeen-twenty-eight-obstruction.md) 与独立的 [根全为焦点及偶数性](work/spanning-seventeen-focal-radical.md) 合并得上述界。经过五个非各向同性块、且五块均不以该点为根的异常非焦点仍至多两个；若有两个则正交，见 [原异常点边界](work/spanning-seventeen-boundary.md)。十七焦点等号尚未排除。
+十七焦点的历史反设先给唯一非退化相容交替型，全部非各向同性块的根均为焦点，其块数 \(b\) 为偶数且 \(b\le26\)，各向同性块数 \(a\ge19\)。原三十块至二十六块的 [逐步排除](work/spanning-seventeen-twenty-eight-obstruction.md) 与 [根结论](work/spanning-seventeen-focal-radical.md) 均按历史保留。新的四星边界进一步迫完整各向同性星恰有四个，其余十三焦点的非各向同性块度均为二，且 \(a=19,b=26\)；只剩已选中心且四星含线、未选中心且四星仿射两支。前者由十三个普通焦点至多分配到 \(4+6+1=11\) 个位置排除；后者先强迫第七条线的特定拥有者实际存在，再得到奇异外点关联至少七十一次、至多五十八次的矛盾。至此十七焦点全部排除，十六焦点的可实现性仍未解决。
 
-根向量和引理适用于任意正则四十五块六维配置和任意交替型：全部非各向同性块的非零根向量按实际块重数相加为零。型与焦点相容时，根不是焦点的那些块也满足同一约束。进一步要求相容型非退化时，这些块与各自正交补的**整数逐点关联完全相同**；其块数 \(z\ne1,3\)，且 \(z=2\) 时两个实际块互为正交补，见 [非焦点根块的对偶平衡](work/nonfocal-radical-dual-balance.md)。这不推出整个实际块集对偶封闭，也不把 \(z\) 当作互异根点数。一个 [四块局部见证](work/nonfocal-radical-four-block-witness.md) 在二十六个不同点上有二十八次关联，满足该平衡但原四块中没有互补对；它只是部分 packing，没有实现为完整截面的 \(z=4\)，也不反驳十七焦点时的 \(z=0\)。
+根向量和引理适用于任意正则四十五块六维配置和任意交替型：全部非各向同性块的非零根向量按实际块重数相加为零。型与焦点相容时，根不是焦点的那些块也满足同一约束。进一步要求相容型非退化时，这些块与各自正交补的**整数逐点关联完全相同**；其块数 \(z\ne1,3\)，且 \(z=2\) 时两个实际块互为正交补，见 [非焦点根块的对偶平衡](work/nonfocal-radical-dual-balance.md)。这不推出整个实际块集对偶封闭，也不把 \(z\) 当作互异根点数。一个 [四块局部见证](work/nonfocal-radical-four-block-witness.md) 在二十六个不同点上有二十八次关联，满足该平衡但原四块中没有互补对；它只是部分 packing，没有实现为完整截面的 \(z=4\)。这些通用约束继续有效，十七焦点反设下的 \(z=0\) 则属于已经完成的排除链。
 
-非张成十七焦点的两个五维分支现已全部排除。beta 入口的完整缺点对数先归约为 0、2、3、4，随后 [四对](work/nonspanning-seventeen-four-pair-obstruction.md)、[三对](work/nonspanning-seventeen-three-pair-obstruction.md)、[二对](work/nonspanning-seventeen-two-pair-obstruction.md) 及 [零对](work/nonspanning-seventeen-zero-pair-obstruction.md) 逐一被排除。非 beta 的 [四坏 lift 入口](work/nonspanning-seventeen-boundary.md) 则被 [共同两点投影域与八圈焦点路径](work/nonspanning-seventeen-nonbeta-obstruction.md) 排除：特殊焦点强迫的两个实际外块在共同域上互补，四坏 lift 预算保留的路径却使同一处的部分图相同。这里加强的是非张成界，统一十七点界、全局二十九 alpha 点界均未改变。
+非张成十七焦点的两个五维分支先前已经全部排除。beta 入口的完整缺点对数归约为 0、2、3、4，随后 [四对](work/nonspanning-seventeen-four-pair-obstruction.md)、[三对](work/nonspanning-seventeen-three-pair-obstruction.md)、[二对](work/nonspanning-seventeen-two-pair-obstruction.md) 及 [零对](work/nonspanning-seventeen-zero-pair-obstruction.md) 逐一被排除。非 beta 的 [四坏 lift 入口](work/nonspanning-seventeen-boundary.md) 则被 [共同两点投影域与八圈焦点路径](work/nonspanning-seventeen-nonbeta-obstruction.md) 排除：特殊焦点强迫的两个实际外块在共同域上互补，四坏 lift 预算保留的路径却使同一处的部分图相同。这些历史结果给出非张成十六点界，并为现在的统一十六点界提供输入。
 
 二对的历史归约先由 [外星饱和矛盾](work/nonspanning-seventeen-two-pair-boundary.md) 迫三个无缺点方向组成各向同性线、实际非各向同性外块至少五个，再由 [零线与截线容量](work/nonspanning-seventeen-two-pair-zero-line.md) 迫零线不属于内部 spread，并得到六个非各向同性外块的必要重数形态。最终 [实际拼接矛盾](work/nonspanning-seventeen-two-pair-obstruction.md) 只需四满线星与六条剩余商线的环：两个完整缺点对无法遮住所有环边，三个焦点投影的共同点使部分外点图同时相同与互补。后一步不依赖六块重数，也没有把必要形态当成实际构造。
 
-由 [alpha 分布恒等式](work/alpha-focal-distribution.md) 与新统一十七点界，beta flat 总数至多 **719**，至少 **1948** 个五维空间为 non-beta。若 alpha 集不张成整个七维空间，其大小也至多十七。记 alpha 总数为 \(M\)，中心为 non-alpha 点的 beta flat 数至多 \(719-21M\)；这是新局部界与已有分布恒等式的直接推论。
+由 [alpha 分布恒等式](work/alpha-focal-distribution.md) 与统一十六点界，beta flat 总数至多 **676**，至少 **1991** 个五维空间为 non-beta。整数总数先给上界 677；超平面法向的向量和恒等式排除只有一个焦点亏量的取等情形，得到 676。若 alpha 集不张成整个七维空间，其大小至多十六。记 alpha 总数为 \(M\)，中心为 non-alpha 点的 beta 数为 \(B_{\mathrm{na}}=B-21M\le676-21M\)。若 \(M=28\)，则 \(588\le B\le676\)、\(0\le B_{\mathrm{na}}\le88\)，至少 **11 个 non-alpha 点在每个包含它的六维截面中都不是焦点**；这不是矛盾，也未假定每个 non-alpha 点都曾成为焦点，见 [新的分布证明](work/alpha-sixteen-bound.md#二十八-alpha-点的必要分布)。
 
-若实际设计有 **29 个 alpha 点**，则至少 **126 个超平面**的 alpha 交集张成该超平面；中心为 non-alpha 点的 beta flat 至多含九个 alpha 点，九点时其三个包含超平面的 alpha 交数必为 \((15,16,16)\)。另一个独立的等号条件是：beta flat 总数若为 **719**，则恰有一个超平面有十五焦点，其余 126 个均有十七焦点；这一条不需要假定 \(M=29\)。这些条件没有排除二十九 alpha 点或拼成全局交替型，见 [二十九点设计边界](work/alpha-twenty-nine-boundary.md)。
+旧的 \(M=29\) 反设曾迫至少 126 个超平面的 alpha 交集张成该超平面，并限制 non-alpha 中心的 beta 至多含九个 alpha 点，九点时上方交数为 \((15,16,16)\)。旧 \(B=719\) 反设另迫一个十五焦点截面及 126 个十七焦点截面。这些 [历史等号条件](work/alpha-twenty-nine-boundary.md) 保留原推导；现在 \(M=29\) 和 \(B=719\) 均已由新的上界排除。
 
-仍假设实际设计有 29 个 alpha 点。五维空间 \(W\) 若含至少六个 alpha 点，经过它的三个超平面都有唯一局部交替型，三个限制型在 \(W\) 上的和为零；含至少八个时，限制型及其两两差都秩四，三个根点全同或线性无关。含至少九个时，根点必须全同，但只有公共根实际为相关截面的焦点时，才能据此认定 \(W\) 为 beta。八点且根点独立时，三个根点张成的三维空间 \(J\) 必是实际内部块，恰含四个 alpha 点，\(W\) 的其余四个内部块各含一个。一个仅有五维形式与五块的 \(2+2+0\) 根点分配见证说明这种分配本身不矛盾，其中八点只是标记点，未实现为全局 alpha 点。见 [三超平面限制型](work/alpha-hyperplane-pencil.md) 与 [独立根点的八点边界](work/alpha-pencil-radical-boundary.md)。
+在旧 \(M=29\) 反设下，五维空间 \(W\) 含至少六个 alpha 点时，上方三个局部交替型限制到 \(W\) 后的和为零；含至少八个时，三个秩四限制型的根全同或线性无关。独立根只允许八点，并迫根张成的三维空间成为实际块，内含四个 alpha 点，其余四个内部块各含一个；至少九点时根必须全同。一个 \(2+2+0\) 根分配见证只有五维形式、五块及八个标记点。见 [三超平面限制型](work/alpha-hyperplane-pencil.md) 与 [独立根点边界](work/alpha-pencil-radical-boundary.md)。这些是已排除反设的历史结构，没有被移用于当前 \(M=28\) 情形。
 
-同一 \(M=29\) 假设下，\(W\) 含九至十一个 alpha 点时，记其 alpha 点数为 \(n\)。共同根 \(r\) 的四维商空间恰有五条共同各向同性线，组成 spread。任一非根 alpha 点都强迫其三维原像成为实际内部块；原 non-beta 归约给出选中数 \(k\le4\)、\(n\le5k\)。[共同根稿](work/alpha-pencil-common-radical.md) 的十一标记点见证只满足这层五维条件，没有实现为真实 alpha 点或完整截面。真实 \(n=11\) non-beta 情形另由 [共同根星](work/alpha-pencil-saturated-star.md) 迫三个饱和截面均有 \(z_i\ge2(5-k)>0\)，与十七焦点时的 \(z_i=0\) 矛盾。因此真实 \(M=29\) 时，**每个 non-beta 五维空间至多含十个 alpha 点**，见 [完整根结论及其应用](work/spanning-seventeen-focal-radical.md)。
+旧 \(M=29\) 且五维 \(W\) 含九至十一 alpha 点的分析，还给出共同根商空间的五线 spread 与实际原像块。十一点 non-beta 入口由 [共同根星](work/alpha-pencil-saturated-star.md) 的 \(z_i\ge2(5-k)>0\) 和当时十七焦点的 [根结论](work/spanning-seventeen-focal-radical.md) \(z_i=0\) 排除。[十一标记点见证](work/alpha-pencil-common-radical.md) 只满足五维局部条件，没有实现为真实 alpha 点或完整截面；这一历史范围仍保持区分。
 
-结合一般点集的十一点截面定理，真实 \(M=29\) 时**必有含十一 alpha 点的 beta 五维空间**，其中心 \(r\) 也是全局 alpha 点。三个包含超平面都恰有十七个 alpha 点，等于各自全部焦点。进一步，[十一点 beta 入口](work/alpha-twenty-nine-beta-eleven.md) 证明：仅在 \(M=29\) 条件下，每个实际三维块至多含五个 alpha 点；beta 的五个实际内部块全部对三个局部型各向同性，其商线恰为共同五线 spread，\(r\) 在三个截面中都是完整各向同性星点。五块各自除 \(r\) 外的 alpha 点数 \(s_j\) 满足 **\(0\le s_j\le4\)、\(\sum_j s_j=10\)**。实际块的五点界通过一个十七 alpha 点饱和超平面使用局部六焦点闭包，没有断言一般的六个全局 alpha 点闭包。这个五块全部共同的 beta 入口仍未排除，尚未得到真实 \(M=29\) 配置。
+同一旧反设继而曾迫存在十一 alpha 点 beta 空间，其中心为 alpha，五个实际内部块全部是三截面的共同各向同性块，中心在三截面中均为完整星；五块私有 alpha 占数各在零至四之间且总和十。[该 beta 入口稿](work/alpha-twenty-nine-beta-eleven.md) 的实际块五点界严格使用 \(M=29\) 下的十七 alpha 点饱和截面。现在整个 \(M=29\) 分支已由统一十六点界及一般点集定理排除；最新证明不依赖独立闭合这套 beta 兼容关系，也不把其必要形态移用于 \(M=28\)。
 
 已有一个逐线验证的 **314-block packing**，尚余 469 条线未覆盖。其所属的完整八换十四交换族最大值恰为 314，见 [显式构造与局部交换](work/construction-route.md)。另外已完成精确覆盖验证器、空四维空间的等价极值表述、无对称假设的仿射陪集扩张形式及两个局部辛空间极值问题。原显式 C9 超平面候选的改进编码经 600 秒搜索仍返回 UNKNOWN，见 [仿射编码比较](work/affine-search.md)。
 
@@ -120,14 +120,15 @@
 | [work/global-alpha-bound.md](work/global-alpha-bound.md) | 张成截面的焦点至多 19、全局 alpha 至多 35 |
 | [work/spanning-refinement.md](work/spanning-refinement.md) | 纯理论排除十九点等号，张成焦点至多 18 |
 | [work/alpha-code-refinement.md](work/alpha-code-refinement.md) | residual 与重量矩排除 33/34 列，alpha 至多 32 |
-| [work/alpha-seventeen-bound.md](work/alpha-seventeen-bound.md) | 十七点截面条件给出锐点集界29，设计alpha至多29、non-alpha至少98 |
+| [work/alpha-seventeen-bound.md](work/alpha-seventeen-bound.md) | 历史H≤17条件的点集锐界29；旧设计29/98界由后稿加强为28/99 |
+| [work/alpha-sixteen-bound.md](work/alpha-sixteen-bound.md) | 当前H≤16点集锐界28；U16下alpha≤28、beta≤676，M28至少11个non-alpha点从不成为焦点 |
 | [work/alpha-twenty-nine-minimum-circuit.md](work/alpha-twenty-nine-minimum-circuit.md) | 无五维十一点截面反设下的历史归约：最小字必有25/26支撑五元circuit；两型均由后稿排除 |
 | [work/alpha-twenty-nine-twenty-five-obstruction.md](work/alpha-twenty-nine-twenty-five-obstruction.md) | 全码张量、列纤维与七点图排除25支撑型；本篇历史阶段仅留26型 |
-| [work/alpha-twenty-nine-eleven-section.md](work/alpha-twenty-nine-eleven-section.md) | 排除26支撑型；任意29点且每超平面至多17点，必有五维恰11点；真实M29必有11-alpha beta |
-| [work/alpha-twenty-nine-beta-eleven.md](work/alpha-twenty-nine-beta-eleven.md) | 仅M29时实际块至多5alpha；11-alpha beta五块全为共同ISO spread，中心三截面完整星，私有占数0至4且和10 |
-| [work/alpha-twenty-nine-boundary.md](work/alpha-twenty-nine-boundary.md) | M=29时至少126个alpha交集张成；B=719时唯一十五焦点截面、其余均十七 |
-| [work/alpha-hyperplane-pencil.md](work/alpha-hyperplane-pencil.md) | M=29且五维空间含至少6个alpha时三限制型和为零；至少8个时根全同或独立 |
-| [work/alpha-pencil-radical-boundary.md](work/alpha-pencil-radical-boundary.md) | M=29且五维空间至少8个alpha时，独立根迫8点及实际公共块；至少9个迫根全同 |
+| [work/alpha-twenty-nine-eleven-section.md](work/alpha-twenty-nine-eleven-section.md) | 仍有效的一般定理：29点且每H≤17必有五维恰11点；设计M29应用属已排除历史分支 |
+| [work/alpha-twenty-nine-beta-eleven.md](work/alpha-twenty-nine-beta-eleven.md) | 旧M29反设的实际块五点界与十一点beta共同spread结构；不移用于M28 |
+| [work/alpha-twenty-nine-boundary.md](work/alpha-twenty-nine-boundary.md) | 已排除的M29与B719反设之历史取等结构 |
+| [work/alpha-hyperplane-pencil.md](work/alpha-hyperplane-pencil.md) | 旧M29反设下三限制型和为零及根全同或独立的历史归约 |
+| [work/alpha-pencil-radical-boundary.md](work/alpha-pencil-radical-boundary.md) | 旧M29独立根迫八点实际公共块、至少九点根全同的历史归约 |
 | [work/alpha-pencil-common-radical.md](work/alpha-pencil-common-radical.md) | 共同五线spread与实际原像块的历史归约；十一标记点只为五维局部见证，nonbeta真实十一点已由后稿排除 |
 | [work/alpha-pencil-saturated-star.md](work/alpha-pencil-saturated-star.md) | M29、nonbeta十一点反设下的真实根点星及z_i≥2(5−k)，结合后稿z_i=0排除此入口 |
 | [work/nonspanning-focus.md](work/nonspanning-focus.md) | 非张成焦点至多 25、统一非焦点至少 38 |
@@ -138,7 +139,7 @@
 | [work/nonspanning-nineteen.md](work/nonspanning-nineteen.md) | 排除最后十九焦点beta支型，统一焦点至多18、非焦点至少45 |
 | [work/nonspanning-eighteen.md](work/nonspanning-eighteen.md) | 十八焦点的非beta与缺点对归约，只剩三个完整缺点对的beta支型 |
 | [work/nonspanning-eighteen-residue.md](work/nonspanning-eighteen-residue.md) | 排除最后十八焦点beta支型，非张成焦点至多17 |
-| [work/spanning-eighteen.md](work/spanning-eighteen.md) | 排除张成十八焦点，合并得统一焦点至多17、非焦点至少46 |
+| [work/spanning-eighteen.md](work/spanning-eighteen.md) | 排除张成十八焦点，得到历史统一17/46界，为后续十七点排除提供输入 |
 | [work/spanning-seventeen-boundary.md](work/spanning-seventeen-boundary.md) | 历史三十块边界；张成十七焦点时例外非焦点至多两个且正交 |
 | [work/spanning-seventeen-two-star-obstruction.md](work/spanning-seventeen-two-star-obstruction.md) | 十五块奇偶矩与两星矩阵条件排除b=30、f=2；其余完整星数由后稿处理 |
 | [work/spanning-seventeen-three-star-obstruction.md](work/spanning-seventeen-three-star-obstruction.md) | 完整星几何与二阶矩排除b=30、f≥3；合并两星稿得历史b≤29、a≥16 |
@@ -146,8 +147,11 @@
 | [work/nonfocal-radical-dual-balance.md](work/nonfocal-radical-dual-balance.md) | 相容非退化型下非焦点根块与其正交补逐点整数等关联；z≠1,3，z=2时两实际块互补 |
 | [work/nonfocal-radical-four-block-witness.md](work/nonfocal-radical-four-block-witness.md) | 26点28关联的四块partial packing满足对偶平衡且无互补对；不是完整截面的z=4 |
 | [work/spanning-seventeen-twenty-eight-star-boundary.md](work/spanning-seventeen-twenty-eight-star-boundary.md) | 排除b=28的f≥4分支，只留f=3、t=z=0；完整排除另见后稿 |
-| [work/spanning-seventeen-focal-radical.md](work/spanning-seventeen-focal-radical.md) | 任意十七焦点的NI块根全为焦点，z=0、b为偶数；真实M29的nonbeta五维空间至多10alpha |
-| [work/spanning-seventeen-twenty-eight-obstruction.md](work/spanning-seventeen-twenty-eight-obstruction.md) | 独立排除b=28剩余三完整星分支；最后结合一般偶数性得最新b≤26、a≥19 |
+| [work/spanning-seventeen-focal-radical.md](work/spanning-seventeen-focal-radical.md) | 十七焦点反设的z=0与偶数性；旧M29 nonbeta十一点排除，均属历史链 |
+| [work/spanning-seventeen-twenty-eight-obstruction.md](work/spanning-seventeen-twenty-eight-obstruction.md) | 排除b=28剩余三完整星分支，得到历史b≤26、a≥19 |
+| [work/spanning-seventeen-four-star-boundary.md](work/spanning-seventeen-four-star-boundary.md) | 排五至七星，十七焦点反设只留f4、t=z=0、a19、b26及两个中心入口 |
+| [work/spanning-seventeen-selected-centre-obstruction.md](work/spanning-seventeen-selected-centre-obstruction.md) | 实际三星同时规范及焦点容量13≤11，排除已选中心含线四星入口 |
+| [work/spanning-seventeen-affine-obstruction.md](work/spanning-seventeen-affine-obstruction.md) | 强迫第七真实线拥有者与71>58排最后仿射入口；统一焦点≤16、non-alpha局部≥47全局≥99 |
 | [work/nonspanning-seventeen-boundary.md](work/nonspanning-seventeen-boundary.md) | 非张成十七点的非beta四坏lift与beta缺点对数历史归约；两分支现均由后稿排除 |
 | [work/nonspanning-seventeen-four-pair.md](work/nonspanning-seventeen-four-pair.md) | 四对分支的16个必要方向集合压为4个，不是配置或同构类计数 |
 | [work/nonspanning-seventeen-four-pair-obstruction.md](work/nonspanning-seventeen-four-pair-obstruction.md) | 满线极化与三截线图排除四对；三对另由后稿排除 |
@@ -157,7 +161,7 @@
 | [work/nonspanning-seventeen-two-pair-zero-line.md](work/nonspanning-seventeen-two-pair-zero-line.md) | 历史必要形态：零线非内部、四满六三截线、六个NI外块；不视为实际构造 |
 | [work/nonspanning-seventeen-two-pair-obstruction.md](work/nonspanning-seventeen-two-pair-obstruction.md) | 四满星与六环的三个焦点投影矛盾排除整个二对分支 |
 | [work/nonspanning-seventeen-zero-pair-obstruction.md](work/nonspanning-seventeen-zero-pair-obstruction.md) | 五圈四法向量的焦点图矛盾排除零对，合并排除非张成十七焦点beta全部分支 |
-| [work/nonspanning-seventeen-nonbeta-obstruction.md](work/nonspanning-seventeen-nonbeta-obstruction.md) | 共同两点域与四坏lift八圈矛盾排除非beta；合并得非张成焦点至多16、十七焦点必张成 |
+| [work/nonspanning-seventeen-nonbeta-obstruction.md](work/nonspanning-seventeen-nonbeta-obstruction.md) | 共同两点域与四坏lift八圈矛盾给非张成焦点≤16；十七点张成归约为历史输入 |
 | [work/alpha-focal-distribution.md](work/alpha-focal-distribution.md) | alpha与beta的通用关联恒等式及保留旧局部界的历史数量表 |
 | [work/alpha-projection.md](work/alpha-projection.md) | 固定 star 的完整行列式投影族不可提升，含 DRAT |
 | [work/projection-mix.md](work/projection-mix.md) | 明确混合四重覆盖及其提升否定证书 |
