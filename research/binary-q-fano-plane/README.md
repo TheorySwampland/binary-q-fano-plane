@@ -26,7 +26,15 @@
 
 新的 [二十八点截面边界](work/alpha-twenty-eight-boundary.md) 从 \(M=28\) 和每个超平面至多十六点重新推导：任意不张成所在空间的 alpha 交集至多四点，至少 **126 个**超平面的 alpha 交集张成；三、四、五维空间分别至多含五、七、十个 alpha 点。必有十六 alpha 点超平面，**每个这样的超平面都含一个五维十 alpha 点截面**，每个五维十点截面上方的三个超平面又都恰含十六点。最后的存在结论由残余码及 Hamming 球障碍直接证明，对一般二十八点集也成立；尚不判定这个五维空间是否为 beta。
 
-在真实 \(M=28\) 设计中，饱和超平面的全部焦点正是其十六个 alpha 点，相容交替型唯一且非退化。non-alpha 中心的 beta 空间至多含八个 alpha 点，取等时上方 alpha 交数为 \((14,15,15)\)。任一五维空间含至少五个 alpha 点时，上方三个局部交替型的限制之和为零；含至少八个时，三个限制型及其两两差都秩四，三个根全同或线性无关。根点尚未被认定为 alpha 点、焦点或 beta 中心；这些新前提下的必要条件没有排除 \(M=28\)。
+在真实 \(M=28\) 设计中，饱和超平面的全部焦点正是其十六个 alpha 点，相容交替型唯一且非退化。non-alpha 中心的 beta 空间至多含八个 alpha 点，取等时上方 alpha 交数为 \((14,15,15)\)。任一五维空间含至少五个 alpha 点时，上方三个局部交替型的限制之和为零；含至少八个时，三个限制型及其两两差都秩四，三个根全同或线性无关。下面的十点结论进一步关闭其独立根分支；这些必要条件仍未排除 \(M=28\)。
+
+对每个五维十 alpha 点截面 \(W\)，[共同 spread 证明](work/alpha-twenty-eight-common-spread.md) 重新用真实内部块计数排除独立根，故三限制型必有共同根点 \(r\)。四维商空间有五条共同各向同性线。\(W\) 为 beta 当且仅当 \(r\) 是 alpha 点，此时五个共同原像全部是实际块，\(r\) 在上方三个截面中都是完整各向同性星点，五组非根 alpha 占数各至多四、总和九。若 \(W\) 非 beta，实际共同原像数只能为 **\(k=2,3,4\)**。二原像各含五个 alpha 点，恰有四个内部块过 \(r\)；三、四原像入口才分别恰有三、四个内部块过 \(r\)，并使每个上方截面的非焦点根块数 \(z_i\) 至少为四、二。十七焦点专属的 \(z_i=0\) 不能用于这些十六焦点截面。
+
+[五焦点各向同性块定理](work/five-focal-isotropic-block.md) 明确另要求十六焦点张成截面、每个五维空间至多含十焦点、每个三维空间至多含五焦点；这些前提适用于真实 \(M=28\) 的饱和截面。包含单个实际五焦点各向同性块的七个五维空间，焦点交数恰为一个八、六个十；七个非零商纤维的焦点占数为三个一、四个二。其内部没有非各向同性块度四的焦点，整个截面这类焦点数 \(\tau\le2\)。若两个这样的实际块交于非焦点 \(r\)，则加强为 **\(\tau=0\)**，且全部十六焦点的向量和属于 \(\{0,r\}\)。
+
+在上述 non-beta、\(k=2\) 入口，[二共同块对偶平衡](work/alpha-twenty-eight-two-block-balance.md) 证明两个额外过根内部块的三截面非各向同性数，重排后恰为 **\((2,1,1)\)**，并使非焦点根块数满足 **\((z_1,z_2,z_3)\ge(4,5,5)\)**。第一截面若 \(z_1=4\)，这四个实际块必须组成两对互为正交补的块。五焦点双块定理还给三处 \(\tau_i=0\)，完整各向同性星点数 \(f_i\le5\)，因此各向同性块数至多 \((19,18,18)\)、非各向同性块数至少 \((26,27,27)\)。全局 alpha 向量和 \(\sigma_X\) 必属于 \(\{0,r\}\)；若它非零，所有二共同块截面的根都等于 \(\sigma_X\)，但没有据此约束其他十点截面的根。这些是新的必要条件，二共同块入口仍未排除。
+
+[十点截面覆盖定理](work/alpha-twenty-eight-ten-section-cover.md) 对每个超平面至多含十六点的一般二十八点集另证明：全部五维十点截面覆盖点集外的每个非零点，且至少有六个；真实 \(M=28\) 时即覆盖全部 **99 个 non-alpha 点**。全体十点截面的共同交，恰为全部重量十二评价泛函的张成空间之湮灭子。前述双偶码与非偶码实例分别使共同交为 \(\{0\}\) 和 \(\langle(1,0)\rangle\)，所以一般点集条件不能强迫共同非零点。这是所有十点截面的集合交，与每个固定十点截面内的三型共同根不同；两个一般实例都没有实现为真实 alpha 集。
 
 旧的 \(M=29\) 反设曾迫至少 126 个超平面的 alpha 交集张成该超平面，并限制 non-alpha 中心的 beta 至多含九个 alpha 点，九点时上方交数为 \((15,16,16)\)。旧 \(B=719\) 反设另迫一个十五焦点截面及 126 个十七焦点截面。这些 [历史等号条件](work/alpha-twenty-nine-boundary.md) 保留原推导；现在 \(M=29\) 和 \(B=719\) 均已由新的上界排除。
 
@@ -135,6 +143,10 @@
 | [work/alpha-twenty-eight-no-empty-hyperplane.md](work/alpha-twenty-eight-no-empty-hyperplane.md) | 无空超平面的28点双偶码见证，谱12^66、16^55、20^6；不是实际alpha集 |
 | [work/alpha-twenty-eight-odd-code.md](work/alpha-twenty-eight-odd-code.md) | 非偶projective [28,7,12]码及无空超平面点集；否定由点集界推出偶性的猜测 |
 | [work/alpha-twenty-eight-boundary.md](work/alpha-twenty-eight-boundary.md) | M28截面与三型必要条件；每个H16含五维W10、其上方三H全16，未判beta/未排M28 |
+| [work/alpha-twenty-eight-common-spread.md](work/alpha-twenty-eight-common-spread.md) | 每个真实W10三型共根；beta五共同原像全实际，non-beta仍留k2/3/4 |
+| [work/five-focal-isotropic-block.md](work/five-focal-isotropic-block.md) | 明确五维≤10、三维≤5前提下五焦点ISO块的8/10交数；双块交非焦点迫τ=0 |
+| [work/alpha-twenty-eight-two-block-balance.md](work/alpha-twenty-eight-two-block-balance.md) | 真实M28的k2入口：NI签名(2,1,1)、z≥(4,5,5)、块数界及非零全局向量和固定根 |
+| [work/alpha-twenty-eight-ten-section-cover.md](work/alpha-twenty-eight-ten-section-cover.md) | 全部W10覆盖99个集外点且至少6个；共同交的最小字湮灭子表述及零/一维实例 |
 | [work/alpha-twenty-nine-minimum-circuit.md](work/alpha-twenty-nine-minimum-circuit.md) | 无五维十一点截面反设下的历史归约：最小字必有25/26支撑五元circuit；两型均由后稿排除 |
 | [work/alpha-twenty-nine-twenty-five-obstruction.md](work/alpha-twenty-nine-twenty-five-obstruction.md) | 全码张量、列纤维与七点图排除25支撑型；本篇历史阶段仅留26型 |
 | [work/alpha-twenty-nine-eleven-section.md](work/alpha-twenty-nine-eleven-section.md) | 仍有效的一般定理：29点且每H≤17必有五维恰11点；设计M29应用属已排除历史分支 |
