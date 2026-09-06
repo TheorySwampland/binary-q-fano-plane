@@ -1,0 +1,55 @@
+{
+  "all_reaped_children_peak_rss_bytes": 53280768,
+  "all_six_adapter_settings_restored": true,
+  "child_cpu_seconds_including_ps_samples": 0.05474899999999999,
+  "command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion-solve.drat",
+    "-t",
+    "10"
+  ],
+  "elapsed_seconds": 0.074,
+  "external_stop_seconds": 14,
+  "finished_utc": "2026-09-05T23:49:17.249757+00:00",
+  "largest_sampled_proof_bytes": 0,
+  "log_sha256": "c4d0883e2d3057d86fbfdbd4528440ea05770f2c770132b0d27e2caf2e945a45",
+  "memory_limit_bytes": 400000000,
+  "memory_measurement_note": "Sampled combined RSS is not an exact peak. Sum of self and all-reaped-child high-water marks is a conservative bound; in the checker stage the child maximum also includes the earlier solver and all ps samples.",
+  "memory_stop_bytes": 380000000,
+  "native_state_retained": false,
+  "outer_limit_seconds": 15,
+  "peak_combined_rss_bytes": 43139072,
+  "process_group": 12448,
+  "process_usage": [
+    {
+      "cpu_percent": 14.1,
+      "pid": 12443,
+      "rss_bytes": 34406400
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 12448,
+      "rss_bytes": 8732672
+    }
+  ],
+  "proof_limit_triggered": false,
+  "return_code": 0,
+  "shared_memory_constants_and_sampler_restored": true,
+  "solver_pid": 12448,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 10,
+  "stage_wall_seconds_including_monitor_setup": 0.0747772500035353,
+  "started_utc": "2026-09-05T23:49:17.175716+00:00",
+  "statistics": {
+    "status_lines": [
+      "s VERIFIED"
+    ]
+  },
+  "stop_reason": null,
+  "supervisor_cpu_seconds": 0.004309000000000007,
+  "supervisor_peak_rss_bytes": 34406400,
+  "supervisor_pid": 12443,
+  "supervisor_plus_child_peak_upper_bound_bytes": 87687168,
+  "updated_utc": "2026-09-05T23:49:17.189248+00:00"
+}

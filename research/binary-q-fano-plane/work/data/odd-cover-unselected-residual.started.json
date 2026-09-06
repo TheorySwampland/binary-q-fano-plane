@@ -1,0 +1,13 @@
+{
+  "cpu_budget_seconds": 1,
+  "created_utc": "2026-09-05T23:31:42.917504+00:00",
+  "early_cpu_stop_seconds": 0.7,
+  "input_sha256": {
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-coupling.json": "22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-coupling.py": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08"
+  },
+  "maximum_attempts": 1,
+  "memory_budget_bytes": 100000000,
+  "scope": "All B-disjoint blocks extending only the frozen 119-block partial configuration",
+  "source_sha256": "e0df337725dde89ef268a6b46f4027899edf04f968d04ecea5382326172d1bcb"
+}

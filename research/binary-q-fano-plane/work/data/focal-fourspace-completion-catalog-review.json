@@ -1,0 +1,61 @@
+{
+  "catalog_or_helpers_imported": false,
+  "catalog_source_sha256_recorded": "72288599ad3580c0e41a6e9286f359fa16c13afd267bd0c7b7fc79f085950446",
+  "checker_source_sha256": "6db6d8974e7c6feb279b7cbf72cc9c03781d266a0dafc4439bd6ce158737eb19",
+  "complete": true,
+  "core_block_count": 29,
+  "core_covered_lines": 203,
+  "cpu_limit_seconds": 1.0,
+  "cpu_review_guard_seconds": 0.8,
+  "cpu_seconds_total_before_write": 0.052027,
+  "edge_count": 16,
+  "forced_pair_checks_by_options": 8192,
+  "four_subsets_checked": 29120,
+  "input_bytes": 642407,
+  "input_sha256": "8a131cf39163ba5c0580d154193be10c3e9dd9cdbbe2839fcb48b76d0f54c457",
+  "legal_local_spread_options": 24,
+  "local_spread_options_checked": 128,
+  "memory_limit_bytes": 100000000,
+  "original_conflict_line_records_checked": 512,
+  "original_line_count": 651,
+  "peak_rss_bytes_before_write": 30162944,
+  "permanent_terms_checked": 24,
+  "positive_matching_count": 9,
+  "python_version": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "ryser_subsets_checked": 16,
+  "scope": "Independent finite catalog check; fixed-skeleton section counts, not GL classes or a seven-dimensional extension",
+  "solver_called": false,
+  "stage": "finished",
+  "status": "verified",
+  "wall_seconds_before_write": 0.02017129099840531,
+  "weight_matrix": [
+    [
+      0,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      0
+    ]
+  ],
+  "weighted_permanent": 144,
+  "witness_covered_lines": 315,
+  "witness_uncovered_lines": 336,
+  "witness_verified": true
+}

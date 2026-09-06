@@ -1,0 +1,62 @@
+{
+  "all_reaped_children_peak_rss_bytes": 7995392,
+  "all_six_adapter_settings_restored": true,
+  "child_cpu_seconds_including_ps_samples": 0.024005,
+  "command": [
+    "/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical",
+    "-t",
+    "10",
+    "-w",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion-solve.model",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.cnf",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion-solve.drat"
+  ],
+  "elapsed_seconds": 0.073,
+  "external_stop_seconds": 14,
+  "final_proof_bytes": 4223,
+  "finished_utc": "2026-09-05T23:49:17.162353+00:00",
+  "largest_sampled_proof_bytes": 0,
+  "log_sha256": "6858f462eaa6aea0282b957a9c2eb69ba20355020a2afaaaa3213f7bce6c1b70",
+  "memory_limit_bytes": 400000000,
+  "memory_measurement_note": "Sampled combined RSS is not an exact peak. Sum of self and all-reaped-child high-water marks is a conservative bound; in the checker stage the child maximum also includes the earlier solver and all ps samples.",
+  "memory_stop_bytes": 380000000,
+  "native_state_retained": false,
+  "outer_limit_seconds": 15,
+  "peak_combined_rss_bytes": 37158912,
+  "process_group": 12445,
+  "process_usage": [
+    {
+      "cpu_percent": 14.1,
+      "pid": 12443,
+      "rss_bytes": 34373632
+    },
+    {
+      "cpu_percent": 0.0,
+      "pid": 12445,
+      "rss_bytes": 2785280
+    }
+  ],
+  "proof_limit_triggered": false,
+  "return_code": 20,
+  "shared_memory_constants_and_sampler_restored": true,
+  "solver_pid": 12445,
+  "solver_process_reaped": true,
+  "solver_time_limit_seconds": 10,
+  "stage_wall_seconds_including_monitor_setup": 0.07389016600063769,
+  "started_utc": "2026-09-05T23:49:17.089091+00:00",
+  "statistics": {
+    "conflicts": 202,
+    "decisions": 231,
+    "fixed": 311,
+    "learned": 193,
+    "propagations": 29895,
+    "restarts": 4,
+    "status_lines": []
+  },
+  "stop_reason": null,
+  "supervisor_cpu_seconds": 0.004087999999999994,
+  "supervisor_peak_rss_bytes": 34373632,
+  "supervisor_pid": 12443,
+  "supervisor_plus_child_peak_upper_bound_bytes": 42369024,
+  "updated_utc": "2026-09-05T23:49:17.101944+00:00"
+}

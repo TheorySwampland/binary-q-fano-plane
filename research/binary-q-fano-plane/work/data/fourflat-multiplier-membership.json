@@ -1,0 +1,226 @@
+{
+  "c9_dual_lambda_orbit": [
+    1,
+    61,
+    44,
+    46,
+    41,
+    28,
+    47,
+    20,
+    48
+  ],
+  "cpu_guard_seconds": 1.85,
+  "cpu_seconds": 0.240631,
+  "dependency_sha256": {
+    "affine_multiplier.py": "ec64496d2301ede2106ac5e15cc84b5f95578478329edb130a559a0ea2467f7b",
+    "affine_obstruction.py": "2823909133c51efcab656cde5b54fc1f83b2a498ac4991bf0af0cffbd756dae9",
+    "fourflat_obstruction.py": "5caa440589a653225aebaaaf36610fa6e5b9e27d353ba745c9960ac411841320",
+    "independent_probe.py": "4c5311950cbb305c27405379117ff2f3345102b6dbd55816b4966e769e44a560"
+  },
+  "derived_relative_derivative_rank": 309,
+  "elapsed_seconds": 0.253239,
+  "evaluation_points": 2048,
+  "evaluation_rule": "Same frozen affine_multiplier.evaluate map certified injective on J by fourflat-multiplier-kernel.json",
+  "evaluation_seed": "binary-q-fano-fourflat-translation-tensor-v1",
+  "evaluation_tensor_columns": 12288,
+  "frozen_source_sha256": "593a3611ceb1c54b1e17c0eb35e4b1103e6d0c0211fd866f06cb79f06619781c",
+  "input_sha256": {
+    "affine-obstruction-closure.json": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
+    "fourflat-multiplier-kernel-project.json": "8be915efc9664f217b6476d03ac0c7735bedd190b578fe7b9dcfda14d1db5687",
+    "fourflat-multiplier-kernel.json": "4bcb7ab3e938b921df3839d4c161241959c3d025daf87b7ffef200a33910679f",
+    "fourflat-obstruction.json": "62139928b02b1789004c5c5583b9eeaecf00628c8b425a2c61a31f24463f6d1e"
+  },
+  "lambda": 1,
+  "low_component_identity_verified": true,
+  "low_component_old_source_count": 420,
+  "low_component_old_source_hex": "0x12c00d00154015410a1420441144110824904110451040348300414411441200cc011401540109422410144114402904508051045104b000034411414400000000000000000a0a20a01111111024244240444444448480484414141400c0c121014141414242109041414141050482810505050000034b4144114412c0000d154000150a4114201144441025089040451110448033004411414400d20c01015414014209241041141441042850810450510004b0034411414400000d2d00001555414120a0444411110908424111104440303048414144141212012114140141090910901414414028288280505105000000000",
+  "memory_guard_bytes": 100000000,
+  "natural_target_sha256": "27dcdce80772c3221f7c7470ddf5b8e408b7958cc6f156779986d4f0e5f0ea00",
+  "new_quadratic_rows_evaluated": 183,
+  "old_derivative_matrix_sha256": "f7f6486f15afbd2e5babd7ccda5f609645bf7b3bbaa7b2ea630d357c6efe4b21",
+  "old_derivative_rank": 1581,
+  "old_derivative_rows": 1953,
+  "old_source_coefficients_hex": "0x7fff",
+  "old_source_support": [
+    {
+      "a": 1,
+      "d": 2,
+      "row": 0
+    },
+    {
+      "a": 1,
+      "d": 4,
+      "row": 1
+    },
+    {
+      "a": 1,
+      "d": 6,
+      "row": 2
+    },
+    {
+      "a": 1,
+      "d": 8,
+      "row": 3
+    },
+    {
+      "a": 1,
+      "d": 10,
+      "row": 4
+    },
+    {
+      "a": 1,
+      "d": 12,
+      "row": 5
+    },
+    {
+      "a": 1,
+      "d": 14,
+      "row": 6
+    },
+    {
+      "a": 1,
+      "d": 16,
+      "row": 7
+    },
+    {
+      "a": 1,
+      "d": 18,
+      "row": 8
+    },
+    {
+      "a": 1,
+      "d": 20,
+      "row": 9
+    },
+    {
+      "a": 1,
+      "d": 22,
+      "row": 10
+    },
+    {
+      "a": 1,
+      "d": 24,
+      "row": 11
+    },
+    {
+      "a": 1,
+      "d": 26,
+      "row": 12
+    },
+    {
+      "a": 1,
+      "d": 28,
+      "row": 13
+    },
+    {
+      "a": 1,
+      "d": 30,
+      "row": 14
+    }
+  ],
+  "peak_rss_bytes": 49250304,
+  "phase": "certificate verified",
+  "scalar_target_new_row_indices": [
+    2,
+    5,
+    8,
+    11,
+    14,
+    17,
+    20,
+    23,
+    26,
+    29,
+    32,
+    35,
+    38,
+    41,
+    44,
+    47,
+    50,
+    53,
+    56,
+    59,
+    62,
+    65,
+    68,
+    71,
+    74,
+    77,
+    80,
+    83,
+    86,
+    89,
+    92
+  ],
+  "scope": "Original SEEDS[0] C9 section and X510 only. Exact first-derivative membership; no cubic-kernel, degree-fall, SAT, or q-Fano existence claim.",
+  "status": "member with exact old-source certificate",
+  "target_factorization_verified": true,
+  "target_in_old_derivative_space": true,
+  "target_new_row_indices": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    23,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    34,
+    35,
+    37,
+    38,
+    40,
+    41,
+    43,
+    44,
+    46,
+    47,
+    49,
+    50,
+    52,
+    53,
+    55,
+    56,
+    58,
+    59,
+    61,
+    62,
+    64,
+    65,
+    67,
+    68,
+    70,
+    71,
+    73,
+    74,
+    76,
+    77,
+    79,
+    80,
+    82,
+    83,
+    85,
+    86,
+    88,
+    89,
+    91,
+    92
+  ],
+  "timing_rule": "Process CPU and wall clock begin before major module imports and stop before final JSON serialization."
+}

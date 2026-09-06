@@ -1,0 +1,10 @@
+{
+  "cpu_budget_seconds": 1,
+  "created_utc": "2026-09-05T23:47:35.004992+00:00",
+  "early_cpu_stop_seconds": 0.7,
+  "geometric_candidate_enumeration": false,
+  "maximum_attempts": 1,
+  "memory_budget_bytes": 100000000,
+  "reviewer_source_sha256": "4a41b8041a2220df2196d319b58f20c10731f81b938087e1db28a24ad7c0a774",
+  "solver_invocations": 0
+}

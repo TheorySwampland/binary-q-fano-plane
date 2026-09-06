@@ -1,0 +1,21 @@
+{
+  "cpu_seconds": 0.190431,
+  "elapsed_seconds": 0.190497,
+  "input_and_frozen_source_bindings_verified": true,
+  "low_component_420_source_verified": true,
+  "member_record_sha256": "1ae31da72caad4560e7b3c36d78ec4cc629f6fd450a10e8d7b8961eb985141b6",
+  "natural_target_hash_verified": true,
+  "no_elimination_performed": true,
+  "old_matrix_hash_verified": true,
+  "old_matrix_sha256": "f7f6486f15afbd2e5babd7ccda5f609645bf7b3bbaa7b2ea630d357c6efe4b21",
+  "peak_rss_bytes": 36257792,
+  "positive_old_source_hex": "0x7fff",
+  "positive_source_back_substitution_verified": true,
+  "positive_source_terms": 15,
+  "prior_rank_1581_not_independently_recomputed": true,
+  "scalar_equals_all_point_Q_sum_verified": true,
+  "scalar_factorization_verified": true,
+  "scope": "Saved positive certificate and all source/matrix bindings only; no elimination or new cubic matrix.",
+  "status": "independent direct certificate verification passed",
+  "verification_source_sha256": "e37f0742da0df30b54fb48399460c19be6b6e1b87345f8cabf0c667aa887102a"
+}

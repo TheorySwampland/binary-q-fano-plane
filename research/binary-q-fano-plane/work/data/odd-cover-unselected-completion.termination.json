@@ -1,0 +1,23 @@
+{
+  "record_type": "Root's independent post-run process-query transcription",
+  "observed_utc": "2026-09-05T23:49:50Z",
+  "command": [
+    "/bin/ps",
+    "-p",
+    "12443,12445,12448",
+    "-o",
+    "pid=,ppid=,pgid=,stat=,comm="
+  ],
+  "exit_code": 1,
+  "output": "",
+  "queried_pid": {
+    "supervisor": 12443,
+    "solver": 12445,
+    "checker": 12448
+  },
+  "matching_process_count": 0,
+  "interpretation": "No matching process for any of the three queried PIDs at the recorded post-run observation",
+  "query_performed_by": "Root",
+  "reviewer_repeated_process_query": false,
+  "solver_or_checker_reexecuted": false
+}

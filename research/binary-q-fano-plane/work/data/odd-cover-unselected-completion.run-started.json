@@ -1,0 +1,18 @@
+{
+  "checker_invocations": 0,
+  "checker_stage_attempts": 0,
+  "complete_381_block_design_claimed": false,
+  "config": {
+    "bytes": 11295,
+    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.run-config.json",
+    "sha256": "f1999963f00498ecb458e60b51a390e5f4020ba6d0a8ce212196fbf188676d58"
+  },
+  "fixed_seed_nonextendible": false,
+  "odd_cover_383_verified": false,
+  "packing_369_verified": false,
+  "scope": "Completion of only the frozen 119-block partial odd cover; no imposed symmetry",
+  "solver_invocations": 0,
+  "solver_stage_attempts": 0,
+  "started_utc": "2026-09-05T23:49:17.088675+00:00",
+  "status": "Starting the authorized single attempt"
+}
