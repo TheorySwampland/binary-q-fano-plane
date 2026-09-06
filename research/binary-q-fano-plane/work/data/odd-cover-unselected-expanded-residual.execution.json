@@ -1,0 +1,28 @@
+{
+  "command": "env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd-cover-unselected-expanded-residual.py --prepare",
+  "invocations": 1,
+  "tool_chunk_id": "296aed",
+  "exit_code": 0,
+  "tool_wall_time_seconds": 0.137651541,
+  "source_path": "research/binary-q-fano-plane/work/odd-cover-unselected-expanded-residual.py",
+  "source_sha256": "1d269e3a53cc0371c4532eca632bfac6ada5bf535bed25cd8e6c7942cdc66b95",
+  "claim_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-residual.started.json",
+  "claim_sha256": "0ccc688f7a3096a0ca2b40c2b42dbb18ef30cb6db63a1c5bfd56cc32ba2b15da",
+  "result_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-residual.json",
+  "result_sha256": "1c9dcfed2c9f93746bbc3c25067460eec745fca888cf7e5c60950e62ed6f11b3",
+  "source_mutated_after_run": false,
+  "stdout_json": {
+    "class_complete": {
+      "1": true,
+      "2": true
+    },
+    "complete": true,
+    "exit_code": 0,
+    "measurement_scope": "Total process CPU includes imports, inputs, both independent catalogs, both geometry writes, final input/source/output hashes, report write and report hash; excludes this footer serialization and printing",
+    "outcome": "PREPARED both complete residual models; zero-row candidates or undecided status are recorded separately",
+    "peak_rss_bytes_after_report_write_and_hash": 41123840,
+    "result_sha256": "1c9dcfed2c9f93746bbc3c25067460eec745fca888cf7e5c60950e62ed6f11b3",
+    "total_process_cpu_seconds_after_report_write_and_hash": 0.201519,
+    "within_budget": true
+  }
+}
