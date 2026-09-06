@@ -82,6 +82,10 @@
 
 [任意五线族的扩张](work/affine-five-line-extension.md) 已覆盖余下分支，证明五维二元空间中任意五条两两零交的二维空间，都能补成六维二十一线 spread。在没有三商线共四维的情形，对十个基准线对作整数标记计数，总能选到允许三次换边构造的一对，无须假定重量八法向形成子空间。因此任意正则四十五块截面的每个固定非零 \(d\)，其十六个残余方向都能选取仿射陪集并分割六十四点。所有孤立 \(U\) 与固定 \(d\) 局部问题虽各自可解，它们能否同时来自每条残余方向唯一的共同陪集，仍未解决。
 
+[局部分割的平移粘合](work/affine-translation-gluing.md) 把固定六十三份局部分割后的协调问题精确化为二元线性方程 \(\Phi(t)=\delta\)：每点平移有五个有效位，总计 **315 位**，齐次核恰为六维共同平移，系数秩为 **309**。若相容，恰有 **64 份共同陪集选择**，全部只差一个共同平移。能否在各点局部分割的平移轨道之间选到使 \(\delta\in\operatorname{im}\Phi\) 的组合，仍未证明。
+
+[单字符均衡的边界](work/affine-single-character-balance.md) 则保留另一个未决整数问题：固定五维超平面中的八十条残余线能否逐点等度地分成四十加四十。已证欧拉交替总能均分一个六十四边外图的十六个外点，零点取零的二次层也无新增奇偶障碍；内部十五点的协调、完整高次左核所需的回路方向关系生成性质，以及八十线整数均分均未闭合。这些局部边界不改变跨轨道共同陪集选择的主缺口。
+
 另已完整分类保留九阶线性变换的正则截面：在线性等价下恰有 **18 类**，全部无焦点，见 [分类与明确代表](work/section-diversity.md)。这一对称性只用于截面分类，没有要求七维扩张保持它；分类也没有覆盖一般截面。
 
 四维截面 Fourier 的二次层另增加 274 个独立二次方向，使联合秩达到 1574，但仍未产生线性或常数矛盾，见 [四次来源与独立验证](work/fourflat-obstruction.md)。十八类截面的两套线性系统也全部相容，见 [逐例筛选](work/section-parity.md)。
@@ -328,6 +332,8 @@
 | [work/affine-twenty-direction-local-extension.md](work/affine-twenty-direction-local-extension.md) | 任意 20 方向的四乘五着色；所有 \(c_U=0\) 孤立四维局部可补成 65 块 packing，故全部孤立 \(U\) 分别可行，跨 \(U\) 未解 |
 | [work/affine-point-spread-extension.md](work/affine-point-spread-extension.md) | 固定 45 块自然 LP 均匀可行；至少三商线共四维的 spread 构造、不共三线的谱与法向捷径反例 |
 | [work/affine-five-line-extension.md](work/affine-five-line-extension.md) | 任意五条零交商线可补 21 线 spread；任意固定 \(d\) 的 16 残余平面可分割 \(H\)，跨 \(d\) 共享陪集未解 |
+| [work/affine-translation-gluing.md](work/affine-translation-gluing.md) | 固定局部轨道的平移粘合：315 有效位、核 6、秩 309；相容时恰 64 份粘合，轨道选择未解 |
+| [work/affine-single-character-balance.md](work/affine-single-character-balance.md) | 单字符外十六点欧拉均分与二次奇偶边界；完整八十线整数均分和回路关系生成未解 |
 | [work/symplectic-packing.md](work/symplectic-packing.md) | 局部极值 36、含完整星时 33，含实例与 DRAT |
 | [input/README.md](input/README.md) | 输入版本与来源边界 |
 
