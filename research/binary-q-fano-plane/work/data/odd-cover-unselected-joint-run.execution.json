@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scope": "all_completions_of_fixed_21_eta_zero",
+  "command": "env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd-cover-unselected-joint-run.py --run-prepared",
+  "invocations": 1,
+  "tool_chunk_id": "eedeec",
+  "actual_exit_code": 2,
+  "tool_wall_seconds": 14.4535625,
+  "source": "odd-cover-unselected-joint-run.py",
+  "source_sha256": "20704c52aacadb9f5ba572b151df9167d45d7064733560b85eb334b0198d296d",
+  "config": "odd-cover-unselected-joint-run.config.json",
+  "config_sha256": "51c277c4e6f6c9f74973c1ff11bfe18de5e4dc42a100b117e2479e27e1e0db9e",
+  "preparation": "odd-cover-unselected-joint-run-preparation.md",
+  "preparation_sha256": "4a95518eb5bd2b67fa032ea5048f8701f870b68e820e7c8dcb9af7707dacd847",
+  "claim": "data/odd-cover-unselected-joint-run.started.json",
+  "claim_sha256": "970784db672522191aa3f6ddd5841a390654d4062ba053e5abb75b6a02536f83",
+  "result": "data/odd-cover-unselected-joint-run.json",
+  "result_sha256": "df627e2da05a42b191cee9aa76ec12cf09700c1de8de75be580433eba1d2aa1f",
+  "source_mutated_after_run": false,
+  "solver_invocations": 1,
+  "drat_invocations": 0,
+  "status": "UNKNOWN",
+  "mathematical_success_accepted": false,
+  "attempt_finished": true,
+  "all_children_reaped": true,
+  "artifact": {
+    "claim": {
+      "bytes": 5489,
+      "path": "data/odd-cover-unselected-joint-run.started.json",
+      "sha256": "970784db672522191aa3f6ddd5841a390654d4062ba053e5abb75b6a02536f83"
+    },
+    "model": {
+      "bytes": 10,
+      "path": "data/odd-cover-unselected-joint-run.model",
+      "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
+    },
+    "proof": {
+      "bytes": 46711530,
+      "hash_omitted_for_bounded_unknown_attempt": true,
+      "path": "data/odd-cover-unselected-joint-run.drat",
+      "sha256": null
+    },
+    "solver_claim": {
+      "bytes": 944,
+      "path": "data/odd-cover-unselected-joint-run.solver.started.json",
+      "sha256": "413b8b74233914720affc0ac9021ae35a67a15f5d405a13f7c5f14ffa2d5ae59"
+    },
+    "solver_log": {
+      "bytes": 12427,
+      "path": "data/odd-cover-unselected-joint-run.solver.log",
+      "sha256": "c914b13fd9807b87ffcde5f069e5f0b53f328605d521a9c340733f81041b947b"
+    },
+    "solver_result": {
+      "bytes": 1484,
+      "path": "data/odd-cover-unselected-joint-run.solver.json",
+      "sha256": "6c9e5e7ef102f7406eea1e2c761927dd1ae97c1d72dc7566945ed598b826bfcb"
+    }
+  },
+  "stdout_raw": "{\"attempt_finished\": true, \"claim_sha256\": \"970784db672522191aa3f6ddd5841a390654d4062ba053e5abb75b6a02536f83\", \"complete\": false, \"config_sha256\": \"51c277c4e6f6c9f74973c1ff11bfe18de5e4dc42a100b117e2479e27e1e0db9e\", \"drat_invocations\": 0, \"exit_code\": 2, \"internal_wall_seconds_after_report_and_hash\": 14.567599665999296, \"measurement_scope\": \"Absolute parent CPU plus all wait4/reaped-child CPU includes startup, bindings, solver, conditional checker or SAT validation, ps samples, artifact hashes, report write and hash; excludes this footer serialization/printing. RSS is parent peak plus maximum sequential-native peak plus maximum sampler peak, a conservative observed bound. Live CPU and RSS/proof stops are conservative/sampled guards, not external terminal CPU/RSS observations. Root records actual exit and exact tool wall independently, and writes at most the reserved 128000-byte execution record.\", \"report_complete\": false, \"resource_accounting_complete\": true, \"resource_after_report_and_hash\": {\"all_children_reaped\": true, \"all_evidence_bytes_with_root_reserve\": 46878690, \"child_cpu_budget_value\": 14.62703, \"child_cpu_rounding_difference_seconds\": 0.0, \"child_cpu_rounding_tolerance_seconds\": 0.000113, \"combined_cpu_seconds\": 14.832158999999999, \"combined_peak_rss_upper_bound_bytes\": 489209856, \"cumulative_reaped_child_cpu_seconds\": 14.62703, \"evidence_size_observation_passed\": true, \"native_cpu_limits_observed\": true, \"other_evidence_bytes_before_root_record\": 39160, \"parent_cpu_seconds\": 0.205129, \"proof_bytes\": 46711530, \"resource_accounting_complete\": true, \"root_execution_reserved_bytes\": 128000, \"sampler_cpu_seconds_total\": 0.138395, \"summed_wait4_child_cpu_seconds\": 14.62703, \"within_budget\": true}, \"result_sha256\": \"df627e2da05a42b191cee9aa76ec12cf09700c1de8de75be580433eba1d2aa1f\", \"solver_invocations\": 1, \"source_sha256\": \"20704c52aacadb9f5ba572b151df9167d45d7064733560b85eb334b0198d296d\", \"status\": \"UNKNOWN\", \"within_budget\": true}\n",
+  "stdout_json": {
+    "attempt_finished": true,
+    "claim_sha256": "970784db672522191aa3f6ddd5841a390654d4062ba053e5abb75b6a02536f83",
+    "complete": false,
+    "config_sha256": "51c277c4e6f6c9f74973c1ff11bfe18de5e4dc42a100b117e2479e27e1e0db9e",
+    "drat_invocations": 0,
+    "exit_code": 2,
+    "internal_wall_seconds_after_report_and_hash": 14.567599665999296,
+    "measurement_scope": "Absolute parent CPU plus all wait4/reaped-child CPU includes startup, bindings, solver, conditional checker or SAT validation, ps samples, artifact hashes, report write and hash; excludes this footer serialization/printing. RSS is parent peak plus maximum sequential-native peak plus maximum sampler peak, a conservative observed bound. Live CPU and RSS/proof stops are conservative/sampled guards, not external terminal CPU/RSS observations. Root records actual exit and exact tool wall independently, and writes at most the reserved 128000-byte execution record.",
+    "report_complete": false,
+    "resource_accounting_complete": true,
+    "resource_after_report_and_hash": {
+      "all_children_reaped": true,
+      "all_evidence_bytes_with_root_reserve": 46878690,
+      "child_cpu_budget_value": 14.62703,
+      "child_cpu_rounding_difference_seconds": 0,
+      "child_cpu_rounding_tolerance_seconds": 0.000113,
+      "combined_cpu_seconds": 14.832158999999999,
+      "combined_peak_rss_upper_bound_bytes": 489209856,
+      "cumulative_reaped_child_cpu_seconds": 14.62703,
+      "evidence_size_observation_passed": true,
+      "native_cpu_limits_observed": true,
+      "other_evidence_bytes_before_root_record": 39160,
+      "parent_cpu_seconds": 0.205129,
+      "proof_bytes": 46711530,
+      "resource_accounting_complete": true,
+      "root_execution_reserved_bytes": 128000,
+      "sampler_cpu_seconds_total": 0.138395,
+      "summed_wait4_child_cpu_seconds": 14.62703,
+      "within_budget": true
+    },
+    "result_sha256": "df627e2da05a42b191cee9aa76ec12cf09700c1de8de75be580433eba1d2aa1f",
+    "solver_invocations": 1,
+    "source_sha256": "20704c52aacadb9f5ba572b151df9167d45d7064733560b85eb334b0198d296d",
+    "status": "UNKNOWN",
+    "within_budget": true
+  },
+  "record_scope": "This records the unique actual tool invocation, exact returned stdout and actual exit. The solver was stopped by the prepared evidence reserve guard and reaped after SIGTERM; no DRAT verification or SAT validation ran. The incomplete 46711530-byte proof remains unverified and its digest was omitted by the runner's frozen bounded-UNKNOWN rule. After-report-and-hash resource samples exclude final footer serialization and printing; RSS is the reported conservative sum of process peaks, not an external terminal measurement. Tool wall time is retained as returned, without conversion or consistency inference."
+}

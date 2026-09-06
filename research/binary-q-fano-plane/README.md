@@ -10,13 +10,17 @@
 
 十七焦点若张成六维截面，其唯一关联交替型非退化，非各向同性块至多 **30 个**、全各向同性块至少 **15 个**。非焦点中，经过该点的五块全部非各向同性且各块限制型的根点均不是该点的例外至多两个；若有两个，它们必正交。这些是十七点等号的必要条件，尚未排除等号，见 [张成十七点边界](work/spanning-seventeen-boundary.md)。
 
-十七焦点若不张成，其张成空间 \(W\) 必为五维。非 beta 分支中，四个共根内部块全部各向同性，第五块的根点必须是焦点；八圈边方向的十六个 lifts 中恰有四个缺点。beta 分支强迫内部商 spread 全各向同性、存在非各向同性外截线，完整缺点对数现只剩 **0、2、3**。四对分支先由 [方向约束](work/nonspanning-seventeen-four-pair.md) 缩为四种必要选择，再由满线极化型与三截线图的共线矛盾 [全部排除](work/nonspanning-seventeen-four-pair-obstruction.md)。非 beta 四坏 lift 与 beta 其余分支的实际相容性仍未解决，十七焦点本身尚未排除，见 [原边界归约](work/nonspanning-seventeen-boundary.md)。
+十七焦点若不张成，其张成空间 \(W\) 必为五维。非 beta 分支中，四个共根内部块全部各向同性，第五块的根点必须是焦点；八圈边方向的十六个 lifts 中恰有四个缺点。beta 分支强迫内部商 spread 全各向同性、存在非各向同性外截线，完整缺点对数现只剩 **0、2**。四对分支先由 [方向约束](work/nonspanning-seventeen-four-pair.md) 缩为四种必要选择，再由满线极化型与三截线图的共线矛盾 [全部排除](work/nonspanning-seventeen-four-pair-obstruction.md)。三对分支也已排除：[必要结构](work/nonspanning-seventeen-three-pair.md) 先把额外缺点方向压到两条零线的交点，随后 [单焦点极化引理与仿射差分矛盾](work/nonspanning-seventeen-three-pair-obstruction.md) 排除最后的中心分支。非 beta 四坏 lift 与 beta 其余分支的实际相容性仍未解决，十七焦点本身尚未排除，见 [原边界归约](work/nonspanning-seventeen-boundary.md)。
+
+二对分支的三个无缺点方向进一步被迫组成一条 **各向同性三点线**，实际非各向同性外块数至少为 **5**。两个完整缺点对的外星关联饱和排除了四个或更少非各向同性外块，而全部独立三点形态已分别由允许支持数或强制四块排除。剩余零线有四个允许正交支持，对应八条允许非各向同性商线，但不强迫全部实际使用；二对分支仍未排除，见 [二对支型的各向同性零线归约](work/nonspanning-seventeen-two-pair-boundary.md)。
 
 由 [alpha 分布恒等式](work/alpha-focal-distribution.md) 与新统一十七点界，beta flat 总数至多 **719**，至少 **1948** 个五维空间为 non-beta。若 alpha 集不张成整个七维空间，其大小也至多十七。记 alpha 总数为 \(M\)，中心为 non-alpha 点的 beta flat 数至多 \(719-21M\)；这是新局部界与已有分布恒等式的直接推论。
 
 若实际设计有 **29 个 alpha 点**，则至少 **126 个超平面**的 alpha 交集张成该超平面；中心为 non-alpha 点的 beta flat 至多含九个 alpha 点，九点时其三个包含超平面的 alpha 交数必为 \((15,16,16)\)。另一个独立的等号条件是：beta flat 总数若为 **719**，则恰有一个超平面有十五焦点，其余 126 个均有十七焦点；这一条不需要假定 \(M=29\)。这些条件没有排除二十九 alpha 点或拼成全局交替型，见 [二十九点设计边界](work/alpha-twenty-nine-boundary.md)。
 
 仍假设实际设计有 29 个 alpha 点。五维空间 \(W\) 若含至少六个 alpha 点，经过它的三个超平面都有唯一局部交替型，三个限制型在 \(W\) 上的和为零；含至少八个时，限制型及其两两差都秩四，三个根点全同或线性无关。含至少九个时，根点必须全同，但只有公共根实际为相关截面的焦点时，才能据此认定 \(W\) 为 beta。八点且根点独立时，三个根点张成的三维空间 \(J\) 必是实际内部块，恰含四个 alpha 点，\(W\) 的其余四个内部块各含一个。一个仅有五维形式与五块的 \(2+2+0\) 根点分配见证说明这种分配本身不矛盾，其中八点只是标记点，未实现为全局 alpha 点。见 [三超平面限制型](work/alpha-hyperplane-pencil.md) 与 [独立根点的八点边界](work/alpha-pencil-radical-boundary.md)。
+
+同一 \(M=29\) 假设下，\(W\) 含九至十一个 alpha 点时，共同根 \(r\) 的四维商空间恰有五条共同各向同性线，组成 spread。任一非根 alpha 点都强迫其所在的三维原像成为实际内部块；若 \(W\) 非 beta，未选中的原像没有 alpha 点，选中数 \(k\) 满足 **\(k\le4\)、\(n\le5k\)**，其中 \(n=|X\cap W|\)。这些条件仍容许一个十一标记点的五维局部见证，不能据此得到 \(n\le10\) 或认定公共根为焦点；见证未实现为真实 alpha 点或完整截面。见 [共同根的五线 spread 与局部边界](work/alpha-pencil-common-radical.md)。
 
 已有一个逐线验证的 **314-block packing**，尚余 469 条线未覆盖。其所属的完整八换十四交换族最大值恰为 314，见 [显式构造与局部交换](work/construction-route.md)。另外已完成精确覆盖验证器、空四维空间的等价极值表述、无对称假设的仿射陪集扩张形式及两个局部辛空间极值问题。原显式 C9 超平面候选的改进编码经 600 秒搜索仍返回 UNKNOWN，见 [仿射编码比较](work/affine-search.md)。
 
@@ -50,7 +54,7 @@
 
 结合旧类的整数 UNSAT、类二短证书及三个类的已认证群变换，两个指定原型所给出的全部 **192 个合法配置均不能补成 383 块奇覆盖**，新增块无需保持对称性。旧类与类一仅排除整数补全，类二还排除了非负实权重补全；其余 1950 个局部剪切轨道的七组协调及一般奇覆盖仍未解决。
 
-只固定同一 \(\eta=0\) 的二十一邻块，新的 [完整联合模型](work/odd-cover-unselected-joint-model.md) 已唯一生成，并通过 [独立原几何与 CNF 回代](work/data/odd-cover-unselected-joint-model-review.json)：**8926 个变量、2534 条原行、767550 条 CNF 子句**。它允许各点组全部十七个合法投影及全部零交图块，不限定十四线原型、投影配额或对称性。模型与该固定骨架全部补全的等价性已认证，尚未运行求解器，SAT/UNSAT 未决；已有 192 配置的排除不能代替这个更大模型的求解。
+只固定同一 \(\eta=0\) 的二十一邻块，新的 [完整联合模型](work/odd-cover-unselected-joint-model.md) 已唯一生成，并通过 [独立原几何与 CNF 回代](work/data/odd-cover-unselected-joint-model-review.json)：**8926 个变量、2534 条原行、767550 条 CNF 子句**。它允许各点组全部十七个合法投影及全部零交图块，不限定十四线原型、投影配额或对称性。模型与该固定骨架全部补全的等价性已认证；唯一原生求解因证明文件达到预设提前停止阈值而返回 **UNKNOWN**，未启动 DRAT 检查，全部子进程已回收，见 [有界求解与实际停止记录](work/odd-cover-unselected-joint-run.md)。SAT/UNSAT 仍未判定，已有 192 配置的排除不能代替这个更大模型的求解。
 
 固定七双七单投影骨架的全部 **128 个单邻偏移**，在完整竖直剪切下恰分为偶、奇两类，各含 **64 个本族成员**；完整 GL 等价也不融合两类，每个配置的 GL 稳定子阶为 448。上述 \(\eta=0\) 联合模型将来若获得有效结论，可传递到全部偶偏移配置；这没有排除奇偏移、其他投影骨架或扩大旧固定种子的排除，见 [邻块偏移的两类证明](work/odd-cover-unselected-neighbor-offset.md)。
 
@@ -110,6 +114,7 @@
 | [work/alpha-twenty-nine-boundary.md](work/alpha-twenty-nine-boundary.md) | M=29时至少126个alpha交集张成；B=719时唯一十五焦点截面、其余均十七 |
 | [work/alpha-hyperplane-pencil.md](work/alpha-hyperplane-pencil.md) | M=29且五维空间含至少6个alpha时三限制型和为零；至少8个时根全同或独立 |
 | [work/alpha-pencil-radical-boundary.md](work/alpha-pencil-radical-boundary.md) | M=29且五维空间至少8个alpha时，独立根迫8点及实际公共块；至少9个迫根全同 |
+| [work/alpha-pencil-common-radical.md](work/alpha-pencil-common-radical.md) | M=29且五维空间含9至11个alpha时，共同五线spread与实际原像块；nonbeta有k≤4、n≤5k |
 | [work/nonspanning-focus.md](work/nonspanning-focus.md) | 非张成焦点至多 25、统一非焦点至少 38 |
 | [work/nonspanning-refinement.md](work/nonspanning-refinement.md) | 排除六、七缺点，统一非焦点至少 40 |
 | [work/nonspanning-next.md](work/nonspanning-next.md) | 排除八缺点，统一非焦点至少 41 |
@@ -120,9 +125,12 @@
 | [work/nonspanning-eighteen-residue.md](work/nonspanning-eighteen-residue.md) | 排除最后十八焦点beta支型，非张成焦点至多17 |
 | [work/spanning-eighteen.md](work/spanning-eighteen.md) | 排除张成十八焦点，合并得统一焦点至多17、非焦点至少46 |
 | [work/spanning-seventeen-boundary.md](work/spanning-seventeen-boundary.md) | 张成十七焦点时非各向同性块至多30，例外非焦点至多两个且正交 |
-| [work/nonspanning-seventeen-boundary.md](work/nonspanning-seventeen-boundary.md) | 非张成十七点的非beta四坏lift与beta缺点对数初始归约；四对由后稿排除 |
+| [work/nonspanning-seventeen-boundary.md](work/nonspanning-seventeen-boundary.md) | 非张成十七点的非beta四坏lift与beta缺点对数初始归约；四对、三对由后稿排除 |
 | [work/nonspanning-seventeen-four-pair.md](work/nonspanning-seventeen-four-pair.md) | 四对分支的16个必要方向集合压为4个，不是配置或同构类计数 |
-| [work/nonspanning-seventeen-four-pair-obstruction.md](work/nonspanning-seventeen-four-pair-obstruction.md) | 满线极化与三截线图排除四对；非张成十七焦点beta仅剩0、2、3对 |
+| [work/nonspanning-seventeen-four-pair-obstruction.md](work/nonspanning-seventeen-four-pair-obstruction.md) | 满线极化与三截线图排除四对；三对另由后稿排除 |
+| [work/nonspanning-seventeen-three-pair.md](work/nonspanning-seventeen-three-pair.md) | 三对分支的历史必要结构：额外缺点方向迫到中心，保留两满线分量断点 |
+| [work/nonspanning-seventeen-three-pair-obstruction.md](work/nonspanning-seventeen-three-pair-obstruction.md) | 单焦点极化与仿射差分矛盾排除三对；非张成十七焦点beta剩0、2对 |
+| [work/nonspanning-seventeen-two-pair-boundary.md](work/nonspanning-seventeen-two-pair-boundary.md) | 二对迫三个零方向为ISO线、实际NI外块至少5；四支持与八NI线仅为允许性 |
 | [work/alpha-focal-distribution.md](work/alpha-focal-distribution.md) | alpha与beta的通用关联恒等式及保留旧局部界的历史数量表 |
 | [work/alpha-projection.md](work/alpha-projection.md) | 固定 star 的完整行列式投影族不可提升，含 DRAT |
 | [work/projection-mix.md](work/projection-mix.md) | 明确混合四重覆盖及其提升否定证书 |
@@ -163,7 +171,9 @@
 | [work/odd-cover-unselected-local-count.md](work/odd-cover-unselected-local-count.md) | 固定投影全部局部提升的纯理论精确计数：1952剪切轨道、62464提升 |
 | [work/odd-cover-unselected-local-pair.md](work/odd-cover-unselected-local-pair.md) | 任意局部轨道配对的标量判据、三个相对剪切位及一条全相对剪切禁配 |
 | [work/odd-cover-unselected-joint-model.md](work/odd-cover-unselected-joint-model.md) | 固定21邻块的8926变量联合模型已独立认证等价性，SAT未决 |
-| [work/data/odd-cover-unselected-joint-model-review.json](work/data/odd-cover-unselected-joint-model-review.json) | 全部候选实际基、原行与CNF逐文字独立回代PASS，尚未求解 |
+| [work/data/odd-cover-unselected-joint-model-review.json](work/data/odd-cover-unselected-joint-model-review.json) | 全部候选实际基、原行与CNF逐文字独立回代PASS，认证模型等价性 |
+| [work/odd-cover-unselected-joint-run.md](work/odd-cover-unselected-joint-run.md) | 已认证联合模型的唯一有界求解及实际UNKNOWN停止记录，未启动DRAT |
+| [work/data/odd-cover-unselected-joint-run.execution.json](work/data/odd-cover-unselected-joint-run.execution.json) | 唯一原生求解因证明文件提前停止而为UNKNOWN；1次求解、0次DRAT、进程全回收 |
 | [work/odd-cover-unselected-neighbor-offset.md](work/odd-cover-unselected-neighbor-offset.md) | 固定128偏移恰偶奇两类各64族内成员，GL不融合；有效联合结论仅传递偶类 |
 | [work/odd-cover-unselected-expanded-family.md](work/odd-cover-unselected-expanded-family.md) | 完整兼容表及推翻预设缩减的历史128对诊断 |
 | [work/odd-cover-unselected-expanded-algebra.md](work/odd-cover-unselected-expanded-algebra.md) | 两原型家族完整分类为192配置、三个线性等价类的冻结分类证明 |
