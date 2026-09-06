@@ -1,0 +1,1166 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.1 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{Ball-Govaerts-Storme-2006-DCC38[1]:131-145}{article}{}
+      \name{author}{3}{}{%
+        {{hash=5f110bc1990259721f10d71b836725ef}{%
+           family={Ball},
+           familyi={B\bibinitperiod},
+           given={Simeon},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6d0faa8ddd9919749a162d030ac13f14}{%
+           family={Govaerts},
+           familyi={G\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod}}}%
+        {{hash=38cafb007135534603b24f2d4ef890ef}{%
+           family={Storme},
+           familyi={S\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{25e6e5dbe8f49be6917e39004ba05e3b}
+      \strng{fullhash}{25e6e5dbe8f49be6917e39004ba05e3b}
+      \strng{bibnamehash}{25e6e5dbe8f49be6917e39004ba05e3b}
+      \strng{authorbibnamehash}{25e6e5dbe8f49be6917e39004ba05e3b}
+      \strng{authornamehash}{25e6e5dbe8f49be6917e39004ba05e3b}
+      \strng{authorfullhash}{25e6e5dbe8f49be6917e39004ba05e3b}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Designs, Codes and Cryptography}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{On ovoids of parabolic quadrics}
+      \field{volume}{38}
+      \field{year}{2006}
+      \field{dateera}{ce}
+      \field{pages}{131\bibrangedash 145}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1007/s10623-005-5666-0
+      \endverb
+    \endentry
+    \entry{Barlotti-Cofman-1974-AmSUHamb40:231-241}{article}{}
+      \name{author}{2}{}{%
+        {{hash=65568fad9fd693fa1b0f09aadbd08c30}{%
+           family={Barlotti},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ce6cc11066746e47a8a1c41f84529ac7}{%
+           family={Cofman},
+           familyi={C\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{2f7d87ac08c4d37333674381ef677515}
+      \strng{fullhash}{2f7d87ac08c4d37333674381ef677515}
+      \strng{bibnamehash}{2f7d87ac08c4d37333674381ef677515}
+      \strng{authorbibnamehash}{2f7d87ac08c4d37333674381ef677515}
+      \strng{authornamehash}{2f7d87ac08c4d37333674381ef677515}
+      \strng{authorfullhash}{2f7d87ac08c4d37333674381ef677515}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Abhandlungen aus dem Mathematischen Seminar der Universit{ä}t Hamburg}
+      \field{month}{3}
+      \field{title}{Finite Sperner spaces constructed from projective and affine spaces}
+      \field{volume}{40}
+      \field{year}{1974}
+      \field{dateera}{ce}
+      \field{pages}{231\bibrangedash 241}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/BF02993602
+      \endverb
+    \endentry
+    \entry{Berge-RayChaudhuri-1974-LNMa411:278-287}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=af56d551a01b0eb0f4598578b9b13272}{%
+           family={Berge},
+           familyi={B\bibinitperiod},
+           given={Claude},
+           giveni={C\bibinitperiod}}}%
+        {{hash=446688da365ab079bd60717c0a6d53ed}{%
+           family={Ray-Chaudhuri},
+           familyi={R\bibinithyphendelim C\bibinitperiod},
+           given={Dijen},
+           giveni={D\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=af56d551a01b0eb0f4598578b9b13272}{%
+           family={Berge},
+           familyi={B\bibinitperiod},
+           given={Claude},
+           giveni={C\bibinitperiod}}}%
+        {{hash=446688da365ab079bd60717c0a6d53ed}{%
+           family={Ray-Chaudhuri},
+           familyi={R\bibinithyphendelim C\bibinitperiod},
+           given={Dijen},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{fullhash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{bibnamehash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{authorbibnamehash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{authornamehash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{authorfullhash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{editorbibnamehash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{editornamehash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \strng{editorfullhash}{6d5ba25ab2a60d3b455ecd3152f9cff6}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Hypergraph Seminar}
+      \field{eventtitle}{Hypergraph Seminar}
+      \field{eventyear}{1972}
+      \field{isbn}{978-3-540-06846-4}
+      \field{number}{411}
+      \field{series}{Lecture Notes in Mathematics}
+      \field{title}{Unsolved Problems}
+      \field{venue}{Ohio State University}
+      \field{year}{1974}
+      \field{eventdateera}{ce}
+      \field{pages}{278\bibrangedash 287}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1007/BFb0066199
+      \endverb
+    \endentry
+    \entry{Braun-Etzion-Ostergard-Vardy-Wassermann-2016-ForumMathPi:e7}{article}{}
+      \name{author}{5}{}{%
+        {{hash=6549fe610fc1d75fcf918a8b6ee89636}{%
+           family={Braun},
+           familyi={B\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6a22a08bbb825c8b7a4a083e33da919f}{%
+           family={Etzion},
+           familyi={E\bibinitperiod},
+           given={Tuvi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=b8d2fa9278446792b54a49a259111982}{%
+           family={Östergård},
+           familyi={Ö\bibinitperiod},
+           given={Patric\bibnamedelimb R.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=88849df6131174fb81130678bf6dcee9}{%
+           family={Vardy},
+           familyi={V\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=aed8718b02635a86c5d773dde179e4aa}{%
+           family={Wassermann},
+           familyi={W\bibinitperiod},
+           given={Alfred},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9bb8bc7c9c651f3b6239f4d4e8d5f59}
+      \strng{fullhash}{e9bb8bc7c9c651f3b6239f4d4e8d5f59}
+      \strng{bibnamehash}{e9bb8bc7c9c651f3b6239f4d4e8d5f59}
+      \strng{authorbibnamehash}{e9bb8bc7c9c651f3b6239f4d4e8d5f59}
+      \strng{authornamehash}{e9bb8bc7c9c651f3b6239f4d4e8d5f59}
+      \strng{authorfullhash}{e9bb8bc7c9c651f3b6239f4d4e8d5f59}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Forum of Mathematics. Pi}
+      \field{title}{Existence of $q$-analogs of Steiner systems}
+      \field{volume}{4}
+      \field{year}{2016}
+      \field{pages}{e7}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1017/fmp.2016.5
+      \endverb
+    \endentry
+    \entry{Braun-Kiermaier-Kohnert-Laue-2017-JCTSA147:155-185}{article}{}
+      \name{author}{4}{}{%
+        {{hash=6549fe610fc1d75fcf918a8b6ee89636}{%
+           family={Braun},
+           familyi={B\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=4a01274e266c75904173d77a686ad860}{%
+           family={Kohnert},
+           familyi={K\bibinitperiod},
+           given={Axel},
+           giveni={A\bibinitperiod}}}%
+        {{hash=16ca3b040febaaeee8b44ae23e5bf070}{%
+           family={Laue},
+           familyi={L\bibinitperiod},
+           given={Reinhard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4829bf90a73ffa1b2ed4a7545cf5668b}
+      \strng{fullhash}{4829bf90a73ffa1b2ed4a7545cf5668b}
+      \strng{bibnamehash}{4829bf90a73ffa1b2ed4a7545cf5668b}
+      \strng{authorbibnamehash}{4829bf90a73ffa1b2ed4a7545cf5668b}
+      \strng{authornamehash}{4829bf90a73ffa1b2ed4a7545cf5668b}
+      \strng{authorfullhash}{4829bf90a73ffa1b2ed4a7545cf5668b}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Combinatorial Theory. Series A}
+      \field{month}{4}
+      \field{title}{Large sets of subspace designs}
+      \field{volume}{147}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{155\bibrangedash 185}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1016/j.jcta.2016.11.004
+      \endverb
+    \endentry
+    \entry{Braun-Kiermaier-Nakic-2016-EuJC51:443-457}{article}{}
+      \name{author}{3}{}{%
+        {{hash=6549fe610fc1d75fcf918a8b6ee89636}{%
+           family={Braun},
+           familyi={B\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=05f222e25c269a629c73c104ba457716}{%
+           family={Nakić},
+           familyi={N\bibinitperiod},
+           given={Anamari},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{f8961ff85d5d629162273865c5ad7673}
+      \strng{fullhash}{f8961ff85d5d629162273865c5ad7673}
+      \strng{bibnamehash}{f8961ff85d5d629162273865c5ad7673}
+      \strng{authorbibnamehash}{f8961ff85d5d629162273865c5ad7673}
+      \strng{authornamehash}{f8961ff85d5d629162273865c5ad7673}
+      \strng{authorfullhash}{f8961ff85d5d629162273865c5ad7673}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Combinatorics}
+      \field{title}{On the automorphism group of a binary $q$-analog of the {F}ano plane}
+      \field{volume}{51}
+      \field{year}{2016}
+      \field{pages}{443\bibrangedash 457}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.ejc.2015.07.014
+      \endverb
+    \endentry
+    \entry{Braun-Kiermaier-Wassermann-2018-COST1}{incollection}{}
+      \name{author}{3}{}{%
+        {{hash=6549fe610fc1d75fcf918a8b6ee89636}{%
+           family={Braun},
+           familyi={B\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=aed8718b02635a86c5d773dde179e4aa}{%
+           family={Wassermann},
+           familyi={W\bibinitperiod},
+           given={Alfred},
+           giveni={A\bibinitperiod}}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=dd82b1c41109dba9271b89b29cae6ccb}{%
+           family={Greferath},
+           familyi={G\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod}}}%
+        {{hash=074dabc64491160e9893f9e70d4555fa}{%
+           family={Pavčević},
+           familyi={P\bibinitperiod},
+           given={Mario\bibnamedelima Osvin},
+           giveni={M\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=4c641910cbfb3b743cce29425538ec9d}{%
+           family={Silberstein},
+           familyi={S\bibinitperiod},
+           given={Natalia},
+           giveni={N\bibinitperiod}}}%
+        {{hash=c141e7420f2e2b71991adb5b1380ee0c}{%
+           family={Vázquez-Castro},
+           familyi={V\bibinithyphendelim C\bibinitperiod},
+           given={María\bibnamedelima Ángeles},
+           giveni={M\bibinitperiod\bibinitdelim Á\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{cea17440c9951eb5a0e068f90317e8a9}
+      \strng{fullhash}{cea17440c9951eb5a0e068f90317e8a9}
+      \strng{bibnamehash}{cea17440c9951eb5a0e068f90317e8a9}
+      \strng{authorbibnamehash}{cea17440c9951eb5a0e068f90317e8a9}
+      \strng{authornamehash}{cea17440c9951eb5a0e068f90317e8a9}
+      \strng{authorfullhash}{cea17440c9951eb5a0e068f90317e8a9}
+      \strng{editorbibnamehash}{79002f986fa1f56e606987308a02d600}
+      \strng{editornamehash}{79002f986fa1f56e606987308a02d600}
+      \strng{editorfullhash}{79002f986fa1f56e606987308a02d600}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Network Coding and Subspace Designs}
+      \field{isbn}{978-3-319-70292-6}
+      \field{series}{Signals and Communication Technology}
+      \field{title}{$q$-analogs of designs: Subspace designs}
+      \field{year}{2018}
+      \field{pages}{171\bibrangedash 211}
+      \range{pages}{41}
+    \endentry
+    \entry{Buekenhout-Lefevre-1974-ArchMath25[1]:540-552}{article}{}
+      \name{author}{2}{}{%
+        {{hash=db2776f239d4d048b049e49dccab2ffd}{%
+           family={Buekenhout},
+           familyi={B\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=c5b0754dae53a1d4b92f8c02574a314c}{%
+           family={Lefèvre},
+           familyi={L\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{58bd083639b27d0ba116b8335dc2e46d}
+      \strng{fullhash}{58bd083639b27d0ba116b8335dc2e46d}
+      \strng{bibnamehash}{58bd083639b27d0ba116b8335dc2e46d}
+      \strng{authorbibnamehash}{58bd083639b27d0ba116b8335dc2e46d}
+      \strng{authornamehash}{58bd083639b27d0ba116b8335dc2e46d}
+      \strng{authorfullhash}{58bd083639b27d0ba116b8335dc2e46d}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Archiv der Mathematik}
+      \field{month}{12}
+      \field{number}{1}
+      \field{title}{Generalized quadrangles in projective spaces}
+      \field{volume}{25}
+      \field{year}{1974}
+      \field{dateera}{ce}
+      \field{pages}{540\bibrangedash 552}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/BF01238724
+      \endverb
+    \endentry
+    \entry{Byrne-Ravagnani-SIAMJDM33[3]:1242-1260}{article}{}
+      \name{author}{2}{}{%
+        {{hash=d899adcce61a27493e737daf40134b81}{%
+           family={Byrne},
+           familyi={B\bibinitperiod},
+           given={Eimear},
+           giveni={E\bibinitperiod}}}%
+        {{hash=3c059f543451a2c6b63168a6bef91100}{%
+           family={Ravagnani},
+           familyi={R\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{3fc6b21d8bb62ea256fffc847301ba14}
+      \strng{fullhash}{3fc6b21d8bb62ea256fffc847301ba14}
+      \strng{bibnamehash}{3fc6b21d8bb62ea256fffc847301ba14}
+      \strng{authorbibnamehash}{3fc6b21d8bb62ea256fffc847301ba14}
+      \strng{authornamehash}{3fc6b21d8bb62ea256fffc847301ba14}
+      \strng{authorfullhash}{3fc6b21d8bb62ea256fffc847301ba14}
+      \field{sortinit}{B}
+      \field{sortinithash}{8de16967003c7207dae369d874f1456e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{SIAM Journal on Discrete Mathematics}
+      \field{number}{3}
+      \field{title}{An Assmus-Mattson theorem for rank metric codes}
+      \field{volume}{33}
+      \field{year}{2019}
+      \field{pages}{1242\bibrangedash 1260}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1137/18M119183X
+      \endverb
+    \endentry
+    \entry{Cameron-1974}{incollection}{}
+      \name{author}{1}{}{%
+        {{hash=957aa2c5b2abd590d27450a13e1f74f2}{%
+           family={Cameron},
+           familyi={C\bibinitperiod},
+           given={Peter\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=26bceb9b567b42008426213e6f633d57}{%
+           family={McDonough},
+           familyi={M\bibinitperiod},
+           given={T.\bibnamedelimi P.},
+           giveni={T\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=3f0a7acc9142cf387302d44bcc57f239}{%
+           family={Mavron},
+           familyi={M\bibinitperiod},
+           given={V.\bibnamedelimi C.},
+           giveni={V\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{957aa2c5b2abd590d27450a13e1f74f2}
+      \strng{fullhash}{957aa2c5b2abd590d27450a13e1f74f2}
+      \strng{bibnamehash}{957aa2c5b2abd590d27450a13e1f74f2}
+      \strng{authorbibnamehash}{957aa2c5b2abd590d27450a13e1f74f2}
+      \strng{authornamehash}{957aa2c5b2abd590d27450a13e1f74f2}
+      \strng{authorfullhash}{957aa2c5b2abd590d27450a13e1f74f2}
+      \strng{editorbibnamehash}{c71003062f2079e1c10a675f452fa1a9}
+      \strng{editornamehash}{c71003062f2079e1c10a675f452fa1a9}
+      \strng{editorfullhash}{c71003062f2079e1c10a675f452fa1a9}
+      \field{sortinit}{C}
+      \field{sortinithash}{4c244ceae61406cdc0cc2ce1cb1ff703}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booksubtitle}{Proceedings of the British Combinatorial Conference 1973}
+      \field{booktitle}{Combinatorics}
+      \field{isbn}{0-521-20454-2}
+      \field{number}{13}
+      \field{series}{London Mathematical Society Lecture Note Series}
+      \field{title}{Generalisation of {F}isher's inequality to fields with more than one element}
+      \field{year}{1974}
+      \field{pages}{9\bibrangedash 13}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1017/CBO9780511662072.003
+      \endverb
+    \endentry
+    \entry{Cohn-2004-AMM111[6]:487-495}{article}{}
+      \name{author}{1}{}{%
+        {{hash=8420f1b740d312727ce7e835fb95955f}{%
+           family={Cohn},
+           familyi={C\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{8420f1b740d312727ce7e835fb95955f}
+      \strng{fullhash}{8420f1b740d312727ce7e835fb95955f}
+      \strng{bibnamehash}{8420f1b740d312727ce7e835fb95955f}
+      \strng{authorbibnamehash}{8420f1b740d312727ce7e835fb95955f}
+      \strng{authornamehash}{8420f1b740d312727ce7e835fb95955f}
+      \strng{authorfullhash}{8420f1b740d312727ce7e835fb95955f}
+      \field{sortinit}{C}
+      \field{sortinithash}{4c244ceae61406cdc0cc2ce1cb1ff703}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{endmonth}{7}
+      \field{endyear}{2004}
+      \field{journaltitle}{The American Mathematical Monthly}
+      \field{month}{6}
+      \field{number}{6}
+      \field{title}{Projective geometry over $\mathbb F_1$ and the {G}aussian binomial coefficients}
+      \field{volume}{111}
+      \field{year}{2004}
+      \field{enddateera}{ce}
+      \field{dateera}{ce}
+      \field{pages}{487\bibrangedash 495}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.2307/4145067
+      \endverb
+    \endentry
+    \entry{Delsarte-1976-JCTSA20[2]:230-243}{article}{}
+      \name{author}{1}{}{%
+        {{hash=0beb1dd2ed421235b4823306c3e60eb1}{%
+           family={Delsarte},
+           familyi={D\bibinitperiod},
+           given={Philippe},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{0beb1dd2ed421235b4823306c3e60eb1}
+      \strng{fullhash}{0beb1dd2ed421235b4823306c3e60eb1}
+      \strng{bibnamehash}{0beb1dd2ed421235b4823306c3e60eb1}
+      \strng{authorbibnamehash}{0beb1dd2ed421235b4823306c3e60eb1}
+      \strng{authornamehash}{0beb1dd2ed421235b4823306c3e60eb1}
+      \strng{authorfullhash}{0beb1dd2ed421235b4823306c3e60eb1}
+      \field{sortinit}{D}
+      \field{sortinithash}{c438b3d5d027251ba63f5ed538d98af5}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Combinatorial Theory. Series A}
+      \field{number}{2}
+      \field{title}{Association schemes and $t$-designs in regular semilattices}
+      \field{volume}{20}
+      \field{year}{1976}
+      \field{pages}{230\bibrangedash 243}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1016/0097-3165(76)90017-0
+      \endverb
+    \endentry
+    \entry{Heden-Sissokho-2016-ArsComb124:161-164}{article}{}
+      \name{author}{2}{}{%
+        {{hash=8d83a6f47730167a3375964a65e86b3a}{%
+           family={Heden},
+           familyi={H\bibinitperiod},
+           given={Olof},
+           giveni={O\bibinitperiod}}}%
+        {{hash=6fe08b18e60287209902ae94ca153f0e}{%
+           family={Sissokho},
+           familyi={S\bibinitperiod},
+           given={Papa\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{9030f410f58a7fc024803f29e3d56298}
+      \strng{fullhash}{9030f410f58a7fc024803f29e3d56298}
+      \strng{bibnamehash}{9030f410f58a7fc024803f29e3d56298}
+      \strng{authorbibnamehash}{9030f410f58a7fc024803f29e3d56298}
+      \strng{authornamehash}{9030f410f58a7fc024803f29e3d56298}
+      \strng{authorfullhash}{9030f410f58a7fc024803f29e3d56298}
+      \field{sortinit}{H}
+      \field{sortinithash}{6db6145dae8dc9e1271a8d556090b50a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Ars Combinatoria}
+      \field{title}{On the existence of a $(2,3)$-spread in $V(7,2)$}
+      \field{volume}{124}
+      \field{year}{2016}
+      \field{pages}{161\bibrangedash 164}
+      \range{pages}{4}
+    \endentry
+    \entry{Heinlein-Kiermaier-Kurz-Wassermann-2019-AiMoC13[3]:457-475}{article}{}
+      \name{author}{4}{}{%
+        {{hash=92248b592e0cd5a7d6ef9edd2d32b556}{%
+           family={Heinlein},
+           familyi={H\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=f3428f9bc37a122859443d02343523ab}{%
+           family={Kurz},
+           familyi={K\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod}}}%
+        {{hash=aed8718b02635a86c5d773dde179e4aa}{%
+           family={Wassermann},
+           familyi={W\bibinitperiod},
+           given={Alfred},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{61f0c09cbda6f9907ac86dc23c39e117}
+      \strng{fullhash}{61f0c09cbda6f9907ac86dc23c39e117}
+      \strng{bibnamehash}{61f0c09cbda6f9907ac86dc23c39e117}
+      \strng{authorbibnamehash}{61f0c09cbda6f9907ac86dc23c39e117}
+      \strng{authornamehash}{61f0c09cbda6f9907ac86dc23c39e117}
+      \strng{authorfullhash}{61f0c09cbda6f9907ac86dc23c39e117}
+      \field{sortinit}{H}
+      \field{sortinithash}{6db6145dae8dc9e1271a8d556090b50a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Advances in Mathematics of Communications}
+      \field{month}{8}
+      \field{number}{3}
+      \field{title}{A subspace code of size $333$ in the setting of a binary $q$-analog of the Fano plane}
+      \field{volume}{13}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \field{pages}{457\bibrangedash 475}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.3934/amc.2019029
+      \endverb
+    \endentry
+    \entry{Hirschfeld-1985-FiniteProjectiveSpacesOfThreeDimensions}{book}{}
+      \name{author}{1}{}{%
+        {{hash=4fda44637c235ddc2d6d5a0a379fd746}{%
+           family={Hirschfeld},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{location}{2}{%
+        {Oxford}%
+        {New York}%
+      }
+      \list{publisher}{2}{%
+        {The Clarendon Press}%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{4fda44637c235ddc2d6d5a0a379fd746}
+      \strng{fullhash}{4fda44637c235ddc2d6d5a0a379fd746}
+      \strng{bibnamehash}{4fda44637c235ddc2d6d5a0a379fd746}
+      \strng{authorbibnamehash}{4fda44637c235ddc2d6d5a0a379fd746}
+      \strng{authornamehash}{4fda44637c235ddc2d6d5a0a379fd746}
+      \strng{authorfullhash}{4fda44637c235ddc2d6d5a0a379fd746}
+      \field{sortinit}{H}
+      \field{sortinithash}{6db6145dae8dc9e1271a8d556090b50a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{0-19-853536-8}
+      \field{series}{Oxford Mathematical Monographs}
+      \field{title}{Finite projective spaces of three dimensions}
+      \field{year}{1985}
+    \endentry
+    \entry{Honold-Kiermaier-2016}{incollection}{}
+      \name{author}{2}{}{%
+        {{hash=2629fe5c6e563dd159a6ba22b88de1bb}{%
+           family={Honold},
+           familyi={H\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=ff83cb53061f4b9cd705b884d86e3ff8}{%
+           family={Hagen},
+           familyi={H\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=afc4ce8816625d9b003cbebeffbd02b0}{%
+           family={Rupp},
+           familyi={R\bibinitperiod},
+           given={Florian},
+           giveni={F\bibinitperiod}}}%
+        {{hash=8f68e5d1ac75ddeb3b2b427aa8d06719}{%
+           family={Scheurle},
+           familyi={S\bibinitperiod},
+           given={Jürgen},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {World Scientific}%
+      }
+      \strng{namehash}{f753f834f22ece9d83840ceba80b3c56}
+      \strng{fullhash}{f753f834f22ece9d83840ceba80b3c56}
+      \strng{bibnamehash}{f753f834f22ece9d83840ceba80b3c56}
+      \strng{authorbibnamehash}{f753f834f22ece9d83840ceba80b3c56}
+      \strng{authornamehash}{f753f834f22ece9d83840ceba80b3c56}
+      \strng{authorfullhash}{f753f834f22ece9d83840ceba80b3c56}
+      \strng{editorbibnamehash}{853eb55c1db1f2272cf6b225d8631409}
+      \strng{editornamehash}{853eb55c1db1f2272cf6b225d8631409}
+      \strng{editorfullhash}{853eb55c1db1f2272cf6b225d8631409}
+      \field{sortinit}{H}
+      \field{sortinithash}{6db6145dae8dc9e1271a8d556090b50a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booksubtitle}{A Festschrift in Honor of Armin Leutbecher's 80th Birthday}
+      \field{booktitle}{Dynamical Systems, Number Theory and Applications}
+      \field{isbn}{978-981-4699-86-0}
+      \field{month}{3}
+      \field{title}{On putative $q$-analogues of the {F}ano plane and related combinatorial structures}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \field{pages}{141\bibrangedash 175}
+      \range{pages}{35}
+      \verb{doi}
+      \verb 10.1142/9789814699877_0008
+      \endverb
+    \endentry
+    \entry{Honold-Kiermaier-Kurz-2018-COST}{incollection}{}
+      \name{author}{3}{}{%
+        {{hash=2629fe5c6e563dd159a6ba22b88de1bb}{%
+           family={Honold},
+           familyi={H\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=f3428f9bc37a122859443d02343523ab}{%
+           family={Kurz},
+           familyi={K\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod}}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=dd82b1c41109dba9271b89b29cae6ccb}{%
+           family={Greferath},
+           familyi={G\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod}}}%
+        {{hash=074dabc64491160e9893f9e70d4555fa}{%
+           family={Pavčević},
+           familyi={P\bibinitperiod},
+           given={Mario\bibnamedelima Osvin},
+           giveni={M\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=4c641910cbfb3b743cce29425538ec9d}{%
+           family={Silberstein},
+           familyi={S\bibinitperiod},
+           given={Natalia},
+           giveni={N\bibinitperiod}}}%
+        {{hash=c141e7420f2e2b71991adb5b1380ee0c}{%
+           family={Vázquez-Castro},
+           familyi={V\bibinithyphendelim C\bibinitperiod},
+           given={María\bibnamedelima Ángeles},
+           giveni={M\bibinitperiod\bibinitdelim Á\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{b0e6349b31077814e125c8015e2458ca}
+      \strng{fullhash}{b0e6349b31077814e125c8015e2458ca}
+      \strng{bibnamehash}{b0e6349b31077814e125c8015e2458ca}
+      \strng{authorbibnamehash}{b0e6349b31077814e125c8015e2458ca}
+      \strng{authornamehash}{b0e6349b31077814e125c8015e2458ca}
+      \strng{authorfullhash}{b0e6349b31077814e125c8015e2458ca}
+      \strng{editorbibnamehash}{79002f986fa1f56e606987308a02d600}
+      \strng{editornamehash}{79002f986fa1f56e606987308a02d600}
+      \strng{editorfullhash}{79002f986fa1f56e606987308a02d600}
+      \field{sortinit}{H}
+      \field{sortinithash}{6db6145dae8dc9e1271a8d556090b50a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Network Coding and Subspace Designs}
+      \field{isbn}{978-3-319-70292-6}
+      \field{series}{Signals and Communication Technology}
+      \field{title}{Partial spreads and vector space partitions}
+      \field{year}{2018}
+      \field{pages}{131\bibrangedash 170}
+      \range{pages}{40}
+    \endentry
+    \entry{Kiermaier-Kurz-Wassermann-2018-DCC86[2]:239-250}{article}{}
+      \name{author}{3}{}{%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=f3428f9bc37a122859443d02343523ab}{%
+           family={Kurz},
+           familyi={K\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod}}}%
+        {{hash=aed8718b02635a86c5d773dde179e4aa}{%
+           family={Wassermann},
+           familyi={W\bibinitperiod},
+           given={Alfred},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{64bed6e476d3986b3a44f8abfcffc093}
+      \strng{fullhash}{64bed6e476d3986b3a44f8abfcffc093}
+      \strng{bibnamehash}{64bed6e476d3986b3a44f8abfcffc093}
+      \strng{authorbibnamehash}{64bed6e476d3986b3a44f8abfcffc093}
+      \strng{authornamehash}{64bed6e476d3986b3a44f8abfcffc093}
+      \strng{authorfullhash}{64bed6e476d3986b3a44f8abfcffc093}
+      \field{sortinit}{K}
+      \field{sortinithash}{d3edc18d54b9438a72c24c925bfb38f4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Designs, Codes and Cryptography}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{The order of the automorphism group of a binary $q$-analog of the Fano plane is at most two}
+      \field{volume}{86}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \field{pages}{239\bibrangedash 250}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/s10623-017-0360-6
+      \endverb
+    \endentry
+    \entry{Kiermaier-Laue-2015-AiMoC9[1]:105-115}{article}{}
+      \name{author}{2}{}{%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=16ca3b040febaaeee8b44ae23e5bf070}{%
+           family={Laue},
+           familyi={L\bibinitperiod},
+           given={Reinhard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{9c28aaf4f4be736d8c3ba74a7fa4354e}
+      \strng{fullhash}{9c28aaf4f4be736d8c3ba74a7fa4354e}
+      \strng{bibnamehash}{9c28aaf4f4be736d8c3ba74a7fa4354e}
+      \strng{authorbibnamehash}{9c28aaf4f4be736d8c3ba74a7fa4354e}
+      \strng{authornamehash}{9c28aaf4f4be736d8c3ba74a7fa4354e}
+      \strng{authorfullhash}{9c28aaf4f4be736d8c3ba74a7fa4354e}
+      \field{sortinit}{K}
+      \field{sortinithash}{d3edc18d54b9438a72c24c925bfb38f4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Advances in Mathematics of Communications}
+      \field{number}{1}
+      \field{title}{Derived and residual subspace designs}
+      \field{volume}{9}
+      \field{year}{2015}
+      \field{pages}{105\bibrangedash 115}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.3934/amc.2015.9.105
+      \endverb
+    \endentry
+    \entry{Kiermaier-Pavcevic-2015-JCD23[11]:463-480}{article}{}
+      \name{author}{2}{}{%
+        {{hash=551db6dc06b20e8f002c6219bfc3e3a6}{%
+           family={Kiermaier},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=074dabc64491160e9893f9e70d4555fa}{%
+           family={Pavčević},
+           familyi={P\bibinitperiod},
+           given={Mario\bibnamedelima Osvin},
+           giveni={M\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{7491d0588cfc429a893916a1f6691381}
+      \strng{fullhash}{7491d0588cfc429a893916a1f6691381}
+      \strng{bibnamehash}{7491d0588cfc429a893916a1f6691381}
+      \strng{authorbibnamehash}{7491d0588cfc429a893916a1f6691381}
+      \strng{authornamehash}{7491d0588cfc429a893916a1f6691381}
+      \strng{authorfullhash}{7491d0588cfc429a893916a1f6691381}
+      \field{sortinit}{K}
+      \field{sortinithash}{d3edc18d54b9438a72c24c925bfb38f4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Combinatorial Designs}
+      \field{number}{11}
+      \field{title}{Intersection numbers for subspace designs}
+      \field{volume}{23}
+      \field{year}{2015}
+      \field{pages}{463\bibrangedash 480}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1002/jcd.21403
+      \endverb
+    \endentry
+    \entry{Mateva-Topalova-2009-JCD17[1]:90-102}{article}{}
+      \name{author}{2}{}{%
+        {{hash=f9dc3b0d14da4900e14e432898756801}{%
+           family={Mateva},
+           familyi={M\bibinitperiod},
+           given={Zlatka\bibnamedelima T.},
+           giveni={Z\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=6fe702cbe107679cc8fb213e21fcaf88}{%
+           family={Topalova},
+           familyi={T\bibinitperiod},
+           given={Svetlana\bibnamedelima T.},
+           giveni={S\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{e61be01cc731f8e107bf038e5eb57b39}
+      \strng{fullhash}{e61be01cc731f8e107bf038e5eb57b39}
+      \strng{bibnamehash}{e61be01cc731f8e107bf038e5eb57b39}
+      \strng{authorbibnamehash}{e61be01cc731f8e107bf038e5eb57b39}
+      \strng{authornamehash}{e61be01cc731f8e107bf038e5eb57b39}
+      \strng{authorfullhash}{e61be01cc731f8e107bf038e5eb57b39}
+      \field{sortinit}{M}
+      \field{sortinithash}{2e5c2f51f7fa2d957f3206819bf86dc3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Combinatorial Designs}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{Line spreads of $\operatorname{PG}(5,2)$}
+      \field{volume}{17}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \field{pages}{90\bibrangedash 102}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1002/jcd.20198
+      \endverb
+    \endentry
+    \entry{Nakic-Pavcevic-2015-DCC77[1]:49-60}{article}{}
+      \name{author}{2}{}{%
+        {{hash=05f222e25c269a629c73c104ba457716}{%
+           family={Nakić},
+           familyi={N\bibinitperiod},
+           given={Anamari},
+           giveni={A\bibinitperiod}}}%
+        {{hash=074dabc64491160e9893f9e70d4555fa}{%
+           family={Pavčević},
+           familyi={P\bibinitperiod},
+           given={Mario\bibnamedelima Osvin},
+           giveni={M\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{a94f1ab286dc259a1ee748e25a707981}
+      \strng{fullhash}{a94f1ab286dc259a1ee748e25a707981}
+      \strng{bibnamehash}{a94f1ab286dc259a1ee748e25a707981}
+      \strng{authorbibnamehash}{a94f1ab286dc259a1ee748e25a707981}
+      \strng{authornamehash}{a94f1ab286dc259a1ee748e25a707981}
+      \strng{authorfullhash}{a94f1ab286dc259a1ee748e25a707981}
+      \field{sortinit}{N}
+      \field{sortinithash}{98cf339a479c0454fe09153a08675a15}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Designs, Codes and Cryptography}
+      \field{month}{10}
+      \field{number}{1}
+      \field{title}{Tactical decompositions of designs over finite fields}
+      \field{volume}{77}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \field{pages}{49\bibrangedash 60}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/s10623-014-9988-7
+      \endverb
+    \endentry
+    \entry{Payne-Thas-2009-FiniteGeneralizedQuadrangles2nd}{book}{}
+      \name{author}{2}{}{%
+        {{hash=8e723040fea451dd9d8d594935e79cdf}{%
+           family={Payne},
+           familyi={P\bibinitperiod},
+           given={Stanley\bibnamedelima E.},
+           giveni={S\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=ca83409a8c97ff4f03d953e71a5d532a}{%
+           family={Thas},
+           familyi={T\bibinitperiod},
+           given={Joseph\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {European Mathematical Society}%
+      }
+      \strng{namehash}{4219bf2d0db7abf6d0aa9e493f73625e}
+      \strng{fullhash}{4219bf2d0db7abf6d0aa9e493f73625e}
+      \strng{bibnamehash}{4219bf2d0db7abf6d0aa9e493f73625e}
+      \strng{authorbibnamehash}{4219bf2d0db7abf6d0aa9e493f73625e}
+      \strng{authornamehash}{4219bf2d0db7abf6d0aa9e493f73625e}
+      \strng{authorfullhash}{4219bf2d0db7abf6d0aa9e493f73625e}
+      \field{sortinit}{P}
+      \field{sortinithash}{bb5b15f2db90f7aef79bb9e83defefcb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{isbn}{978-3-03719-066-1}
+      \field{series}{EMS Series of Lectures in Mathematics}
+      \field{title}{Finite generalized quadrangles}
+    \endentry
+    \entry{Segre-1964-AnnDMPA64[1]:1-76}{article}{}
+      \name{author}{1}{}{%
+        {{hash=e2e543bcf3102ef069ab2aae1423c730}{%
+           family={Segre},
+           familyi={S\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{e2e543bcf3102ef069ab2aae1423c730}
+      \strng{fullhash}{e2e543bcf3102ef069ab2aae1423c730}
+      \strng{bibnamehash}{e2e543bcf3102ef069ab2aae1423c730}
+      \strng{authorbibnamehash}{e2e543bcf3102ef069ab2aae1423c730}
+      \strng{authornamehash}{e2e543bcf3102ef069ab2aae1423c730}
+      \strng{authorfullhash}{e2e543bcf3102ef069ab2aae1423c730}
+      \field{sortinit}{S}
+      \field{sortinithash}{c319cff79d99c853d775f88277d4e45f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annali di Matematica Pura ed Applicata. Serie Quarta}
+      \field{month}{12}
+      \field{number}{1}
+      \field{title}{Teoria di Galois, fibrazioni proiettive e geometrie non desarguesiane}
+      \field{volume}{64}
+      \field{year}{1964}
+      \field{dateera}{ce}
+      \field{pages}{1\bibrangedash 76}
+      \range{pages}{76}
+      \verb{doi}
+      \verb 10.1007/BF02410047
+      \endverb
+    \endentry
+    \entry{Suzuki-1989-Designs}{unpublished}{}
+      \name{author}{1}{}{%
+        {{hash=e925f31cdb5b5555329abad8314ab802}{%
+           family={Suzuki},
+           familyi={S\bibinitperiod},
+           given={Hiroshi},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{fullhash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{bibnamehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{authorbibnamehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{authornamehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{authorfullhash}{e925f31cdb5b5555329abad8314ab802}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{c319cff79d99c853d775f88277d4e45f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Five Days Introduction to the Theory of Designs}
+      \field{year}{1989}
+      \verb{urlraw}
+      \verb http://subsite.icu.ac.jp/people/hsuzuki/lecturenote/designtheory.pdf
+      \endverb
+      \verb{url}
+      \verb http://subsite.icu.ac.jp/people/hsuzuki/lecturenote/designtheory.pdf
+      \endverb
+    \endentry
+    \entry{Suzuki-1990-EuJC11[6]:601-607}{article}{}
+      \name{author}{1}{}{%
+        {{hash=e925f31cdb5b5555329abad8314ab802}{%
+           family={Suzuki},
+           familyi={S\bibinitperiod},
+           given={Hiroshi},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{fullhash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{bibnamehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{authorbibnamehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{authornamehash}{e925f31cdb5b5555329abad8314ab802}
+      \strng{authorfullhash}{e925f31cdb5b5555329abad8314ab802}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{c319cff79d99c853d775f88277d4e45f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Combinatorics}
+      \field{number}{6}
+      \field{title}{On the inequalities of $t$-designs over a finite field}
+      \field{volume}{11}
+      \field{year}{1990}
+      \field{pages}{601\bibrangedash 607}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/S0195-6698(13)80045-5
+      \endverb
+    \endentry
+    \entry{Thomas-1987-GeomDed24[2]:237-242}{article}{}
+      \name{author}{1}{}{%
+        {{hash=464f4e389b93f6c64353eed7bbc9b5b7}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{fullhash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{bibnamehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{authorbibnamehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{authornamehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{authorfullhash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \field{extraname}{1}
+      \field{sortinit}{T}
+      \field{sortinithash}{51f9faf24c60c62ca764a77f78cf5666}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geometriae Dedicata}
+      \field{month}{10}
+      \field{number}{2}
+      \field{title}{Designs over finite fields}
+      \field{volume}{24}
+      \field{year}{1987}
+      \field{dateera}{ce}
+      \field{pages}{237\bibrangedash 242}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1007/BF00150939
+      \endverb
+    \endentry
+    \entry{Thomas-1996-GeomDed63[3]:247-253}{article}{}
+      \name{author}{1}{}{%
+        {{hash=464f4e389b93f6c64353eed7bbc9b5b7}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{fullhash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{bibnamehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{authorbibnamehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{authornamehash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \strng{authorfullhash}{464f4e389b93f6c64353eed7bbc9b5b7}
+      \field{extraname}{2}
+      \field{sortinit}{T}
+      \field{sortinithash}{51f9faf24c60c62ca764a77f78cf5666}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geometriae Dedicata}
+      \field{month}{12}
+      \field{number}{3}
+      \field{title}{Designs and partial geometries over finite fields}
+      \field{volume}{63}
+      \field{year}{1996}
+      \field{dateera}{ce}
+      \field{pages}{247\bibrangedash 253}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1007/BF00181415
+      \endverb
+    \endentry
+    \entry{Tits-1959-InstHautesEtudesSciPublMath2:13-60}{article}{}
+      \name{author}{1}{}{%
+        {{hash=5df5c47c0e1b4ee587e24f6674180b1b}{%
+           family={Tits},
+           familyi={T\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{5df5c47c0e1b4ee587e24f6674180b1b}
+      \strng{fullhash}{5df5c47c0e1b4ee587e24f6674180b1b}
+      \strng{bibnamehash}{5df5c47c0e1b4ee587e24f6674180b1b}
+      \strng{authorbibnamehash}{5df5c47c0e1b4ee587e24f6674180b1b}
+      \strng{authornamehash}{5df5c47c0e1b4ee587e24f6674180b1b}
+      \strng{authorfullhash}{5df5c47c0e1b4ee587e24f6674180b1b}
+      \field{sortinit}{T}
+      \field{sortinithash}{51f9faf24c60c62ca764a77f78cf5666}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Institut des Hautes Études Scientifiques. Publications Mathématiques}
+      \field{month}{1}
+      \field{title}{Sur la trialité et certains groupes qui s'en déduisent}
+      \field{volume}{2}
+      \field{year}{1959}
+      \field{dateera}{ce}
+      \field{pages}{13\bibrangedash 60}
+      \range{pages}{48}
+      \verb{doi}
+      \verb 10.1007/BF02684706
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
