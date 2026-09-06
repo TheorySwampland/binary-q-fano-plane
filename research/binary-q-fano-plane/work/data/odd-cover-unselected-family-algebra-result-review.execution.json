@@ -1,0 +1,22 @@
+{
+  "record_kind": "Transcription of the unique independent readback tool execution",
+  "tool_chunk_id": "44f1f6",
+  "exit_code": 0,
+  "stderr": "",
+  "time_wrapper_used": false,
+  "source_sha256": "02fb8c2bb4bfa9939384928d7522b3abade917ee1126cf8cad5f33087f0cdb35",
+  "result_sha256": "4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed",
+  "claim_sha256": "333e0a524ba5115af7bff469947bc51b8a310b5b5a0b132f587b07fed92a32c5",
+  "stdout_json": {
+    "audit_complete": true,
+    "complete": true,
+    "exit_code": 0,
+    "output": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra-result-review.json",
+    "output_sha256": "4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed",
+    "postwrite_peak_rss_bytes": 26247168,
+    "postwrite_process_cpu_seconds": 0.030199,
+    "verdict": "PASS",
+    "within_budget": true
+  },
+  "measurement_scope": "The postwrite values include Python imports, complete readback, report serialization and the final report hash; they precede final stdout serialization and printing"
+}

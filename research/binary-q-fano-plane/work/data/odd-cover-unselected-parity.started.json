@@ -1,0 +1,14 @@
+{
+  "certificate_directly_verified": false,
+  "complete": false,
+  "cpu_guard_seconds": 0.75,
+  "input_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.geometry.json",
+  "input_sha256": "7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382",
+  "parity_inconsistent": null,
+  "row_count": 1848,
+  "rss_guard_bytes": 100000000,
+  "scope": "Only a necessary GF(2) relaxation of the frozen 119-block seed; no symmetry restriction",
+  "solver_invocations": 0,
+  "source_sha256": "59c8c08b9c017fce7657f6664105262c443ff757608a418496e9215149a3bd27",
+  "variable_count": 1898
+}

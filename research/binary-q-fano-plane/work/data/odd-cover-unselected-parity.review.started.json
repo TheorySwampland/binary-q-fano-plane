@@ -1,0 +1,18 @@
+{
+  "checker_sha256": "797fe287a8740737d9b73a94a7d8801c3f7c16d97954733a4254770b021e1969",
+  "complete": false,
+  "cpu_guard_seconds": 0.75,
+  "directly_verified_parity_solution": false,
+  "elimination_performed": false,
+  "frozen_inputs": {
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.geometry.json": "7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-parity.json": "e769033c97596c6e721673f6eaa74f0e6dee8de6176c9e5328e8f18c5340769f",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-parity.started.json": "58c2c8f7fd45aa7d0a554a6ae4047403907d93884b751c8be9a60b17f96d283c",
+    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_unselected_parity.py": "59c8c08b9c017fce7657f6664105262c443ff757608a418496e9215149a3bd27"
+  },
+  "geometry_enumeration_performed": false,
+  "research_module_imports": 0,
+  "rss_guard_bytes": 100000000,
+  "scope": "Direct substitution into the frozen 119-block seed's necessary parity relaxation only",
+  "solver_invocations": 0
+}

@@ -1,0 +1,33 @@
+{
+  "record_kind": "Transcription of Root's unique actual tool execution",
+  "provenance": "Root supplied the original tool result and complete stdout fields; the reviewer did not repeat the execution",
+  "tool_chunk_id": "17be3c",
+  "exit_code": 0,
+  "stderr": "",
+  "time_wrapper_used": false,
+  "tool_wall_time_seconds": 0.000002834,
+  "tool_wall_time_interpretation": "Recorded for provenance only; not a measurement of the research process duration",
+  "source_sha256": "ded5ac8febe1a5fb47971adf3cea4c3b1ff3ae5c652e0ca95b2c64b1ed84454c",
+  "result_sha256": "ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7",
+  "claim_sha256": "f41efa7d32a58b7e8b091145c51c8af7006b21d3cf6e9e1f88f105ffcc0b77bd",
+  "stdout_json": {
+    "outcome": "COMPLETE algebraic classification of the frozen compatibility family",
+    "affine_relations_complete": true,
+    "normalized_linear_system_complete": true,
+    "tuple_enumeration_complete": true,
+    "gl_classification_complete": true,
+    "cpu_seconds_before_report_write": 0.012253,
+    "peak_rss_bytes_before_report_write": 26181632,
+    "compatible_normalized_tuple_count": 2,
+    "gl_class_count": 1,
+    "class_stabilizer_histogram": {
+      "7": 1
+    },
+    "diagnostic_complete": true,
+    "complete": true,
+    "within_budget": true,
+    "total_process_cpu_seconds_after_report_write": 0.033191,
+    "peak_rss_bytes_after_report_write": 26263552,
+    "post_write_measurement_scope": "Includes Python imports and report serialization; excludes this final stdout serialization and printing"
+  }
+}
