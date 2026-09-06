@@ -4,21 +4,25 @@
 
 ## 当前结果
 
-若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **47 个 non-alpha 点**，全空间至少含 **99 个**，即 alpha 点至多 **28 个**。局部结论是：**任意正则四十五块六维截面的焦点至多 16 个**，不要求焦点预先张成。旧的非张成十七点排除与张成十八点排除先给统一十七点界；新的 [四星边界](work/spanning-seventeen-four-star-boundary.md) 将十七焦点压为两个入口，再由 [已选中心排除](work/spanning-seventeen-selected-centre-obstruction.md) 和 [仿射四星排除](work/spanning-seventeen-affine-obstruction.md) 全部关闭。全局二十八点界随之由一般点集的十一点截面定理推出。全部推导没有假定四维全焦点空间或候选对称性，不主张文献新颖性。
+若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **47 个 non-alpha 点**，全空间至少含 **99 个**，即 alpha 点至多 **28 个**。局部结论是：**任意正则四十五块六维截面的焦点至多 16 个**，不要求焦点预先张成。旧的非张成十七点排除与张成十八点排除先给统一十七点界；新的 [四星边界](work/spanning-seventeen-four-star-boundary.md) 将十七焦点压为两个入口，再由 [已选中心排除](work/spanning-seventeen-selected-centre-obstruction.md) 和 [仿射四星排除](work/spanning-seventeen-affine-obstruction.md) 全部关闭。全局二十八点界现可由 [独立短码证明](work/forum-short-bound-and-five-block-review.md#一般点集的短上界) 直接推出，无须使用十一点截面定理。全部推导没有假定四维全焦点空间或候选对称性，不主张文献新颖性。
 
 当前点集条件也有精确界：七维二元空间中，每个超平面至多含十六点的互异非零点集，**最多有二十八点，且可达到**。明确集合 \(S=\{(1,x,y):x,y\in\mathbb F_2^3,\ x\cdot y=1\}\) 的超平面交数为零、十二或十六；其评价码是 projective \([28,7,12]\)，非零重量谱为 \(12^{63}16^{63}28^1\)，指数表示码字数。删去任一点还得到 projective \([27,7,11]\) 码。它们只是点集与码，不是设计或焦点配置；十六焦点截面与二十八 alpha 点设计是否可实现仍未判定，见 [二十八点锐界与分布](work/alpha-sixteen-bound.md)。
 
 达到该点集界不强迫空超平面，也不强迫评价码为偶码。[迹函数短化构造](work/alpha-twenty-eight-no-empty-hyperplane.md) 给出 projective \([28,7,12]\) 双偶码，非零重量谱为 \(12^{66}16^{55}20^6\)，超平面交数均为八、十二或十六。[七坐标构造](work/alpha-twenty-eight-odd-code.md) 另给非偶的 projective \([28,7,12]\) 码，谱为 \(12^{28}13^{56}16^{35}21^8\)，超平面交数为七、十二、十五或十六。两者都没有全一码字，但它们仍只是一般点集反例，没有实现为真实 alpha 集。
 
+[二十七长码与内部共同点](work/twenty-seven-code-and-internal-point.md) 证明：任意二元线性 \([27,7,d\ge12]\) 码都由重量十二字张成、自正交、双偶且没有重量二十四字；额外要求 projective 时，重量谱唯一为 **\(1+82z^{12}+39z^{16}+6z^{20}\)**，二十七列中恰有五条三列线。明确 wheel 构造实现这个码，加入新点 \(p\) 后得到二十八点例，满足全部超平面交数至多十六，且全体五维十点截面的共同交为 \(\langle p\rangle\)、**\(p\in X\)**。唯一谱不等于码的等价分类；该例也没有实际 alpha、beta 或块配置。
+
 [十六长最小字计数](work/sixteen-point-minimum-word-count.md) 另证明：任意 projective 二元 \([16,6,d\ge6]\) 码至少有 **六个重量六字**，且可恰有六个；不要求原码为偶码或含全一码字。等价地，六维空间中的十六个互异非零点，若每个五维超平面至多含十点，就至少有六个五维超平面恰含十点。达到下界的十六列构造仍只是一般点集与码。
 
-上界证明使用仍然有效的一般定理：二十九点集若每个超平面至多含十七点，必有五维空间恰含其中十一点；其 [最小字 circuit 归约](work/alpha-twenty-nine-minimum-circuit.md) 的两种支撑形态已由 [二十五支撑排除](work/alpha-twenty-nine-twenty-five-obstruction.md) 与 [二十六支撑排除](work/alpha-twenty-nine-eleven-section.md) 关闭。若超平面界加强为十六，取任意二十九点子集及该五维空间，三个包含超平面的交数便同时满足 \(51=29+2\cdot11\le3\cdot16=48\)，矛盾。旧的 [二十九点锐界实例](work/alpha-seventeen-bound.md#点集条件的二十九点锐界) 仍适用于超平面至多十七点的较弱点集条件。
+新的 [短上界证明](work/forum-short-bound-and-five-block-review.md#一般点集的短上界) 直接排除任意二元线性 \([29,7,d\ge13]\) 码：奇偶延长、最小字残余与重量首矩最终产生 \([8,5,d\ge3]\)，其半径一球需要 \(288>256\) 个向量。因此每个超平面至多十六点的点集至多有二十八点；数值与原锐界相同，统一十六焦点界仍是设计推论的局部输入。
+
+旧上界路线使用的一般定理继续有效：二十九点集若每个超平面至多含十七点，必有五维空间恰含其中十一点；其 [最小字 circuit 归约](work/alpha-twenty-nine-minimum-circuit.md) 的两种支撑形态已由 [二十五支撑排除](work/alpha-twenty-nine-twenty-five-obstruction.md) 与 [二十六支撑排除](work/alpha-twenty-nine-eleven-section.md) 关闭。若超平面界加强为十六，取任意二十九点子集及该五维空间，三个包含超平面的交数便同时满足 \(51=29+2\cdot11\le3\cdot16=48\)，矛盾。十一点截面定理仍用于其他覆盖结论；旧的 [二十九点锐界实例](work/alpha-seventeen-bound.md#点集条件的二十九点锐界) 仍适用于超平面至多十七点的较弱点集条件。
 
 十七焦点的历史反设先给唯一非退化相容交替型，全部非各向同性块的根均为焦点，其块数 \(b\) 为偶数且 \(b\le26\)，各向同性块数 \(a\ge19\)。原三十块至二十六块的 [逐步排除](work/spanning-seventeen-twenty-eight-obstruction.md) 与 [根结论](work/spanning-seventeen-focal-radical.md) 均按历史保留。新的四星边界进一步迫完整各向同性星恰有四个，其余十三焦点的非各向同性块度均为二，且 \(a=19,b=26\)；只剩已选中心且四星含线、未选中心且四星仿射两支。前者由十三个普通焦点至多分配到 \(4+6+1=11\) 个位置排除；后者先强迫第七条线的特定拥有者实际存在，再得到奇异外点关联至少七十一次、至多五十八次的矛盾。至此十七焦点全部排除，十六焦点的可实现性仍未解决。
 
 根向量和引理适用于任意正则四十五块六维配置和任意交替型：全部非各向同性块的非零根向量按实际块重数相加为零。型与焦点相容时，根不是焦点的那些块也满足同一约束。进一步要求相容型非退化时，这些块与各自正交补的**整数逐点关联完全相同**；其块数 \(z\ne1,3\)，且 \(z=2\) 时两个实际块互为正交补，见 [非焦点根块的对偶平衡](work/nonfocal-radical-dual-balance.md)。这不推出整个实际块集对偶封闭，也不把 \(z\) 当作互异根点数。一个 [四块局部见证](work/nonfocal-radical-four-block-witness.md) 在二十六个不同点上有二十八次关联，满足该平衡但原四块中没有互补对；它只是部分 packing，没有实现为完整截面的 \(z=4\)。这些通用约束继续有效，十七焦点反设下的 \(z=0\) 则属于已经完成的排除链。
 
-[五块对偶平衡反例](work/five-block-dual-balance-example.md) 进一步给出辛六维空间中五个有明确基的 NI 三维子空间：两两交维至多一、没有互补块对，却在每个非零点满足原空间与正交补的覆盖重数相等。完整基、正交补、根、十对交空间及逐点平衡均已手证，所以一般五块 packing 不能仅凭这些条件被排除。该例没有附加真实 \(M=28\) 的 alpha 点与共同块条件，也没有扩成正则四十五块截面或完整设计。
+[五块对偶平衡反例](work/five-block-dual-balance-example.md) 进一步给出辛六维空间中五个有明确基的 NI 三维子空间：两两交维至多一、没有互补块对，却在每个非零点满足原空间与正交补的覆盖重数相等。完整基、正交补、根、十对交空间及逐点平衡均已手证，所以一般五块 packing 不能仅凭这些条件被排除。[论坛证人的纯手复核](work/forum-short-bound-and-five-block-review.md#与已有五块例子的显式等价) 给出它与旧例的明确辛等价，并证明对全部六十四个相容二次型都有 \(\sum_iq(r_i)=1\) 于 \(\mathbb F_2\)，全部实权平衡向量恰为 \(\mathbb R(1,1,1,1,1)\)。这是同一个五块构造的补充性质；该例没有附加真实 \(M=28\) 的 alpha 点与共同块条件，也没有扩成正则四十五块截面或完整设计。
 
 非张成十七焦点的两个五维分支先前已经全部排除。beta 入口的完整缺点对数归约为 0、2、3、4，随后 [四对](work/nonspanning-seventeen-four-pair-obstruction.md)、[三对](work/nonspanning-seventeen-three-pair-obstruction.md)、[二对](work/nonspanning-seventeen-two-pair-obstruction.md) 及 [零对](work/nonspanning-seventeen-zero-pair-obstruction.md) 逐一被排除。非 beta 的 [四坏 lift 入口](work/nonspanning-seventeen-boundary.md) 则被 [共同两点投影域与八圈焦点路径](work/nonspanning-seventeen-nonbeta-obstruction.md) 排除：特殊焦点强迫的两个实际外块在共同域上互补，四坏 lift 预算保留的路径却使同一处的部分图相同。这些历史结果给出非张成十六点界，并为现在的统一十六点界提供输入。
 
@@ -50,7 +54,7 @@
 
 后续 [五根块排除](work/alpha-twenty-eight-five-radical-exclusion.md) 关闭了这个指定截面的整个 \(z=5\) 反设。逐点平衡的十二点差额及平方关联计数，迫余下两块分割六个独立向量，各占三个。其中两个非焦点不在 \(D\) 中；两个实际共同块各有五个 alpha 点，遂使这两个点只能同时落入另一个各向同性内部块，但它们的辛配对为一，矛盾。这一步给出指定截面的 \(z\ge6\)，最后的真实 alpha 点条件不可省略；抽象五块反例与此相容。以上五根推导保留为中间证明，整个 \(k=2\) 已由新的 Lagrangian 唯一性排除；真实 \(M=28\) 设计仍未排除。
 
-[十点截面覆盖定理](work/alpha-twenty-eight-ten-section-cover.md) 对每个超平面至多含十六点的一般二十八点集另证明：全部五维十点截面覆盖点集外的每个非零点；其计数给出早期下界 \(N\ge6\)，现由最小法向秩与数量界加强为 **\(N\ge44\)**。真实 \(M=28\) 时，覆盖对象就是全部 **99 个 non-alpha 点**。[点和精确化](work/alpha-twenty-eight-normal-rank.md#点和与全部十点截面的共同交) 还证明：令 \(\sigma_X=\sum_{x\in X}x\)，则全部最小法向的张成空间为 \(\{\lambda:\lambda(\sigma_X)=0\}\)，全体十点截面的共同交恰为 **\(\langle\sigma_X\rangle\)**。\(\sigma_X=0\) 时法向秩七、共同交为零；非零时法向秩六、共同交一维。前述双偶码与非偶码实例分别实现这两种维数，但都不是实际 alpha 集。这个全族共同交不把 \(\sigma_X\) 指定为每个 non-beta 截面的局部共同根，也没有判定非零 \(\sigma_X\) 是否属于 \(X\)。
+[十点截面覆盖定理](work/alpha-twenty-eight-ten-section-cover.md) 对每个超平面至多含十六点的一般二十八点集另证明：全部五维十点截面覆盖点集外的每个非零点；其计数给出早期下界 \(N\ge6\)，现由最小法向秩与数量界加强为 **\(N\ge44\)**。真实 \(M=28\) 时，覆盖对象就是全部 **99 个 non-alpha 点**。[点和精确化](work/alpha-twenty-eight-normal-rank.md#点和与全部十点截面的共同交) 还证明：令 \(\sigma_X=\sum_{x\in X}x\)，则全部最小法向的张成空间为 \(\{\lambda:\lambda(\sigma_X)=0\}\)，全体十点截面的共同交恰为 **\(\langle\sigma_X\rangle\)**。\(\sigma_X=0\) 时法向秩七、共同交为零；非零时法向秩六、共同交一维。前述双偶码与非偶码实例分别实现这两种维数；新增 [wheel 例](work/twenty-seven-code-and-internal-point.md#加入点和得到二十八点例) 还实现非零 \(\sigma_X\in X\)。这些都不是实际 alpha 集；全族共同点没有被指定为每个 non-beta 截面的局部共同根，真实设计中该点的位置仍未判定。
 
 旧的 \(M=29\) 反设曾迫至少 126 个超平面的 alpha 交集张成该超平面，并限制 non-alpha 中心的 beta 至多含九个 alpha 点，九点时上方交数为 \((15,16,16)\)。旧 \(B=719\) 反设另迫一个十五焦点截面及 126 个十七焦点截面。这些 [历史等号条件](work/alpha-twenty-nine-boundary.md) 保留原推导；现在 \(M=29\) 和 \(B=719\) 均已由新的上界排除。
 
@@ -102,7 +106,9 @@
 
 旧类固定 119 块残余模型的模二必要层却相容：主消元得到秩 **1275**、自由位 **623**，选择 664 个变量的特解已独立代入全部 1848 条原行，均为奇数覆盖。它不能满足每行恰一次，也不改变旧类整数 UNSAT；见 [模二诊断与完整执行记录](work/odd-cover-unselected-parity.md)。
 
-该旧类固定种子的非负有理补全另已无损压缩为 **\(264\times272\)** 分数商。唯一精确 LP 尝试因 worker 的四秒 CPU 上限停止，未返回原生可行性状态或任何证书；没有启动条件对偶、独立证书检查或重试。因此旧类的分数可行性仍未决定，见 [分数商与实际停止记录](work/odd-cover-unselected-fractional.md)。
+该旧类固定 119 块种子的**非负实数补全现已排除**。[原模型与无损分数商](work/odd-cover-unselected-fractional.md) 给出 \(264\times272\) 矩阵；[论坛分离向量的新独立整数验收](work/odd-cover-unselected-forum-farkas.md) 已验证全部 272 个列配对均在 **\([1,81]\)** 内，右端配对为 **\(-206\)**，得到 Farkas 矛盾。结论经已有剪切等价传递到旧族全部 64 个配置，不扩大到全部局部轨道或完整联合模型。
+
+此前唯一精确 PPL 尝试因 worker 的四秒 CPU 上限停止，未返回原生可行性状态或证书；当时没有启动条件对偶、旧独立 Fraction 检查器或重试，这一历史 UNKNOWN 保留。新标准库检查器是另一次针对给定证书的整数回代，完整退出码为零；它未重跑旧 LP，也未重新验证旧几何枚举，见 [新证据与执行范围](work/odd-cover-unselected-forum-farkas.md#实际执行与数值结论)。
 
 上述修复所需的六维正则 **45 块截面现已有明确构造**：固定新十四块并排除缺陷块，另加七个特殊块及二十四个图块，覆盖 315 条不同线、每点度五。其焦点恰为一个四维空间的 **15 个点**，所以不属于此前无焦点的十八类 C9 截面。原局部模型的十秒搜索曾返回 UNKNOWN；现已给出满足全部 **199851 条原始子句** 的完整赋值，并通过 [独立原始审查](work/odd-cover-section-construction-review.md)。构造与证明见 [显式截面](work/odd-cover-section-structure.md)，历史运行保留于 [局部模型](work/odd-cover-section.md)。其一般七维扩张仍未决定。
 
@@ -156,8 +162,10 @@
 | [work/alpha-code-refinement.md](work/alpha-code-refinement.md) | residual 与重量矩排除 33/34 列，alpha 至多 32 |
 | [work/alpha-seventeen-bound.md](work/alpha-seventeen-bound.md) | 历史H≤17条件的点集锐界29；旧设计29/98界由后稿加强为28/99 |
 | [work/alpha-sixteen-bound.md](work/alpha-sixteen-bound.md) | 当前H≤16点集锐界28；U16下alpha≤28、beta≤676，M28至少11个non-alpha点从不成为焦点 |
+| [work/forum-short-bound-and-five-block-review.md](work/forum-short-bound-and-five-block-review.md) | 独立短码证明点集上界28；论坛五块与旧例辛等价，全部F2二次根矩及实权平衡一维 |
 | [work/alpha-twenty-eight-no-empty-hyperplane.md](work/alpha-twenty-eight-no-empty-hyperplane.md) | 无空超平面的28点双偶码见证，谱12^66、16^55、20^6；不是实际alpha集 |
 | [work/alpha-twenty-eight-odd-code.md](work/alpha-twenty-eight-odd-code.md) | 非偶projective [28,7,12]码及无空超平面点集；否定由点集界推出偶性的猜测 |
+| [work/twenty-seven-code-and-internal-point.md](work/twenty-seven-code-and-internal-point.md) | 普适27长最小字张成、自正交双偶、无24字；射影唯一谱与五线、wheel27及共同非零点属于点集的28例 |
 | [work/sixteen-point-minimum-word-count.md](work/sixteen-point-minimum-word-count.md) | 任意projective [16,6,d≥6]码至少六个重量六字，且有恰六个的直接构造；不要求偶性 |
 | [work/alpha-twenty-eight-boundary.md](work/alpha-twenty-eight-boundary.md) | M28截面与三型必要条件；每个H16含W10的初始存在证明，数量及non-beta存在性由后稿加强 |
 | [work/alpha-twenty-eight-nonbeta-ten-section.md](work/alpha-twenty-eight-nonbeta-ten-section.md) | 每H16至少六个W10且真实M28每H16必含non-beta；本篇h14/N28/全局non-beta5由后稿加强为22/44/8 |
@@ -268,7 +276,8 @@
 | [work/expanded-class1-completion-rup-review.md](work/expanded-class1-completion-rup-review.md) | 独立RUP验证全部319新增及最后空句，类一固定种子整数不可补全 |
 | [work/expanded-class1-point-star-cut.md](work/expanded-class1-point-star-cut.md) | 点74七条原行的条件不等式，不是类一独立完整短证 |
 | [work/odd-cover-unselected-parity.md](work/odd-cover-unselected-parity.md) | 整数无解的固定模型仍模二相容，重量664的特解逐行回代通过 |
-| [work/odd-cover-unselected-fractional.md](work/odd-cover-unselected-fractional.md) | 264×272无损分数商，唯一精确LP尝试CPU停止且没有证书 |
+| [work/odd-cover-unselected-fractional.md](work/odd-cover-unselected-fractional.md) | 264×272无损分数商与原行恢复；旧唯一PPL尝试CPU停止，无返回证书，现有后续独立分离证书 |
+| [work/odd-cover-unselected-forum-farkas.md](work/odd-cover-unselected-forum-farkas.md) | 新标准库整数checker认证272列积1至81、右端−206；旧固定119块种子及旧64配置无非负实数补全 |
 | [work/odd-cover-unselected-fourspace-clique.md](work/odd-cover-unselected-fourspace-clique.md) | 固定残余模型中四维空间的十五候选团与两个未闭合交维数分支 |
 | [work/odd-cover-section.md](work/odd-cover-section.md) | 固定修复模板的完整45截面模型与历史十秒 UNKNOWN |
 | [work/odd-cover-section-structure.md](work/odd-cover-section-structure.md) | 明确45截面、15焦点、原 CNF 满足赋值及811秩/533位 |

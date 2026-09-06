@@ -1,0 +1,12 @@
+{
+  "purpose": "Single new solver-free integer check of the forum-supplied certificate; the earlier native UNKNOWN attempt was not rerun.",
+  "command": "UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project --python /var/tmp/sage-10.9-current/venv/bin/python3 research/binary-q-fano-plane/work/odd_cover_unselected_forum_farkas_check.py",
+  "tool_result": {
+    "chunk_id": "4e531e",
+    "wall_time_seconds": 0.081243666,
+    "exit_code": 0,
+    "original_token_count": 55,
+    "output": "{\"exit_requirement\": 0, \"process_cpu_seconds\": 0.035643999999999995, \"process_peak_rss_bytes\": 20365312, \"report\": \"data/odd-cover-unselected-forum-farkas.check.json\", \"wall_seconds_after_import\": 0.0036742910015163943}\n"
+  },
+  "resource_scope": "Verifier process through report write, before final stdout serialization/printing and interpreter exit. The verifier's wall clock begins after imports. No total uv-process CPU or RSS measurement is claimed."
+}
