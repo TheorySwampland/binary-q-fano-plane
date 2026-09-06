@@ -1,0 +1,55 @@
+{
+  "acceptance_note": "Acceptance requires final stdout accepted=true and a zero process exit.",
+  "checked_status": "UNSAT",
+  "details": {
+    "verified_edges": 50,
+    "verified_nodes": 51
+  },
+  "mathematical_pass": true,
+  "model_counts": {
+    "all_nonzero_affine_orbits": 155,
+    "eligible_orbits": 92,
+    "eligible_per_direction": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      11,
+      9,
+      9,
+      9
+    ],
+    "non_f4_direction_orbits": 150
+  },
+  "negative_controls": {
+    "remove_one_required_root_branch": {
+      "reason": "proof omits or adds a required branch",
+      "rejected": true
+    },
+    "tamper_candidate_ratio_mask": {
+      "reason": "candidates[0].ratio_mask: wrong value",
+      "rejected": true
+    }
+  },
+  "producer_resource_before_serialization": {
+    "elapsed_wall_seconds": 0.0032795839942991734,
+    "peak_rss_bytes": 18300928,
+    "system_cpu_seconds": 0.009389999999999999,
+    "total_cpu_seconds": 0.028850999999999998,
+    "user_cpu_seconds": 0.019461
+  },
+  "producer_resource_note": "This producer sample is only a necessary budget check; its final stdout sample and exit status remain required.",
+  "resource_before_output_write": {
+    "budget_pass": true,
+    "cpu_seconds": 0.09712299999999999,
+    "peak_rss_bytes": 28246016,
+    "system_seconds": 0.009167999999999999,
+    "user_seconds": 0.08795499999999999
+  },
+  "resource_note": "This file's sample precedes its writing. The final stdout sample includes both negative controls and this write, excluding final stdout and shutdown.",
+  "schema": "affine-singer-orbit-check-v1",
+  "scope": "Restricted five-orbit Singer model only; SAT verifies 336 packing blocks, not a complete 381-block design; UNSAT excludes only this model.",
+  "status": "PASS"
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "affine-singer-orbit-search-execution-v1",
+  "source_sha256": {
+    "model": "131cc66c3bc7e3672faea3faa9873fe40e52c0980c71267b99a448598b369365",
+    "producer": "95e4196936049adb194b61599f41e79df0c1803dc4f2129778344b6f5a8d03fa",
+    "checker": "46ab5f526151f3a67380e5df21952a4ce10c99317c5e6793417e2f3c9659ffad"
+  },
+  "invocation": {
+    "start": {
+      "current_time": "2026-09-06 20:15:20 UTC"
+    },
+    "command": "UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --offline --no-config --no-project --no-python-downloads --python /var/tmp/sage-10.9-current/venv/bin/python3 /usr/bin/time -l /var/tmp/sage-10.9-current/venv/bin/python3 research/binary-q-fano-plane/work/affine_singer_orbit_search.py",
+    "result": {
+      "chunk_id": "75029f",
+      "wall_time_seconds": 0,
+      "exit_code": 1,
+      "original_token_count": 196,
+      "output": "{\"schema\":\"affine-singer-orbit-search-v1\",\"status\":\"UNSAT\",\"verification\":\"unverified\",\"result_file\":\"/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-singer-orbit-search.result.json\",\"result_write_succeeded\":true,\"candidate_generation_complete\":true,\"visited_nodes\":51,\"proof_nodes\":51,\"reason\":\"exhaustive_tree_closed\",\"resource_usage\":{\"user_cpu_seconds\":0.020003,\"system_cpu_seconds\":0.009542,\"total_cpu_seconds\":0.029545000000000002,\"peak_rss_bytes\":18350080,\"elapsed_wall_seconds\":0.003973500002757646},\"resource_sample_scope\":\"after_result_write_before_stdout\",\"elapsed_wall_scope\":\"main_entry_to_sample_excluding_imports\"}\n        0.05 real         0.02 user         0.00 sys\ntime: sysctl kern.clockrate: Operation not permitted\n"
+    }
+  },
+  "producer_invocation_accepted": false,
+  "monitor_failure": "/usr/bin/time -l returned 1 after printing child CPU times: time: sysctl kern.clockrate: Operation not permitted",
+  "limitations": "The wrapper exit is 1; a separate child exit code and complete child peak RSS were not captured. The producer stdout and result-file measurements exclude final stdout and interpreter shutdown. No accepted producer invocation is claimed.",
+  "next_action": "Verify the saved proof once using the independent checker with wait4 supervision. Do not rerun the producer.",
+  "producer_not_rerun": true,
+  "subsequent_independent_checker": {
+    "supervisor_source_sha256": "d4f58bddb0a5b6fe1fd6b5bb3b847a4f074c7332ec84e300fbd0eefbbafc0fc4",
+    "invocation": {
+      "command": "UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --offline --no-config --no-project --no-python-downloads --python /var/tmp/sage-10.9-current/venv/bin/python3 research/binary-q-fano-plane/work/affine_singer_check_supervise.py",
+      "start": {
+        "current_time": "2026-09-06 20:21:34 UTC"
+      },
+      "result": {
+        "chunk_id": "999e79",
+        "wall_time_seconds": 0.143035834,
+        "exit_code": 0,
+        "original_token_count": 377,
+        "output": "{\"schema\": \"affine-singer-orbit-check-execution-v1\", \"started_utc\": \"2026-09-06T20:21:34Z\", \"command\": [\"/var/tmp/sage-10.9-current/venv/bin/python3\", \"/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_singer_orbit_result_check.py\"], \"child_pid\": 44258, \"raw_wait_status\": 0, \"exit_code\": 0, \"stdout\": \"{\\\"accepted\\\": true, \\\"exit_code\\\": 0, \\\"mathematical_pass\\\": true, \\\"output\\\": \\\"/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-singer-orbit-search.check.json\\\", \\\"resource_after_output_write\\\": {\\\"budget_pass\\\": true, \\\"cpu_seconds\\\": 0.097398, \\\"peak_rss_bytes\\\": 28246016, \\\"system_seconds\\\": 0.009342999999999999, \\\"user_seconds\\\": 0.088055}, \\\"resource_exclusion\\\": \\\"final stdout operation and interpreter shutdown only\\\", \\\"status\\\": \\\"PASS\\\"}\\n\", \"stderr\": \"\", \"resource_usage\": {\"user_cpu_seconds\": 0.09201899999999999, \"system_cpu_seconds\": 0.009557, \"total_cpu_seconds\": 0.10157599999999999, \"peak_rss_bytes\": 28262400, \"elapsed_wall_seconds\": 0.10871650000626687}, \"resource_scope\": \"CPU/RSS: complete checker child including startup and shutdown; excludes uv and supervisor\", \"elapsed_wall_scope\": \"supervisor before temporary-file creation through wait4 return\", \"resource_source\": \"os.wait4\", \"resource_pass\": true, \"accepted\": true, \"producer_invocation_accepted\": false, \"producer_monitor_failure\": \"time -l returned 1: sysctl kern.clockrate: Operation not permitted\", \"producer_not_rerun\": true}\n"
+      }
+    },
+    "checker_execution_record": "affine-singer-orbit-check.execution.json",
+    "mathematical_result": "UNSAT verified by independent candidate reconstruction and complete proof-tree validation",
+    "producer_invocation_still_not_accepted": true
+  }
+}

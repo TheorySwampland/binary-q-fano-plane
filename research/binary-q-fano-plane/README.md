@@ -86,6 +86,10 @@
 
 [单字符均衡的边界](work/affine-single-character-balance.md) 则保留另一个未决整数问题：固定五维超平面中的八十条残余线能否逐点等度地分成四十加四十。已证欧拉交替总能均分一个六十四边外图的十六个外点，零点取零的二次层也无新增奇偶障碍；内部十五点的协调、完整高次左核所需的回路方向关系生成性质，以及八十线整数均分均未闭合。这些局部边界不改变跨轨道共同陪集选择的主缺口。
 
+[Singer 模型的独立核验](work/affine-singer-orbit-execution.md) 现已排除乘法群 \(G=\mathbb F_{64}^*\) 不变的弱构造：不存在三百三十六张方向互异的二元仿射平面，把六十四点的全部无序点对恰覆盖一次。[纯推归约](work/affine-singer-orbit-model.md) 将该问题化为九十二候选中的五轨道精确覆盖；独立检查重建全部候选，验证 **51 节点、50 边**的完整 UNSAT 证明，两项篡改负控均被拒绝。唯一检查子进程正常退出，完整 CPU **0.101576 秒**、峰值 RSS **28,262,400 字节**，不含 `uv` 与监督程序；原生产调用因资源监测失败仍未获接受，也没有重跑。这个 Singer 限制不是不失一般性的归约，没有排除一般三百三十六块 packing 或完整三百八十一块设计。
+
+同一纯推稿还给出 Gold 置换 \(x\mapsto x^5\) 的构造边界：它将 \(\operatorname{AG}(3,4)\) 的三百三十六条仿射线变成覆盖全部点对的二元仿射平面，但仅有 **273 个不同方向**，其中六十三个各重复两次、二百一十个各一次。保持置换性的 \(\mathbb F_4\)-线性扰动保留该方向多重集，因而不能修复方向重复；这里没有推广到一般 \(\mathbb F_2\)-线性扰动。
+
 另已完整分类保留九阶线性变换的正则截面：在线性等价下恰有 **18 类**，全部无焦点，见 [分类与明确代表](work/section-diversity.md)。这一对称性只用于截面分类，没有要求七维扩张保持它；分类也没有覆盖一般截面。
 
 四维截面 Fourier 的二次层另增加 274 个独立二次方向，使联合秩达到 1574，但仍未产生线性或常数矛盾，见 [四次来源与独立验证](work/fourflat-obstruction.md)。十八类截面的两套线性系统也全部相容，见 [逐例筛选](work/section-parity.md)。
@@ -334,6 +338,8 @@
 | [work/affine-five-line-extension.md](work/affine-five-line-extension.md) | 任意五条零交商线可补 21 线 spread；任意固定 \(d\) 的 16 残余平面可分割 \(H\)，跨 \(d\) 共享陪集未解 |
 | [work/affine-translation-gluing.md](work/affine-translation-gluing.md) | 固定局部轨道的平移粘合：315 有效位、核 6、秩 309；相容时恰 64 份粘合，轨道选择未解 |
 | [work/affine-single-character-balance.md](work/affine-single-character-balance.md) | 单字符外十六点欧拉均分与二次奇偶边界；完整八十线整数均分和回路关系生成未解 |
+| [work/affine-singer-orbit-model.md](work/affine-singer-orbit-model.md) | Singer 弱构造的 92 候选五轨道归约与 121208 状态上界；Gold 的 273 方向边界，实际结论见执行稿 |
+| [work/affine-singer-orbit-execution.md](work/affine-singer-orbit-execution.md) | 独立重建与 51 节点完整证书排除指定 Singer 弱模型；生产调用未接受，唯一独立检查接受 |
 | [work/symplectic-packing.md](work/symplectic-packing.md) | 局部极值 36、含完整星时 33，含实例与 DRAT |
 | [input/README.md](input/README.md) | 输入版本与来源边界 |
 
