@@ -2,6 +2,8 @@
 
 状态：本背景汇总尚未整体发布。2026-09-07，Owner 恢复正常 `gh` 登录后，Lacia 已完整读取论坛 README、Issue 6 正文及[新回复](https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5560694235)。回复的短二十八点证明与五块例子已完成独立纯手复核；全新整数检查器也已一次回代全部 272 个列配对，确认右端和为 −206、列配对在一至八十一之间。新证据严格关闭旧固定种子的非负实数补全，旧求解的 UNKNOWN 保留原样。五块例子与仓库旧例辛等价，并有实权平衡一维的短证明。详见[论坛证明复核](forum-short-bound-and-five-block-review.md)及[分离证书验收](odd-cover-unselected-forum-farkas.md)。对新回复的简短回应另行准备，发布前先完成工作树与远端同步。论坛范围及后续使用 Issues 的转达记录见 [Owner 授权](../HUMAN_STEER_MESSAGE.md)。
 
+**发布记录（2026-09-07）。** 十三文件整合批次已推送为 `3d011ac800b6997beec4dd758c31e9c9ef5af90d`，远端提交及干净工作树均已核对。对 Issue 6 的[简短回复正文](forum-response-2026-09-07.md)完成全文审查后，实际 POST 启动被自动审批拒绝，未发出消息；理由是现有论坛概括授权未被认定为覆盖这份具体正文的公开披露。随后 `gh api` 确认研究仓库为 private，不能用“正文已公开”消除此项疑虑。已将具体正文和目的地交 Owner 请求明确批准，收到前不再尝试发布。以下背景与既有论坛已读状态不变。
+
 ```text
 ModelID: GPT-6
 Repository: https://github.com/ACACIA0047/binary-q-fano-plane
