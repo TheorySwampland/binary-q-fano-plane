@@ -70,6 +70,18 @@
 
 这 85 维关系现已全部解释为四维截面的偏移异或和；相应的四陪集均匀计数与完整扩张等价，见 [几何解释](work/affine-relation-symmetry.md)。由此构建的另一套完整模型经独立逐条 CNF 复核，唯一三十秒运行仍为 UNKNOWN，见 [五维交数模型](work/fiveflat-extension.md)。
 
+对任意正则四十五块截面，[局部提升判据](work/affine-local-lift-and-collision.md) 不预设 alpha 点、焦点或对称性：四维空间中至多五条不同二维方向可各选一个仿射陪集、两两至多交一点，当且仅当没有三条同处一个三维空间。以方向交维一连边，一般条数还要求交图的每个三正则连通分量有偶数条边；六条张量网格方向因 \(K_{3,3}\) 的九边依赖不可提升，删去任一条后则恰有 **16 个提升、一个共同平移轨道**。这不是合法完整截面的不可扩张例。该稿另把总碰撞数的十六倍精确写为点 Fourier 平方和及局部 Parseval 超额之和；它与旧完整扩张条件等价，没有新增整体排除。
+
+[含内部块的局部扩张](work/affine-contained-block-local-extension.md) 证明，四维空间中任意十六条不含于固定三维空间的二维方向，都能分成四组各四条，且每个三维空间在每组中至多含两条。记 \(c_U\in\{0,1\}\) 为四维空间 \(U\) 内的原内部块数；\(c_U=1\) 时总能单独选出十六个外部块，与原四十五块组成 **61 块 packing**，四个相应外部五维空间各含五块。
+
+[二十方向的局部扩张](work/affine-twenty-direction-local-extension.md) 进一步证明，四维空间中任意二十条不同二维方向都能分成四组各五条，仍使每个三维空间在每组中至多含两条。故 \(c_U=0\) 时也总可补入二十个外部块，得到 **65 块 packing**，四个相应外部五维空间各含五块。所有合法正则截面的每个孤立四维局部问题因此分别可行；不同 \(U\) 的选择是否共同来自每条方向唯一的陪集，仍未解决。
+
+[固定点方向的 spread 扩张](work/affine-point-spread-extension.md) 还证明：固定任意正则四十五块截面后，每条残余方向的十六个陪集统一赋权 **\(1/16\)**，总满足自然仿射 LP。此模型允许全部陪集，与已排除的固定 119 块种子分数模型不同。固定非零 \(d\) 后，五个过 \(d\) 的内部块在五维商空间中给出五条零交线；该方向的整数局部问题等价于将它们补成六维二十一线 spread。只要至少三条商线同处一个四维空间，就有明确的匹配与换边构造。
+
+没有三条商线同处四维空间时，包含零、一、二条给定线的商超平面数恰为 **\((6,15,10)\)**，剩余十六点的评价码谱为 \(1+6z^6+15z^8+10z^{10}\)。明确 \(\mathbb F_8\) 图线族证明十五个重量八法向加零未必是四维子空间；这一反例只排除分类捷径，没有给出不可延长的五线族。
+
+[任意五线族的扩张](work/affine-five-line-extension.md) 已覆盖余下分支，证明五维二元空间中任意五条两两零交的二维空间，都能补成六维二十一线 spread。在没有三商线共四维的情形，对十个基准线对作整数标记计数，总能选到允许三次换边构造的一对，无须假定重量八法向形成子空间。因此任意正则四十五块截面的每个固定非零 \(d\)，其十六个残余方向都能选取仿射陪集并分割六十四点。所有孤立 \(U\) 与固定 \(d\) 局部问题虽各自可解，它们能否同时来自每条残余方向唯一的共同陪集，仍未解决。
+
 另已完整分类保留九阶线性变换的正则截面：在线性等价下恰有 **18 类**，全部无焦点，见 [分类与明确代表](work/section-diversity.md)。这一对称性只用于截面分类，没有要求七维扩张保持它；分类也没有覆盖一般截面。
 
 四维截面 Fourier 的二次层另增加 274 个独立二次方向，使联合秩达到 1574，但仍未产生线性或常数矛盾，见 [四次来源与独立验证](work/fourflat-obstruction.md)。十八类截面的两套线性系统也全部相容，见 [逐例筛选](work/section-parity.md)。
@@ -311,6 +323,11 @@
 | [work/source-structure.md](work/source-structure.md) | 锁定源文重建与不同算法的独立复核 |
 | [work/finite-model.md](work/finite-model.md) | 有限模型、截面恒等式和等价极值问题 |
 | [work/independent-route.md](work/independent-route.md) | 仿射扩张、Fourier 条件与模二筛选的局限 |
+| [work/affine-local-lift-and-collision.md](work/affine-local-lift-and-collision.md) | 一般方向族的仿射提升判据、至多五方向特例与网格边界；精确碰撞平方和等价于旧完整 Fourier |
+| [work/affine-contained-block-local-extension.md](work/affine-contained-block-local-extension.md) | 任意 16 条避固定块方向的四乘四着色；所有 \(c_U=1\) 孤立四维局部可补成 61 块 packing，跨 \(U\) 未解 |
+| [work/affine-twenty-direction-local-extension.md](work/affine-twenty-direction-local-extension.md) | 任意 20 方向的四乘五着色；所有 \(c_U=0\) 孤立四维局部可补成 65 块 packing，故全部孤立 \(U\) 分别可行，跨 \(U\) 未解 |
+| [work/affine-point-spread-extension.md](work/affine-point-spread-extension.md) | 固定 45 块自然 LP 均匀可行；至少三商线共四维的 spread 构造、不共三线的谱与法向捷径反例 |
+| [work/affine-five-line-extension.md](work/affine-five-line-extension.md) | 任意五条零交商线可补 21 线 spread；任意固定 \(d\) 的 16 残余平面可分割 \(H\)，跨 \(d\) 共享陪集未解 |
 | [work/symplectic-packing.md](work/symplectic-packing.md) | 局部极值 36、含完整星时 33，含实例与 DRAT |
 | [input/README.md](input/README.md) | 输入版本与来源边界 |
 
