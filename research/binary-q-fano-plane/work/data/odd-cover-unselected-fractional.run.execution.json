@@ -1,0 +1,47 @@
+{
+  "command": [
+    "env",
+    "PYTHONOPTIMIZE=0",
+    "UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache",
+    "uv",
+    "run",
+    "--no-project",
+    "--python",
+    "/var/tmp/sage-10.9-current/venv/bin/python3",
+    "research/binary-q-fano-plane/work/odd_cover_unselected_fractional_run.py",
+    "--run-prepared"
+  ],
+  "sandbox_permissions": "require_escalated",
+  "source_sha256": "4219261eb4e6edbb146b152ad7b47a077c2dd5cd8de5200ddde32afab5de20d3",
+  "run_sha256": "52c4789d3bcea5460abe7ca49afa7964918fb2eff7a72db40818c5500ebc19ec",
+  "exit_code": 2,
+  "raw_output": "{\"combined_cpu_seconds_after_report_write\": 4.35921, \"combined_peak_rss_upper_bound_bytes_after_report_write\": 80789504, \"complete\": false, \"final_budget_observation_passed\": true, \"status\": \"UNDECIDED: incomplete bounded attempt\", \"wall_seconds_after_report_write\": 4.4312700829977985}\n",
+  "invocations": 1,
+  "repeated_execution": false,
+  "stdout": {
+    "combined_cpu_seconds_after_report_write": 4.35921,
+    "combined_peak_rss_upper_bound_bytes_after_report_write": 80789504,
+    "complete": false,
+    "final_budget_observation_passed": true,
+    "status": "UNDECIDED: incomplete bounded attempt",
+    "wall_seconds_after_report_write": 4.4312700829977985
+  },
+  "tool_wall_time_seconds": 4.544824625,
+  "worker_exit_code": -24,
+  "worker_exit_signal": "SIGXCPU",
+  "worker_reaped": true,
+  "external_stop_reason": null,
+  "observed_primal_solve_started": true,
+  "observed_primal_solve_completed": false,
+  "dual_solve_started": false,
+  "candidate_produced": false,
+  "worker_result_produced": false,
+  "fractional_feasibility": null,
+  "independent_fraction_review_executed": false,
+  "interpretation": "The sole primal native solve did not return before worker CPU termination. No native feasibility status or exact certificate was obtained. The bounded attempt is undecided and must not be retried automatically.",
+  "artifact_sha256": {
+    "odd-cover-unselected-fractional.run.started.json": "eb175094d8617f9a80888d11d89b95371da82d0e34058c7caa68ad5b462d910d",
+    "odd-cover-unselected-fractional.worker.started.json": "81907a1eaad33ffdb15bc36cdaf237415c1e46adef328bceb3c3913f3465480f",
+    "odd-cover-unselected-fractional.solve.log": "00eab30636bc98fbfaf6bdea0317101ee990743ec81ee29016833a0c89e0061b"
+  }
+}

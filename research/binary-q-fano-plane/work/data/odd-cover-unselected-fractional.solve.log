@@ -1,0 +1,3 @@
+{"cpu_seconds": 0.054202, "peak_rss_bytes": 25313280, "phase": "ppl_import_started"}
+{"cpu_seconds": 0.161173, "peak_rss_bytes": 38322176, "phase": "ppl_import_completed"}
+{"cpu_seconds": 0.166945, "peak_rss_bytes": 38322176, "phase": "primal_solve_started"}

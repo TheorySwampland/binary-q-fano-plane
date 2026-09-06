@@ -1,0 +1,24 @@
+{
+  "complete": false,
+  "cpu_budget_seconds": 5.0,
+  "fractional_feasibility": null,
+  "input_sha256": {
+    "odd-cover-unselected-completion.geometry.json": "7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382",
+    "odd-cover-unselected-fractional.lp": "934e8b1a055ce70e44a251e82ed308ffd61efdb8694075ede77dff85970b220e",
+    "odd-cover-unselected-fractional.prepare.json": "e28c689c42006aa77faee35441e3463a22364a5fd0be14d275b00f284408bee1",
+    "odd-cover-unselected-fractional.prepare.started.json": "87f7890d908ed68ef88f2db46cf119e25c971539e19cb7ad6c2e5cb755274dc5",
+    "odd-cover-unselected-fractional.quotient.json": "aa867b2be054dc8de649949c209a3f33fdf13b714dfd0f6d7cfbd2567da27933",
+    "odd_cover_unselected_fractional_prepare.py": "4ee8192037277a11eb2c92fea2157d0bde14a8b554e434c490d153705ae74c48"
+  },
+  "parent_cpu_guard_seconds": 0.5,
+  "parent_pid": 82460,
+  "requires_independent_original_check": true,
+  "rss_budget_bytes": 300000000,
+  "rss_guard_bytes": 280000000,
+  "single_worker_shared_budget": true,
+  "source_sha256": "4219261eb4e6edbb146b152ad7b47a077c2dd5cd8de5200ddde32afab5de20d3",
+  "wall_budget_seconds": 8.0,
+  "wall_guard_seconds": 7.0,
+  "worker_hard_cpu_seconds": 4,
+  "worker_soft_cpu_seconds": 3.75
+}

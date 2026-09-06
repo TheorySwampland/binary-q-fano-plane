@@ -1,0 +1,31 @@
+{
+  "record_kind": "Transcription of Root's unique actual tool execution",
+  "provenance": "Root supplied the full original stdout JSON and tool exit status; the reviewer did not repeat the producer",
+  "tool_chunk_id": "577a64",
+  "exit_code": 0,
+  "time_wrapper_used": false,
+  "source_sha256": "ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b",
+  "result_sha256": "22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6",
+  "claim_sha256": "5145cf500dd11e56f74320fa036f7ae79db39c778cdeaf1e7315ad5053c9fab7",
+  "stdout_json": {
+    "algebra_reduction_complete": false,
+    "compatibility_graph_complete": true,
+    "complete": true,
+    "diagnostic_complete": true,
+    "enumeration_declined_by_declared_cap": false,
+    "enumeration_gate_passed": false,
+    "exit_code": 0,
+    "g_classification_complete": false,
+    "gl_classification_complete": false,
+    "measurement_scope": "Total process CPU includes imports, source/input hashes, report serialization/write and final report hash; excludes this footer serialization/printing",
+    "normalized_linear_system_complete": false,
+    "outcome": "COMPLETE graph diagnostic; planned algebraic structure refuted",
+    "peak_rss_bytes_after_report_write_and_hash": 34471936,
+    "planned_structure_refuted": true,
+    "result_sha256": "22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6",
+    "total_process_cpu_seconds_after_report_write_and_hash": 0.113762,
+    "tuple_enumeration_complete": false,
+    "variant_enumeration_complete": true,
+    "within_budget": true
+  }
+}

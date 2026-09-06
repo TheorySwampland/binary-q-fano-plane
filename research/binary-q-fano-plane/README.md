@@ -4,7 +4,7 @@
 
 ## 当前结果
 
-若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **42 个 non-alpha 点**，全空间至少含 **95 个**，即 alpha 点至多 **32 个**。局部证明针对超平面内部的非焦点集：不张成分支的焦点至多二十一个，见 [五维限制型](work/nonspanning-focus.md)、[缺点计数的细化](work/nonspanning-refinement.md)、[八缺点排除](work/nonspanning-next.md) 及 [九缺点排除](work/nonspanning-nine.md)；张成分支至多十八个，见 [十九点等号的排除](work/spanning-refinement.md)。最大 alpha 截面的几何论证与 [码论细化](work/alpha-code-refinement.md) 给出全局界。这不依赖候选的对称性，也不主张文献新颖性。
+若 \(S_2(2,3,7)\) 存在，则每个六维超平面至少含 **44 个 non-alpha 点**，全空间至少含 **95 个**，即 alpha 点至多 **32 个**。局部证明针对超平面内部的非焦点集：不张成分支的焦点至多 **19 个**，等号时其张成空间必须为 beta flat，见 [新边界证明](work/nonspanning-boundary-structure.md)；张成分支至多 **18 个**，见 [十九点等号的排除](work/spanning-refinement.md)。非张成十九点尚未排除，新证明没有假定四维全焦点空间。最大 alpha 截面的几何论证与 [码论细化](work/alpha-code-refinement.md) 给出保持不变的全局界。这不依赖候选的对称性，也不主张文献新颖性。
 
 已有一个逐线验证的 **314-block packing**，尚余 469 条线未覆盖。其所属的完整八换十四交换族最大值恰为 314，见 [显式构造与局部交换](work/construction-route.md)。另外已完成精确覆盖验证器、空四维空间的等价极值表述、无对称假设的仿射陪集扩张形式及两个局部辛空间极值问题。原显式 C9 超平面候选的改进编码经 600 秒搜索仍返回 UNKNOWN，见 [仿射编码比较](work/affine-search.md)。
 
@@ -28,7 +28,11 @@
 
 现已将这一排除扩大到固定 \(\eta=0\) 的 21 邻块及七组指定剪切家族 \(H g^i\mathcal C_0\) 的全部 **\(32^7\) 种组合**。完整兼容表给出秩 33、自由维数二的规范化仿射系统；四个候选中两个合法，恢复首组选择后恰有 **64 个**合法配置，组成已排除种子的一个 \(H\) 轨道。其余组合已有不可消除的外线重复，因此整个指定家族都不能补成 383 块奇覆盖，新增 264 块无需满足任何对称性。结论不涵盖其他邻块骨架、指定家族之外的局部提升或一般奇覆盖；见 [完整分类与排除传递](work/odd-cover-unselected-family-algebra.md) 及 [独立实际回代](work/data/odd-cover-unselected-family-algebra-result-review.json)。
 
+同一个十四线投影原型确有旧 32 变体之外的局部提升：明确三线替换及固定颜色差切换给出至少 **16 个剪切轨道、512 个提升**。全部局部提升已有无损的 **8192 个第一颜色分支**归约，每支可直接排除或归结为至多九条方程、十三个变量的二元仿射系统；实际总数尚未计算。见 [额外提升与独立审查](work/odd-cover-unselected-local-lift-review.md) 及 [完整单色归约](work/odd-cover-unselected-local-colour.md)。只取两个原型的扩大族已保存全部 \(21\times64^2\) 个兼容关系，并通过 [独立原几何全项回代](work/odd-cover-unselected-expanded-family-result-review.md)；首个混合原型子表实际有 **128** 对，推翻预设的 256 对结构，故未进入线性分支或分类，见 [扩大族诊断](work/odd-cover-unselected-expanded-family.md)。这些结果没有解决跨七点协调及一般补全。
+
 同一残余模型的模二必要层却相容：主消元得到秩 **1275**、自由位 **623**，选择 664 个变量的特解已独立代入全部 1848 条原行，均为奇数覆盖。它不能满足每行恰一次，也不改变整数 UNSAT；见 [模二诊断与完整执行记录](work/odd-cover-unselected-parity.md)。
+
+非负有理补全另已无损压缩为 **\(264\times272\)** 分数商。唯一精确 LP 尝试因 worker 的四秒 CPU 上限停止，未返回原生可行性状态或任何证书；没有启动条件对偶、独立证书检查或重试。因此分数可行性仍未决定，见 [分数商与实际停止记录](work/odd-cover-unselected-fractional.md)。
 
 上述修复所需的六维正则 **45 块截面现已有明确构造**：固定新十四块并排除缺陷块，另加七个特殊块及二十四个图块，覆盖 315 条不同线、每点度五。其焦点恰为一个四维空间的 **15 个点**，所以不属于此前无焦点的十八类 C9 截面。原局部模型的十秒搜索曾返回 UNKNOWN；现已给出满足全部 **199851 条原始子句** 的完整赋值，并通过 [独立原始审查](work/odd-cover-section-construction-review.md)。构造与证明见 [显式截面](work/odd-cover-section-structure.md)，历史运行保留于 [局部模型](work/odd-cover-section.md)。其一般七维扩张仍未决定。
 
@@ -44,13 +48,21 @@
 
 这些完成的线性等价分类也已完成：规范骨架的完整 **384 元**稳定子将其分成大小为 **\(12,12,24,48,48\)** 的五个轨道。\(J\) 的唯一性保证这就是完整 \(\operatorname{GL}(6,2)\) 分类；结合骨架归一化，含四维全焦点空间的合法 45 块正则截面恰有 **五类**，全部恰有 \(J\) 的 **15 个焦点**。群与状态轨道的独立 BFS、五代表的全部 315 个点星均已回代通过，见 [分类与代表](work/focal-fourspace-isomorphism-catalog.md)、[唯一性证明](work/focal-fourspace-focal-type.md) 及 [独立原坐标审查](work/data/focal-fourspace-isomorphism-audit.json)。七维扩张的同时分割条件仍未求解。
 
+固定目录中的 45 块见证后，四个有标记新商方向的十六个 type2 补块共有 **33,772,224,675,840 种**选择。单方向四线支持可行，当且仅当没有三线同处一个三维空间，共 **1232 个**；完整加权计数与 61 块见证均已独立回代。若另外要求四个新方向的图块点度逐点均为八，type2 必取 **294912 种**均匀纤维补法之一；一般图块点度并未证明均匀。见 [补块计数与条件子族](work/focal-fourspace-type2.md)。
+
+全部 144 个规范截面的允许两列映射集都有恰三次的 Boolean 指标，完整平移周期空间恰为二维；任意第三列形成 173 块 packing 的条件精确为 **1344 个**秩一差约束，见 [允许集与完整互容条件](work/focal-fourspace-map-domain.md)。线性第三列的首系数矩阵在四循环情形有 **5824 个候选、五种环境共轭类型**，平移情形有 **7376 个候选、十三种类型**，并有明确非 MRD 的 173 块 packing。这些首系数仍须配上合格的第二系数，尚未完成矩阵对或扩张分类，见 [线性第三列](work/focal-fourspace-linear-third-column.md)。
+
+完整扩张已进一步强迫任何线性第三列在全部 256 个两列参数上形成 **MRD 码**：非 MRD 情形的某个商面至多允许七个支点，每点最多容纳四个待选 type1 块，得到 \(28<32\) 的矛盾。因此上述非 MRD 的 173 块 packing 全部不能完整扩张；仍须研究的 MRD 子族保留五种首矩阵类型及 5824 个初始候选，见 [线性第三列的必要 MRD 归约](work/focal-fourspace-linear-rigidity.md)。
+
+已独立手审的非线性第三列反例进一步表明，1344 条互容约束不能强迫周期四点纤维上的仿射性，也不能强迫不同纤维的四点和恒定；后一个反例覆盖全部 48 个平移型完成及至少一个四循环型完成。它们只给出合法 173 块 packing，见 [非线性构造与压缩边界](work/focal-fourspace-nonlinear-extension.md)。
+
 十四团的另一实例具有四个五重点、点与超平面团度均不超过五，但尚未证明该特例能补全为 45 块，见 [十四团结构](work/section-clique-structure.md)。
 
 对规范目录的一个 45 块见证，固定 \(\mathbb F_{16}\) 坐标与 \(\lambda\) 后延长 128 个图块，得到逐线验证的 **173 块 packing**。全部 6144 条候选关联记录只给出 184 个可用的新一点交块，少于所需的 192 个，另有 240 条零图行及 84 条零内部切线，因此这个固定 packing 的任意完整扩张被排除。它不排除该截面的其他图块延长，最佳 packing 仍为 314；见 [固定域线性延长](work/focal-fourspace-linear-extension.md) 与 [独立证书回代](work/data/focal-fourspace-linear-extension-directcheck.json)。
 
 原 C9 截面的四维二次式的一次字元乘子可无损表示为 **33327** 行。超出旧空间的新三次方向至少有 **309** 个；此前真实相对导数商的 \(309/315\) 二分现由十五项旧源证书闭合为 **309**。唯一主计算得到旧导数秩 1581，结合相对秩 309 得到联合秩 1890；独立重构回代通过，没有重复消元。尚未得到新的低次后果，原模型仍有 510 个自由位，见 [成员证书](work/fourflat-multiplier-membership.md)、[独立审查](work/fourflat-multiplier-membership-review.md) 与 [原平移核过程](work/fourflat-multiplier-kernel.md)。四个未变换构造种子的 **409** 块并集则有 314 个冲突团的完整分割，故任意混合仍精确最多 314 块，见 [多供体证书](work/construction-hybrid.md)。固定 923 块一般线性像池中，相对于指定 314 块基准的删至多五块交换也已完整排除；更大重建仍未决定，见 [共享删除诊断](work/construction-shared-deletion.md)。
 
-同一原 C9 模型中，自然核的一个 **85 项**平移不变代表 \(R_1\) 现已证明实际次数恰为三：一个非零三阶差分立方已独立按八顶点回代。它不属于二次空间 \(J\)，但是否属于旧不变三次空间仍未判定；85 是几何项数，不能当作独立维数。见 [三次余式](work/fourflat-multiplier-residue.md) 与 [独立单立方审查](work/fourflat-multiplier-residue-review.md)。
+同一原 C9 模型中，**85 项**平移不变三次代表 \(R_1\) 现已证明不属于完整旧 14970 维函数空间。分离证书已由独立程序回代全部 1920 条旧投影生成源及由 765 项构成的目标通过；结合先前 309 个独立导数方向，完整函数商至少新增 **310 维**。只加入所选 310 个代表时，总维数恰为 **15280**、次数至多三部分恰为 **15223**；这没有证明三次符号也增加 310 维，亦未得到新的低次后果，自由位仍为 510。见 [三次余式](work/fourflat-multiplier-residue.md)、[非成员证书与推论](work/fourflat-multiplier-trivial.md) 及 [独立完整源回代](work/data/fourflat-multiplier-trivial.verification.json)。
 
 已建立直接覆盖全部 11811 个候选的完整奇数覆盖与 381 块计数模型，并独立审查几何关联、整数计数器与装载。其唯一三十秒搜索为 UNKNOWN；目标覆盖矩阵超过默认消元规模，见 [全空间模型与诊断](work/global-cover.md)。三块规范后的新模型已用官方 CLI 成功初始化 2646×11178 覆盖矩阵并实际进行高斯推理，唯一四十五秒运行仍为 UNKNOWN，见 [完整编码与运行](work/global-cover-cut.md)。十八类截面均另有一个外部点完整星的明确证书；三个 packing 一般线性像的联合搜索仍未突破 314，见 [局部星](work/residual-star.md) 与 [三供体模型](work/construction-escape-next.md)。
 
@@ -69,7 +81,8 @@
 | [work/nonspanning-focus.md](work/nonspanning-focus.md) | 非张成焦点至多 25、统一非焦点至少 38 |
 | [work/nonspanning-refinement.md](work/nonspanning-refinement.md) | 排除六、七缺点，统一非焦点至少 40 |
 | [work/nonspanning-next.md](work/nonspanning-next.md) | 排除八缺点，统一非焦点至少 41 |
-| [work/nonspanning-nine.md](work/nonspanning-nine.md) | 排除九缺点，统一非焦点至少 42 |
+| [work/nonspanning-nine.md](work/nonspanning-nine.md) | 历史九缺点排除与统一非焦点42下界 |
+| [work/nonspanning-boundary-structure.md](work/nonspanning-boundary-structure.md) | 非张成焦点至多19，等号必须beta；统一非焦点至少44 |
 | [work/alpha-projection.md](work/alpha-projection.md) | 固定 star 的完整行列式投影族不可提升，含 DRAT |
 | [work/projection-mix.md](work/projection-mix.md) | 明确混合四重覆盖及其提升否定证书 |
 | [work/construction-route.md](work/construction-route.md) | 314 块实例、完整交换族精确极值与局部交换 |
@@ -104,13 +117,22 @@
 | [work/odd-cover-unselected-residual.md](work/odd-cover-unselected-residual.md) | 固定119块的完整残余模型，1898候选、1848行且无空行 |
 | [work/odd-cover-unselected-completion.md](work/odd-cover-unselected-completion.md) | 固定119块不能补成383奇覆盖，含已检查的4223字节 DRAT |
 | [work/odd-cover-unselected-family-algebra.md](work/odd-cover-unselected-family-algebra.md) | 指定七组32变体的全部合法配置恰成一个64元剪切轨道，整个家族不可补全 |
+| [work/odd-cover-unselected-local-lift.md](work/odd-cover-unselected-local-lift.md) | 旧轨道之外的三线替换、至少512个局部提升及完整二次色标模型 |
+| [work/odd-cover-unselected-local-colour.md](work/odd-cover-unselected-local-colour.md) | 全部固定投影提升无损归约为8192个第一颜色分支，尚未实际计数 |
+| [work/odd-cover-unselected-expanded-family.md](work/odd-cover-unselected-expanded-family.md) | 两原型全部兼容关系已保存，128对反例阻止预设缩减，分类未完成 |
 | [work/odd-cover-unselected-parity.md](work/odd-cover-unselected-parity.md) | 整数无解的固定模型仍模二相容，重量664的特解逐行回代通过 |
+| [work/odd-cover-unselected-fractional.md](work/odd-cover-unselected-fractional.md) | 264×272无损分数商，唯一精确LP尝试CPU停止且没有证书 |
 | [work/odd-cover-section.md](work/odd-cover-section.md) | 固定修复模板的完整45截面模型与历史十秒 UNKNOWN |
 | [work/odd-cover-section-structure.md](work/odd-cover-section-structure.md) | 明确45截面、15焦点、原 CNF 满足赋值及811秩/533位 |
 | [work/odd_cover_section_extension.md](work/odd_cover_section_extension.md) | 新截面完整扩张，证明文件阈值停止，总耗时约15.775秒，UNKNOWN |
 | [work/focal-fourspace-structure.md](work/focal-fourspace-structure.md) | 四维全焦点空间的秩二结构与两种61块部分扩张 |
 | [work/focal-fourspace-completion.md](work/focal-fourspace-completion.md) | 唯一十三/二十九块骨架、四点匹配及七维精确分割条件 |
 | [work/focal-fourspace-isomorphism-catalog.md](work/focal-fourspace-isomorphism-catalog.md) | 含四维全焦点空间的正则截面恰有五个完整GL类，全部恰有十五焦点 |
+| [work/focal-fourspace-type2.md](work/focal-fourspace-type2.md) | 固定见证的十六type2补块完整计数及均匀图点度的条件子族 |
+| [work/focal-fourspace-map-domain.md](work/focal-fourspace-map-domain.md) | 全部144允许集的三次指标、完整二维周期及1344个第三列约束 |
+| [work/focal-fourspace-linear-third-column.md](work/focal-fourspace-linear-third-column.md) | 线性第三列的完整互容条件、首系数类型与非MRD的173块packing |
+| [work/focal-fourspace-linear-rigidity.md](work/focal-fourspace-linear-rigidity.md) | 完整扩张强迫全参数MRD，全部非MRD线性第三列不可完整扩张 |
+| [work/focal-fourspace-nonlinear-extension.md](work/focal-fourspace-nonlinear-extension.md) | 非线性第三列反例排除周期纤维仿射及四点和恒定的强迫假设 |
 | [work/focal-fourspace-linear-extension.md](work/focal-fourspace-linear-extension.md) | 固定173块 packing 不可完成，184候选不足192及零行证书 |
 | [work/section-clique-structure.md](work/section-clique-structure.md) | 十四团必要条件与具有四个五重点的真实十四团 |
 | [work/odd-cover-shear.md](work/odd-cover-shear.md) | 固定外部基向量的自然剪切排除与后续提升问题的起点 |
@@ -119,7 +141,8 @@
 | [work/fourflat-multiplier.md](work/fourflat-multiplier.md) | 新33327个乘子的局部关系与274个新三次方向的初始下界 |
 | [work/fourflat-multiplier-kernel.md](work/fourflat-multiplier-kernel.md) | 原 C9 模型导数商秩309、自然六维核与低次缺口 |
 | [work/fourflat-multiplier-membership.md](work/fourflat-multiplier-membership.md) | 十五项成员证书将真实相对导数秩确定为309，独立回代通过 |
-| [work/fourflat-multiplier-residue.md](work/fourflat-multiplier-residue.md) | 原 C9 的85项不变代表次数恰为三，模旧三次空间仍未定 |
+| [work/fourflat-multiplier-residue.md](work/fourflat-multiplier-residue.md) | 原 C9 的85项不变代表次数恰为三，含独立八顶点证书 |
+| [work/fourflat-multiplier-trivial.md](work/fourflat-multiplier-trivial.md) | 不变代表不属完整旧空间，独立分离证书使完整函数增量至少310 |
 | [work/construction-hybrid.md](work/construction-hybrid.md) | 四种子409块池精确最大314，含314个冲突团分割 |
 | [work/construction-shared-deletion.md](work/construction-shared-deletion.md) | 固定923块池、指定314块基准的半径五交换完整排除 |
 | [work/odd-cover-near-minimum.md](work/odd-cover-near-minimum.md) | 重量 383 奇覆盖的唯一七线超额结构，含纯理论证明 |

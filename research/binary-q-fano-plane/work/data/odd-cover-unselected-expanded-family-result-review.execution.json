@@ -1,0 +1,51 @@
+{
+  "record_kind": "Transcription of the reviewer's unique direct checker execution",
+  "provenance": "The parent completed source-only review before this one authorized invocation; this file transcribes the actual tool result without repeating the checker",
+  "tool_chunk_id": "892800",
+  "exit_code": 0,
+  "time_wrapper_used": false,
+  "command": "env UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family-result-review.py",
+  "source_sha256": "cfd697319f24eae1fa7ab48e705573673511733f6c01d50e5d3d58ccb43b9ede",
+  "result_sha256": "56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587",
+  "claim_sha256": "55beeb9f429e32da81c2dc20bdea3dfb3336d691c042ecb50fa7bb63bf31e6fe",
+  "stdout_json": {
+    "audit_complete": true,
+    "complete": true,
+    "exit_code": 0,
+    "original_geometry_compatibility_entries_checked": 86016,
+    "output": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family-result-review.json",
+    "output_sha256": "56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587",
+    "planned_count_mismatch_count": 14,
+    "postwrite_peak_rss_bytes": 39583744,
+    "postwrite_process_cpu_seconds": 0.188191,
+    "quadrant_pair_count_histogram": {
+      "128": 7,
+      "256": 42,
+      "384": 35
+    },
+    "quadrant_pair_count_histogram_by_prototype": {
+      "00": {
+        "256": 14,
+        "384": 7
+      },
+      "01": {
+        "128": 6,
+        "256": 8,
+        "384": 7
+      },
+      "10": {
+        "128": 1,
+        "256": 13,
+        "384": 7
+      },
+      "11": {
+        "256": 7,
+        "384": 14
+      }
+    },
+    "resource_boundary": "Total process CPU includes imports, input/source hashes, report serialization and final report hash; excludes this summary serialization and printing",
+    "stored_variant_geometry_checked": 448,
+    "verdict": "PASS",
+    "within_budget": true
+  }
+}

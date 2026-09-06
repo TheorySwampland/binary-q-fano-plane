@@ -1,0 +1,18 @@
+{
+  "source_sha256": "3af0aa338e17eef5a99e9a492730c72bc6303e19912ebdb927861a22c53f45e5",
+  "result_sha256": "a0523ec02a114f8d34f1464fa511e5985b488221c9bf813c448850548e8651bd",
+  "record_type": "Transcription of the unique independent verification stdout and exit status; no rerun.",
+  "exit_code": 0,
+  "stdout": {
+    "status": "independent full-source separation certificate verified",
+    "complete": true,
+    "cpu_seconds": 0.267263,
+    "elapsed_seconds": 0.344738,
+    "peak_rss_bytes": 46219264,
+    "cpu_seconds_total": 0.267612,
+    "elapsed_seconds_total": 0.345079,
+    "peak_rss_bytes_postwrite": 46219264,
+    "within_budget": true,
+    "resource_total_scope": "From CPU_STARTED after importing time through JSON close; excludes interpreter startup, time import, and final stdout serialization and printing."
+  }
+}

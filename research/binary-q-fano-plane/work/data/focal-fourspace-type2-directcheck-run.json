@@ -1,0 +1,11 @@
+{
+  "acceptance_requires": "Actual exit 0 and final stdout final_within_budget true and final_exit_code 0",
+  "audit_output": "focal-fourspace-type2-directcheck.json",
+  "audit_sha256": "9cd65c35cc9b3583cc253b3d5e2339bcc6fbe60a3c98646c146bc6a18881922b",
+  "exit_code_after_audit_write": 0,
+  "peak_rss_after_audit_write_bytes": 37928960,
+  "process_cpu_seconds_after_audit_write": 0.206322,
+  "status_after_audit_write": "PASS",
+  "verifier_sha256": "85d051a16d23cadfa4643310880fa0f8106546b428cc4740c78436735d9793bc",
+  "within_budget": true
+}

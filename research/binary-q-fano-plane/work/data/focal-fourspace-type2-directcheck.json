@@ -1,0 +1,52 @@
+{
+  "bad_triple_support_incidences": 624,
+  "bound_sha256_after": {
+    "canonical": "8a131cf39163ba5c0580d154193be10c3e9dd9cdbbe2839fcb48b76d0f54c457",
+    "certificate": "96651f7fa9c8df13dfa4547a8e0442ee5e73c2e66a7d4d1c3e075bdacc15d74c",
+    "producer": "6d2b0e805ddb3347e1b6eaf452bccffcb9b90cf7017541864ace47694caa8a0c"
+  },
+  "bound_sha256_before": {
+    "canonical": "8a131cf39163ba5c0580d154193be10c3e9dd9cdbbe2839fcb48b76d0f54c457",
+    "certificate": "96651f7fa9c8df13dfa4547a8e0442ee5e73c2e66a7d4d1c3e075bdacc15d74c",
+    "producer": "6d2b0e805ddb3347e1b6eaf452bccffcb9b90cf7017541864ace47694caa8a0c"
+  },
+  "budget": {
+    "analysis_cpu_deadline_seconds": 1.5,
+    "hard_cpu_seconds": 2,
+    "memory_limit_method": "peak RSS monitoring, not a hard address-space limit",
+    "peak_rss_check_bytes": 100000000,
+    "rss_sample_stop_bytes": 90000000
+  },
+  "complete": true,
+  "direct_four_subset_terms": 900900,
+  "direct_positive_weight_terms": 418464,
+  "disjoint_unordered_valid_support_pairs": 209232,
+  "four_labeled_direction_extension_count": 33772224675840,
+  "four_labeled_direction_extension_count_decimal": "33772224675840",
+  "full_design_completion_is_not_asserted": true,
+  "head_45_bases_equal_canonical_input": true,
+  "invalid_supports": 588,
+  "new_direction_counts": {
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "7": 4
+  },
+  "offset_cartesian_product_enumerated": false,
+  "original_producer_imported_or_executed": false,
+  "peak_rss_before_write_bytes": 37928960,
+  "process_cpu_seconds_before_write": 0.206035,
+  "producer_reported_support_pair_checks_verified": 758296,
+  "residual_J_lines_used_once": 16,
+  "scope": "Fixed canonical 45-section and sixteen added type2 blocks only",
+  "status": "PASS_INDEPENDENT_TYPE2_CERTIFICATE_AUDIT",
+  "valid_supports": 1232,
+  "verified_affine_solution_spaces": 1232,
+  "verified_bad_triples": 48,
+  "verified_eight_edge_weights": 12870,
+  "verified_supports": 1820,
+  "verifier_sha256": "85d051a16d23cadfa4643310880fa0f8106546b428cc4740c78436735d9793bc",
+  "witness_blocks": 61,
+  "witness_distinct_lines": 427,
+  "zero_eight_edge_weights": 0
+}
