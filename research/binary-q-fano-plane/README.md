@@ -88,7 +88,13 @@
 
 [Singer 模型的独立核验](work/affine-singer-orbit-execution.md) 现已排除乘法群 \(G=\mathbb F_{64}^*\) 不变的弱构造：不存在三百三十六张方向互异的二元仿射平面，把六十四点的全部无序点对恰覆盖一次。[纯推归约](work/affine-singer-orbit-model.md) 将该问题化为九十二候选中的五轨道精确覆盖；独立检查重建全部候选，验证 **51 节点、50 边**的完整 UNSAT 证明，两项篡改负控均被拒绝。唯一检查子进程正常退出，完整 CPU **0.101576 秒**、峰值 RSS **28,262,400 字节**，不含 `uv` 与监督程序；原生产调用因资源监测失败仍未获接受，也没有重跑。这个 Singer 限制不是不失一般性的归约，没有排除一般三百三十六块 packing 或完整三百八十一块设计。
 
-同一纯推稿还给出 Gold 置换 \(x\mapsto x^5\) 的构造边界：它将 \(\operatorname{AG}(3,4)\) 的三百三十六条仿射线变成覆盖全部点对的二元仿射平面，但仅有 **273 个不同方向**，其中六十三个各重复两次、二百一十个各一次。保持置换性的 \(\mathbb F_4\)-线性扰动保留该方向多重集，因而不能修复方向重复；这里没有推广到一般 \(\mathbb F_2\)-线性扰动。
+[Gold 置换的一般二元线性扰动](work/affine-gold-linear-perturbation.md) 现已证明：对任意 \(\mathbb F_2\)-线性映射 \(R\)，只要 \(x\mapsto x^5+R(x)\) 是 \(\mathbb F_{64}\) 上的置换，它将 \(\operatorname{AG}(3,4)\) 的三百三十六条仿射线变成的二元仿射平面，就恰有 **273 个不同方向**，其中六十三个各出现两次、二百一十个各一次。此前仅针对 \(\mathbb F_4\)-线性扰动的方向重复边界因此已扩展到全部二元线性扰动。
+
+[四元线函数刚性](work/affine-line-function-rigidity.md) 又证明：\(\mathbb F_4^3\) 上每条仿射四元线的四个值之和为零的二元值函数，恰组成 **十三维二次函数空间**。逐坐标应用后，任何将全部原线送到二元仿射平面的点双射，都有唯一形式 \(F(x)=T(x^5)+L(x)+c\)，其中 \(T,L\) 二元线性；这里没有预设双射的代数次数。
+
+[奇异极化像排除](work/affine-singular-polar-image-obstruction.md) 完成剩余分支：\(T\) 奇异时必有重复方向；\(T\) 可逆时，输出归一化回到上面的 Gold 扰动，方向数仍为二百七十三。因此，**整个 Desarguesian \(\operatorname{AG}(3,4)\) 点重标号族**都不能同时实现“全部像块是二元仿射平面”和“方向互异”。它没有覆盖其他 \(2\text{-}(64,4,1)\) 设计的同构类，也没有排除一般弱仿射扩张或完整设计。
+
+[Gold 十六点刚性](work/affine-gold-sixteen-point-rigidity.md) 另证明：对置换 \(F(x)=x^5+R(x)\)、\(R\) 二元线性，任一仿射四元二维空间的十六点像集内，恰有 **二十个**环境二元仿射平面，正是原二十条四元线的像。因此只在该固定十六点集内使用二元仿射平面，无法非平凡地替换原点对分解；这不排除更大点集上的替换。
 
 另已完整分类保留九阶线性变换的正则截面：在线性等价下恰有 **18 类**，全部无焦点，见 [分类与明确代表](work/section-diversity.md)。这一对称性只用于截面分类，没有要求七维扩张保持它；分类也没有覆盖一般截面。
 
@@ -340,6 +346,10 @@
 | [work/affine-single-character-balance.md](work/affine-single-character-balance.md) | 单字符外十六点欧拉均分与二次奇偶边界；完整八十线整数均分和回路关系生成未解 |
 | [work/affine-singer-orbit-model.md](work/affine-singer-orbit-model.md) | Singer 弱构造的 92 候选五轨道归约与 121208 状态上界；Gold 的 273 方向边界，实际结论见执行稿 |
 | [work/affine-singer-orbit-execution.md](work/affine-singer-orbit-execution.md) | 独立重建与 51 节点完整证书排除指定 Singer 弱模型；生产调用未接受，唯一独立检查接受 |
+| [work/affine-gold-linear-perturbation.md](work/affine-gold-linear-perturbation.md) | 任意二元线性扰动且仍为置换时，Gold 像方向恰 273 个，重数为 63 双重与 210 单重 |
+| [work/affine-line-function-rigidity.md](work/affine-line-function-rigidity.md) | 四元线四点和的十三维标量刚性；无二次预设的唯一向量正规形 \(T(x^5)+L(x)+c\) |
+| [work/affine-singular-polar-image-obstruction.md](work/affine-singular-polar-image-obstruction.md) | 奇异 \(T\) 必有重复方向；联合排除全部 Desarguesian 点重标号族，非全部弱设计 |
+| [work/affine-gold-sixteen-point-rigidity.md](work/affine-gold-sixteen-point-rigidity.md) | Gold 的十六点像集恰含原二十个仿射平面；该点集内部无非平凡点对分解替换 |
 | [work/symplectic-packing.md](work/symplectic-packing.md) | 局部极值 36、含完整星时 33，含实例与 DRAT |
 | [input/README.md](input/README.md) | 输入版本与来源边界 |
 
