@@ -1,0 +1,116 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2026
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 3.0.1
+c Apple clang version 21.0.0 (clang-2100.0.123.102) -Wall -Wextra -O3 -DNDEBUG -DNCLOSEFROM
+c Sun Jul 19 15:40:55 UTC 2026 Darwin Tahoe-arm64.local 25.4.0 arm64
+c 
+c --- [ limit ] --------------------------------------------------------------
+c 
+c setting time limit to 2 seconds real time (due to '-t 2')
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion.cnf'
+c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion.cnf'
+c found 'p cnf 1821 42987' header
+c parsed 42987 clauses in 0.01 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c all options are set to their default value
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reduction conflicts       size tier2      variables
+c         MB    restarts   redundant    glue  trail        remaining
+c          level     rate       size/glu tier1  irredundant
+c 
+c *  0.01  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 42987 1821 100%
+c )  0.01  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 42987 1821 100%
+c {  0.01  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 42987 1821 100%
+c i  0.01  0  2 0   0  1    9    4 1.7 2 1 2 6 19% 42987 1820 100%
+c i  0.01  0  1 0   0  1   16    7 1.8 2 1 2 6 18% 42987 1787 98%
+c i  0.01  0  1 0   0  1   17    7 1.8 2 1 2 6 19% 42987 1786 98%
+c i  0.01  0  1 0   0  1   18    7 1.9 2 1 2 6 20% 42987 1753 96%
+c }  0.01  0  1 0   0  1   24   10 1.9 2 1 2 6 18% 42987 1521 84%
+c 0  0.01  0  1 0   0  1   24   10 1.9 2 1 2 6 18% 42987 1521 84%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat' closed
+c DRAT 319 added clauses 97.55%
+c DRAT 8 deleted clauses 2.45%
+c DRAT 1385 bytes (0.00 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.model'
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c         0.01  471.64% parse
+c         0.00   96.79% search
+c         0.00   73.34% lucky
+c         0.00   22.64% unstable
+c         0.00    0.00% simplify
+c   =================================
+c         0.00   16.39% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c chronological:                 4        16.67 %  of conflicts
+c conflicts:                    24     12048.19    per second
+c decisions:                    22     11044.18    per second
+c fixed:                       300        16.47 %  of all variables
+c learned:                      22        91.67 %  per conflict
+c learned_lits:                 95       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                     48        50.53 %  learned literals
+c minishrunken:                  0         0.00 %  learned literals
+c otfs:                          1         4.17 %  of conflict
+c propagations:               4342         2.18 M  per second
+c subsumed:                      7         0.02 %  of all clauses
+c strengthened:                  1         0.00 %  of all clauses
+c ticks:                     24975         5.75    propagation
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 1 used 9 clauses 52.94% accumulated 52.94% tier1
+c focused glue 2 used 8 clauses 47.05% accumulated 100.0% tier2
+c 
+c stable glue 2 used 0 clauses 0.000% accumulated 0.000% tier1
+c stable glue 3 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 4 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 5 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 6 used 0 clauses 0.000% accumulated 0.000% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.01    seconds
+c total real time since initialization:            0.02    seconds
+c maximum resident set size of process:            7.22    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20

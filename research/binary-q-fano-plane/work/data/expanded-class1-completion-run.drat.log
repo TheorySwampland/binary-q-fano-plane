@@ -1,0 +1,7 @@
+c turning on binary mode checking
+c parsing input formula with 1821 variables and 42987 clauses
+c WARNING: deleted clause on proof line 43009 does not occur: [0] 138 156 1050 0
+c finished parsing, read 1385 bytes from proof file
+c trivial UNSAT
+s VERIFIED
+c verification time: 0.049 seconds
