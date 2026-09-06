@@ -8,6 +8,8 @@
 
 当前点集条件也有精确界：七维二元空间中，每个超平面至多含十六点的互异非零点集，**最多有二十八点，且可达到**。明确集合 \(S=\{(1,x,y):x,y\in\mathbb F_2^3,\ x\cdot y=1\}\) 的超平面交数为零、十二或十六；其评价码是 projective \([28,7,12]\)，非零重量谱为 \(12^{63}16^{63}28^1\)，指数表示码字数。删去任一点还得到 projective \([27,7,11]\) 码。它们只是点集与码，不是设计或焦点配置；十六焦点截面与二十八 alpha 点设计是否可实现仍未判定，见 [二十八点锐界与分布](work/alpha-sixteen-bound.md)。
 
+达到该点集界不强迫空超平面，也不强迫评价码为偶码。[迹函数短化构造](work/alpha-twenty-eight-no-empty-hyperplane.md) 给出 projective \([28,7,12]\) 双偶码，非零重量谱为 \(12^{66}16^{55}20^6\)，超平面交数均为八、十二或十六。[七坐标构造](work/alpha-twenty-eight-odd-code.md) 另给非偶的 projective \([28,7,12]\) 码，谱为 \(12^{28}13^{56}16^{35}21^8\)，超平面交数为七、十二、十五或十六。两者都没有全一码字，但它们仍只是一般点集反例，没有实现为真实 alpha 集。
+
 上界证明使用仍然有效的一般定理：二十九点集若每个超平面至多含十七点，必有五维空间恰含其中十一点；其 [最小字 circuit 归约](work/alpha-twenty-nine-minimum-circuit.md) 的两种支撑形态已由 [二十五支撑排除](work/alpha-twenty-nine-twenty-five-obstruction.md) 与 [二十六支撑排除](work/alpha-twenty-nine-eleven-section.md) 关闭。若超平面界加强为十六，取任意二十九点子集及该五维空间，三个包含超平面的交数便同时满足 \(51=29+2\cdot11\le3\cdot16=48\)，矛盾。旧的 [二十九点锐界实例](work/alpha-seventeen-bound.md#点集条件的二十九点锐界) 仍适用于超平面至多十七点的较弱点集条件。
 
 十七焦点的历史反设先给唯一非退化相容交替型，全部非各向同性块的根均为焦点，其块数 \(b\) 为偶数且 \(b\le26\)，各向同性块数 \(a\ge19\)。原三十块至二十六块的 [逐步排除](work/spanning-seventeen-twenty-eight-obstruction.md) 与 [根结论](work/spanning-seventeen-focal-radical.md) 均按历史保留。新的四星边界进一步迫完整各向同性星恰有四个，其余十三焦点的非各向同性块度均为二，且 \(a=19,b=26\)；只剩已选中心且四星含线、未选中心且四星仿射两支。前者由十三个普通焦点至多分配到 \(4+6+1=11\) 个位置排除；后者先强迫第七条线的特定拥有者实际存在，再得到奇异外点关联至少七十一次、至多五十八次的矛盾。至此十七焦点全部排除，十六焦点的可实现性仍未解决。
@@ -18,7 +20,13 @@
 
 二对的历史归约先由 [外星饱和矛盾](work/nonspanning-seventeen-two-pair-boundary.md) 迫三个无缺点方向组成各向同性线、实际非各向同性外块至少五个，再由 [零线与截线容量](work/nonspanning-seventeen-two-pair-zero-line.md) 迫零线不属于内部 spread，并得到六个非各向同性外块的必要重数形态。最终 [实际拼接矛盾](work/nonspanning-seventeen-two-pair-obstruction.md) 只需四满线星与六条剩余商线的环：两个完整缺点对无法遮住所有环边，三个焦点投影的共同点使部分外点图同时相同与互补。后一步不依赖六块重数，也没有把必要形态当成实际构造。
 
+对恰有十六焦点且不张成的截面，[新的边界归约](work/nonspanning-sixteen-boundary.md) 重新检查了十五缺点的预算。其张成空间仍为五维，限制交替型秩四；beta 入口的内部商 spread 全各向同性且必有非各向同性外截线，完整缺点对数只能为 **0、1、2、3、4**。非 beta 入口中四个各向同性内部块共根，第五块的根 \(p\) 与四个特殊私有点 \(q_i\) 恰缺一个焦点，八圈外方向的十六个 lifts 中恰有四个非焦点。缺 \(p\) 时四个 \(q_i\) 的完整焦点协向量之和必须等于以张成空间为核的非零协向量；缺一个 \(q_i\) 时两个可用二边组各恰有两个坏 lifts，另两组没有坏 lift。这些是必要条件，未排除全部非张成十六点，也不处理张成十六点。
+
 由 [alpha 分布恒等式](work/alpha-focal-distribution.md) 与统一十六点界，beta flat 总数至多 **676**，至少 **1991** 个五维空间为 non-beta。整数总数先给上界 677；超平面法向的向量和恒等式排除只有一个焦点亏量的取等情形，得到 676。若 alpha 集不张成整个七维空间，其大小至多十六。记 alpha 总数为 \(M\)，中心为 non-alpha 点的 beta 数为 \(B_{\mathrm{na}}=B-21M\le676-21M\)。若 \(M=28\)，则 \(588\le B\le676\)、\(0\le B_{\mathrm{na}}\le88\)，至少 **11 个 non-alpha 点在每个包含它的六维截面中都不是焦点**；这不是矛盾，也未假定每个 non-alpha 点都曾成为焦点，见 [新的分布证明](work/alpha-sixteen-bound.md#二十八-alpha-点的必要分布)。
+
+新的 [二十八点截面边界](work/alpha-twenty-eight-boundary.md) 从 \(M=28\) 和每个超平面至多十六点重新推导：任意不张成所在空间的 alpha 交集至多四点，至少 **126 个**超平面的 alpha 交集张成；三、四、五维空间分别至多含五、七、十个 alpha 点。必有十六 alpha 点超平面，**每个这样的超平面都含一个五维十 alpha 点截面**，每个五维十点截面上方的三个超平面又都恰含十六点。最后的存在结论由残余码及 Hamming 球障碍直接证明，对一般二十八点集也成立；尚不判定这个五维空间是否为 beta。
+
+在真实 \(M=28\) 设计中，饱和超平面的全部焦点正是其十六个 alpha 点，相容交替型唯一且非退化。non-alpha 中心的 beta 空间至多含八个 alpha 点，取等时上方 alpha 交数为 \((14,15,15)\)。任一五维空间含至少五个 alpha 点时，上方三个局部交替型的限制之和为零；含至少八个时，三个限制型及其两两差都秩四，三个根全同或线性无关。根点尚未被认定为 alpha 点、焦点或 beta 中心；这些新前提下的必要条件没有排除 \(M=28\)。
 
 旧的 \(M=29\) 反设曾迫至少 126 个超平面的 alpha 交集张成该超平面，并限制 non-alpha 中心的 beta 至多含九个 alpha 点，九点时上方交数为 \((15,16,16)\)。旧 \(B=719\) 反设另迫一个十五焦点截面及 126 个十七焦点截面。这些 [历史等号条件](work/alpha-twenty-nine-boundary.md) 保留原推导；现在 \(M=29\) 和 \(B=719\) 均已由新的上界排除。
 
@@ -110,6 +118,8 @@
 
 固定 geometric star 后，完整行列式投影族及一个沿超平面交换得到的混合投影族均有已检查的否定证书；允许全部 1080 个商候选的搜索仍为 UNKNOWN，见 [行列式投影](work/alpha-projection.md) 和 [混合投影](work/projection-mix.md)。这些受限结果没有排除完整设计。
 
+固定同一 geometric star 和一个完整非零行列式类别，[局部匹配与椭圆型重述](work/single-class-elliptic-lift.md) 把每个非零商点的四十个图值精确归约为 Petersen 图的六个完美匹配之一及五个二元常数；六个匹配等价于四维商空间中的六个椭圆二次型。保留全部六十三个商点，并要求每个投影平面内每条二元线的三个非零点值满足线性关系后，才等价于原单类别完整提升。每条非 spread 线还给出三个椭圆型值不能恰有一个为一的必要条件。该纯理论重述没有提供新的手工不可提升证明，也不适用于混合投影族。
+
 ## 阅读入口
 
 | 文件 | 用途 |
@@ -122,6 +132,9 @@
 | [work/alpha-code-refinement.md](work/alpha-code-refinement.md) | residual 与重量矩排除 33/34 列，alpha 至多 32 |
 | [work/alpha-seventeen-bound.md](work/alpha-seventeen-bound.md) | 历史H≤17条件的点集锐界29；旧设计29/98界由后稿加强为28/99 |
 | [work/alpha-sixteen-bound.md](work/alpha-sixteen-bound.md) | 当前H≤16点集锐界28；U16下alpha≤28、beta≤676，M28至少11个non-alpha点从不成为焦点 |
+| [work/alpha-twenty-eight-no-empty-hyperplane.md](work/alpha-twenty-eight-no-empty-hyperplane.md) | 无空超平面的28点双偶码见证，谱12^66、16^55、20^6；不是实际alpha集 |
+| [work/alpha-twenty-eight-odd-code.md](work/alpha-twenty-eight-odd-code.md) | 非偶projective [28,7,12]码及无空超平面点集；否定由点集界推出偶性的猜测 |
+| [work/alpha-twenty-eight-boundary.md](work/alpha-twenty-eight-boundary.md) | M28截面与三型必要条件；每个H16含五维W10、其上方三H全16，未判beta/未排M28 |
 | [work/alpha-twenty-nine-minimum-circuit.md](work/alpha-twenty-nine-minimum-circuit.md) | 无五维十一点截面反设下的历史归约：最小字必有25/26支撑五元circuit；两型均由后稿排除 |
 | [work/alpha-twenty-nine-twenty-five-obstruction.md](work/alpha-twenty-nine-twenty-five-obstruction.md) | 全码张量、列纤维与七点图排除25支撑型；本篇历史阶段仅留26型 |
 | [work/alpha-twenty-nine-eleven-section.md](work/alpha-twenty-nine-eleven-section.md) | 仍有效的一般定理：29点且每H≤17必有五维恰11点；设计M29应用属已排除历史分支 |
@@ -162,8 +175,10 @@
 | [work/nonspanning-seventeen-two-pair-obstruction.md](work/nonspanning-seventeen-two-pair-obstruction.md) | 四满星与六环的三个焦点投影矛盾排除整个二对分支 |
 | [work/nonspanning-seventeen-zero-pair-obstruction.md](work/nonspanning-seventeen-zero-pair-obstruction.md) | 五圈四法向量的焦点图矛盾排除零对，合并排除非张成十七焦点beta全部分支 |
 | [work/nonspanning-seventeen-nonbeta-obstruction.md](work/nonspanning-seventeen-nonbeta-obstruction.md) | 共同两点域与四坏lift八圈矛盾给非张成焦点≤16；十七点张成归约为历史输入 |
+| [work/nonspanning-sixteen-boundary.md](work/nonspanning-sixteen-boundary.md) | 非张成16必要边界：beta完整缺点对0至4；nonbeta五特殊点恰缺1、外16lifts恰4坏及附加相容条件 |
 | [work/alpha-focal-distribution.md](work/alpha-focal-distribution.md) | alpha与beta的通用关联恒等式及保留旧局部界的历史数量表 |
 | [work/alpha-projection.md](work/alpha-projection.md) | 固定 star 的完整行列式投影族不可提升，含 DRAT |
+| [work/single-class-elliptic-lift.md](work/single-class-elliptic-lift.md) | 单一行列式类别的局部六匹配/椭圆型及完整跨点线性条件；不是新手工UNSAT |
 | [work/projection-mix.md](work/projection-mix.md) | 明确混合四重覆盖及其提升否定证书 |
 | [work/construction-route.md](work/construction-route.md) | 314 块实例、完整交换族精确极值与局部交换 |
 | [work/general-local-trade.md](work/general-local-trade.md) | 全空间删至多四块的交换不可增益，含 DRAT |
