@@ -10,11 +10,13 @@
 
 十七焦点若张成六维截面，其唯一关联交替型非退化，非各向同性块至多 **30 个**、全各向同性块至少 **15 个**。非焦点中，经过该点的五块全部非各向同性且各块限制型的根点均不是该点的例外至多两个；若有两个，它们必正交。这些是十七点等号的必要条件，尚未排除等号，见 [张成十七点边界](work/spanning-seventeen-boundary.md)。
 
-十七焦点若不张成，其张成空间 \(W\) 必为五维。非 beta 分支中，四个共根内部块全部各向同性，第五块的根点必须是焦点；八圈边方向的十六个 lifts 中恰有四个缺点。beta 分支则强迫内部商 spread 全各向同性、存在非各向同性外截线，完整缺点对数只能为 **0、2、3、4**；四对时还有四组方向各选一个完整缺点对的必要限制。两支的实际相容性均未解决，见 [非张成十七点边界](work/nonspanning-seventeen-boundary.md)。
+十七焦点若不张成，其张成空间 \(W\) 必为五维。非 beta 分支中，四个共根内部块全部各向同性，第五块的根点必须是焦点；八圈边方向的十六个 lifts 中恰有四个缺点。beta 分支强迫内部商 spread 全各向同性、存在非各向同性外截线，完整缺点对数现只剩 **0、2、3**。四对分支先由 [方向约束](work/nonspanning-seventeen-four-pair.md) 缩为四种必要选择，再由满线极化型与三截线图的共线矛盾 [全部排除](work/nonspanning-seventeen-four-pair-obstruction.md)。非 beta 四坏 lift 与 beta 其余分支的实际相容性仍未解决，十七焦点本身尚未排除，见 [原边界归约](work/nonspanning-seventeen-boundary.md)。
 
 由 [alpha 分布恒等式](work/alpha-focal-distribution.md) 与新统一十七点界，beta flat 总数至多 **719**，至少 **1948** 个五维空间为 non-beta。若 alpha 集不张成整个七维空间，其大小也至多十七。记 alpha 总数为 \(M\)，中心为 non-alpha 点的 beta flat 数至多 \(719-21M\)；这是新局部界与已有分布恒等式的直接推论。
 
 若实际设计有 **29 个 alpha 点**，则至少 **126 个超平面**的 alpha 交集张成该超平面；中心为 non-alpha 点的 beta flat 至多含九个 alpha 点，九点时其三个包含超平面的 alpha 交数必为 \((15,16,16)\)。另一个独立的等号条件是：beta flat 总数若为 **719**，则恰有一个超平面有十五焦点，其余 126 个均有十七焦点；这一条不需要假定 \(M=29\)。这些条件没有排除二十九 alpha 点或拼成全局交替型，见 [二十九点设计边界](work/alpha-twenty-nine-boundary.md)。
+
+仍假设实际设计有 29 个 alpha 点。五维空间 \(W\) 若含至少六个 alpha 点，经过它的三个超平面都有唯一局部交替型，三个限制型在 \(W\) 上的和为零；含至少八个时，限制型及其两两差都秩四，三个根点全同或线性无关。含至少九个时，根点必须全同，但只有公共根实际为相关截面的焦点时，才能据此认定 \(W\) 为 beta。八点且根点独立时，三个根点张成的三维空间 \(J\) 必是实际内部块，恰含四个 alpha 点，\(W\) 的其余四个内部块各含一个。一个仅有五维形式与五块的 \(2+2+0\) 根点分配见证说明这种分配本身不矛盾，其中八点只是标记点，未实现为全局 alpha 点。见 [三超平面限制型](work/alpha-hyperplane-pencil.md) 与 [独立根点的八点边界](work/alpha-pencil-radical-boundary.md)。
 
 已有一个逐线验证的 **314-block packing**，尚余 469 条线未覆盖。其所属的完整八换十四交换族最大值恰为 314，见 [显式构造与局部交换](work/construction-route.md)。另外已完成精确覆盖验证器、空四维空间的等价极值表述、无对称假设的仿射陪集扩张形式及两个局部辛空间极值问题。原显式 C9 超平面候选的改进编码经 600 秒搜索仍返回 UNKNOWN，见 [仿射编码比较](work/affine-search.md)。
 
@@ -40,11 +42,17 @@
 
 固定同一个十四线投影多重原型及三组半纤维颜色集合，全部无标号局部提升现已精确计为 **1952 个剪切轨道、62464 个提升**，规范化带标号提升为 **7808 个**。纯理论参数化将计数化为 \(144\cdot12+28\cdot8=1952\)，无需逐支运行此前的 8192 个第一颜色分支。旧 **16 轨道、512 提升**仍是有效下界；新计数只对固定投影取剪切等价，没有再商去更大的投影自同构或一般线性群。见 [完整局部计数](work/odd-cover-unselected-local-count.md)、[额外提升](work/odd-cover-unselected-local-lift-review.md) 及 [先前单色归约](work/odd-cover-unselected-local-colour.md)。
 
+不同点组中任意两份局部提升的相容性，已有共同二维投影上的精确标量判据；对固定点对和两个已选轨道，全部相对剪切只需三个标量位。八个标量类均可达，但未必给出八种不同结果。另一个新局部轨道与旋转一次的三线替换原型，在所有允许相对剪切下都不相容。这只是一条指定轨道关系的禁配，没有完成全部 1952 个轨道的配对或七组协调，见 [交维判据与新禁配](work/odd-cover-unselected-local-pair.md)。
+
 只取其中两个指定原型的扩大族，先由 [完整几何诊断](work/odd-cover-unselected-expanded-family.md) 推翻旧子表结构，现已完成 [全部 128 支代数分类](work/odd-cover-unselected-expanded-algebra.md)：104 个仿射候选中恰有六个规范化元组合法，恢复剪切后共 **192 个配置、三个线性等价类**，每类在指定家族内含 64 个配置。全部仿射包、分支证书、原表筛选及群见证均通过 [独立回代](work/odd-cover-unselected-expanded-algebra-result-review.md)。混合两原型的模式全部不合法；该分类只用了上述 1952 个局部剪切轨道中的两个。
 
 新类二另有已认证的 **三条原始行矛盾**：两条单候选行各强迫一个权重为一，这两个块却共占第三条残余线。完整原几何及全部 1828 个有效列已独立回代，所以类二的 **64 个配置均不存在非负实权重精确补全**，见 [类二短证书与范围](work/odd-cover-unselected-expanded-class2-obstruction.md)。类一的 **1821 变量、42987 子句**完整 CNF 现已由 [独立 RUP 回代](work/expanded-class1-completion-rup-review.md) 认证 UNSAT：同一份 1385 字节证明的 319 条新增子句全部通过，包括最后空子句；8 条删除完整解析后忽略。旧 [原生尝试](work/expanded-class1-completion-run.md) 因未满足冻结的退出码规则，仍按历史记录保留 UNKNOWN，新 RUP 是另一份已接受的证据。
 
 结合旧类的整数 UNSAT、类二短证书及三个类的已认证群变换，两个指定原型所给出的全部 **192 个合法配置均不能补成 383 块奇覆盖**，新增块无需保持对称性。旧类与类一仅排除整数补全，类二还排除了非负实权重补全；其余 1950 个局部剪切轨道的七组协调及一般奇覆盖仍未解决。
+
+只固定同一 \(\eta=0\) 的二十一邻块，新的 [完整联合模型](work/odd-cover-unselected-joint-model.md) 已唯一生成，并通过 [独立原几何与 CNF 回代](work/data/odd-cover-unselected-joint-model-review.json)：**8926 个变量、2534 条原行、767550 条 CNF 子句**。它允许各点组全部十七个合法投影及全部零交图块，不限定十四线原型、投影配额或对称性。模型与该固定骨架全部补全的等价性已认证，尚未运行求解器，SAT/UNSAT 未决；已有 192 配置的排除不能代替这个更大模型的求解。
+
+固定七双七单投影骨架的全部 **128 个单邻偏移**，在完整竖直剪切下恰分为偶、奇两类，各含 **64 个本族成员**；完整 GL 等价也不融合两类，每个配置的 GL 稳定子阶为 448。上述 \(\eta=0\) 联合模型将来若获得有效结论，可传递到全部偶偏移配置；这没有排除奇偏移、其他投影骨架或扩大旧固定种子的排除，见 [邻块偏移的两类证明](work/odd-cover-unselected-neighbor-offset.md)。
 
 旧类固定 119 块残余模型的模二必要层却相容：主消元得到秩 **1275**、自由位 **623**，选择 664 个变量的特解已独立代入全部 1848 条原行，均为奇数覆盖。它不能满足每行恰一次，也不改变旧类整数 UNSAT；见 [模二诊断与完整执行记录](work/odd-cover-unselected-parity.md)。
 
@@ -100,6 +108,8 @@
 | [work/alpha-code-refinement.md](work/alpha-code-refinement.md) | residual 与重量矩排除 33/34 列，alpha 至多 32 |
 | [work/alpha-seventeen-bound.md](work/alpha-seventeen-bound.md) | 十七点截面条件给出锐点集界29，设计alpha至多29、non-alpha至少98 |
 | [work/alpha-twenty-nine-boundary.md](work/alpha-twenty-nine-boundary.md) | M=29时至少126个alpha交集张成；B=719时唯一十五焦点截面、其余均十七 |
+| [work/alpha-hyperplane-pencil.md](work/alpha-hyperplane-pencil.md) | M=29且五维空间含至少6个alpha时三限制型和为零；至少8个时根全同或独立 |
+| [work/alpha-pencil-radical-boundary.md](work/alpha-pencil-radical-boundary.md) | M=29且五维空间至少8个alpha时，独立根迫8点及实际公共块；至少9个迫根全同 |
 | [work/nonspanning-focus.md](work/nonspanning-focus.md) | 非张成焦点至多 25、统一非焦点至少 38 |
 | [work/nonspanning-refinement.md](work/nonspanning-refinement.md) | 排除六、七缺点，统一非焦点至少 40 |
 | [work/nonspanning-next.md](work/nonspanning-next.md) | 排除八缺点，统一非焦点至少 41 |
@@ -110,7 +120,9 @@
 | [work/nonspanning-eighteen-residue.md](work/nonspanning-eighteen-residue.md) | 排除最后十八焦点beta支型，非张成焦点至多17 |
 | [work/spanning-eighteen.md](work/spanning-eighteen.md) | 排除张成十八焦点，合并得统一焦点至多17、非焦点至少46 |
 | [work/spanning-seventeen-boundary.md](work/spanning-seventeen-boundary.md) | 张成十七焦点时非各向同性块至多30，例外非焦点至多两个且正交 |
-| [work/nonspanning-seventeen-boundary.md](work/nonspanning-seventeen-boundary.md) | 非张成十七点的非beta四坏lift与beta完整缺点对数0、2、3、4必要分支 |
+| [work/nonspanning-seventeen-boundary.md](work/nonspanning-seventeen-boundary.md) | 非张成十七点的非beta四坏lift与beta缺点对数初始归约；四对由后稿排除 |
+| [work/nonspanning-seventeen-four-pair.md](work/nonspanning-seventeen-four-pair.md) | 四对分支的16个必要方向集合压为4个，不是配置或同构类计数 |
+| [work/nonspanning-seventeen-four-pair-obstruction.md](work/nonspanning-seventeen-four-pair-obstruction.md) | 满线极化与三截线图排除四对；非张成十七焦点beta仅剩0、2、3对 |
 | [work/alpha-focal-distribution.md](work/alpha-focal-distribution.md) | alpha与beta的通用关联恒等式及保留旧局部界的历史数量表 |
 | [work/alpha-projection.md](work/alpha-projection.md) | 固定 star 的完整行列式投影族不可提升，含 DRAT |
 | [work/projection-mix.md](work/projection-mix.md) | 明确混合四重覆盖及其提升否定证书 |
@@ -149,12 +161,17 @@
 | [work/odd-cover-unselected-local-lift.md](work/odd-cover-unselected-local-lift.md) | 旧轨道之外的三线替换、至少512个局部提升及完整二次色标模型 |
 | [work/odd-cover-unselected-local-colour.md](work/odd-cover-unselected-local-colour.md) | 全部固定投影提升的8192个第一颜色分支归约，保留此前计数方案 |
 | [work/odd-cover-unselected-local-count.md](work/odd-cover-unselected-local-count.md) | 固定投影全部局部提升的纯理论精确计数：1952剪切轨道、62464提升 |
+| [work/odd-cover-unselected-local-pair.md](work/odd-cover-unselected-local-pair.md) | 任意局部轨道配对的标量判据、三个相对剪切位及一条全相对剪切禁配 |
+| [work/odd-cover-unselected-joint-model.md](work/odd-cover-unselected-joint-model.md) | 固定21邻块的8926变量联合模型已独立认证等价性，SAT未决 |
+| [work/data/odd-cover-unselected-joint-model-review.json](work/data/odd-cover-unselected-joint-model-review.json) | 全部候选实际基、原行与CNF逐文字独立回代PASS，尚未求解 |
+| [work/odd-cover-unselected-neighbor-offset.md](work/odd-cover-unselected-neighbor-offset.md) | 固定128偏移恰偶奇两类各64族内成员，GL不融合；有效联合结论仅传递偶类 |
 | [work/odd-cover-unselected-expanded-family.md](work/odd-cover-unselected-expanded-family.md) | 完整兼容表及推翻预设缩减的历史128对诊断 |
 | [work/odd-cover-unselected-expanded-algebra.md](work/odd-cover-unselected-expanded-algebra.md) | 两原型家族完整分类为192配置、三个线性等价类的冻结分类证明 |
 | [work/odd-cover-unselected-expanded-class2-obstruction.md](work/odd-cover-unselected-expanded-class2-obstruction.md) | 类二全部64配置无非负实精确补全，含已认证三原行短证书 |
 | [work/expanded-class1-completion.md](work/expanded-class1-completion.md) | 类一完整CNF为1821变量42987子句，原编码与逐literal回读记录 |
 | [work/expanded-class1-completion-run.md](work/expanded-class1-completion-run.md) | 类一旧原生尝试未满足冻结的DRAT退出码规则，历史结果保持UNKNOWN |
 | [work/expanded-class1-completion-rup-review.md](work/expanded-class1-completion-rup-review.md) | 独立RUP验证全部319新增及最后空句，类一固定种子整数不可补全 |
+| [work/expanded-class1-point-star-cut.md](work/expanded-class1-point-star-cut.md) | 点74七条原行的条件不等式，不是类一独立完整短证 |
 | [work/odd-cover-unselected-parity.md](work/odd-cover-unselected-parity.md) | 整数无解的固定模型仍模二相容，重量664的特解逐行回代通过 |
 | [work/odd-cover-unselected-fractional.md](work/odd-cover-unselected-fractional.md) | 264×272无损分数商，唯一精确LP尝试CPU停止且没有证书 |
 | [work/odd-cover-unselected-fourspace-clique.md](work/odd-cover-unselected-fourspace-clique.md) | 固定残余模型中四维空间的十五候选团与两个未闭合交维数分支 |

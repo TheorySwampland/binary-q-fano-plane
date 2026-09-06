@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "prepared": true,
+  "scope": "all_completions_of_fixed_21_eta_zero",
+  "generator": "odd-cover-unselected-joint-model.py",
+  "generator_sha256": "bb198c57f5e3f750bb0df85c726c422fca96ac12695bb59dd2cdd99230c2e6af",
+  "inputs": {
+    "data/odd-cover-unselected-35.json": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+    "data/odd-cover-unselected-lift.json": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
+    "odd-cover-unselected-local-count.md": "fe64b351d63069824c81c6a1d9a446b43b9fac351d90fe13dc694979c1ddbb8a",
+    "odd-cover-unselected-local-pair.md": "75f9c38bed18b8e5e82fbef62215ed3616b9fc9ccfe1cf632c7e8303bd2fe27c"
+  },
+  "outputs": {
+    "claim": "data/odd-cover-unselected-joint-model.started.json",
+    "cnf": "data/odd-cover-unselected-joint-model.cnf",
+    "geometry": "data/odd-cover-unselected-joint-model.geometry.json",
+    "result": "data/odd-cover-unselected-joint-model.json",
+    "root_execution": "data/odd-cover-unselected-joint-model.execution.json"
+  },
+  "limits": {
+    "cpu_seconds": 5.0,
+    "early_cpu_seconds": 4.1,
+    "rss_bytes": 300000000,
+    "early_rss_bytes": 260000000,
+    "cnf_bytes": 20000000,
+    "clause_count": 1155266,
+    "literal_count": 2383136
+  },
+  "counts": {
+    "raw_point": 3920,
+    "raw_zero": 7680,
+    "point": 1246,
+    "zero": 7680,
+    "variables": 8926,
+    "rows": 2534,
+    "rank1_rows": 294,
+    "rank2_rows": 2240,
+    "incidences": 62482,
+    "rejected": 2674
+  },
+  "policy": {
+    "maximum_attempts": 1,
+    "projection_quota": false,
+    "symmetry_restriction": false,
+    "old_prototype_restriction": false,
+    "solver_calls": 0,
+    "native_calls": 0
+  }
+}
