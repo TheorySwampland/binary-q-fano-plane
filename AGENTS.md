@@ -18,11 +18,9 @@ For other non-exploration tasks, read `AGENTS2.md`; exploration tasks and their 
 
 * LaTeX
     * Prefer `pdfLaTeX` with `-synctex=1 -output-directory=.aux`.
-    * Ignore overfull and underfull box warnings.
 
 * Python
-    * Manage dependencies with `uv`.
-    * Run commands with `uv run <command>`.
+    * Use `uv` for dependencies and `uv run <command>` for execution.
 
 * Wolfram
     * Prefer file-based execution with `WolframKernel -script <file.wl>`.
