@@ -15,13 +15,13 @@ c setting time limit to 30 seconds real time (due to '-t 30')
 c 
 c --- [ proof tracing ] ------------------------------------------------------
 c 
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat'
-c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat'
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf'
 c found 'p cnf 4164 16898' header
 c parsed 16898 clauses in 0.00 seconds process time
 c 
@@ -85,14 +85,14 @@ c 0  0.20  0 11 6   4  1 5957 1759 2.5 17 7 1 2 60% 5304 842 20%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
-c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat' closed
+c DRAT proof file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat' closed
 c DRAT 18828 added clauses 41.41%
 c DRAT 26636 deleted clauses 58.59%
 c DRAT 648294 bytes (0.62 MB)
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.model'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.model'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

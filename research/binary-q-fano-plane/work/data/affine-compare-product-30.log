@@ -15,13 +15,13 @@ c setting time limit to 30 seconds real time (due to '-t 30')
 c 
 c --- [ proof tracing ] ------------------------------------------------------
 c 
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat'
-c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat'
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf'
 c found 'p cnf 24192 105853' header
 c parsed 105853 clauses in 0.02 seconds process time
 c 
@@ -298,28 +298,28 @@ c ? 28.17  0 40 48 22133  6 447427 62606 1.8 25 14 9 15 18% 138653 14541 60%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
-c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat' closed
+c DRAT proof file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat' closed
 c DRAT 704177 added clauses 53.64%
 c DRAT 608597 deleted clauses 46.36%
 c DRAT 75534645 bytes (72.04 MB)
 c 
 c --- [ writing output ] -----------------------------------------------------
 c 
-c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf'
+c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf'
 c * 28.17  0 40 48 22133  6 447427 62606 1.8 25 14 9 15 18% 138653 14541 60%
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf'
 c writing 'p cnf 24192 138653' header
 c wrote 138653 clauses in 0.01 seconds process time
 c 
 c --- [ writing extension ] --------------------------------------------------
 c 
-c writing extension stack to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension'
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension'
+c writing extension stack to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension'
 c wrote 78352 witnesses in 0.01 seconds process time
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

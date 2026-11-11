@@ -15,8 +15,8 @@ c setting time limit to 600 seconds real time (due to '-t 600')
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.cnf'
 c found 'p cnf 24192 105853' header
 c parsed 105853 clauses in 0.02 seconds process time
 c 
@@ -1180,26 +1180,26 @@ c ? 562.58  0 36 188 504915  8 7015555 253029 1.6 21 13 7 11 15% 138653 14541 60
 c 
 c --- [ writing output ] -----------------------------------------------------
 c 
-c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.simplified.cnf'
+c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.simplified.cnf'
 c 
 c  seconds    reductions      conflicts          size   tier2         variables
 c          MB       restarts         redundant      glue    trail          remaining
 c           level          rate            size/glue  tier1   irredundant
 c 
 c * 562.58  0 36 188 504915  8 7015555 253029 1.6 21 13 7 11 15% 138653 14541 60%
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.simplified.cnf'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.simplified.cnf'
 c writing 'p cnf 24192 138653' header
 c wrote 138653 clauses in 0.01 seconds process time
 c 
 c --- [ writing extension ] --------------------------------------------------
 c 
-c writing extension stack to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.extension'
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.extension'
+c writing extension stack to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.extension'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.extension'
 c wrote 78352 witnesses in 0.01 seconds process time
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.witness'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.witness'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

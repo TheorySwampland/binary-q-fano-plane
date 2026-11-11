@@ -15,13 +15,13 @@ c setting time limit to 30 seconds real time (due to '-t 30')
 c 
 c --- [ proof tracing ] ------------------------------------------------------
 c 
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat'
-c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat'
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.cnf'
 c found 'p cnf 4365 17696' header
 c parsed 17696 clauses in 0.00 seconds process time
 c 
@@ -93,14 +93,14 @@ c 1  0.39  0 17 8   6  1 9352 2219 2.1 22 10 2 4 54% 11600 2774 64%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
-c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat' closed
+c DRAT proof file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.drat' closed
 c DRAT 16526 added clauses 46.18%
 c DRAT 19261 deleted clauses 53.82%
 c DRAT 901085 bytes (0.86 MB)
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.model'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-k36.model'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

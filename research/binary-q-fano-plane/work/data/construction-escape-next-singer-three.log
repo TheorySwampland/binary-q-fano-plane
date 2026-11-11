@@ -20,8 +20,8 @@ c writing binary proof trace to '/tmp/construction-escape-next-28uym769/proof.dr
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
 c found 'p cnf 50731 154748' header
 c parsed 154748 clauses in 0.03 seconds process time
 c 
@@ -940,7 +940,7 @@ c DRAT 244594918 bytes (233.26 MB)
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.model'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.model'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

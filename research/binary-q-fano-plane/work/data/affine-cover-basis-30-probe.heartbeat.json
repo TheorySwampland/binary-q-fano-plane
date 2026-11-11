@@ -1,11 +1,11 @@
 {
   "command": [
     "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmpKIvblw/bin/python",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
     "--worker-input",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30",
     "--worker-output",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30-probe"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30-probe"
   ],
   "elapsed_seconds": 0.12,
   "external_stop_seconds": 1,

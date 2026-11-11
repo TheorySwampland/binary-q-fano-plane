@@ -15,13 +15,13 @@ c setting time limit to 30 seconds real time (due to '-t 30')
 c 
 c --- [ proof tracing ] ------------------------------------------------------
 c 
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.drat'
-c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.drat'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.drat'
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.cnf'
 c found 'p cnf 29232 471109' header
 c parsed 471109 clauses in 0.12 seconds process time
 c 
@@ -160,33 +160,33 @@ c ? 29.03  0 80 20 4074  5 150618 61178 3.3 66 20 14 27 23% 462772 28791 98%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
-c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.drat' closed
+c DRAT proof file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.drat' closed
 c DRAT 213395 added clauses 57.09%
 c DRAT 160362 deleted clauses 42.91%
 c DRAT 51475873 bytes (49.09 MB)
 c 
 c --- [ writing output ] -----------------------------------------------------
 c 
-c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.simplified.cnf'
+c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.simplified.cnf'
 c 
 c  seconds  reductions   conflicts         size    tier2         variables
 c         MB     restarts       redundant     glue     trail          remaining
 c          level       rate          size/glue  tier1    irredundant
 c 
 c * 29.03  0 80 20 4074  5 150618 61178 3.3 66 20 14 27 23% 462772 28791 98%
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.simplified.cnf'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.simplified.cnf'
 c writing 'p cnf 29232 462772' header
 c wrote 462772 clauses in 0.05 seconds process time
 c 
 c --- [ writing extension ] --------------------------------------------------
 c 
-c writing extension stack to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.extension'
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.extension'
+c writing extension stack to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.extension'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.extension'
 c wrote 1370 witnesses in 0.00 seconds process time
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.witness'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.witness'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

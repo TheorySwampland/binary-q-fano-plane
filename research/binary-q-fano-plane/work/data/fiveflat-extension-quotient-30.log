@@ -15,8 +15,8 @@ c setting time limit to 30 seconds real time (due to '-t 30')
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf'
 c found 'p cnf 227094 896146' header
 c parsed 896146 clauses in 0.19 seconds process time
 c 
@@ -272,21 +272,21 @@ c ? 29.93  0 90 30 13398  1 419000 35947 1.6 46 29 4 23  3% 622501 123862 55%
 c 
 c --- [ writing output ] -----------------------------------------------------
 c 
-c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf'
+c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf'
 c * 29.93  0 90 30 13398  1 419000 35947 1.6 46 29 4 23  3% 622501 123862 55%
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf'
 c writing 'p cnf 227094 622501' header
 c wrote 622501 clauses in 0.05 seconds process time
 c 
 c --- [ writing extension ] --------------------------------------------------
 c 
-c writing extension stack to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension'
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension'
+c writing extension stack to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension'
 c wrote 288375 witnesses in 0.03 seconds process time
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

@@ -15,8 +15,8 @@ c setting time limit to 30 seconds real time (due to '-t 30')
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf'
 c found 'p cnf 35414 172415' header
 c parsed 172415 clauses in 0.04 seconds process time
 c 
@@ -294,21 +294,21 @@ c ? 29.89  0 50 45 16435  4 515606 125813 2.0 31 15 11 20 19% 237769 18094 51%
 c 
 c --- [ writing output ] -----------------------------------------------------
 c 
-c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf'
+c writing simplified CNF to DIMACS file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf'
 c * 29.89  0 50 45 16435  4 515606 125813 2.0 31 15 11 20 19% 237769 18094 51%
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf'
 c writing 'p cnf 35414 237769' header
 c wrote 237769 clauses in 0.03 seconds process time
 c 
 c --- [ writing extension ] --------------------------------------------------
 c 
-c writing extension stack to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension'
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension'
+c writing extension stack to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension'
 c wrote 118182 witnesses in 0.01 seconds process time
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

@@ -14,10 +14,10 @@
     "--autodisablegauss",
     "0",
     "--dumpresult",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cli-result",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cli-result",
     "--maxconfl",
     "1",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cnf"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-probe.cnf"
   ],
   "elapsed_seconds": 0.126,
   "external_stop_seconds": 1,

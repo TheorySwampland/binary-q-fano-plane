@@ -3,12 +3,12 @@
   "started_utc": "2026-09-06T20:21:34Z",
   "command": [
     "/var/tmp/sage-10.9-current/venv/bin/python3",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_singer_orbit_result_check.py"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_singer_orbit_result_check.py"
   ],
   "child_pid": 44258,
   "raw_wait_status": 0,
   "exit_code": 0,
-  "stdout": "{\"accepted\": true, \"exit_code\": 0, \"mathematical_pass\": true, \"output\": \"/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-singer-orbit-search.check.json\", \"resource_after_output_write\": {\"budget_pass\": true, \"cpu_seconds\": 0.097398, \"peak_rss_bytes\": 28246016, \"system_seconds\": 0.009342999999999999, \"user_seconds\": 0.088055}, \"resource_exclusion\": \"final stdout operation and interpreter shutdown only\", \"status\": \"PASS\"}\n",
+  "stdout": "{\"accepted\": true, \"exit_code\": 0, \"mathematical_pass\": true, \"output\": \"/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-singer-orbit-search.check.json\", \"resource_after_output_write\": {\"budget_pass\": true, \"cpu_seconds\": 0.097398, \"peak_rss_bytes\": 28246016, \"system_seconds\": 0.009342999999999999, \"user_seconds\": 0.088055}, \"resource_exclusion\": \"final stdout operation and interpreter shutdown only\", \"status\": \"PASS\"}\n",
   "stderr": "",
   "resource_usage": {
     "user_cpu_seconds": 0.09201899999999999,

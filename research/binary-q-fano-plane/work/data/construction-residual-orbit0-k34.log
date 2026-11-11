@@ -15,13 +15,13 @@ c setting time limit to 15 seconds real time (due to '-t 15')
 c 
 c --- [ proof tracing ] ------------------------------------------------------
 c 
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.drat'
-c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.drat'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.drat'
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.cnf'
 c found 'p cnf 972 6378' header
 c parsed 6378 clauses in 0.00 seconds process time
 c 
@@ -48,14 +48,14 @@ c 1  0.00  0  3 0   0  1    9    6 2.5 2 1 2 6 38% 6377 410 42%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
-c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.drat' closed
+c DRAT proof file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.drat' closed
 c DRAT 569 added clauses 99.65%
 c DRAT 2 deleted clauses 0.35%
 c DRAT 2347 bytes (0.00 MB)
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.model'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-residual-orbit0-k34.model'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

@@ -14,8 +14,8 @@
     "--autodisablegauss",
     "0",
     "--dumpresult",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf"
   ],
   "elapsed_seconds": 45.615,
   "external_stop_seconds": 49,
