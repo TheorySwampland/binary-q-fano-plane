@@ -1,11 +1,19 @@
-\section{Scope and verification}\label{sec:verification}
+\section{The global bound and its scope}\label{sec:verification}
 
-\Thm{thm:26} establishes \Thm{thm:main} by ruling out an arbitrary $27$-point subset of $\A$. It gives neither a design nor a contradiction when $\A$ is empty. We do not claim that the bound is attained or that it determines the largest focal set in an abstract section.
+\begin{proof}[Proof of \Thm{thm:main}]
+If $|\A|\geq22$, take $X=\A$. It spans $V$ since each hyperplane contains at most $21$ local foci. By \Thm{thm:six} there is a hyperplane $H$ such that
+\begin{equation*}
+    22\leq |X|\leq |X\cap H|+6\leq15+6=21,
+\end{equation*}
+where the last inequality is \Thm{thm:15}. Hence $|\A|\leq21$, leaving at least $127-21=106$ non-$\alpha$-points.
+\end{proof}
 
-The coding arguments of \appref{app:code} use only intersection sizes once the geometric hypotheses have been verified. The obstruction \eqref{eq:4455} uses the same blocks in several sections. In fact a cap of $28$ points can meet every hyperplane in at most $16$ points, as the example at the end of \appref{app:code} shows. No conclusion about the incidence of those points with blocks follows from that example.
+With the earlier estimate of \Thm{thm:slices} alone, the same proof gives $22$. The cubic moment is what excludes equality. Conversely, a spanning cap with every hyperplane intersection at most $15$ can have $23$ points (\appref{app:code}). The six-point conclusion depends on how blocks meet across sections. We do not infer that $21$ is attainable. The result neither supplies a design nor rules out a design with no $\alpha$-points.
 
-The Lean statement \texttt{BinaryFano.binary\_q\_fano\_26} quantifies over finite sets $D$ of subspaces of $(\mathbb{Z}/2\mathbb{Z})^7$. Its only hypothesis is \texttt{Submodule.IsSubspaceDesign 2 7 3 1 D}. The design and ordinary spread predicates are adapted from PaperLib \cite{paperlib}, with background in \cite{thomas,etzion,andre}. The quotient definition, its geometric condition, and the deduction of the section axioms from \eqref{eq:design} are part of the present formalization.
+\subsection{Formal verification}
 
-The section theorems and supporting results on focal forms and symplectic spreads are imported from \cite{omega}. Nine declarations were made public without changing their statements or proofs. The quotient tests, their application to spanning sets, and the flag counts were formalized for this work. The finite test uses kernel reduction. The transitive axioms reported for the main theorem are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. No external solver certificate is assumed.
+The Lean statement \texttt{BinaryFano.binary\_q\_fano\_21} quantifies over finite sets $D$ of subspaces of $(\mathbb{Z}/2\mathbb{Z})^7$. Its only hypothesis is \texttt{Submodule.IsSubspaceDesign 2 7 3 1 D}. The design and ordinary spread predicates are adapted from PaperLib \cite{paperlib}, with background in \cite{thomas,etzion,andre}. The quotient definition, its geometric condition, and the deduction of the section axioms from \eqref{eq:design} are part of the present formalization.
 
-The companion source archive maps the statements to modules in \texttt{MAP.md}. After building the pinned Lean project, run \texttt{lake env lean -j1 Audit26.lean} in the \texttt{lean} directory. The file \texttt{check/Statement.lean} independently expands the design assumptions, the spread predicate and the nonzero complement. The two Python checkers reproduce the finite counts and elementary inequalities directly.
+The general and spanning bounds on all foci and supporting results on focal forms and symplectic spreads are imported from \cite{omega}. Nine declarations were made public without changing their statements or proofs. The quotient tests, the bounds for selected caps of foci, the projection multiplicities and the flag counts were formalized for this work. Both finite tests use kernel reduction. The transitive axioms reported for the main theorem are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. No external solver certificate is assumed.
+
+The companion source archive maps the statements to modules in \texttt{MAP.md}. After building the pinned Lean project, run \texttt{lake env lean -j1 Audit21.lean} in the \texttt{lean} directory. The file \texttt{check/Statement.lean} independently expands the design assumptions, the spread predicate and the nonzero complement. The Python scripts independently check the finite counts, the numerical inequalities and the tables in \appref{app:hand}.

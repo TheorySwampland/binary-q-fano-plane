@@ -2,7 +2,7 @@
 
 We give the elementary exclusions behind the entries for dimension seven and lengths $29$ and $33$ in \cite{codes}. The table attributes the length-$33$ upper bound, via a parity extension, to van Tilborg \cite{tilborg}. These exclusions concern arbitrary binary point sets. The geometric hypotheses enter only when we apply them to a design.
 
-In the proof of the Griesmer bound in \appref{app:35}, the same identity applies when the chosen word $c$ has weight $w$ and the code has minimum distance at least $d$. On the complement of $\Span{c}$, deletion of its support leaves minimum weight at least $d-\lfloor w/2\rfloor$. Whenever this number is positive, the residual code has dimension one less than the original code. We will also use the inequality $2^k(n+1)\leq2^n$ for a binary code of dimension $k$, length $n$ and distance at least three. Indeed, balls of radius one around the codewords are disjoint.
+In the proof of the Griesmer bound in \appref{app:35}, the same identity applies when the chosen nonzero codeword $c$ has weight $w$ and the code has minimum distance at least $d$. On a complementary subspace to $\Span{c}$, deleting the coordinates in the support of $c$ leaves minimum weight at least $d-\lfloor w/2\rfloor$. Whenever this number is positive, the residual code has dimension one less than the original code. We will also use the inequality $2^k(n+1)\leq2^n$ for a binary code of dimension $k$, length $n$ and distance at least three. Indeed, balls of radius one around the codewords are disjoint.
 
 \begin{lemma}\label{lem:code}
 For $Y\subseteq\Pts{V}$, put $b=\max_H|Y\cap H|$. If $b\leq16$ then $|Y|\leq28$, and if $b\leq18$ then $|Y|\leq32$.
@@ -23,7 +23,7 @@ Substitution leaves only $w=17,18,20,24$. The first is odd and the extended code
 Back in the original code each word has weight at most $16$ or at least $31$. At most one word can have weight at least $31$, since two different such words would sum to a nonzero word of weight at most four. The sum of weights of all $128$ words is thus at most $127\cdot16+33=2065$. Each of the original $33$ columns is nonzero and hence contributes $64$, giving $2112$, a contradiction.
 \end{proof}
 
-For the complete design, the case $|\A|\leq21$ needs no further argument. Otherwise $\A$ spans. By \Thm{thm:cap}, each $\A\cap H$ is a cap in $T_H$. The first part of \Thm{thm:16} supplies $b\leq18$ and hence $|\A|\leq32$. Using also the three-per-block restriction supplies $b\leq16$ and hence $|\A|\leq28$. Both applications now use just the design axioms. The second gives a different ending from the flag count in \Sec{sec:unweighted}.
+For the complete design, the case $|\A|\leq21$ needs no further argument. Otherwise $\A$ spans. By \Thm{thm:cap}, each $\A\cap H$ is a cap in $T_H$. The first part of \Thm{thm:16} supplies $b\leq18$ and hence $|\A|\leq32$. Using also the three-per-block restriction supplies $b\leq16$ and hence $|\A|\leq28$. Both applications now use just the design axioms. The second gives a different ending from the flag count in \appref{sec:flag}.
 \begin{remark}
 The $16$-point intersection condition alone allows $28$ points, even for a cap. Take $Y=\{(1,x,y):x,y\in\vct^3,\ x\cdot y=1\}$. There are $7\cdot4$ points, and the first coordinate rules out collinear triples. If $(s,t)\ne(0,0)$, orthogonality of characters gives
 \begin{equation*}
@@ -32,4 +32,10 @@ The $16$-point intersection condition alone allows $28$ points, even for a cap. 
   =-4(-1)^{s\cdot t}.
 \end{equation*}
 Thus the intersection sizes are $0,12,16$, the empty intersection coming from the first coordinate. This is a point-set example with no design specified.
+
+The same construction gives a cap of $23$ points with all intersections at most $15$. Let $e_1,e_2,e_3$ be the standard basis of $\vct^3$. Delete the five points whose last two coordinates $(x,y)$ are
+\begin{equation*}
+  (e_i,e_i)\ (1\leq i\leq3),\qquad (e_1,e_1+e_2),\quad (e_1,e_1+e_3).
+\end{equation*}
+Indeed, consider $az+s\cdot x+t\cdot y=0$ with $(s,t)\ne(0,0)$. Before deletion the size was $14-2(-1)^{a+s\cdot t}$. If the hyperplane misses all five deleted points, then $t_2=t_3=0$ and $s_i+t_i=1+a$ for all $i$. Thus $a+s\cdot t=a(1+t_1)$ in $\vct$. This could be one only if $a=1$ and $t_1=0$, forcing $s=t=0$. Every intersection of size $16$ therefore loses a point. The remaining set spans, as $23>15$, and every hyperplane misses at least eight of its points. It fails the conclusion of \Thm{thm:six}.
 \end{remark}

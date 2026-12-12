@@ -1,0 +1,62 @@
+\section{Checking the four-dimensional tests by hand}\label{app:hand}
+\input{hand-table}
+
+We give a second verification of \Lem{lem:pg} and \Lem{lem:boundary}. It reduces the work to two triples of spreads. The Lean proofs use the enumerations in the main text. This appendix explains the same conclusions by orbit counting and small tables.
+
+\subsection{Two ordered triples suffice}
+
+Here and only here we use hexadecimal digits for the nonzero vectors of $Q=\vct^4$. A string of digits lists a set of points. For example, $\pglab{48c}$ is the line $\{4,8,12\}$. Addition is still bitwise exclusive or. Consider the following spreads.
+\spreadtable
+
+Write $Z_{STU}$ for the points where the three incident lines are coplanar, and similarly for other triples. To check a point $v$, take one other point on each of the three lines. The three lines are coplanar if and only if the sum of the chosen points is $0$ or $v$. The displayed rows give
+\begin{equation}\label{eq:representatives}
+    Z_{STU}=\pglab{3569acf},\qquad Z_{STR}=\pglab{9a}.
+\end{equation}
+
+\begin{lemma}\label{lem:orbit}
+Every ordered triple of pairwise disjoint spreads of $\qplane$ is linearly equivalent to exactly one of $(S,T,U)$ and $(S,T,R)$.
+\end{lemma}
+\begin{proof}
+We first bound the total number of triples. Two skew lines belong to exactly two spreads together. Indeed, split $Q$ as their direct sum. A line skew to both is the graph of an invertible map between the summands. On their nonzero vectors the maps are the six permutations of three letters. Three graphs form the remainder of a spread precisely when their permutations differ everywhere in pairs. These are the two cosets of the alternating group on three letters. In particular three mutually skew lines belong to exactly one spread.
+
+Of the $35$ lines, $16$ are skew to a fixed line, since exactly $1+3\cdot6$ meet it, including itself. Thus a fixed line lies in $16\cdot2/4=8$ spreads and there are $35\cdot8/5=56$ spreads. For a fixed spread, ten others share two lines with it, one for each pair. There are $5\cdot7-2\cdot10=15$ sharing just one line, leaving $30$ disjoint partners.
+
+Fix two disjoint spreads. Count spreads meeting both, classified by the numbers of lines they have in common with the two. Let $a,b,c,d$ be the counts for $(1,1),(2,1),(1,2),(2,2)$, respectively. The bipartite graph of skewness from \Lem{lem:pair-line} has ten edges. Each edge lies in two spreads, and each vertex together with its two neighbors lies in one. Thus
+\begin{equation*}
+   a+2b+2c+4d=20,\qquad b+2d=c+2d=5.
+\end{equation*}
+A spread counted by $d$ gives a four-cycle component. There can be at most one, as two such components would leave two vertices of degree two in a simple graph on two vertices. Each cycle permits at most one spread. Hence $a+b+c+d=10+d\leq11$. By inclusion-exclusion at most $56-2\cdot26+11=15$ spreads are disjoint from both. This gives at most $56\cdot30\cdot15=25\,200$ ordered triples.
+
+For the reverse bound, a nonidentity linear transformation fixing a plane pointwise cannot preserve a spread. There is exactly one spread line in the plane, by counting the seven points of the plane. The four remaining lines meet the plane in distinct points, so each must be preserved individually. On points outside the plane the transformation adds a fixed nonzero vector in the plane. This vector would have to equal the intersection point of each of the four lines with the plane, which is impossible.
+
+The first set of \eqref{eq:representatives} is the point set of the plane of even binary weight. The stabilizer of $(S,T,U)$ preserves that plane and each of its three spread lines $\pglab{5af},\pglab{69f},\pglab{3cf}$. It fixes their intersection $\pglab{f}$ and acts trivially on the quotient of the plane by $\Span{\pglab{f}}$. There are at most four possible restrictions to the plane, since either of two further basis vectors can change only by $\pglab{f}$. By the preceding paragraph the restriction is faithful.
+
+The stabilizer of $(S,T,R)$ fixes $\pglab{9}\oplus\pglab{a}=\pglab{3}$. The three lines there are not coplanar, so their directions form a basis of $Q/\Span{\pglab{3}}$. The action on this quotient is trivial. For any stabilizing transformation $g$, the image of $g-I$ thus has dimension at most one. A nonidentity $g$ would fix a plane pointwise, again impossible.
+
+The two orbits are distinct by \eqref{eq:representatives}. As $|\mathrm{GL}(4,2)|=15\cdot14\cdot12\cdot8=20\,160$, their sizes total at least $20\,160/4+20\,160=25\,200$. This exhausts the upper bound.
+\end{proof}
+
+This also explains the $840$ and $3\,360$ unordered triples after division by six. In the eight-label description recalled by Green \cite[Section 2]{green}, spreads correspond to triples of labels, and disjointness means intersection in one label. That model provides another count. Three triples with a common label can be chosen in $8\cdot7\cdot15$ ways by choosing the common and unused labels and pairing the other six. Three distinct pairwise intersection labels give $\binom83\cdot5\cdot4\cdot3$ choices.
+
+\subsection{Four spreads}
+
+Equation \eqref{eq:representatives} proves \Lem{lem:pg}(i). For four disjoint spreads, the four sets $Z$ for their triples are disjoint. Two coplanarities at the same point would put four different lines through it in a single plane. If one $Z$ has seven points, at most $15-7-3\cdot2=2$ points remain.
+
+Suppose all four sets $Z$ have size two. Take the first three spreads to be $S,T,R$. On each of the lines $\pglab{3cf},\pglab{347},\pglab{38b}$ the test \eqref{eq:pair} holds at all three points for the respective pairs $ST,SR,TR$, as the four rows above show. None of these lines can belong to the fourth spread, since the corresponding triple would then have coplanar lines at three or more points. Together with the three spread lines on $\pglab{3}$ already used, this leaves only $\pglab{39a}$ on that point.
+
+The fourth spread must also cover $\pglab{1}$. The only lines there avoiding $\pglab{39a}$ and unused by $S,T,R$ are the three in the first column. For each there are precisely two completions by the first paragraph of the proof of \Lem{lem:orbit}.
+\completiontable
+
+Only the first completion of $\pglab{1cd}$ avoids all lines of $S,T,R$. Call the resulting spread $D$. Directly,
+\begin{equation*}
+   Z_{STD}=\pglab{56},\qquad Z_{SRD}=\pglab{de},\qquad Z_{TRD}=\pglab{12}.
+\end{equation*}
+Together with $Z_{STR}=\pglab{9a}$ this leaves the plane $N$ with points $\pglab{3478bcf}$, spanned by $\pglab{3},\pglab{4},\pglab{8}$. This proves \Lem{lem:pg}(ii).
+
+\subsection{Where two chosen lifts are possible}
+
+For $(S,T,U)$ the first alternative of \Lem{lem:boundary} follows from \eqref{eq:representatives}. For $(S,T,R)$ take the same $N$ as above. Both forbidden points are outside it. By \Lem{lem:pair-line}, the three lines $\pglab{3cf},\pglab{347},\pglab{38b}$ just checked exhaust the two-term witnesses. Their union is the point set of $N$.
+
+For the three-term test only six points $v$ outside $N$ and $Z_{STR}$ remain. There is a unique candidate line $K$ at each, obtained by adding the three directions modulo $\Span{v}$. The table gives the other two points $u,u'$ of $K$, each with a pair of spreads whose incident lines there are coplanar with $K$.
+\aparttable
+For example, at $\pglab{1}$ the sum is $\pglab{2}\oplus\pglab{4}\oplus\pglab{8}=\pglab{e}$. At $\pglab{e}$ the lines of $T,R$ have other points $\pglab{3},\pglab{2}$, whose sum is $\pglab{1}$. At $\pglab{f}$ use $\pglab{5},\pglab{4}$ in $S,R$. Thus both candidates fail. The other five columns are read in the same way. No point outside $N$ qualifies for $M$, proving the second alternative.

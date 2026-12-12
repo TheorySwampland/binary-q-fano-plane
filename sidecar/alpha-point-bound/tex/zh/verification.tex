@@ -1,11 +1,19 @@
-\section{结论范围与形式化核验}\label{sec:verification}
+\section{全局上界及其适用范围}\label{sec:verification}
 
-\Thm{thm:26}排除了从 $\A$ 中任取 $27$ 点的可能性，从而证明了\Thm{thm:main}。这一论证没有给出设计的构造，在 $\A$ 为空时也不会导出矛盾。上界能否达到、抽象截面的最大焦点数是多少，都不能由此确定。
+\begin{proof}[\Thm{thm:main}的证明]
+若 $|\A|\geq22$，取 $X=\A$。因为每个超平面至多有 $21$ 个局部焦点，$X$ 必张成 $V$。由\Thm{thm:six}，存在一个超平面 $H$ 满足
+\begin{equation*}
+    22\leq |X|\leq |X\cap H|+6\leq15+6=21,
+\end{equation*}
+其中最后一个不等式来自\Thm{thm:15}。故 $|\A|\leq21$，非 $\alpha$ 点至少有 $127-21=106$ 个。
+\end{proof}
 
-几何前提核实后，\appref{app:code} 中的码论步骤只用截面交数。式 \eqref{eq:4455} 的矛盾则来自多个截面共用的实际块。事实上，确实存在每个超平面交数至多为 $16$ 的 $28$ 点帽集，具体例子见\appref{app:code}末尾。这个例子没有规定点与块之间的关联。
+若只用\Thm{thm:slices}的估计，同一证明给出 $22$ 界。三阶矩的作用正是排除取等。反过来，即便是张成全空间的帽集，每个超平面交数都至多为 $15$，仍可有 $23$ 个点（\appref{app:code}）。至多漏掉六点这一结论依赖不同截面中的块如何相交。本文没有断言 $21$ 可以达到，也没有给出设计的构造或排除不含 $\alpha$ 点的设计。
 
-Lean 中的 \texttt{BinaryFano.binary\_q\_fano\_26} 对 $(\mathbb{Z}/2\mathbb{Z})^7$ 的任意子空间有限集 $D$ 量化。唯一假设是 \texttt{Submodule.IsSubspaceDesign 2 7 3 1 D}。子空间设计和普通线分划的谓词移植自 PaperLib \cite{paperlib}，数学背景见 \cite{thomas,etzion,andre}。商空间中派生线分划的定义、几何性条件以及从 \eqref{eq:design} 推出截面公理的形式化均在本工作中完成。
+\subsection{形式化核验}
 
-截面定理、焦点交替型和辛空间线分划的基础结果来自 \cite{omega}。其中九个声明改为公开可见，陈述和证明均未改动。商空间检验、它对张成点集的应用和关联计数由本工作形式化。有限检验使用内核归约。Lean 报告主定理直接或间接依赖的公理为 \texttt{propext}、\texttt{Classical.choice} 和 \texttt{Quot.sound}，未假设外部求解器证书成立。
+Lean 中的 \texttt{BinaryFano.binary\_q\_fano\_21} 对 $(\mathbb{Z}/2\mathbb{Z})^7$ 的任意子空间有限集 $D$ 量化。唯一假设是 \texttt{Submodule.IsSubspaceDesign 2 7 3 1 D}。子空间设计和普通线分划的谓词移植自 PaperLib \cite{paperlib}，数学背景见 \cite{thomas,etzion,andre}。商空间中派生线分划的定义、几何性条件以及从 \eqref{eq:design} 推出截面公理的形式化均在本工作中完成。
 
-配套源码包中的 \texttt{MAP.md} 给出定理与模块的对应。按固定版本构建项目后，在 \texttt{lean} 目录运行 \texttt{lake env lean -j1 Audit26.lean} 可检查声明与公理。\texttt{check/Statement.lean} 另行展开设计假设、线分划谓词与非零点中的补集。两个 Python 核查程序可直接复算有限计数与初等不等式。
+对全部焦点的一般上界和张成情形上界、焦点交替型和辛空间线分划的基础结果来自 \cite{omega}。其中九个声明改为公开可见，陈述和证明均未改动。商空间检验、对构成帽集的所选焦点的上界、投影重数限制和关联计数由本工作形式化。两项有限检验都使用内核归约。Lean 报告主定理直接或间接依赖的公理为 \texttt{propext}、\texttt{Classical.choice} 和 \texttt{Quot.sound}，未假设外部求解器证书成立。
+
+配套源码包中的 \texttt{MAP.md} 给出定理与模块的对应。按固定版本构建项目后，在 \texttt{lean} 目录运行 \texttt{lake env lean -j1 Audit21.lean} 可检查声明与公理。\texttt{check/Statement.lean} 另行展开设计假设、线分划谓词与非零点中的补集。配套的 Python 程序独立复核有限计数、数值不等式和\appref{app:hand}中的表格。

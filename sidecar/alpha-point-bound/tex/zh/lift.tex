@@ -1,0 +1,84 @@
+\section{对含三个所选点的块取商}\label{sec:lift}
+
+现在转向证明的另一半。截面估计对每个 $H$ 都给出了 $|X\cap H|$ 的上界。下面要为至少一个 $H$ 给出下界。
+
+\begin{theorem}\label{thm:six}
+若 $X\subseteq\A$ 且 $|X|\geq22$，则存在一个超平面，$X$ 中至多有六个点在其外。
+\end{theorem}
+
+本节和\Sec{sec:boundary}给出证明。我们先找出一个含三个所选点的块 $B$，再判断 $V/B$ 中哪些点可能是\emph{两个}所选点的像。这样就能在 $V/B$ 中找到一个平面，使其原像满足所需条件。
+
+\subsection{找到含三点的块}
+
+\begin{lemma}\label{lem:rich}
+设 $X\subseteq\A$ 张成 $V$，且 $A_H=X\cap H$ 张成 $H$。在 $A_H$ 中，至多有四个点 $p$ 满足下述条件。过 $p$ 的五个内部块中至少有四个另含一个所选点。只要存在这样的点，$H$ 上的焦点交替型就非退化，且每个这样的点都是全各向同性焦点。
+\end{lemma}
+\begin{proof}
+由于 $T_H$ 张成 $H$，可在 $H$ 上使用\Lem{lem:form}。六个不同的非零行泛函排除了秩至多为二的情形，故秩至少为四。取一个满足条件的点 $p$。那四个块各含两个焦点，因而都全各向同性。
+
+若秩为四，则根空间 $R$ 为二维。每个全各向同性三维空间都与 $R$ 非平凡相交，因为它在四维辛空间 $H/R$ 中的像至多是二维的。但 $p$ 不在 $R$ 中，所以过 $p$ 的四个块要求 $R$ 中有四个不同的点，而 $R$ 中仅有三点。因此交替型非退化。
+
+由 $p^\perp/\Span{p}$ 中的偶性，第五块也各向同性。\Lem{lem:full}表明所有这样的点都落在一个维数至多为三的子空间中。由\Thm{thm:cap}，它们构成帽集，故至多有四个。
+\end{proof}
+
+取\Thm{thm:six}中的 $X$。由 \eqref{eq:alpha-focus} 和\appref{app:span}，$X$ 张成 $V$。若没有块含三个所选点，则过每个所选点的 $21$ 个块必须容纳其余 $|X|-1\geq21$ 个所选点，每块至多再容纳一个。因此每一块都另含一个所选点。取 $X$ 中六个线性无关的点，令 $H$ 为它们张成的超平面。这六点都满足\Lem{lem:rich}的条件，与至多四个的结论矛盾。这也处理了 $|X|=22$ 的边界情形，此时仅在一个点上数块还得不到矛盾。
+
+固定这样的块 $B$，记 $X\cap B=\{p_1,p_2,p_3\}$。由\Thm{thm:cap}，这三点构成 $B$ 的一组基。仍令 $Q=V/B$，$\pi:V\to Q$，把 $\SsP_{p_i}$ 和 $L_{p_i}(v)$ 简记为 $S_i$ 和 $L_i(v)$。对 $v\in\Pts{Q}$，记 $n_v=|X\cap\pi^{-1}(v)|$。有
+\begin{equation}\label{eq:forbidden}
+  n_v\leq4,\qquad
+  \text{若 } L_1(v),L_2(v),L_3(v)\text{ 共面，则 }n_v=0 .
+\end{equation}
+这是因为加上 $p_1$ 把同一陪集内的向量分成四对，每对至多有一个所选原像。第二项来自\Lem{lem:test}。称这三条直线共面的点为\emph{禁点}。
+
+\subsection{由两个分划确定的直线}
+
+设 $S,T$ 是 $\qplane$ 的两个没有公共直线的线分划，记各自过点 $v$ 的直线为 $S(v),T(v)$。取一条不属于这两个分划中任何一个的直线 $K$。在 $K$ 的点 $v$ 处，考察条件
+\begin{equation}\label{eq:pair}
+  K,\ S(v),\ T(v)\quad\text{共面。}
+\end{equation}
+
+\begin{lemma}\label{lem:pair-line}
+给定 $S,T$，至多有一条这样的直线 $K$ 在其上两个不同的点处满足 \eqref{eq:pair}。
+\end{lemma}
+\begin{proof}
+作一个二部图，左右两侧的顶点分别是 $S,T$ 中的五条直线。两条直线异面时，在对应的顶点之间连边。每个顶点的度都是二。事实上，$S$ 中一条直线的三个点落在 $T$ 中三条不同的直线上，反过来也一样。
+
+设 $K$ 在至少两点处满足 \eqref{eq:pair}。任取 $K$ 上两个不同的点 $x,y$。直线 $K$ 只有三个点，所以 $x,y$ 至少有一个满足 \eqref{eq:pair}。先设 $x$ 满足。若 $S(x)$ 与 $T(y)$ 相交，那么它们的交点和 $y$ 就使 $T(y)$ 完全落在 $x$ 处的共面条件给出的平面中。这里交点不等于 $y$，因为 $S(x)\ne K$。但 $T(y)$ 和 $T(x)$ 异面，矛盾。若 $y$ 满足 \eqref{eq:pair}，交换两个分划的角色即可。
+
+因此，两侧与 $K$ 相交的各三条直线形成一个六圈，边恰好连接对应于 $K$ 上不同点的异侧顶点。各顶点的度都已用尽，所以该六圈是一个连通分支。整个图只有十个顶点，至多有一个这样的分支。分支中异侧而不相邻的三对顶点给出三个交点，因而确定 $K$。
+\end{proof}
+
+\subsection{两个所选原像}
+
+取 $o\in\Pts{Q}$ 的两个不同原像 $x,y\in X$。由于 $X$ 是帽集，$x+y$ 只能是三个 $p_i$ 中两个或三个的和。令
+\begin{equation}\label{eq:setup}
+   C=B_{xy},\qquad W=B+\Span{x},\qquad F=B+C,\qquad K=F/B .
+\end{equation}
+由 $B\cap C=\Span{x+y}$，有 $\dim F=5$，且 $K$ 是过 $o$ 的一条直线。四维空间 $W$ 由 $X\cap W$ 张成。取 $t\in C\setminus W$，令 $u=\pi(t)$，则 $u$ 是 $K$ 上异于 $o$ 的一点。
+
+若 $X\cap H$ 张成 $H$，以下就称 $H$ \emph{由所选点张成}。对每个包含 $F$ 且由所选点张成的 $H$，\Lem{lem:form}的交替型 $b_H$ 定义在整个 $H$ 上。由 \eqref{eq:shared} 和 \eqref{eq:ray}，
+\begin{equation}\label{eq:row}
+ b_H(x,t)=b_H(y,t)=0,\qquad
+ b_H(p_i,t)=0\Iff L_i(u)\leq H/B .
+\end{equation}
+事实上，$C$ 是内部块，而 $B_{p_it}$ 是内部块恰好等价于 $B+B_{p_it}\leq H$。这里不要求 $t$ 是 $\alpha$ 点。
+
+\begin{lemma}\label{lem:two}
+设 $x+y=p_i+p_j$，其中 $i\ne j$。则 $K$ 既不属于 $S_i$ 也不属于 $S_j$，且 $K,L_i(o),L_j(o)$ 在同一个平面 $H_0/B$ 内。若另有不同于 $H_0$ 的超平面 $H_1\supseteq F$ 由所选点张成，则 $K,L_i(u),L_j(u)$ 也共面。
+\end{lemma}
+\begin{proof}
+令 $P=B_{xp_i}$，$P'=B_{xp_j}$。由\Lem{lem:focal}，$P+P'$ 是以 $x$ 为焦点的 $\beta$ 空间。它包含 $y=x+p_i+p_j$，因而包含 $C$。与\Lem{lem:test}中一样，它与 $B$ 交于 $\Span{p_i,p_j}$。于是 $H_0=B+P+P'$ 是一个超平面，包含 $F$ 及两个 $\beta$ 空间 $G=B+P$ 和 $G'=B+P'$。这两个空间都不等于 $F$。例如若 $F=G$，则 $C$ 是以 $p_i$ 为焦点的 $\beta$ 空间的内部块，故 $p_i\in C\cap B=\Span{p_i+p_j}$，不可能。二者焦点不同，因此彼此不同。故 $F,G,G'$ 恰为 $W$ 与 $H_0$ 之间的三个五维空间。在 $Q$ 中它们给出同一平面内过 $o$ 的三条不同直线 $K,L_i(o),L_j(o)$。这也证明了 $K$ 不属于上述两个分划。
+
+为证第二项，由 \eqref{eq:row} 得
+\begin{equation*}
+ b_{H_1}(p_i,t)+b_{H_1}(p_j,t)=b_{H_1}(x,t)+b_{H_1}(y,t)=0 .
+\end{equation*}
+所以 $L_i(u),L_j(u)$ 要么都包含在 $H_1/B$ 内，要么都不包含在其中。两线均不包含在 $H_0/B$ 内，因为这个平面已经包含各自分划中的另一条直线。它们各自与 $K$ 张成过 $K$ 的三个平面之一，只能同时给出 $H_1/B$，或同时给出余下的第三个平面。
+\end{proof}
+
+\begin{lemma}\label{lem:large}
+假设只要 $n_o\geq3$ 且 $x+y=p_i+p_j$，\Lem{lem:two}中的第二个超平面就存在。则满足 $n_o\geq3$ 的非零商点至多有一个。
+\end{lemma}
+\begin{proof}
+对这样的 $o$，固定 $i\ne j$。一个 $B$ 的陪集分成 $\Span{p_i,p_j}$ 的两个陪集，故三个所选原像中必有两个的差落在这个二维空间中。由帽集条件，这个差只能是 $p_i+p_j$。对两对指标 $(1,2)$ 和 $(1,3)$ 分别应用\Lem{lem:two}和\Lem{lem:pair-line}。每一对唯一确定一条过 $o$ 的直线，在 $o$ 和另一个点处满足 \eqref{eq:pair}。若两条直线相同，则公共直线与 $L_1(o)$ 张成的平面还包含 $L_2(o),L_3(o)$，与 \eqref{eq:forbidden} 矛盾。两条不同的定直线至多有一个交点，故 $o$ 唯一。
+\end{proof}

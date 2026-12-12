@@ -19,7 +19,7 @@ For every hyperplane $H$,
 Consequently $\sum_{p\in X}c(p)\leq126N+1016$.
 \end{lemma}
 \begin{proof}
-If $A_H$ does not span, \Lem{lem:centers} gives at most one selected center. Whenever $|S_H|\leq2$, the left side is at most $2m_H$. Otherwise $A_H$ spans and the proof of \Lem{lem:centers} supplies a nondegenerate form $b$. All selected centers lie in the totally isotropic span $J$ of the fully isotropic foci. Three distinct centers are independent by the cap property. Thus $\dim J=\dim J^\perp=3$.
+If $A_H$ does not span, \Lem{lem:centers} gives at most one selected center. Whenever $|S_H|\leq2$, the left side is at most $2m_H$. Otherwise $A_H$ spans and \Lem{lem:rich} supplies a nondegenerate form $b$. All selected centers lie in the totally isotropic span $J$ of the fully isotropic foci. Three distinct centers are independent by the cap property. Thus $\dim J=\dim J^\perp=3$.
 
 Count the left side by $q\in A_H$. A center $p$ counts $q$ exactly when $b(p,q)=0$. If $q\notin J^\perp$, then $J\cap q^\perp$ has dimension two and contains at most two points of the cap. If $q\in J^\perp$, at most four centers count it, and at most four choices of $q$ are exceptional in this way. This gives $2m_H+(4-2)\cdot4$. Sum over $H$ and use $\sum_H m_H=63N$.
 \end{proof}

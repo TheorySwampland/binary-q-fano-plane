@@ -1,0 +1,38 @@
+% Here a string of hexadecimal digits lists a point set in PG(3,2).
+\newcommand{\pglab}[1]{\mathtt{#1}}
+\newcommand{\spreadtable}{%
+  \begin{equation*}
+    \begin{array}{c@{\qquad}ccccc}
+      S & \pglab{123} & \pglab{48c} & \pglab{5af} & \pglab{6bd} & \pglab{79e}\\
+      T & \pglab{145} & \pglab{28a} & \pglab{3de} & \pglab{69f} & \pglab{7bc}\\
+      U & \pglab{189} & \pglab{246} & \pglab{3cf} & \pglab{5be} & \pglab{7ad}\\
+      R & \pglab{189} & \pglab{2ce} & \pglab{356} & \pglab{4bf} & \pglab{7ad}
+    \end{array}
+  \end{equation*}}
+\newcommand{\completiontable}{%
+  \begin{center}
+  \begin{tabular}{@{}ccc@{}}
+    \toprule
+    \ifChinese 过 $\pglab{1}$ 的直线\else Line on $\pglab{1}$\fi &
+    \ifChinese 第一种补法\else First completion\fi &
+    \ifChinese 第二种补法\else Second completion\fi\\
+    \midrule
+    $\pglab{167}$ & $\pglab{2ce\quad 4bf\quad 58d}$ & $\pglab{2df\quad 48c\quad 5be}$\\
+    $\pglab{1cd}$ & $\pglab{246\quad 5be\quad 78f}$ & $\pglab{257\quad 4bf\quad 68e}$\\
+    $\pglab{1ef}$ & $\pglab{246\quad 58d\quad 7bc}$ & $\pglab{257\quad 48c\quad 6bd}$\\
+    \bottomrule
+  \end{tabular}
+  \end{center}}
+\newcommand{\aparttable}{%
+  \begin{equation*}
+  \begin{array}{c@{\quad}cccccc}
+    v & \pglab{1}&\pglab{2}&\pglab{5}&\pglab{6}&\pglab{d}&\pglab{e}\\
+    \midrule
+    (u,\text{\ifChinese 分划对\else pair\fi})&
+      (\pglab{e},TR)&(\pglab{5},TR)&(\pglab{8},SR)&
+      (\pglab{1},ST)&(\pglab{2},SR)&(\pglab{6},SR)\\
+    (u',\text{\ifChinese 分划对\else pair\fi})&
+      (\pglab{f},SR)&(\pglab{7},ST)&(\pglab{d},ST)&
+      (\pglab{7},TR)&(\pglab{f},TR)&(\pglab{8},ST)
+  \end{array}
+  \end{equation*}}

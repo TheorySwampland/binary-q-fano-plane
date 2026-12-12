@@ -1,0 +1,61 @@
+\section{Excluding sixteen chosen foci}\label{sec:moment}
+
+We now sharpen the second part of \Thm{thm:16}. When $16$ points are chosen, the blocks contained in $H$ that meet the set in an even number of points are forced into a single five-space. This restricts the intersection numbers so much that their third moment becomes impossible.
+
+\begin{theorem}\label{thm:15}
+Let $A\subseteq T_H$ be a cap meeting every internal block of $H$ in at most three points. Then $|A|\leq15$. In particular, if $X\subseteq\A$ spans $V$, then $|X\cap H|\leq15$ for every $H$.
+\end{theorem}
+
+\begin{proof}
+Suppose $|A|=16$. If a five-space $U$ of $H$ contains $A$, take $p\in A$. Some internal block $B$ on $p$ lies in $U$. Indeed, $F_H(p)\cap U$ has dimension at least four, with at least $14$ points besides $p$. If all five blocks on $p$ in $H$ cut $U$ in lines, they account for only ten. Translation by $p$ pairs the $24$ vectors of $U\setminus B$, and each pair contains at most one point of $A$. This gives $|A|\leq12+3$, a contradiction.
+
+Thus $A$ spans $H$. The alternating form $b$ of \Lem{lem:form} has $16$ distinct nonzero rows at these foci, forcing rank six. Write
+\begin{equation*}
+ k_B=|A\cap B|,\qquad r_x=|A\cap x^\perp|,\qquad u=\sum_{p\in A}p .
+\end{equation*}
+For $x\in\Pts{H}$, \eqref{eq:shared} counts every chosen point of $x^\perp$ once, except that $x$ itself, if chosen, is counted five times. Hence
+\begin{equation}\label{eq:load}
+ \sum_{B\ni x}k_B=r_x+4\mathbf{1}_{A}(x),\qquad
+ r_x\equiv b(u,x)\pmod 2.
+\end{equation}
+All block sums in this proof are internal to $H$. The congruence uses $|A|=16$.
+
+\medskip\noindent\textbf{Blocks of even intersection size.}
+Let $\mathcal{E}=\{B:k_B\text{ is even}\}$. The number of its blocks on $x$ is odd precisely when $x\in u^\perp$, since there are five blocks on $x$. Let $f$ count fully isotropic foci in $A$ and $n$ nonisotropic blocks meeting $A$. Each of the latter meets $A$ once. Let $z$ count empty blocks and $\ell$ isotropic blocks meeting $A$ once. A block with $k_B=0$ contributes to both $\mathcal{E}$ and $z$, irrespective of isotropy. Summing $3-k_B$ gives
+\begin{equation}\label{eq:even}
+ 55=3\cdot45-5\cdot16=|\mathcal{E}|+2(n+z+\ell),\qquad
+ n\geq2(16-f),\quad f\leq4 .
+\end{equation}
+The inequalities follow as in \eqref{eq:roots}. Thus $|\mathcal{E}|\leq7$. If $u=0$, these blocks would cover all $63$ points, an impossibility. Put $U=u^\perp$, now a five-space.
+
+At least three blocks of $\mathcal{E}$ lie in $U$. With at most two, they could cover only $2\cdot7+5\cdot3=29$ of its $31$ points. A block of $\mathcal{E}$ outside $U$ has four points outside $U$, each of even degree in $\mathcal{E}$. This requires four more distinct blocks outside $U$, since no two blocks share two points. There is room for only four outside in total. Thus $\mathcal{E}$ lies in $U$ and covers it. Since $4\cdot7<31$ and $U$ contains exactly five blocks, $\mathcal{E}$ consists of all five.
+
+Now $n$ is even, by parity at each chosen focus and uniqueness of that focus on a nonisotropic block. From \eqref{eq:even},
+\begin{equation}\label{eq:loads}
+ n+z+\ell=25,\qquad n=24,\quad f=4,\quad z+\ell=1 .
+\end{equation}
+Each of the other twelve chosen foci lies on exactly two nonisotropic blocks. It lies on at most one block of $\mathcal{E}$. Indeed, two would span $U$, making it the $\beta$-flat of this focus, so all five blocks on it would have even intersection size. Its two nonisotropic blocks have intersection size one.
+
+\medskip\noindent\textbf{The cubic moment.}
+We use a cubic that is nonnegative for $r\geq5$ and takes strictly positive values at $6$ and $7$, the two intersection sizes forced at most of the selected foci. For $x\in H$, now including $0$, put
+\begin{equation*}
+ w_x=\sum_{p\in A}(-1)^{b(p,x)}=2r_x-16,\qquad P(r)=(r-5)(r-9)^2.
+\end{equation*}
+For nonzero $p$ the character $(-1)^{b(p,x)}$ sums to zero over $x$ by nondegeneracy. On expanding the powers of $w_x$, only tuples with sum zero contribute. No triple of elements of $A$ has sum zero, even allowing repetitions. The pairs of sum zero are the diagonal pairs. Thus
+\begin{equation*}
+  \sum_{x\in H} w_x=\sum_{x\in H} w_x^3=0,\qquad
+  \sum_{x\in H} w_x^2=64\cdot16 .
+\end{equation*}
+Summing $8P(r_x)=w_x^3+2w_x^2-20w_x+24$ and removing the term at zero gives
+\begin{equation}\label{eq:cubic}
+   \sum_{x\in\Pts{H}}P(r_x)=448-P(16)=448-539=-91 .
+\end{equation}
+
+To bound the same sum below, note that $P$ is nonnegative for $r\geq5$, with $P(4)=-25$, $P(6)=9$ and $P(7)=8$.
+\begin{enumerate}
+\item For $x\in\Pts{H}\setminus A$, \eqref{eq:load} gives $r_x\geq5$ unless $x$ is on an empty block. Even then $r_x\geq4$ since $z\leq1$. The total contribution is at least $-175z$.
+\item At each of the four fully isotropic foci in $A$, two blocks of $\mathcal{E}$ would force all five to lie in $\mathcal{E}$. Then each meets $A$ twice, giving $r_x=6$. Otherwise at most one block meets $A$ twice and at most one meets it once. Again $r_x\geq6$.
+\item At each of the twelve remaining foci in $A$, two blocks meet $A$ once. Unless an isotropic block also meets $A$ just at this focus, the other three intersection sizes are $3,3,3$ or $2,3,3$. Thus $r_x$ is $7$ or $6$. In the exceptional case $r_x\geq1+1+1+2+3-4=4$, and each such block affects just one chosen focus. The contribution is at least $12\cdot8-33\ell$.
+\end{enumerate}
+By \eqref{eq:loads} the total is at least $96-175z-33\ell\geq-79$, contradicting \eqref{eq:cubic}. This excludes $16$ and proves the first assertion by \Thm{thm:16}. The second follows by taking $A=X\cap H$ as in \Thm{thm:slices}.
+\end{proof}

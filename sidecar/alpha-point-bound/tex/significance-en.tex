@@ -12,8 +12,8 @@
 \TitleBlock{Why the bound on $\alpha$-points matters}
 
 \noindent
-\keyphrase{A restriction on every possible design.}
-If a binary $q$-Fano plane exists, at most $26$ of its $127$ points can be $\alpha$-points. At least $101$ points must fail a particular geometric regularity test. The proof also rules out a spanning set of $\alpha$-points containing three collinear points or four points on one block. These are tests one can apply to a proposed configuration before trying to complete it.
+\keyphrase{Fewer than one point in six.}
+If a binary $q$-Fano plane exists, at most $21$ of its $127$ points can be $\alpha$-points. At least $106$ must fail a specific geometric regularity test. Any construction imposing that regularity at $22$ points is therefore impossible. This leaves open whether a design exists, even one with no $\alpha$-points at all.
 
 \section*{What is being counted?}
 
@@ -35,44 +35,41 @@ Argument & Global upper bound & Information used\\
 Kurz \cite{kurz} & $42$ & At most $22$ foci per section\\
 Online manuscript \cite{report} & $39$ & At most $21$ foci per section\\
 Maximum intersection & $35$ & The spanning case of Kurz's bound\\
-Counting flags & $28$ & Spreads in a common block quotient\\
-Weighted count & $27$ & Points on each selected flag\\
-Repeated projections & $\mathbf{26}$ & Pairs of lines sharing a double point\\
+Flag counts & $28,27,26$ & Blocks through a common point\\
+Projection from a block & $22$ & A section missing at most six points\\
+Projection and parity & $\mathbf{21}$ & Exclusion of a $16$-point intersection\\
 \bottomrule
 \end{tabularx}
 \end{center}
 
-The online manuscript is unreviewed. Its $21$-focus statement has a separate formal proof \cite{omega}. The intermediate $35$ is a short consequence of known mathematics. If there were $36$ chosen points, their largest hyperplane intersection would span its hyperplane, so it would have size at most $19$. Their evaluation code would have dimension seven and minimum distance at least $17$, forcing length at least $38$ by the Griesmer bound.
+The online manuscript is unreviewed. Its $21$-focus statement has a separate formal proof \cite{omega}. That limit concerns one hyperplane. The new limit of $21$ counts $\alpha$-points in the entire space. The intermediate $35$ follows quickly from known results. For $36$ chosen $\alpha$-points a maximum hyperplane intersection spans its hyperplane and has size at most $19$. Their binary evaluation code would have dimension seven and distance at least $17$, forcing length at least $38$ by the Griesmer bound.
 
-The Lean proof starts with the design predicate adapted from PaperLib \cite{paperlib}. It checks the geometric and counting steps. The following example is a separate comparison.
+Lean checks the new argument starting with the design predicate adapted from PaperLib \cite{paperlib}. The point-set example on the next page is an independent illustration.
 
 \newpage
-\markboth{What the count detects}{}
-\section*{Why intersections alone can miss the obstruction}
+\markboth{The role of the blocks}{}
+\section*{How the two estimates meet}
 
-There is a simple set of $28$ points that meets each hyperplane in at most $16$ points. Set
+Suppose we could choose $22$ $\alpha$-points. They span the whole space, since otherwise one hyperplane would have at least $22$ foci. The proof then uses two ways to look at the same chosen points.
+
+\keyphrase{Inside one hyperplane.}
+Comparison of the spreads induced by the points of a block shows that no three chosen points are collinear and that at most three lie on a block. Both conclusions use the spanning hypothesis. A count in one hyperplane, using these restrictions, permits up to $16$ chosen points. At equality, among the $45$ blocks contained in that hyperplane, all those meeting the chosen set in an even number of points must lie in one five-space. Their incidence counts conflict with a third-moment identity. Consequently every hyperplane contains at most $15$ chosen points.
+
+\keyphrase{Across hyperplanes.}
+There must be a block with three chosen points. Projecting from that block sends the other $19$ points into a space with just $15$ nonzero vectors. Several points must have the same image. The three spreads from the block restrict where such repetitions can occur. A finite check on $56$ spreads, combined with the multiplicity bounds, forces a hyperplane missing at most six chosen points. That hyperplane must contain at least $22-6=16$ of them. The two estimates contradict one another.
+
+\section*{Why the number 15 alone is insufficient}
+
+A set of $23$ points with no three collinear can meet every hyperplane in at most $15$ points. To see this, start with the $28$ points
 \begin{equation*}
-  Y=\{(1,x,y): x,y\in\vct^3,\ x\cdot y=1\}.
+ Y=\{(1,x,y):x,y\in\vct^3,\ x\cdot y=1\}.
 \end{equation*}
-There are seven choices of nonzero $x$ and four choices of $y$ for each. The leading coordinate ensures that no three points are collinear. A hyperplane has equation $az+s\cdot x+t\cdot y=0$ with $(a,s,t)\ne0$. If $s=t=0$ it misses $Y$. Otherwise, using the indicator $(1-(-1)^{x\cdot y})/2$ and summing first over $y$ gives
+Each of seven nonzero $x$ allows four $y$. The first coordinate excludes collinear triples. With $e_1,e_2,e_3$ the coordinate vectors, delete the five points whose $(x,y)$ are
 \begin{equation*}
-  \sum_{x\cdot y=1}(-1)^{s\cdot x+t\cdot y}
-  =-\tfrac12\sum_x(-1)^{s\cdot x}\sum_y(-1)^{(x+t)\cdot y}
-  =-4(-1)^{s\cdot t}.
+ (e_i,e_i)\ (1\leq i\leq3),\qquad(e_1,e_1+e_2),\quad(e_1,e_1+e_3).
 \end{equation*}
-Thus the intersection size is $(28\pm4)/2$, either $12$ or $16$. This example has no blocks attached. It meets the cap condition and even a hypothetical intersection limit of $16$ without ruling out $28$ points.
 
-\section*{What the design forces}
-
-Assume that $27$ $\alpha$-points have been chosen. They must span, by the section bound. At any block, the chosen points on it give disjoint line spreads in the quotient by that block. Looking back from a chosen point off the block relates coplanarity in the quotient to collinearity on the block. A finite test on only $56$ spreads gives the cap and three-per-block restrictions.
-
-At each chosen point the $21$ incident blocks form the points of an auxiliary plane. Mark a block by the number of other chosen points it contains, at most two. For a hyperplane through the center, consider its five incident blocks. Count a flag when at least four bear marks and either the chosen points in the section span it or at least two blocks bear two marks. Its weight is one plus the sum of the marks.
-
-For a block containing three chosen points, its quotient has at most one nonzero point with three or more chosen lifts. Hence two different lines in the auxiliary plane that each account for at least ten chosen points cannot meet in a doubly marked block. This gives a lower bound of $165$ per center. Orthogonality bounds the contribution of a hyperplane containing $m$ chosen points by $2m+8$. Each point lies in $63$ hyperplanes, so
-\begin{equation*}
-  4455=27\cdot165\ \leq\ \text{total weight}\ \leq\ 2\cdot27\cdot63+8\cdot127=4418 .
-\end{equation*}
-This rules out $27$ without deciding whether $26$ is attainable or any design exists.
+A hyperplane $az+s\cdot x+t\cdot y=0$ with $s=t=0$ misses $Y$. Otherwise it meets $Y$ in $14-2(-1)^{a+s\cdot t}$ points, by summing the indicator $(1-(-1)^{x\cdot y})/2$ first over $y$. If it misses all five deleted points, then $t_2=t_3=0$ and $s_i+t_i=1+a$. Thus $a+s\cdot t=a(1+t_1)$ cannot equal one, as this would force $s=t=0$. Every intersection of size $16$ loses at least one point. Delete any one further point. We now have $22$ points, and every hyperplane misses at least seven. This is exactly the configuration excluded by the block constraints. No design was specified in the example.
 
 \begingroup\linespread{1.015}\selectfont
 \input{reference}

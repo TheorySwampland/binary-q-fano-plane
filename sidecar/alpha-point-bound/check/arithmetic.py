@@ -60,8 +60,39 @@ def marks():
     print("Residual candidate weights", residual)
 
 
+def moment():
+    """Verify the bounds on the possible loads and the cubic identity's constants."""
+    def cubic(r):
+        return (r - 5)*(r - 9)**2
+
+    for r in range(17):
+        w = 2*r - 16
+        require(8*cubic(r) == w**3 + 2*w**2 - 20*w + 24, r)
+    total = (2*64*16 + 24*64)//8 - cubic(16)
+    require(total == -91, total)
+
+    # At most four fully isotropic chosen foci, at least two root blocks per other focus.
+    loads = []
+    for f, n, z, ell in product(range(5), range(0, 46, 2), range(26), range(26)):
+        if n >= 2*(16 - f) and n + z + ell == 25:
+            loads.append((f, n, z, ell))
+    require(loads == [(4, 24, 0, 1), (4, 24, 1, 0)], loads)
+    for f, n, z, ell in loads:
+        require((16-f)*8 - 175*z - 33*ell >= -79 > total, (z, ell))
+    for e in range(6):
+        for n in (0, 2):
+            for ell in range(2):
+                if e + n + ell > 5 or (n > 0 and e > 1) or (1 < e < 5):
+                    continue
+                r = 2*e + n + ell + 3*(5-e-n-ell) - 4
+                require(cubic(r) >= (8 if n else 0) - 33*ell, (e, n, ell))
+    for r in range(4, 17):
+        require(cubic(r) >= (-25 if r == 4 else 0), r)
+    print("Sixteen-point moment", total, "and lower bound", -79)
+
+
 def example():
-    """All 127 hyperplanes of the 28-point set in the significance note."""
+    """All 127 hyperplanes of both examples in the appendix."""
     def dot(a, b):
         return (a & b).bit_count() % 2
 
@@ -74,8 +105,17 @@ def example():
     )
     require(profile == {0: 1, 12: 63, 16: 63}, profile)
     print("28-point example, intersection size -> frequency", sorted(profile.items()))
+    removed = {(1, e, e) for e in (1, 2, 4)} | {(1, 1, 3), (1, 1, 5)}
+    require(len(removed) == 5 and removed <= points, removed)
+    shorter = Counter(
+        sum((a*z ^ dot(s, x) ^ dot(t, y)) == 0 for z, x, y in points - removed)
+        for a, s, t in product(range(2), range(8), range(8)) if a or s or t
+    )
+    require(shorter == {0: 1, 8: 7, 9: 14, 10: 26, 11: 16, 12: 16, 13: 26, 14: 14, 15: 7}, shorter)
+    print("23-point example, intersection size -> frequency", sorted(shorter.items()))
 
 
 if __name__ == "__main__":
     marks()
+    moment()
     example()

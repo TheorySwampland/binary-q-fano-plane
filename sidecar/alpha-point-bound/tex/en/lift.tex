@@ -1,0 +1,84 @@
+\section{Projection from a block with three chosen points}\label{sec:lift}
+
+We turn to the second half of the argument. The section estimates give an upper bound on $|X\cap H|$ for every $H$. We seek a lower bound for at least one $H$.
+
+\begin{theorem}\label{thm:six}
+If $X\subseteq\A$ and $|X|\geq22$, some hyperplane contains all but at most six points of $X$.
+\end{theorem}
+
+The proof occupies this section and \Sec{sec:boundary}. First we find a block $B$ with three chosen points. We will then identify which points of $V/B$ can be images of \emph{two} chosen points. This will let us find a plane of $V/B$ whose inverse image has the required property.
+
+\subsection{Finding the block}
+
+\begin{lemma}\label{lem:rich}
+Suppose $X\subseteq\A$ spans $V$ and $A_H=X\cap H$ spans $H$. At most four points $p\in A_H$ have the following property. At least four of the five internal blocks on $p$ contain another chosen point. If such a $p$ exists, the focal form of $H$ is nondegenerate and each such $p$ is fully isotropic.
+\end{lemma}
+\begin{proof}
+Use \Lem{lem:form} on $H$ since $T_H$ spans it. The form has rank at least four, as six distinct nonzero rows rule out rank two or less. Take a point $p$ with the stated property. The four blocks are totally isotropic, each containing two foci.
+
+In rank four, the radical $R$ would have dimension two. Each totally isotropic three-space meets $R$ nontrivially, since its image in the symplectic four-space $H/R$ has dimension at most two. But $p$ is outside $R$, so the four blocks on $p$ would need four distinct points of $R$, which has only three. Thus the form is nondegenerate.
+
+Parity in $p^\perp/\Span{p}$ forces the fifth block to be isotropic too. By \Lem{lem:full}, all these points lie in a subspace of dimension at most three. They belong to a cap by \Thm{thm:cap}, so there are at most four.
+\end{proof}
+
+Take $X$ as in \Thm{thm:six}. It spans $V$ by \eqref{eq:alpha-focus} and \appref{app:span}. If no block contained three chosen points, the $21$ blocks through each chosen point would have to accommodate $|X|-1\geq21$ others, at most one apiece. Every one of those blocks would contain another chosen point. Take six independent points of $X$ and let $H$ be their span. All six contradict the bound of four in \Lem{lem:rich}. This also handles $|X|=22$, when counting the blocks at just one point would not suffice.
+
+Fix such a block $B$. Write $X\cap B=\{p_1,p_2,p_3\}$. These points form a basis of $B$ by \Thm{thm:cap}. Use $Q=V/B$, $\pi:V\to Q$, and abbreviate $\SsP_{p_i}$ and $L_{p_i}(v)$ to $S_i$ and $L_i(v)$. For $v\in\Pts{Q}$ put $n_v=|X\cap\pi^{-1}(v)|$. We have
+\begin{equation}\label{eq:forbidden}
+  n_v\leq4,\qquad
+  n_v=0\quad\text{if } L_1(v),L_2(v),L_3(v)\text{ are coplanar}.
+\end{equation}
+Indeed, addition of $p_1$ partitions the coset into four pairs, with at most one chosen lift in each. The second assertion follows from \Lem{lem:test}. Call a point with these three lines coplanar \emph{forbidden}.
+
+\subsection{A line determined by two spreads}
+
+Let $S,T$ be disjoint line spreads of $\qplane$. Write $S(v),T(v)$ for the lines on $v$ in the two spreads. Consider a line $K$ belonging to neither spread. At a point $v$ of $K$ ask whether
+\begin{equation}\label{eq:pair}
+  K,\ S(v),\ T(v)\quad\text{are coplanar}.
+\end{equation}
+
+\begin{lemma}\label{lem:pair-line}
+For fixed $S,T$, at most one such line $K$ satisfies \eqref{eq:pair} at two different points of $K$.
+\end{lemma}
+\begin{proof}
+Make a bipartite graph with the five lines of $S$ on one side and the five lines of $T$ on the other. Join two vertices if their lines are skew. Every vertex has degree two. Indeed, the three points on a line of $S$ lie on three different lines of $T$, and conversely.
+
+Suppose $K$ satisfies \eqref{eq:pair} at two or more points. For distinct $x,y$ on $K$, at least one of them satisfies \eqref{eq:pair}, since $K$ has only three points. Suppose first that $x$ does. If $S(x)$ met $T(y)$, their point of intersection and $y$ would put $T(y)$ in the plane of \eqref{eq:pair} at $x$. These points are distinct because $S(x)\ne K$. This is impossible since $T(y)$ and $T(x)$ are skew. Interchanging the spreads gives the same conclusion when $y$ satisfies \eqref{eq:pair}.
+
+Thus the three lines on each side meeting $K$ form a six-cycle, with edges exactly between different points of $K$. All their degrees are used, so this is a whole component. Ten vertices cannot support two such components. Its three opposite-side nonedges recover the three intersection points and hence $K$.
+\end{proof}
+
+\subsection{Two chosen lifts}
+
+Take distinct lifts $x,y\in X$ of $o\in\Pts{Q}$. Since $X$ is a cap, $x+y$ is a sum of either two or three of the $p_i$. Put
+\begin{equation}\label{eq:setup}
+   C=B_{xy},\qquad W=B+\Span{x},\qquad F=B+C,\qquad K=F/B .
+\end{equation}
+The intersection $B\cap C$ is $\Span{x+y}$, so $\dim F=5$ and $K$ is a line on $o$. The four-space $W$ is spanned by $X\cap W$. Choose $t\in C\setminus W$ and put $u=\pi(t)$. Thus $u$ is another point of $K$.
+
+Call a hyperplane $H$ \emph{spanned} if $X\cap H$ spans $H$. For any spanned $H$ containing $F$, the form $b_H$ of \Lem{lem:form} is defined on all of $H$. By \eqref{eq:shared} and \eqref{eq:ray},
+\begin{equation}\label{eq:row}
+ b_H(x,t)=b_H(y,t)=0,\qquad
+ b_H(p_i,t)=0\Iff L_i(u)\leq H/B .
+\end{equation}
+Indeed $C$ is internal, and $B_{p_it}$ is internal exactly when $B+B_{p_it}\leq H$. No assumption on $t$ being an $\alpha$-point is needed.
+
+\begin{lemma}\label{lem:two}
+Suppose $x+y=p_i+p_j$ with $i\ne j$. Then $K$ belongs to neither $S_i$ nor $S_j$, and $K,L_i(o),L_j(o)$ lie in a plane $H_0/B$. If some spanned $H_1\supseteq F$ differs from $H_0$, then $K,L_i(u),L_j(u)$ are coplanar as well.
+\end{lemma}
+\begin{proof}
+Let $P=B_{xp_i}$ and $P'=B_{xp_j}$. By \Lem{lem:focal}, $P+P'$ is a $\beta$-flat with focus $x$. It contains $y=x+p_i+p_j$ and hence $C$. Its intersection with $B$ is $\Span{p_i,p_j}$ as in \Lem{lem:test}. Thus $H_0=B+P+P'$ is a hyperplane containing $F$ and the two $\beta$-flats $G=B+P$, $G'=B+P'$. Neither equals $F$. For instance, if $F=G$, the block $C$ would be internal to a $\beta$-flat with focus $p_i$, giving $p_i\in C\cap B=\Span{p_i+p_j}$, which is impossible. They have different foci and hence are distinct. Consequently $F,G,G'$ are exactly the three five-spaces between $W$ and $H_0$. In $Q$ they give the three distinct lines $K,L_i(o),L_j(o)$ on $o$ in the same plane. This also proves the assertion about membership in the spreads.
+
+For the second assertion, \eqref{eq:row} gives
+\begin{equation*}
+ b_{H_1}(p_i,t)+b_{H_1}(p_j,t)=b_{H_1}(x,t)+b_{H_1}(y,t)=0 .
+\end{equation*}
+Thus $L_i(u)$ and $L_j(u)$ are either both contained in $H_1/B$ or both not contained in it. Neither lies in $H_0/B$, which already contains a different line of each spread. Each spans with $K$ one of the three planes on $K$. They must choose the same one, either $H_1/B$ or the remaining plane.
+\end{proof}
+
+\begin{lemma}\label{lem:large}
+Suppose the second hyperplane in \Lem{lem:two} exists whenever $n_o\geq3$ and $x+y=p_i+p_j$. Then at most one nonzero quotient point has $n_o\geq3$.
+\end{lemma}
+\begin{proof}
+At such an $o$, fix $i\ne j$. The coset of $B$ splits into two cosets of $\Span{p_i,p_j}$, so two of three lifts have difference in this two-space. The cap property leaves only $p_i+p_j$. Apply \Lem{lem:two} and \Lem{lem:pair-line} to the pairs $(1,2)$ and $(1,3)$. Each pair determines a unique line on $o$ satisfying \eqref{eq:pair} there and at one other point. If the two lines agreed, their common line and $L_1(o)$ would span a plane containing $L_2(o)$ and $L_3(o)$, contrary to \eqref{eq:forbidden}. Two distinct fixed lines have at most one common point, determining $o$.
+\end{proof}

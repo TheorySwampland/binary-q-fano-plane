@@ -1,0 +1,61 @@
+\section{排除十六个所选焦点}\label{sec:moment}
+
+现在加强\Thm{thm:16}的第二个结论。若恰好选出 $16$ 个点，$H$ 中与所选点集相交于偶数个点的内部块就必须全部落在同一个五维空间中。由此对交数得到的限制将与三阶矩矛盾。
+
+\begin{theorem}\label{thm:15}
+设 $A\subseteq T_H$ 是帽集，且 $H$ 的每个内部块至多含三个 $A$ 中的点。则 $|A|\leq15$。特别地，若 $X\subseteq\A$ 张成 $V$，则对每个超平面 $H$ 都有 $|X\cap H|\leq15$。
+\end{theorem}
+
+\begin{proof}
+假设 $|A|=16$。若 $A$ 包含在 $H$ 的一个五维空间 $U$ 中，取 $p\in A$。必有一个过 $p$ 的块 $B$ 包含在 $U$ 中。事实上，$F_H(p)\cap U$ 的维数至少为四，除 $p$ 外至少还有 $14$ 个点。若 $H$ 内过 $p$ 的五个块都只与 $U$ 交于直线，就只能覆盖其中十个。按 $p$ 平移，把 $U\setminus B$ 的 $24$ 个向量配成十二对。每对至多一个点属于 $A$，故 $|A|\leq12+3$，矛盾。
+
+因此 $A$ 张成 $H$。\Lem{lem:form}给出的交替型 $b$ 在这 $16$ 个焦点上有互异的非零行泛函，故秩为六。记
+\begin{equation*}
+ k_B=|A\cap B|,\qquad r_x=|A\cap x^\perp|,\qquad u=\sum_{p\in A}p .
+\end{equation*}
+对 $x\in\Pts{H}$，由 \eqref{eq:shared}，过 $x$ 的块将 $x^\perp$ 中每个所选点恰计一次，唯一的例外是当 $x$ 本身被选中时，它被计了五次。于是
+\begin{equation}\label{eq:load}
+ \sum_{B\ni x}k_B=r_x+4\mathbf{1}_{A}(x),\qquad
+ r_x\equiv b(u,x)\pmod 2 .
+\end{equation}
+本证明只对 $H$ 的内部块求和。同余式用到了 $|A|=16$ 为偶数。
+
+\medskip\noindent\textbf{交数为偶数的块。}
+令 $\mathcal{E}=\{B:k_B\text{ 为偶数}\}$。过 $x$ 共有五块，所以其中属于 $\mathcal{E}$ 的块数为奇数当且仅当 $x\in u^\perp$。记 $A$ 中的全各向同性焦点数为 $f$，与 $A$ 相交的非各向同性块数为 $n$。后一类块各含一个所选点。再记空块数为 $z$，恰含一个所选点的各向同性块数为 $\ell$。一个空块无论是否各向同性，都同时计入 $\mathcal{E}$ 和 $z$。对 $3-k_B$ 求和，得到
+\begin{equation}\label{eq:even}
+ 55=3\cdot45-5\cdot16=|\mathcal{E}|+2(n+z+\ell),\qquad
+ n\geq2(16-f),\quad f\leq4 .
+\end{equation}
+两个不等式与 \eqref{eq:roots} 的理由相同。因此 $|\mathcal{E}|\leq7$。若 $u=0$，这些块就须覆盖全部 $63$ 个点，不可能。故 $U=u^\perp$ 是五维空间。
+
+$\mathcal{E}$ 中至少有三块包含在 $U$ 内。否则至多覆盖 $U$ 的 $31$ 个点中的 $2\cdot7+5\cdot3=29$ 个。若有一块不包含在 $U$ 内，该块在 $U$ 外的四点在 $\mathcal{E}$ 中的度数都为偶数。不同块至多交于一点，所以还需要四个不同的块伸出 $U$。但伸出 $U$ 的块总共至多四个。故 $\mathcal{E}$ 的成员都包含在 $U$ 内。覆盖 $31$ 个点至少需要五块，所以 $\mathcal{E}$ 恰由 $U$ 的全部五个内部块组成。
+
+在每个所选焦点上，非各向同性块数为偶数。每个这样的块又只含一个焦点，因此 $n$ 为偶数。由 \eqref{eq:even} 得
+\begin{equation}\label{eq:loads}
+ n+z+\ell=25,\qquad n=24,\quad f=4,\quad z+\ell=1 .
+\end{equation}
+其余十二个所选焦点各在恰好两个非各向同性块上。每个这样的焦点至多在 $\mathcal{E}$ 的一个块上。否则过它的两个块就已张成 $U$，使 $U$ 成为以它为焦点的 $\beta$ 空间。这样，过它的五个块交数均为偶数，而两个非各向同性块的交数为一，矛盾。
+
+\medskip\noindent\textbf{三阶矩。}
+下面选择一个三次多项式，使它在 $r\geq5$ 时非负，并在大多数所选焦点被迫取到的两个交数 $6,7$ 处严格为正。对所有 $x\in H$，这次包括零向量，定义
+\begin{equation*}
+ w_x=\sum_{p\in A}(-1)^{b(p,x)}=2r_x-16,\qquad P(r)=(r-5)(r-9)^2 .
+\end{equation*}
+由于 $b$ 非退化，对每个非零 $p$，特征标 $(-1)^{b(p,x)}$ 对 $x$ 的和为零。展开 $w_x$ 的幂后，只有各点之和为零的项才有贡献。即使允许重复，$A$ 中也没有和为零的三元组。和为零的有序点对恰为对角项。因此
+\begin{equation*}
+  \sum_{x\in H} w_x=\sum_{x\in H} w_x^3=0,\qquad
+  \sum_{x\in H} w_x^2=64\cdot16 .
+\end{equation*}
+对 $8P(r_x)=w_x^3+2w_x^2-20w_x+24$ 求和，再减去零向量处的项，得到
+\begin{equation}\label{eq:cubic}
+   \sum_{x\in\Pts{H}}P(r_x)=448-P(16)=448-539=-91 .
+\end{equation}
+
+现在从另一侧估计同一总和。对 $r\geq5$ 有 $P(r)\geq0$，且 $P(4)=-25$，$P(6)=9$，$P(7)=8$。
+\begin{enumerate}
+\item 对 $x\in\Pts{H}\setminus A$，由 \eqref{eq:load}，除非 $x$ 在空块上，否则 $r_x\geq5$。即使在空块上，由 $z\leq1$ 仍有 $r_x\geq4$。这些点的总贡献至少为 $-175z$。
+\item 对 $A$ 中的四个全各向同性焦点，若过某点有两个块属于 $\mathcal{E}$，则五块全属于 $\mathcal{E}$。这时每块交数均为二，故 $r_x=6$。否则至多有一个块交数为二，至多一个块交数为一，仍有 $r_x\geq6$。
+\item 对 $A$ 中其余十二个焦点，每点已有两个交数为一的块。若没有各向同性块只在该点与 $A$ 相交，则另外三个交数为 $3,3,3$ 或 $2,3,3$，故 $r_x$ 为 $7$ 或 $6$。即使出现例外，仍有 $r_x\geq1+1+1+2+3-4=4$，而每个这样的块只影响一个所选焦点。这十二点的总贡献至少为 $12\cdot8-33\ell$。
+\end{enumerate}
+由 \eqref{eq:loads}，总和至少为 $96-175z-33\ell\geq-79$，与 \eqref{eq:cubic} 矛盾。这样就排除了 $16$，结合\Thm{thm:16}即得第一项断言。像\Thm{thm:slices}中一样取 $A=X\cap H$，便得到第二项断言。
+\end{proof}

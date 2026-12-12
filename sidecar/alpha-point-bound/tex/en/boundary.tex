@@ -1,0 +1,91 @@
+\section{Finding a hyperplane that misses at most six points}\label{sec:boundary}
+
+Continue with the spanning set $X$ and the block $B$ from \Sec{sec:lift}. For a contradiction to \Thm{thm:six}, assume
+\begin{equation}\label{eq:miss}
+  |X\setminus H|\geq7\qquad\text{for every hyperplane }H .
+\end{equation}
+We will first produce the spanned hyperplanes needed for the two-term differences, then use the resulting multiplicity bound to treat the three-term differences.
+
+\subsection{The three hyperplanes through a five-space}
+
+For two lifts as in \eqref{eq:setup}, let $\sigma:V\to V/W$ be the projection. A \emph{direction} is a nonzero vector of the three-space $V/W$. Its multiplicity is the number of points of $X$ that project to it under $\sigma$. Write $d$ for the direction of $F/W$.
+
+\begin{lemma}\label{lem:direction}
+If two of the three hyperplanes through $F$ are not spanned, some direction of the third, other than $d$, has multiplicity at least seven.
+\end{lemma}
+\begin{proof}
+The three hyperplanes correspond to the three two-spaces on $d$ in $V/W$. In each of the first two, at most one direction is occupied. One chosen lift from each of two distinct directions, together with $X\cap W$, would span the corresponding hyperplane. If $d$ were occupied, every chosen point would therefore lie in the third hyperplane, contrary to \eqref{eq:miss}.
+
+Choose directions $a,b$ different from $d$, one in each of the first two spaces, using the occupied direction whenever there is one. Then $a,b,d$ are independent, and the third two-space has directions $d,a+b,a+b+d$. All of $\sigma(X)$ lies in $\Span{a,b}$ with the possible exception of $a+b+d$. The inverse image of $\Span{a,b}$ is a hyperplane. By \eqref{eq:miss}, at least seven chosen points project to that exceptional direction.
+\end{proof}
+
+For $x+y=p_i+p_j$, apply \Lem{lem:direction} with $H_0$ of \Lem{lem:two} as the third hyperplane. The two directions of $H_0/W$ other than $d$ lift to $G\setminus W$ and $G'\setminus W$ in the notation of that proof. Each of these $\beta$-flats has at most $1+5\cdot2=11$ chosen points, by the block bound in \Thm{thm:cap}. At least five of them already lie in $W$, namely $p_1,p_2,p_3,x,y$. Thus each direction has multiplicity at most six. A spanned $H_1\ne H_0$ exists, so \Lem{lem:two} applies to every two-term difference. In particular \Lem{lem:large} gives
+\begin{equation}\label{eq:unique}
+  |\{o\in\Pts{Q}:n_o\geq3\}|\leq1 .
+\end{equation}
+
+For \emph{any} two chosen lifts of $o$, each direction of $V/W$ now has multiplicity at most six. It has exactly two preimages under $Q\to V/W$, both nonzero, and their multiplicities sum to at most $4+2$ by \eqref{eq:forbidden} and \eqref{eq:unique}. Thus at least two hyperplanes through $F$ are spanned by \Lem{lem:direction}.
+
+\subsection{The three-term difference}
+
+\begin{lemma}\label{lem:three}
+Suppose $x+y=p_1+p_2+p_3$. At both $v=o$ and $v=u$ in \eqref{eq:setup}, no pair of the three lines $L_i(v)$ is coplanar with $K$.
+\end{lemma}
+\begin{proof}
+If $K,L_i(o),L_j(o)$ lay in one plane, its inverse image would be a hyperplane containing $C,B_{xp_i},B_{xp_j}$. The $\beta$-flat of $x$ there would contain $x+y,p_i,p_j$, hence all of $B$. This is impossible since $x\notin B$. In particular $K$ belongs to none of the three spreads.
+
+Each $K+L_i(u)$ is therefore one of the three planes on $K$. For each spanned $H$ through $F$, \eqref{eq:row} gives
+\begin{equation*}
+ \sum_{i=1}^3 b_H(p_i,t)=b_H(x,t)+b_H(y,t)=0 .
+\end{equation*}
+An odd number of the three terms must be zero. In other words, an odd number of the planes $K+L_i(u)$ equal $H/B$. This holds for at least two different planes. With only three choices in total, the multiplicities must be $1,1,1$. Thus no pair is coplanar with $K$ at $u$ either.
+\end{proof}
+
+\subsection{A second finite test}
+
+For three disjoint spreads, put $Z=\{v\in\Pts{Q}: L_1(v),L_2(v),L_3(v)\text{ are coplanar}\}$. Define $M$ to consist of the points $v\notin Z$ of $\Pts{Q}$ for which a line $K$ on $v$ has a second point $u$ with either of the following properties.
+\begin{enumerate}
+\item For a fixed pair $1\leq i<j\leq3$, $K$ belongs to neither $S_i$ nor $S_j$, and $K,L_i(w),L_j(w)$ are coplanar at both $w=v$ and $w=u$.
+\item At both $w=v$ and $w=u$, no pair among the three lines $L_i(w)$ is coplanar with $K$.
+\end{enumerate}
+By \Lem{lem:two} and \Lem{lem:three}, under \eqref{eq:miss} we have
+\begin{equation}\label{eq:possible}
+  \{v\in\Pts{Q}:n_v\geq2\}\subseteq M .
+\end{equation}
+The second point $u$ is allowed to belong to $Z$. We need only the displayed inclusion. Membership in $M$ does not guarantee even one lift in $X$.
+
+\begin{lemma}\label{lem:boundary}
+If $Z\ne\Pts{Q}$, then $Z$ contains all points of a plane, or some plane $N$ contains $M$ and leaves at least two points of $Z$ outside it.
+\end{lemma}
+\begin{proof}
+Choose a point outside $Z$ and a second vector on each of the three lines there. These four vectors form a basis. Label them $1,2,4,8$ as in \Lem{lem:pg}. The spreads now contain the respective lines $\{1,2,3\}$, $\{1,4,5\}$, $\{1,8,9\}$. The same recursion as before gives eight spreads on each specified line. Taking one from each list and discarding triples with a common line between any two leaves $120$ ordered triples.
+
+Here are explicit tests for computing $Z$ and $M$. Use $a_i(v)$ for either point other than $v$ on $L_i(v)$, and write $\equiv_v$ for congruence modulo $\Span{v}$. The sums below are binary vector sums.
+\begin{enumerate}
+\item Put $v$ in $Z$ exactly when $a_1(v)+a_2(v)\equiv_v a_3(v)$. Skip those points in testing for $M$.
+\item For each $1\leq i<j\leq3$ put $s=a_i(v)+a_j(v)$. Try $u=s,s+v$. Accept if $a_i(u)+a_j(u)\equiv_u v$ for either candidate. Indeed, at $v$ the only third line of the plane, besides $L_i(v)$ and $L_j(v)$, has direction $s$ modulo $\Span{v}$. Its two other points are exactly these two candidates. Since $K$ belongs to neither spread, neither line at $u$ can coincide with $K$. The test at $u$ therefore gives the second coplanarity.
+\item Put $s=a_1(v)+a_2(v)+a_3(v)$. Again try $u=s,s+v$. Accept if for either candidate $a_i(u)+a_j(u)\not\equiv_u v$ for all $1\leq i<j\leq3$. In $Q/\Span{v}$ the three spread directions form a basis, so the only direction avoiding their three pairwise spans is their sum. The resulting $K$ belongs to no spread. The tests at $u$ exclude the three possible coplanarities with $K$, whether or not $u\in Z$.
+\end{enumerate}
+Insert $v$ in $M$ if any test in (ii) or (iii) accepts. Enumerate planes as the kernels of the $15$ nonzero four-bit linear forms. The counts are as follows.
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Outcome & Triples\\
+\midrule
+$Z$ is the point set of a plane & $16$\\
+$M$ is the point set of a plane, with both points of $Z$ outside it & $104$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The Lean computation certifies the stated alternative. The counts in the table are a separate check. Testing with whole lines and linear spans over all $4\,200$ unordered disjoint triples without normalization gives the two counts $840$ and $3\,360$.
+\end{proof}
+
+An alternative verification in \appref{app:hand} uses just two representative triples. It includes all the line data needed to check both finite lemmas by hand.
+
+\begin{proof}[Proof of \Thm{thm:six}]
+There is a chosen point outside $B$, so \eqref{eq:forbidden} gives $Z\ne\Pts{Q}$. In the first case of \Lem{lem:boundary}, at most eight nonzero quotient points are available. By \eqref{eq:forbidden} and \eqref{eq:unique}, at most one of them can supply more than two lifts. This gives
+\begin{equation*}
+  |X|\leq3+8\cdot2+(4-2)=21 .
+\end{equation*}
+In the second case, of the eight points outside $N$ at least two are forbidden. Each remaining point there has at most one chosen lift by \eqref{eq:possible}. Thus $\pi^{-1}(N)$ is a hyperplane missing at most six chosen points, contradicting \eqref{eq:miss}. Both cases give contradictions.
+\end{proof}

@@ -1,5 +1,7 @@
 \section{Counting flags}\label{sec:flag}
 
+The next four appendices give an alternative argument that reaches $26$ without the cubic moment or the finite test of \Lem{lem:boundary}. We count flags first without weights, then with a weight determined by the five blocks at the center.
+
 A single section forgets which of its foci are $\alpha$-points of the original design. We keep this information by counting pairs $(p,H)$ with $p\in X\cap H$. Throughout this section $X\subseteq\A$ spans $V$ and $N=|X|$.
 
 \subsection{A plane at each chosen point}
@@ -31,11 +33,7 @@ For a fixed $H$ there are at most four good flags $(p,H)$. If $A_H=X\cap H$ does
 \begin{proof}
 First suppose $U=\Span{A_H}$ has dimension at most five. A double point on $F_H(p)$ is a block containing three points of the cap $A_H$. The three are independent, so the entire block lies in $U$. Two such blocks span $F_H(p)$, forcing $U=F_H(p)$. Every good flag must therefore have the unique focus of $U$ as its center.
 
-Now suppose $A_H$ spans $H$. So does $T_H$. Use the form of \Lem{lem:form}. Its rank is at least four, since a form of rank at most two could not supply distinct nonzero functionals for six or more foci. If no center satisfies the richness requirement, we are done. Otherwise fix such a $p$. At least four blocks through it contain two foci and are totally isotropic.
-
-In rank four, the radical $R$ would have dimension two. Each totally isotropic three-space meets $R$ nontrivially, as its image in the symplectic four-space $H/R$ has dimension at most two. The point $p$ does not lie in $R$, since its row is nonzero. The four blocks through $p$ would require four distinct points of $R$, which has only three. Thus the form is nondegenerate.
-
-By parity in $p^\perp/\Span{p}$, the fifth block is also isotropic. All rich centers are fully isotropic foci. By \Lem{lem:full} they lie in a subspace of dimension at most three. Since they belong to a cap, there are at most four.
+If $A_H$ spans $H$, the richness requirement is precisely the condition in \Lem{lem:rich}. That lemma gives the remaining assertions.
 \end{proof}
 
 \subsection{An unweighted bound}\label{sec:unweighted}

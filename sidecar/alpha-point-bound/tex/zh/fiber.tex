@@ -2,26 +2,6 @@
 
 要排除 $27$ 个所选点，还需要一条限制。辅助平面上一条权至少为十的直线用了至少九个标记。我们将证明，两条这样的直线不能共用一个双点。为此重新考察四维商空间 $Q=V/B$。
 
-\subsection{由两个分划确定的直线}
-
-设 $S,T$ 是 $\qplane$ 的两个没有公共直线的线分划，记各自过点 $v$ 的直线为 $S(v),T(v)$。取一条不属于这两个分划中任何一个的直线 $K$。在 $K$ 的点 $v$ 处，考察条件
-\begin{equation}\label{eq:pair}
-  K,\ S(v),\ T(v)\quad\text{共面。}
-\end{equation}
-
-\begin{lemma}\label{lem:pair-line}
-给定 $S,T$，至多有一条这样的直线 $K$ 在其上两个不同的点处满足 \eqref{eq:pair}。
-\end{lemma}
-\begin{proof}
-作一个二部图，左右两侧的顶点分别是 $S,T$ 中的五条直线。两条直线异面时，在对应的顶点之间连边。每个顶点的度都是二。事实上，$S$ 中一条直线的三个点落在 $T$ 中三条不同的直线上，反过来也一样。
-
-任取 $K$ 上两个不同的点 $x,y$。直线 $K$ 只有三个点，所以 $x,y$ 至少有一个满足 \eqref{eq:pair}。先设 $x$ 满足。若 $S(x)$ 与 $T(y)$ 相交，那么它们的交点和 $y$ 就使 $T(y)$ 完全落在 $x$ 处的共面条件给出的平面中。这里交点不等于 $y$，因为 $S(x)\ne K$。但 $T(y)$ 和 $T(x)$ 异面，矛盾。若 $y$ 满足 \eqref{eq:pair}，交换两个分划的角色即可。
-
-因此，两侧与 $K$ 相交的各三条直线形成一个六圈，边恰好连接对应于 $K$ 上不同点的异侧顶点。各顶点的度都已用尽，所以该六圈是一个连通分支。整个图只有十个顶点，至多有一个这样的分支。分支中异侧而不相邻的三对顶点给出三个交点，因而确定 $K$。
-\end{proof}
-
-\subsection{两次使用共面性}
-
 现在设 $X$ 由 $27$ 个 $\alpha$ 点组成。它张成 $V$ 并满足\Thm{thm:cap}。若 $X\cap H$ 不张成 $H$，则沿用\Lem{lem:credit}的论证有 $27+m_H\leq38$，所以 $m_H\leq11$。对任意五维空间 $F$ 记 $m_F=|X\cap F|$。由于 $F$ 内的点计三次，其余点各计一次，有
 \begin{equation}\label{eq:pencil}
   \sum_{H\supseteq F}m_H=27+2m_F .
@@ -32,29 +12,11 @@
 若块 $B$ 含三个所选点，则满足 $|X\cap\pi^{-1}(o)|\geq3$ 的非零商点 $o\in Q$ 至多有一个。
 \end{lemma}
 \begin{proof}
-取这样的 $o$，并在 $X\cap B$ 的三个点中任选两点 $p,q$。商点 $o$ 对应的 $B$ 的陪集分成 $\Span{p,q}$ 的两个陪集，故 $o$ 的三个所选原像中必有两个点 $x,y$ 之差落在 $\Span{p,q}$ 中。帽集条件排除了差为 $p$ 或 $q$ 的可能，故 $x+y=p+q$。
-
-令 $C=B_{xy}$，$P=B_{xp}$，$P'=B_{xq}$，并令
-\begin{equation*}
-  W=B+\Span{x},\qquad F=B+C,\qquad G=B+P,\qquad G'=B+P'.
-\end{equation*}
-四维空间 $W$ 含至少六个所选点。不同的块 $B,C$ 交于 $\Span{p+q}$，故 $F$ 为五维。以 $x$ 为焦点的 $\beta$ 空间 $P+P'$ 包含 $y=x+p+q$，因而包含 $C$。与\Lem{lem:test}中一样，它与 $B$ 交于 $\Span{p,q}$。于是 $H_0=B+P+P'$ 为六维，且包含 $F,G,G'$。
-
-两个 $\beta$ 空间 $G,G'$ 的焦点 $p,q$ 不同。又因 $C$ 既不含 $p$ 也不含 $q$，这两个空间都不等于 $F$。所以 $F,G,G'$ 恰为 $W$ 与 $H_0$ 之间的三个五维空间。商直线 $K=F/B$ 不属于 $\SsP_p$ 或 $\SsP_q$。对这两个分划，$H_0/B$ 给出了 $o$ 处的共面性 \eqref{eq:pair}。
-
-我们还需要一个有别于 $H_0$ 的超平面 $H_1\supseteq F$，使 $X\cap H_1$ 张成 $H_1$。若不存在，由 \eqref{eq:pencil} 得 $m_{H_0}\geq5+2m_F$。另一方面，由 \eqref{eq:mass} 有 $m_G,m_{G'}\leq11$。按 $H_0/W$ 的三个方向计数，
+沿用 \eqref{eq:setup} 和\Lem{lem:two}中的记号。这里不假设 \eqref{eq:miss}，直接验证\Lem{lem:large}的前提。设 $n_o\geq3$，取 $x,y$ 满足 $x+y=p_i+p_j$。若过 $F$ 的另外两个超平面都不由所选点张成，由 \eqref{eq:pencil} 得 $m_{H_0}\geq5+2m_F$。另一方面，由 \eqref{eq:mass} 有 $m_G,m_{G'}\leq11$。按 $H_0/W$ 的三个方向计数，
 \begin{equation*}
   m_{H_0}=m_F+m_G+m_{G'}-2|X\cap W|\leq m_F+10 ,
 \end{equation*}
-与 $m_F\geq6$ 矛盾。
-
-由于四维空间不能同时容纳两个不同的块 $B,C$，可取 $t\in C\setminus W$。于是 $u=\pi(t)$ 是 $K$ 上异于 $o$ 的点。在 $H_1$ 上用\Lem{lem:form}的交替型。因 $C$ 是同时过 $x,y$ 的内部块，有
-\begin{equation*}
-  b(p,t)+b(q,t)=b(x,t)+b(y,t)=0 .
-\end{equation*}
-这里不要求 $t$ 是 $\alpha$ 点。由 \eqref{eq:shared}，$L_p(u),L_q(u)$ 要么都包含在 $H_1/B$ 内，要么都不包含在其中。两线均不包含在 $H_0/B$ 内，因为这个平面已经包含各自分划中的另一条直线 $L_p(o)$ 和 $L_q(o)$。两线都在 $u$ 处与 $K$ 相交，故各自与 $K$ 张成过 $K$ 的三个平面之一。它们只能同时给出 $H_1/B$，或同时给出余下的第三个平面。这样就得到了 $u$ 处的共面性 \eqref{eq:pair}。
-
-记 $B$ 上第三个所选点为 $r$，对点对 $p,q$ 和 $p,r$ 分别使用上述论证。由\Lem{lem:pair-line}，每对都唯一确定相应的直线 $K$。这两条直线不同。否则公共直线与 $L_p(o)$ 张成的平面还会包含 $L_q(o),L_r(o)$，与 \eqref{eq:coplanar} 及帽集条件矛盾。因此两线唯一的交点就确定了 $o$。
+其中用到了 $|X\cap W|=3+n_o\geq6$。这与 $m_F\geq6$ 矛盾。因此所需的由所选点张成的超平面必存在，可以应用\Lem{lem:large}。
 \end{proof}
 
 \begin{lemma}\label{lem:heavy}

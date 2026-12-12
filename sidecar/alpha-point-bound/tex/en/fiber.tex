@@ -2,26 +2,6 @@
 
 To rule out $27$ chosen points we need one more restriction. A line of the auxiliary plane with weight at least ten uses at least nine marks. We will prove that two such lines cannot share a double point. The proof returns to the four-space $Q=V/B$.
 
-\subsection{A line determined by two spreads}
-
-Let $S,T$ be disjoint line spreads of $\qplane$. Write $S(v),T(v)$ for the lines on $v$ in the two spreads. Consider a line $K$ belonging to neither spread. At a point $v$ of $K$ ask whether
-\begin{equation}\label{eq:pair}
-  K,\ S(v),\ T(v)\quad\text{are coplanar}.
-\end{equation}
-
-\begin{lemma}\label{lem:pair-line}
-For fixed $S,T$, at most one such line $K$ satisfies \eqref{eq:pair} at two different points of $K$.
-\end{lemma}
-\begin{proof}
-Make a bipartite graph with the five lines of $S$ on one side and the five lines of $T$ on the other. Join two vertices if their lines are skew. Every vertex has degree two. Indeed, the three points on a line of $S$ lie on three different lines of $T$, and conversely.
-
-For distinct $x,y$ on $K$, at least one of them satisfies \eqref{eq:pair}, since $K$ has only three points. Suppose first that $x$ does. If $S(x)$ met $T(y)$, their point of intersection and $y$ would put $T(y)$ in the plane of \eqref{eq:pair} at $x$. These points are distinct because $S(x)\ne K$. This is impossible since $T(y)$ and $T(x)$ are skew. Interchanging the spreads gives the same conclusion when $y$ satisfies \eqref{eq:pair}.
-
-Thus the three lines on each side meeting $K$ form a six-cycle, with edges exactly between different points of $K$. All their degrees are used, so this is a whole component. Ten vertices cannot support two such components. Its three opposite-side nonedges recover the three intersection points and hence $K$.
-\end{proof}
-
-\subsection{Two uses of coplanarity}
-
 Assume now that $X$ consists of $27$ $\alpha$-points. It spans $V$ and satisfies \Thm{thm:cap}. A hyperplane $H$ with $\Span{X\cap H}\ne H$ has $m_H\leq11$, since the argument in \Lem{lem:credit} gives $27+m_H\leq38$. For any five-space $F$, put $m_F=|X\cap F|$. We have
 \begin{equation}\label{eq:pencil}
   \sum_{H\supseteq F}m_H=27+2m_F,
@@ -32,29 +12,11 @@ since a point of $F$ occurs three times and each other point occurs once. In par
 If $B$ contains three chosen points, there is at most one nonzero $o\in Q$ with $|X\cap\pi^{-1}(o)|\geq3$.
 \end{lemma}
 \begin{proof}
-Take such an $o$ and two of the three points $p,q\in X\cap B$. Among three chosen lifts of $o$ there are two, $x,y$, whose difference lies in $\Span{p,q}$. Indeed, their coset of $B$ splits into two cosets of this two-space. The cap property rules out $p$ and $q$ as differences. Thus $x+y=p+q$.
-
-Put $C=B_{xy}$, $P=B_{xp}$, $P'=B_{xq}$ and
-\begin{equation*}
-  W=B+\Span{x},\qquad F=B+C,\qquad G=B+P,\qquad G'=B+P'.
-\end{equation*}
-The four-space $W$ contains at least six chosen points. The distinct blocks $B,C$ meet in $\Span{p+q}$, so $F$ has dimension five. The $\beta$-flat $P+P'$ with focus $x$ contains $y=x+p+q$, and therefore $C$. As in \Lem{lem:test}, it meets $B$ in $\Span{p,q}$. Consequently $H_0=B+P+P'$ has dimension six and contains $F,G,G'$.
-
-The $\beta$-flats $G,G'$ have distinct foci $p,q$. Neither equals $F$, since $C$ contains neither $p$ nor $q$. Thus $F,G,G'$ are the three five-spaces between $W$ and $H_0$. The quotient line $K=F/B$ belongs to neither $\SsP_p$ nor $\SsP_q$, and $H_0/B$ gives \eqref{eq:pair} at $o$ for these spreads.
-
-We need a second hyperplane $H_1\supseteq F$, distinct from $H_0$, with $X\cap H_1$ spanning $H_1$. Otherwise \eqref{eq:pencil} gives $m_{H_0}\geq5+2m_F$. On the other hand $m_G,m_{G'}\leq11$ by \eqref{eq:mass}. Counting the three directions of $H_0/W$ gives
+Use the notation of \eqref{eq:setup} and \Lem{lem:two}. We check the hypothesis of \Lem{lem:large} without assuming \eqref{eq:miss}. Let $n_o\geq3$ and take $x,y$ with $x+y=p_i+p_j$. If both hyperplanes through $F$ other than $H_0$ were not spanned, \eqref{eq:pencil} would give $m_{H_0}\geq5+2m_F$. On the other hand $m_G,m_{G'}\leq11$ by \eqref{eq:mass}. Counting the three directions of $H_0/W$ gives
 \begin{equation*}
   m_{H_0}=m_F+m_G+m_{G'}-2|X\cap W|\leq m_F+10 ,
 \end{equation*}
-contradicting $m_F\geq6$.
-
-Choose $t\in C\setminus W$, possible because $B,C$ cannot both lie in a four-space. Then $u=\pi(t)$ is a point of $K$ distinct from $o$. The form of \Lem{lem:form} on $H_1$ satisfies
-\begin{equation*}
-  b(p,t)+b(q,t)=b(x,t)+b(y,t)=0 ,
-\end{equation*}
-since $C$ is an internal block on both $x$ and $y$. The vector $t$ need not be an $\alpha$-point. By \eqref{eq:shared}, the two lines $L_p(u),L_q(u)$ are either both in $H_1/B$ or both outside it. Neither is in $H_0/B$, which already contains $L_p(o),L_q(o)$, different lines of the respective spreads. Both lines meet $K$ at $u$. Each therefore spans with $K$ one of the three planes on $K$. They must choose the same one, either $H_1/B$ or the remaining plane. This proves \eqref{eq:pair} at $u$.
-
-Now use the pairs $p,q$ and $p,r$, where $r$ is the third chosen point on $B$. By \Lem{lem:pair-line} each pair determines its line $K$ uniquely. The lines are distinct. Otherwise this common line and $L_p(o)$ would span a plane containing $L_q(o)$ and $L_r(o)$ as well, contrary to \eqref{eq:coplanar} and the cap property. Their unique intersection determines $o$.
+since $|X\cap W|=3+n_o\geq6$. This contradicts $m_F\geq6$. Thus the required spanned hyperplane exists, and \Lem{lem:large} applies.
 \end{proof}
 
 \begin{lemma}\label{lem:heavy}
