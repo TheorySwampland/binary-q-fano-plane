@@ -54,3 +54,12 @@
 * [十五点截面界](SECTION15.md)与[全局二十一点界](../output/AlphaPointBound/Bound21.lean)均已通过。[Audit21](../output/Audit21.lean) 的[独立导入日志](verification/bound21.log)有 14 项实测声明及公理，均只有 propext、Classical.choice、Quot.sound。`BinaryFano.binary_q_fano_21_explicit` 展开三个输入，结论为至多 21 个 α 点、至少 106 个非 α 点。
 * [CapSectionPair](../output/AlphaPointBound/CapSectionPair.lean)、[CapSection15](../output/AlphaPointBound/CapSection15.lean)、[Bound21](../output/AlphaPointBound/Bound21.lean) 净增 1,026 行。这次交付验收自 04:12:42 到 04:15:33，含共享队列等待。复用已编译的 CapSectionPair，编译后两个模块并独立导入，无警告。
 * 三阶矩要求极性计数多项式之和等于 $-91$，逐点及块奇偶计数给出下界 $-79$，排除 16。只对 cap 且每块至多三点的所选焦点作此推断。它是完整设计的张成 α 点集所满足的条件，不推广到抽象截面的全部焦点。未给出 21 可达性、严格等号排除或设计存在性证明。
+
+## 2026-12-12 04:22
+
+* 总入口 [AlphaPointBound.lean](../output/AlphaPointBound.lean) 已在共享队列单次编译通过，实际命令用时 17.06 秒，用户及系统 CPU 合计 3.48 秒。新增的两条反向刻画检验定义的一致性。对非零点 $p$，任两不同过点块之和均为以 $p$ 为中心的 β 平面，等价于 $p$ 的派生铺展是 geometric。另一个等价条件是 $p$ 本身在每个含 $p$ 的超平面中均为焦点。后者需要对全部过点超平面量化。
+* 21 点的正式证明在 `3a70d59` 已完成，22 点在 `615ea21`。总入口另加 32 的坐标形式和补集计数。保留[未验收草稿](../draft/README.md)，这些材料不进入入口的导入闭包。04:20 的共享周余额为 90%，与前一读数所属窗口不同。停止点按 Owner 的顺序安排在本次锁版与交接。
+* 稿件核对中改正一处英文说明的数值。七维距离 17 的 Griesmer 和为 $17+9+5+3+2+1+1=38$。原 Lean 证明直接检查该和大于 36，无需更改。总入口审计另设了 38 和 41 的等式核验。
+
+* 已用[复现脚本](../output/script/replay.py)的 `--import-only --audit Audit.lean` 选项在新 Lean 进程中实测总入口。实际命令用时 17.91 秒，用户及系统 CPU 合计 4.64 秒。15 项[正式声明及公理](verification/final.log)全部通过，直接核验的两个 Griesmer 数值也通过。Lean 入口、审计、说明和许可等共 90 个文件的 [SHA-256](verification/source.sha256) 已保存。
+* 总入口的传递导入包括本项目和内置上游的 67 个模块。正式项目中本机证明模块共 8,956 行，含 96 行根入口、注释、空行和注明来源的极性运输适配。另有 PaperLib 移植 66 行、trureturing 本体 5,699 行及可见性修改说明 2 行，独立审计文件合计 383 行。计数不含未验收草稿、文献源码、Mathlib 和本地缓存。交付基于实做的逐模块编译和独立导入。按当前资源要求没有再作整套重放。

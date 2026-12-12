@@ -1,5 +1,11 @@
 # Lean 形式化
 
+## 结论
+
+**完整设计中的 α 点至多 21 个，非 α 点至少 106 个。** 最终定理为 [BinaryFano.binary_q_fano_21](output/AlphaPointBound/Bound21.lean)，三条设计公理展开版为 `binary_q_fano_21_explicit`。见[声明与实际公理](work/RESULT.md)、[独立导入日志](work/verification/bound21.log)及[原稿与引理对照](work/MAP.md)。
+
+[独立项目](output/README.md)保留 35 点原目标、32 和 28 的码论路线、28 的直接几何路线以及后续的 27、26、22、21 界。每个局部计数的条件单独陈述。设计的存在性及 21 能否达到均未由此确定。[研究草稿](draft/README.md)不进入正式项目。
+
 ## 任务
 
 ### 形式化目标
