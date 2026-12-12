@@ -1,0 +1,14 @@
+singular lines 63 pencil dimension 92
+group 12096
+b 36 stabilizer 12 reps 88792 nonsingular 11008 retained 5418 tested 5418 survivors 0
+b 37 stabilizer 4 reps 263680 nonsingular 32000 retained 15765 tested 15765 survivors 0
+b 40 stabilizer 4 reps 263680 nonsingular 43008 retained 17745 tested 17745 survivors 0
+b 72 stabilizer 12 reps 88236 nonsingular 10624 retained 5112 tested 5112 survivors 0
+b 76 stabilizer 6 reps 175360 nonsingular 28160 retained 13289 tested 13289 survivors 0
+b 79 stabilizer 6 reps 175276 nonsingular 29184 retained 13875 tested 13875 survivors 0
+b 80 stabilizer 32 reps 33604 nonsingular 5376 retained 2225 tested 2225 survivors 0
+b 81 stabilizer 48 reps 22104 nonsingular 3456 retained 1408 tested 1408 survivors 0
+b 728 stabilizer 14 reps 75412 nonsingular 16832 retained 8016 tested 8016 survivors 0
+b 729 stabilizer 6 reps 175276 nonsingular 37910 retained 17697 tested 17697 survivors 0
+b 4098 stabilizer 96 reps 11504 nonsingular 1920 retained 839 tested 839 survivors 0
+totals 219478 101389 101389 0

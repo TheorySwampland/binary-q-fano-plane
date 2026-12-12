@@ -1,0 +1,4 @@
+radical isotropic 36 rank of sum 4 radical absent / present 1536 1536
+nonisotropic radical 40
+radical isotropic 66 rank of sum 6 radical absent / present 6656 1024
+nonisotropic radical 130
