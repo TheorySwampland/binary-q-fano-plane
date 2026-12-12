@@ -1,0 +1,14 @@
+open 40 index 450 dim 66
+open 40 index 575 dim 66
+open 40 index 682 dim 66
+total 753
+excluded 6 3
+excluded 14 225
+excluded 16 72
+excluded 22 189
+excluded 24 72
+excluded 26 54
+excluded 32 3
+excluded 34 6
+excluded 40 126
+unknown 66 3

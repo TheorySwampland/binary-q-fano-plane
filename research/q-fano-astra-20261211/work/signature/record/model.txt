@@ -1,0 +1,6 @@
+cubic 743
+with lines 905
+with solids 1016 consistency 36
+residual 1136 consistency 51
+free 259
+low and high 129901 1143

@@ -1,0 +1,34 @@
+open 1 R 90 rank 19 beta 5 d 61 remaining 21
+open 2 R 86 rank 20 beta 5 d 57 remaining 20
+open 3 R 74 rank 18 beta 5 d 63 remaining 22
+open 4 R 102 rank 20 beta 6 d 60 remaining 24
+open 5 R 138 rank 18 beta 9 d 70 remaining 52
+open 38 R 82 rank 17 beta 5 d 67 remaining 29
+open 39 R 114 rank 17 beta 5 d 69 remaining 37
+open 40 R 210 rank 16 beta 21 d 87 remaining 69
+open 41 R 50 rank 16 beta 5 d 74 remaining 40
+open 190 R 66 rank 19 beta 1 d 55 remaining 8
+open 229 R 58 rank 18 beta 1 d 55 remaining 8
+open 671 R 42 rank 18 beta 1 d 60 remaining 8
+open 673 R 50 rank 19 beta 1 d 55 remaining 8
+open 682 R 50 rank 18 beta 1 d 55 remaining 8
+open 684 R 42 rank 18 beta 1 d 61 remaining 8
+open 687 R 34 rank 17 beta 1 d 60 remaining 8
+open 692 R 90 rank 18 beta 1 d 64 remaining 14
+progress 500 17 cpu 3.412
+progress 1000 17 cpu 6.272
+open 26797 R 30 rank 19 beta 0 d 49 remaining 2
+total 1143 keep 18 cpu 7.101
+-1 1125
+2 1
+8 7
+14 1
+20 1
+21 1
+22 1
+24 1
+29 1
+37 1
+40 1
+52 1
+69 1
