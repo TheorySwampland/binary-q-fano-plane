@@ -42,6 +42,10 @@ def locked_proof():
         "lean-toolchain", "lake-manifest.json", "lakefile.toml",
         "LICENSE.paperlib", "LICENSE.trureturing", "ORIGIN.md",
     }
+    support = {
+        "license/Cli", "license/Dependency", "license/Lean", "license/Mathlib",
+        "script/replay.py", "README.md",
+    }
     for row in git("ls-tree", "-rz", tree).split(b"\0"):
         if not row:
             continue
@@ -51,10 +55,6 @@ def locked_proof():
         rel = PurePosixPath(name)
         if mode not in {"100644", "100755"} or kind != "blob":
             raise ValueError(f"Unexpected tree entry: {name}")
-        support = {
-            "license/Cli", "license/Dependency", "license/Lean", "license/Mathlib",
-            "script/replay.py",
-        }
         if name in root_files or name in support or (
             rel.suffix == ".lean" and
             (len(rel.parts) == 1 or rel.parts[0] in {"D5", "AlphaPointBound"})
@@ -80,14 +80,54 @@ def locked_proof():
         pos += int(size) + 1
     if pos != len(response):
         raise ValueError("Incomplete batch read")
+    manifest = git("show", f"{rev}:research/alpha-point-bound-lean/work/verification/source.sha256")
+    if sha256(manifest).hexdigest() != LOCK["source_sha256"]:
+        raise ValueError("Source manifest differs from the proof lock")
+    described = {}
+    for row in manifest.decode("utf-8").splitlines():
+        digest, name = row.split("  ", 1)
+        described[f"lean/{name}"] = digest
+    checksums = {name: sha256(data).hexdigest() for name, data in result.items()}
+    if described != checksums or len(described) != len(entries):
+        raise ValueError("The Lean project is incomplete or different from its manifest")
+    print(f"Verified {len(described)} Lean project files against the locked source manifest")
     return result
+
+
+def check_map(files):
+    """Every listed declaration should be locatable in one of its row's files."""
+    checked = set()
+    declaration = re.compile(r"(?:def|abbrev|theorem|lemma|structure|class)\s+([\w'.]+)")
+    names = {
+        source: {item.split(".")[-1] for item in declaration.findall(data.decode("utf-8"))}
+        for source, data in files.items() if source.endswith(".lean")
+    }
+    for row in files["MAP.md"].decode("utf-8").splitlines():
+        if not row.startswith("| "):
+            continue
+        sources = re.findall(r"\]\((lean/[^)#]+\.lean)(?:#[^)]+)?\)", row)
+        if not sources:
+            continue
+        available = set().union(*(names[src] for src in sources))
+        for item in re.findall(r"`([\w'.]+)`", row):
+            if item.split(".")[-1] not in available:
+                raise ValueError(f"No source for {item} in {sources}")
+            checked.add(item)
+    if not checked:
+        raise ValueError("No mapped declarations found")
+    print(f"Located the declaration names in {len(checked)} proof-map entries")
 
 
 def prepare():
     files = locked_proof()
+    files[".gitattributes"] = b"* text=auto eol=lf\n*.pdf binary\n"
+    files[".gitignore"] = (
+        b"/lean/.lake/\n/tex/.aux/\n/tex/*.pdf\n/tex/*.aux\n/tex/*.fls\n/tex/*.log\n"
+        b"/tex/*.out\n/tex/*.synctex.gz\n/tex/*.fdb_latexmk\n__pycache__/\n.DS_Store\n"
+    )
     for doc in ("README.md", "MAP.md"):
         files[doc] = read_inside(ROOT / "release" / doc)
-    for name in ("Statement.lean", "spread.py", "arithmetic.py"):
+    for name in ("Statement.lean", "Statement.expected", "spread.py", "arithmetic.py", "table.py"):
         files[f"check/{name}"] = read_inside(ROOT / "check" / name)
     for path in (ROOT / "tex").rglob("*.tex"):
         if not any(part.startswith(".") for part in path.relative_to(ROOT).parts):
@@ -123,6 +163,7 @@ def prepare():
             raise ValueError(f"Review nonpublic data in {name}")
         if name.endswith(".lean") and re.search(r"^\s*(?:axiom |sorry\b|admit\b)|\bnative_decide\b", txt, re.M):
             raise ValueError(f"Check proof dependency in {name}")
+    check_map(files)
     files["SHA256SUMS"] = "".join(
         f"{sha256(data).hexdigest()}  {name}\n" for name, data in sorted(files.items())
     ).encode("utf-8")

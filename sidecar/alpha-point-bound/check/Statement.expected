@@ -1,0 +1,13 @@
+def Statement.alpha : Family → V → Prop :=
+fun D p =>
+  have S := derived D p;
+  p ≠ 0 ∧
+    (((∀ L ∈ S, Module.finrank K ↥L = 2) ∧ S.Pairwise Disjoint) ∧ ∀ (y : V ⧸ P p), y ≠ 0 → ∃ L ∈ S, y ∈ L) ∧
+      ∀ L ∈ S, ∀ M ∈ S, L ≠ M → ∀ (y : V ⧸ P p), y ≠ 0 → y ∈ L ⊔ M → ∃ R ∈ S, R ≤ L ⊔ M ∧ y ∈ R
+from_design : ∀ (D : Family),
+  Module.finrank K V = 7 →
+    (∀ B ∈ D, Module.finrank K ↥B = 3) →
+      (∀ (L : Submodule K V), Module.finrank K ↥L = 2 → {x ∈ D | L ≤ x}.card = 1) →
+        (Finset.filter (alpha D) Finset.univ).card ≤ 21 ∧ 106 ≤ {p | p ≠ 0 ∧ ¬alpha D p}.card
+'Statement.same_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Statement.from_design' depends on axioms: [propext, Classical.choice, Quot.sound]

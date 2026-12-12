@@ -1,4 +1,4 @@
-import AlphaPointBound.Bound26
+import AlphaPointBound.Bound21
 
 /-!
 An audit at the level of the manuscript. No extra assumptions on a section,
@@ -33,8 +33,8 @@ theorem from_design (D : Family)
     (ambient : Module.finrank K V = 7)
     (block : ∀ B ∈ D, Module.finrank K B = 3)
     (line : ∀ L : Submodule K V, Module.finrank K L = 2 → (D.filter (L ≤ ·)).card = 1) :
-    (Finset.univ.filter (alpha D)).card ≤ 26 ∧
-      101 ≤ (Finset.univ.filter (fun p : V => p ≠ 0 ∧ ¬alpha D p)).card := by
+    (Finset.univ.filter (alpha D)).card ≤ 21 ∧
+      106 ≤ (Finset.univ.filter (fun p : V => p ≠ 0 ∧ ¬alpha D p)).card := by
   have hD : Submodule.IsSubspaceDesign 2 7 3 1 D := ⟨ambient, block, line⟩
   have ha : Finset.univ.filter (alpha D) = BinaryFano.alphas D := by
     ext p
@@ -43,7 +43,7 @@ theorem from_design (D : Family)
     ext p
     simp [BinaryFano.nonAlphas, same_alpha]
   rw [ha, hn]
-  exact BinaryFano.binary_q_fano_26 D hD
+  exact BinaryFano.binary_q_fano_21 D hD
 
 #print alpha
 #check @from_design

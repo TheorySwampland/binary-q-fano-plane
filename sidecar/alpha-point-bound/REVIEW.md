@@ -2,6 +2,26 @@
 
 复核日期为 2026 年 12 月 12 日（UTC）。本文档供本地审阅，不随匿名稿分发。下列记录说明实际检查的范围。没有搜到相同全局结论，不能据此断言首创。
 
+## 本次定稿
+
+主声明为 [BinaryFano.binary_q_fano_21](../../research/alpha-point-bound-lean/output/AlphaPointBound/Bound21.lean)。给定一个非零点，它是 α 点当且仅当它在经过它的每一个六维超平面中都是焦点。[完整入口](../../research/alpha-point-bound-lean/output/AlphaPointBound.lean)还证明了由过点的任两个不同块生成以该点为焦点的 β 空间这一等价刻画。两种等价都在完整设计中成立。数值证明只使用从 α 点到局部焦点的方向。
+
+| 锁定版本 | 实际核查与适用范围 |
+| --- | --- |
+| `615ea218603e7ca54355c656a5c6e13d6d97cd1f` | [Bound22](../../research/alpha-point-bound-lean/output/AlphaPointBound/Bound22.lean) 中的 `Design.six_outside` 量化任意至少 22 个 α 点组成的子集，结论为存在一个超平面漏掉其中至多六点。它没有预设交数界。用已经验证的 16 界得到全局 22 和补集 105。见[商投影推导](../../research/alpha-point-bound-lean/work/PROJECTION25.md)与 [23 项记录](../../research/alpha-point-bound-lean/work/verification/bound22.log)。 |
+| `3a70d59eed034be0731053c540fe2afbe0e18233` | [CapSection15](../../research/alpha-point-bound-lean/output/AlphaPointBound/CapSection15.lean) 限定焦点子集为帽集且每块至多三点。若选出 16 个这样的点，偶交块覆盖一个五维空间，交数三阶矩之和既等于 −91 又至少为 −79。于是局部至多 15，结合上一行得到全局 21 和补集 106。[14 项记录](../../research/alpha-point-bound-lean/work/verification/bound21.log)包含仅有设计谓词的结论以及展开三个合取项的坐标题面。 |
+| `33a7f41c7fb4656ee1ae9c0de03910b26c629376` | [正式入口](../../research/alpha-point-bound-lean/output/Audit.lean)补入两种等价、坐标 32 和复现脚本。与上一行相比，证明 21 的模块和依赖文件都未更改。已比对 [15 项总入口记录](../../research/alpha-point-bound-lean/work/verification/final.log)。[锁定记录](check/proof.json)固定整个输出树与 [90 文件清单](../../research/alpha-point-bound-lean/work/verification/source.sha256)的 SHA-256。 |
+
+使用已有对象文件单线程导入 `AlphaPointBound.Bound21`，在彼此分开的 Lean 节内重放三个审计入口。四维分类 9 项、22 界 23 项、21 界 14 项的输出分别与锁定记录逐字相同。[独立题面](check/Statement.lean)把非零、全体过点块取商、二元线分划的维数、不交、覆盖和几何性全部写出，`same_alpha` 以 `Iff.rfl` 通过。将原设计三项条件分别作为输入，非 α 点写成非零且不满足该谓词的点，[实测输出](check/Statement.expected)给出 21 和 106。再单独导入最后提交的总入口，输出与 `final.log` 逐字相同。主结果仅依赖 `propext`、`Classical.choice`、`Quot.sound`。本次没有做整库清空重建、完整 leanchecker 重放或 Comparator 检查。
+
+张成与非张成两支的 21 点取等分析，以及仅有帽集条件时的 17 界，属于[未验收草稿](../../research/alpha-point-bound-lean/draft/README.md)。没有用它们改变上界。没有证明 21 可达，也没有判定完整设计的存在性。
+
+## 行文补证
+
+* 附录 H 以两个有序三元组代表给出两个四维引理的手证。先用异面图把有序三元组总数限制在 25,200，再计算两个稳定子的上界。两个轨道已经达到总数上限。第四个分划至多核对六种补法，三项和分支核对十二个见证点。原 Lean 证明仍然使用完整表和内核归约。手证与表格不是另一套已形式化的证明。[Green 第 2 节](https://arxiv.org/pdf/2511.03040v1#page=3)记载八标号模型，提供独立的分划计数。这里只用其核对数量。
+* 附录 C 从 28 点帽集中删去五点，得到交数上界为 15 的 23 点帽集。全部 127 个超平面中，交数为 0 的有一个，交数 8 至 15 的数目依次为 7、14、26、16、16、26、14、7。再任意删去一点，得到 22 点的帽集，每个超平面至少漏掉七点。可见截面交数和无三点共线两项限制不足以代替设计的投影限制。两组例子都没有配置设计块，均由[独立脚本](check/arithmetic.py)核对。
+* 四篇稿件用本机 latexmk 的默认配置和首行 XeLaTeX 标记构建。核对了字体、日志、缺字、未解引用、溢出、作者字段、外部链接和两种语言的编号。解压后另用标准 amsthm 分支试编两篇长稿。按修订的审阅范围没有逐页渲染长稿。匿名包保留第三方归属，不带研究仓历史、路径覆盖或调度记录。
+
 ## 版本与结论
 
 * `5550c1c6358df79313c970e14257865aad2c4615` 的 [Bound35](../../research/alpha-point-bound-lean/output/AlphaPointBound/Bound35.lean) 只要求完整子空间设计公理。取满足条件的 36 个点，最大截面张成，故所有截面交数至多 19。七维二元评价码的距离至少 17，Griesmer 和为 38。这个短证可以由已有数学组合出来。原来的[数学稿](../../research/binary-q-fano-plane/work/global-alpha-bound.md) 先算总数至多 38，再分三种长度。形式化改用任取 36 点。局部 19 在已有预印本中就有证明，稿件不认领该结果。
@@ -41,3 +61,5 @@
 * 另查 Nicolas Magaud 的 [Coq 论文](https://doi.org/10.4204/EPTCS.352.12)、[分划表](https://github.com/magaud/PG3q/blob/6396baef2732762c3061c2b72ba81050ec546136/pg32/pg32_spreads_packings.v)及 [is_spread_descr](https://github.com/magaud/PG3q/blob/6396baef2732762c3061c2b72ba81050ec546136/pg32/pg32_spreads.v#L580-L585)。按 [pg32.txt](https://github.com/magaud/PG3q/blob/6396baef2732762c3061c2b72ba81050ec546136/pg32/pg32.txt) 把点号加一转成四位二进制标号，35 条直线、56 个分划与独立枚举逐一相同。论文结语提到当时的 Coq 版本在保存完备性证明时遇到问题，现有源码列出带有序前提的声明。本工作未重编 Coq，也未导入其表或代码。已知列表与本工作对三、四组分划的共面性约束须分别归属。
 * [van Tilborg，1981](https://doi.org/10.1016/0012-365X(81)90166-7) 为码表从长度 34 回到 33 的上界参考。本文对所需小参数排除另给残码和半径一球计数。
 * `84e86d8e9e02ce768f70e8149e1d44a7c19c3a37` 的 [PG3.boundary](../../research/alpha-point-bound-lean/output/AlphaPointBound/PG3HeavyBoundary.lean) 及[审计记录](../../research/alpha-point-bound-lean/work/verification/boundary.log)要求三组两两无公共直线的线分划及一个三线不共面的点。结论是一项几何析取，单独不能推出更强的全局点数界。独立检验先按直线的线性张成计算，再按商方向代表计算。两种做法在每一组的每个允许点上完全一致。全部无序三元组分布为 840 和 3360，归一化有序三元组为 16 和 104。第二类中通过重复投影必要检验的七点恰构成一个平面。此处的精确分布由 [spread.py](check/spread.py) 核对，未声称所有数字均是 Lean 声明。
+* 重读 [Kurz 第 7 节](https://arxiv.org/html/2611.30333v1#S7)命题 7.6、注 7.7 和[第 8 节](https://arxiv.org/html/2611.30333v1#S8)。联合考察共用五维空间的三个超平面是文中已提出的方向。该文的延拓条件用块的迹、未覆盖的线和 Cayley 表的四元格。这里的商空间方向计数考察所选点张成性和重数。问题 8.2 讨论抽象截面中全部 β 空间的最大数目，附录已有 15 的例子，不能以对所选帽集的限制回答。12 月 12 日复查 arXiv 题名、领域术语、TheoremDB、公开网络稿与 trureturing 的同题页面，未发现相同的完整设计强界。
+* 04:07 UTC 再读九个公开仓库的默认分支版本。除 trureturing 外，OpenAI 两库、Anthropic、Google DeepMind 四库和 Magaud 的版本均与以上记录一致。trureturing 已前进到 [fb2f07eb8e79f8517adb3660f01e3e01415920fc](https://github.com/the-omega-institute/trureturing/tree/fb2f07eb8e79f8517adb3660f01e3e01415920fc/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections)。仓库总索引截断，改取完整截面子目录，仍为同样十个文件。对十份新版本原始文件重新计算 SHA-256，与锁定版完全一致。[TheoremDB 的同题目录](https://theoremdb.org/statements/P2616/)主要列出存在性问题及已知的必需参数，不能用作最强点数界的证据。
