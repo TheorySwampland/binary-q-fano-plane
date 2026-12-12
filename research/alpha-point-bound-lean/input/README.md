@@ -4,7 +4,7 @@
 
 * [题面登记](review/status.toml) 取自 research-task 的 `04c8d54a0360cb69a1a367f75580c1c4d5343076`。存在性是背景问题。本单元交付其中关于 α 点数的必要条件。
 * [原研究入口](source/ENTRY.md)、[研究摘要](source/output/result.md)、[原稿选集](source/work/) 和 [Kiermaier 的原始 arXiv 包](source/input/arxiv-2105.00365v1/source.tar.gz) 按 binary-q-fano-plane 的 `d67a84e7300e692f10dab7ce3e08039b87d81070` 保存。研究摘要及旧稿中的延伸链接可在[该固定版本](https://github.com/ACACIA0047/binary-q-fano-plane/tree/d67a84e7300e692f10dab7ce3e08039b87d81070/research/binary-q-fano-plane) 解析。旧入口中的会话指令只作原始记录。
-* [Kiermaier, arXiv:2105.00365v1](https://arxiv.org/abs/2105.00365v1) 的 `fano_alpha_point.tex` 第 238 至 269 行定义派生设计、geometric spread 和 α 点。输入压缩包的 SHA-256 与 [原记录](source/input/README.md) 相符。原稿按原权利状态仅供本地复核，公开分发前需另行处理文献与私有稿件。
+* [Kiermaier, arXiv:2105.00365v1](https://arxiv.org/abs/2105.00365v1) 的 `fano_alpha_point.tex` 第 238 至 269 行定义派生设计、geometric spread 和 α 点。输入压缩包的 SHA-256 与[原记录](source/input/README.md)相符。[主文件](source/input/arxiv-2105.00365v1/source/fano_alpha_point.tex#L238)和[书目](source/input/arxiv-2105.00365v1/source/fano_alpha_point.bbl)按压缩包原样解出。原稿按原权利状态仅供本地复核，公开分发前需另行处理文献与私有稿件。
 * research-discussion 的 `48635fc7a2c0ff234e3374008383b6339b62786a` 提供 [q-Fano 评估](review/partial-discrete.md#q-fano) 与 [上游核验清单](review/upstream.md)。其中行数和成本为预估。
 
 ## 范围
