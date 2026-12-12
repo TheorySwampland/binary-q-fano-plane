@@ -95,7 +95,7 @@ $$
 
 第一种情形只剩八个允许的非零投影，故 $n\le3+2\cdot8+2=21$。第二种情形的 $\pi^{-1}(N)$ 是一个超平面，包含至多 $m$ 个所选点。$N$ 外八个方向至少两个被禁，其余方向都至多一重。因此 $n\le m+6$。两种情形均矛盾。
 
-在设计的无条件应用中，若 $n>21$，所选点张成七维环境，故可用[十六点截面界](SECTION.md)。若另证十五点截面界，即可排除 22 点。上述论证均保留 $n$ 为变量。
+在设计的无条件应用中，若 $n>21$，所选点张成七维环境，故可用[十六点截面界](SECTION.md)。进一步用[十五点截面界](SECTION15.md)，即可排除 22 点。已完成的[全局应用](../output/AlphaPointBound/Bound21.lean)和[公理审计](verification/bound21.log)也覆盖展开的三条设计公理。上述论证均保留 $n$ 为变量。
 
 ## 引理映射
 
@@ -113,4 +113,4 @@ $$
 | 投影的两项必要条件 | [Design.off_plane、Design.double_point](../output/AlphaPointBound/Bound22.lean#L410) |
 | 归一化检查及几何翻译 | [PG3.Decision.result_of_normalized](../output/AlphaPointBound/PG3HeavyDecision.lean)、[PG3.boundary](../output/AlphaPointBound/PG3HeavyBoundary.lean) |
 | 两种平面的计数 | [Design.not_boundary](../output/AlphaPointBound/Bound22.lean#L612) |
-| 六点余集与全局应用 | [Design.six_outside、alpha_le_22](../output/AlphaPointBound/Bound22.lean) |
+| 六点余集与全局应用 | [Design.six_outside、alpha_le_22](../output/AlphaPointBound/Bound22.lean)、[alpha_le_21](../output/AlphaPointBound/Bound21.lean) |

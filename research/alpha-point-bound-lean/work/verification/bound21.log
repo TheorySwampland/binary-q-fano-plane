@@ -1,0 +1,88 @@
+@Kurz42.Section.even_root_count : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {A : Finset V} {b : LinearMap.BilinForm Kurz42.Binary V},
+      A ⊆ K.foci → b.IsAlt → b.Nondegenerate → K.FocalPolarity b → Even (K.rootBlocks A b).card
+'Kurz42.Section.even_root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.evenBlocks_parity : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {A : Finset V} {b : LinearMap.BilinForm Kurz42.Binary V} {x : V},
+      A ⊆ K.foci →
+        A.card = 16 →
+          b.IsAlt →
+            K.FocalPolarity b → x ≠ 0 → ↑(Kurz42.Section.localDegree (K.evenBlocks A) x) = 1 + (b (∑ p ∈ A, p)) x
+'Kurz42.Section.evenBlocks_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.evenBlocks_inner : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {A : Finset V} {b : LinearMap.BilinForm Kurz42.Binary V},
+      A ⊆ K.foci →
+        A.card = 16 →
+          b.IsAlt → K.FocalPolarity b → (K.evenBlocks A).card ≤ 7 → ∃ W, Kurz42.dim W = 5 ∧ K.evenBlocks A = K.inner W
+'Kurz42.Section.evenBlocks_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.cap_cubic_identity : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V],
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {b : LinearMap.BilinForm Kurz42.Binary V} {A : Finset V},
+      A.card = 16 →
+        Cap A →
+          b.Nondegenerate → ∑ x ∈ Kurz42.points ⊤, Kurz42.Section.polarCubic (Kurz42.Section.polarCount A b x) = -91
+'Kurz42.Section.cap_cubic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.sixteen_loads : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {A : Finset V} {b : LinearMap.BilinForm Kurz42.Binary V},
+      A ⊆ K.foci →
+        A.card = 16 →
+          Cap A →
+            (∀ B ∈ K.blocks, {x ∈ A | x ∈ B}.card ≤ 3) →
+              b.IsAlt →
+                b.Nondegenerate →
+                  K.FocalPolarity b →
+                    (A ∩ K.zeroFoci b).card = 4 ∧
+                      (K.rootBlocks A b).card = 24 ∧
+                        (K.emptyBlocks A).card + (K.singleBlocks A b).card = 1 ∧
+                          ∃ W, Kurz42.dim W = 5 ∧ K.evenBlocks A = K.inner W
+'Kurz42.Section.sixteen_loads' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.sixteen_spans : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {A : Finset V},
+      A ⊆ K.foci →
+        A.card = 16 → Cap A → (∀ B ∈ K.blocks, {x ∈ A | x ∈ B}.card ≤ 3) → Submodule.span Kurz42.Binary ↑A = ⊤
+'Kurz42.Section.sixteen_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.sixteen_polarity : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {A : Finset V},
+      A ⊆ K.foci →
+        A.card = 16 → Submodule.span Kurz42.Binary ↑A = ⊤ → ∃ b, b.IsAlt ∧ b.Nondegenerate ∧ K.FocalPolarity b
+'Kurz42.Section.sixteen_polarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.cap_foci_le_15 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 → ∀ A ⊆ K.foci, Cap A → (∀ B ∈ K.blocks, {x ∈ A | x ∈ B}.card ≤ 3) → A.card ≤ 15
+'Kurz42.Section.cap_foci_le_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.spanning_slice_le_15 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V} {H : Submodule Kurz42.Binary V},
+  Design D → X ⊆ alphas D → Submodule.span Kurz42.Binary ↑X = ⊤ → Kurz42.dim H = 6 → {x ∈ X | x ∈ H}.card ≤ 15
+'BinaryFano.Design.spanning_slice_le_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.six_outside : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V},
+  Design D → X ⊆ alphas D → 22 ≤ X.card → ∃ H, Kurz42.dim H = 6 ∧ X.card ≤ {x ∈ X | x ∈ H}.card + 6
+'BinaryFano.Design.six_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+@alpha_le_21 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 21
+'BinaryFano.alpha_le_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+@nonAlpha_ge_106 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → 106 ≤ (nonAlphas D).card
+'BinaryFano.nonAlpha_ge_106' depends on axioms: [propext, Classical.choice, Quot.sound]
+binary_q_fano_21 : ∀ (D : Finset (Submodule (ZMod 2) (Fin 7 → ZMod 2))),
+  Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 21 ∧ 106 ≤ (nonAlphas D).card
+'BinaryFano.binary_q_fano_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+binary_q_fano_21_explicit : ∀ (D : Finset (Submodule (ZMod 2) (Fin 7 → ZMod 2))),
+  Module.finrank (ZMod 2) (Fin 7 → ZMod 2) = 7 →
+    (∀ B ∈ D, Module.finrank (ZMod 2) ↥B = 3) →
+      (∀ (T : Submodule (ZMod 2) (Fin 7 → ZMod 2)), Module.finrank (ZMod 2) ↥T = 2 → {x ∈ D | T ≤ x}.card = 1) →
+        (alphas D).card ≤ 21 ∧ 106 ≤ (nonAlphas D).card
+'BinaryFano.binary_q_fano_21_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -48,3 +48,9 @@
 * [Bound22](../output/AlphaPointBound/Bound22.lean) 净增 739 行，完整编译无警告。[独立导入](verification/bound22.log)核对 23 项声明及传递公理，包括 `BinaryFano.Design.six_outside` 和 `BinaryFano.binary_q_fano_22`。只用三项标准公理。对完整设计得到 α 点至多 22 个、非 α 点至少 105 个。
 * [三组铺展和六点余集](PROJECTION25.md)给出几何路径。任取至少 22 个 α 点，若无三点块，就在一个张成的最大截面中违反四中心上限。若有三点块，则由商空间的平面分类与重复投影论证取得至多漏掉六点的截面。最后使用已验证的 16 点截面界。
 * 首轮增量验收在单队列中等待约 16 分钟，实际命令用时 59.63 秒，其中用户和系统 CPU 约 6.59 秒。发现中间引理仍需有限类型实例，已修复。04:10 至 04:12 的短验收包括正式编译和新进程审计。04:00 的 codex1 共享周余额为 43%，不作单项成本估计。
+
+## 2026-12-12 04:16
+
+* [十五点截面界](SECTION15.md)与[全局二十一点界](../output/AlphaPointBound/Bound21.lean)均已通过。[Audit21](../output/Audit21.lean) 的[独立导入日志](verification/bound21.log)有 14 项实测声明及公理，均只有 propext、Classical.choice、Quot.sound。`BinaryFano.binary_q_fano_21_explicit` 展开三个输入，结论为至多 21 个 α 点、至少 106 个非 α 点。
+* [CapSectionPair](../output/AlphaPointBound/CapSectionPair.lean)、[CapSection15](../output/AlphaPointBound/CapSection15.lean)、[Bound21](../output/AlphaPointBound/Bound21.lean) 净增 1,026 行。这次交付验收自 04:12:42 到 04:15:33，含共享队列等待。复用已编译的 CapSectionPair，编译后两个模块并独立导入，无警告。
+* 三阶矩要求极性计数多项式之和等于 $-91$，逐点及块奇偶计数给出下界 $-79$，排除 16。只对 cap 且每块至多三点的所选焦点作此推断。它是完整设计的张成 α 点集所满足的条件，不推广到抽象截面的全部焦点。未给出 21 可达性、严格等号排除或设计存在性证明。
