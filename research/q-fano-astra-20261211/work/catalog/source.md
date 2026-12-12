@@ -14,4 +14,4 @@
 | 5 | 0 对应 3 |
 | 6 | 0 对应 2 |
 
-原始目录仅在本机使用。复现时将指定压缩包存到本目录下 `local/spread.zip`，运行 `nice -n 15 uv run --no-project python -B catalog.py`。这项探索指向了辛线 spread 的限制。正式证明从头遍历用到的秩六交替型组合，不需要假设这个下载目录完备。
+原始目录仅在本机使用。复现时将指定压缩包存到本目录下 `local/spread.zip`，运行 `nice -n 15 uv run --no-project python -B catalog.py`。这项探索指向了辛线 spread 的限制。[外积秩界](../pair/pair.md)所需的交替型组合另行遍历，无需此目录的完备性。[七方向零和排除](../signature/zero.md)使用全部目录，依赖已发表分类的完备性。
