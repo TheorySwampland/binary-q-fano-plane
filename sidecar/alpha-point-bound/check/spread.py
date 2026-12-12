@@ -102,7 +102,88 @@ def check_loci(spreads):
         raise ArithmeticError("Unexpected locus distribution")
 
 
+def check_boundary(spreads):
+    """Test every triple with whole lines and then with quotient representatives."""
+    planes = {
+        frozenset(x for x in POINTS if (x & h).bit_count() % 2 == 0)
+        for h in POINTS
+    }
+    incident = [{x: k for k in s for x in k} for s in spreads]
+    other = [{x: min(k - {x}) for x, k in row.items()} for row in incident]
+    neighbors = {
+        i: {j for j, t in enumerate(spreads) if i < j and s.isdisjoint(t)}
+        for i, s in enumerate(spreads)
+    }
+
+    # Through a pair of spread lines. A qualifying K is in neither spread.
+    through, double_pair = {}, {}
+    for i, js in neighbors.items():
+        for j in js:
+            hits = {
+                k: frozenset(x for x in k if rank(k | incident[i][x] | incident[j][x]) == 3)
+                for k in LINES
+            }
+            through[i, j] = hits
+            choices = [k for k in LINES - spreads[i] - spreads[j] if len(hits[k]) >= 2]
+            if len(choices) > 1:
+                raise ArithmeticError("Two qualifying lines for a pair of spreads")
+            double_pair[i, j] = frozenset().union(*(hits[k] for k in choices))
+
+    def same(x, y, z):
+        return y ^ z in (0, x)
+
+    def double_at(triple, x):
+        a, b, c = (other[t][x] for t in triple)
+        for u, v in combinations(triple, 2):
+            s = other[u][x] ^ other[v][x]
+            if any(same(y, x, other[u][y] ^ other[v][y]) for y in (s, s ^ x)):
+                return True
+        r = a ^ b ^ c
+        return any(
+            all(not same(y, x, other[u][y] ^ other[v][y]) for u, v in combinations(triple, 2))
+            for y in (r, r ^ x)
+        )
+
+    counts, normalized = Counter(), Counter()
+    first = [frozenset((1, x, 1 ^ x)) for x in (2, 4, 8)]
+    if [sum(k in s for s in spreads) for k in first] != [8, 8, 8]:
+        raise ArithmeticError("Unexpected spread count on a line")
+    for i, j in through:
+        for k in neighbors[i] & neighbors[j]:
+            triple = (i, j, k)
+            pairs = tuple(combinations(triple, 2))
+            forbidden = frozenset(
+                x for x in POINTS if rank(incident[i][x] | incident[j][x] | incident[k][x]) == 3
+            )
+            apart = [line.difference(*(through[p][line] for p in pairs)) for line in LINES]
+            three = frozenset().union(*(hits for hits in apart if len(hits) >= 2))
+            two = frozenset().union(*(double_pair[p] for p in pairs))
+            eligible = (two | three) - forbidden
+            if {x for x in POINTS if same(x, other[i][x] ^ other[j][x], other[k][x])} != forbidden:
+                raise ArithmeticError("Coplanarity tests disagree")
+            if {x for x in POINTS - forbidden if double_at(triple, x)} != eligible:
+                raise ArithmeticError("Double-point tests disagree")
+            if forbidden in planes:
+                case = "forbidden plane"
+            elif len(forbidden) == 2 and eligible in planes and eligible.isdisjoint(forbidden):
+                case = "plane of possible doubles"
+            else:
+                raise ArithmeticError("No plane as in the boundary lemma")
+            counts[case] += 1
+            if {incident[t][1] for t in triple} == set(first):
+                # The three specified lines give exactly one ordering.
+                normalized[case] += 1
+
+    print("All disjoint triples", sorted(counts.items()))
+    print("Normalized ordered triples", sorted(normalized.items()))
+    if counts != {"forbidden plane": 840, "plane of possible doubles": 3360}:
+        raise ArithmeticError("Unexpected triple count")
+    if normalized != {"forbidden plane": 16, "plane of possible doubles": 104}:
+        raise ArithmeticError("Unexpected normalized count")
+
+
 if __name__ == "__main__":
     catalog = list(partitions(POINTS))
     check_signatures(catalog)
     check_loci(catalog)
+    check_boundary(catalog)
