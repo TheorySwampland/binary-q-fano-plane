@@ -1,0 +1,80 @@
+\section{计数点与超平面的关联}\label{sec:flag}
+
+孤立地看一个截面，会丢失哪些焦点在原设计中是 $\alpha$ 点的信息。为了保留这些信息，我们计数满足 $p\in X\cap H$ 的关联对 $(p,H)$。本节设 $X\subseteq\A$ 张成 $V$，记 $N=|X|$。
+
+\subsection{每个所选点上的辅助平面}
+
+固定 $p\in X$，把过 $p$ 的 $21$ 个块视作辅助平面中的点。其直线是以 $p$ 为焦点的 $\beta$ 空间，每条直线由该空间的五个内部块表示。由\Lem{lem:focal}，两个辅助点恰好确定一条直线。五维子空间的零化子为二维，故每条辅助直线包含在 $V$ 的三个超平面中。过 $p$ 的 $63$ 个超平面由 $H\mapsto F_H(p)$ 分成这样的三元组，所以共有 $21$ 条辅助直线。同理，过一个块的 $15$ 个超平面给出过该辅助点的五条直线。这正是四阶射影平面的参数。特别地，两条直线恰交于一点。事实上，一条直线的五个点各引出另外四条直线，共 $5\cdot4=20$ 条，彼此不同。
+
+在每个辅助点 $B$ 上标记数值
+\begin{equation}\label{eq:mark}
+  w_p(B)=|(X\setminus\{p\})\cap B|\in\{0,1,2\},
+  \qquad \sum_{B\ni p} w_p(B)=N-1 .
+\end{equation}
+上界来自\Thm{thm:cap}，求和时每个 $q\in X\setminus\{p\}$ 恰在 $B_{pq}$ 处计入一次。按标记数为 $0,1,2$，把辅助点分别称为空点、单点、双点。记三类点在整个平面上的数目为 $k,s,d$，在一条直线 $F$ 上的数目为 $i,j,h$。于是
+\begin{equation}\label{eq:mass}
+  k+s+d=21,\qquad s+2d=N-1,\qquad
+  |X\cap F|=1+j+2h=11-2i-j .
+\end{equation}
+
+\begin{definition}\label{def:good}
+称 $i\leq1$ 的直线为\emph{富线}。若还满足 $h\geq2$，称为\emph{好线}。若 $F_H(p)$ 在 $p$ 的辅助平面上是好线，则称 $(p,H)$ 为\emph{好关联}。
+\end{definition}
+
+也就是说，好线对应的五个块中，至少四个另含一个所选点，并且至少两个各含包括 $p$ 在内的三个所选点。这两个条件在下面两种情形中各有用处。
+
+\subsection{一个超平面能容纳多少个中心}
+
+\begin{lemma}\label{lem:centers}
+固定 $H$，好关联 $(p,H)$ 至多有四个。若 $A_H=X\cap H$ 不张成 $H$，则至多有一个。若 $A_H$ 张成 $H$，只要求 $F_H(p)$ 是富线，四个的上界仍然成立。
+\end{lemma}
+\begin{proof}
+先设 $U=\Span{A_H}$ 的维数至多为五。$F_H(p)$ 上的一个双点对应一个含三个 $A_H$ 中的点的块。因为 $A_H$ 是帽集，这三点线性无关，故整个块都在 $U$ 中。两个这样的块张成 $F_H(p)$，迫使 $U=F_H(p)$。因此所有好关联的中心都只能是 $U$ 的唯一焦点。
+
+再设 $A_H$ 张成 $H$。此时 $T_H$ 也张成 $H$，可用\Lem{lem:form}的交替型。它的秩至少为四，因为秩至多为二时，无法给至少六个焦点配上不同的非零泛函。若没有中心满足富线条件，结论显然。否则固定一个这样的中心 $p$。过它的块中至少四个含有两个焦点，因而全各向同性。
+
+若秩为四，根空间 $R$ 的维数为二。每个全各向同性三维空间与 $R$ 必有非零交，因为它在四维辛空间 $H/R$ 中的像至多为二维。焦点 $p$ 对应的泛函非零，所以 $p\notin R$。过 $p$ 的这四个块需要 $R$ 中四个不同的点，但 $R$ 只有三个点。故交替型非退化。
+
+由 $p^\perp/\Span{p}$ 上的偶性，第五个块也全各向同性。因此满足富线条件的中心都是全各向同性焦点。由\Lem{lem:full}，它们都在一个至多三维的子空间中，而它们又属于一个帽集，所以至多有四个。
+\end{proof}
+
+\subsection{不加权的计数}\label{sec:unweighted}
+
+先把每个好关联只计一次。这给出一个独立的中间上界，也说明了辅助平面的作用。
+
+\begin{lemma}\label{lem:six}
+若辅助平面上共有 $28$ 个标记，每点至多两个，则至少有六条好线。
+\end{lemma}
+\begin{proof}
+此时 $d=7+k$，$s=14-2k$，所以 $0\leq k\leq7$。任取 $t$ 个辅助点，记其中落在直线 $F$ 上的有 $u_F$ 个。分别数点线关联和无序点对，得到
+\begin{equation}\label{eq:moments}
+  \sum_F u_F=5t,\qquad \sum_F \binom{u_F}{2}=\binom{t}{2}.
+\end{equation}
+
+记好线数为 $g$。先设 $k\leq5$。逐线有
+\begin{equation*}
+  \mathbf{1}_{\text{好线}}\geq h-1-\tfrac{1}{3}\binom{h}{2}-\binom{i}{2}.
+\end{equation*}
+这是因为 $0\leq h\leq5$ 时 $h-1-\binom{h}{2}/3$ 至多为一，且 $h\leq1$ 时该式非正。对双点和空点分别用 \eqref{eq:moments}，得
+\begin{equation*}
+  g\geq 5d-21-\tfrac{1}{3}\binom{d}{2}-\binom{k}{2}
+    =7+\tfrac{2}{3}k(5-k)\geq7.
+\end{equation*}
+
+若 $k=6$ 或 $7$，则单点至多有两个，富线都是好线。六个空点至多确定十五条割线，故至少余下六条好线。若有七个空点，记恰含 $i$ 个空点的直线数为 $a_i$。空点对和直线的总数都是 $21$，所以
+\begin{equation}\label{eq:seven}
+  g=a_0+a_1=2a_3+5a_4+9a_5 .
+\end{equation}
+过任一空点的五条直线要容纳其余六个空点，因此必有一条至少含三个空点的直线经过它。若有至少三条这样的直线，则 $g\geq6$。若只有两条，其中一条须含至少四个空点，故 $g\geq7$。一条直线无法覆盖全部七个空点。
+\end{proof}
+
+\begin{theorem}\label{thm:28}
+二元 $q$-Fano 平面至多有 $28$ 个 $\alpha$ 点。
+\end{theorem}
+\begin{proof}
+反设可选出 $29$ 个 $\alpha$ 点。由 \eqref{eq:alpha-focus} 和\appref{app:span}，它们张成 $V$。这 $29$ 个辅助平面各有 $28$ 个标记。在每个中心，至少有六条好线，每条给出三个不同的好关联，同一中心的各条线不会重复计数。先按中心数好关联集 $\flagset$，再按超平面数，结合\Lem{lem:centers}得到矛盾
+\begin{equation}\label{eq:522}
+  522=29\cdot6\cdot3\leq|\flagset|\leq127\cdot4=508 .
+\end{equation}
+这里超平面数为 $127$，因为每个超平面都是 $V$ 上唯一一个非零线性泛函的核。
+\end{proof}

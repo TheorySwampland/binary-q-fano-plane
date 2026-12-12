@@ -1,0 +1,107 @@
+% Shared XeLaTeX layout. Both languages use vector dimensions.
+\usepackage{fontspec}
+\ifChinese
+  \usepackage[scheme=plain,heading=false,fontset=fandol]{ctex}
+\fi
+\usepackage{amsmath,amsthm}
+\usepackage{unicode-math}
+\setmainfont{STIXTwoText}[
+  Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-Bold, BoldItalicFont=*-BoldItalic]
+\setsansfont{LibertinusSans}[
+  Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic, BoldFont=*-Bold]
+\setmonofont{lmmonolt10-regular.otf}[Scale=0.92]
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage[a4paper,left=27mm,right=27mm,top=26mm,bottom=25mm,headheight=23pt,headsep=13pt,footskip=27pt]{geometry}
+\usepackage{booktabs,array,tabularx}
+\usepackage{xcolor,fancyhdr,titlesec}
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage{enumitem}
+\definecolor{ink}{HTML}{163E47}
+\definecolor{quiet}{HTML}{415962}
+\definecolor{link}{HTML}{125963}
+\definecolor{rulegray}{HTML}{A5B7B9}
+\usepackage[unicode,colorlinks=true,allcolors=link,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdfauthor={},pdfcreator={XeLaTeX},pdfsubject={},pdfkeywords={},
+  pdftitle={\MetaTitle},pdflang={\ifChinese zh-CN\else en\fi}}
+\urlstyle{same}
+\ifChinese
+  \renewcommand{\proofname}{证明}
+  \renewcommand{\refname}{参考文献}
+  \linespread{1.27}
+  \setlength{\parindent}{2em}
+  \setlength{\parskip}{2.1pt plus 0.5pt minus 0.3pt}
+\else
+  \linespread{1.105}
+  \setlength{\parindent}{1.3em}
+  \setlength{\parskip}{2.8pt plus 0.5pt minus 0.3pt}
+\fi
+\setlength{\emergencystretch}{1.3em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt}
+\setlist[enumerate]{label=\textup{(\roman*)},leftmargin=2.2em,topsep=3pt,itemsep=2pt,parsep=0pt}
+\widowpenalty=9000
+\clubpenalty=9000
+\displaywidowpenalty=9000
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{quiet}\ShortTitle}
+\fancyhead[R]{\small\color{quiet}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height 0.35pt\hfill}}
+\fancypagestyle{opening}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\headrule}{}}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{3pt}
+\newcommand{\TitleBlock}[1]{%
+  \thispagestyle{opening}%
+  \begin{center}
+    \vspace*{-7pt}
+    {\fontsize{22}{26}\selectfont\bfseries\color{ink}#1\par}
+  \end{center}
+  \vspace{3pt}}
+\newenvironment{summary}{%
+  \begingroup\small
+  \begin{list}{}{\setlength{\leftmargin}{1.4em}\setlength{\rightmargin}{1.4em}\setlength{\topsep}{0pt}}
+  \item\relax\textbf{\ifChinese 摘要\else Abstract\fi}\enspace\ignorespaces
+}{\end{list}\endgroup}
+\newcommand{\keyphrase}[1]{\textbf{\color{ink}#1}}
+
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\vct}{\mathbb{F}_{2}}
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\SsP}{\mathcal{S}}
+\newcommand{\Bset}{\mathcal{B}}
+\newcommand{\Hset}{\mathcal{H}}
+\newcommand{\Pts}[1]{#1^{\times}}
+\newcommand{\Span}[1]{\langle #1\rangle}
+\newcommand{\qplane}{\mathrm{PG}(3,2)}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\flagset}{\mathcal{I}}
+\newcommand{\Iff}{\quad\Longleftrightarrow\quad}
+\newcommand{\refspace}{~}
+\newcommand{\Thm}[1]{\ifChinese 定理\else Theorem\fi\refspace\ref{#1}}
+\newcommand{\Lem}[1]{\ifChinese 引理\else Lemma\fi\refspace\ref{#1}}
+\newcommand{\Sec}[1]{\ifChinese 第~\ref{#1}~节\else Section~\ref{#1}\fi}
+\newcommand{\appref}[1]{\ifChinese 附录\else Appendix\fi\refspace\ref{#1}}
+
+\newcommand{\bibstart}{%
+  \begingroup\small
+  \begin{thebibliography}{99}
+  \setlength{\itemsep}{3.5pt}\setlength{\parskip}{0pt}
+  \raggedright}
+\newcommand{\bibend}{\end{thebibliography}\endgroup}

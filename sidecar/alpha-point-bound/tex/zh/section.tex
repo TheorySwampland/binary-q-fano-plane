@@ -1,0 +1,38 @@
+\section{从一个点到一个超平面}\label{sec:section}
+
+两个不同的点 $x,y$ 张成一条直线。由设计公理，恰有一个块含这两点，记为 $B_{xy}$。因此不同的块至多交于一点。下文称完全包含在所论子空间中的块为其内部块。
+
+\begin{lemma}\label{lem:counts}
+过每点有 $21$ 个块。每个超平面 $H$ 有 $45$ 个内部块，其中过 $H$ 内每点的恰有五个。每个五维子空间恰含五个块。
+\end{lemma}
+\begin{proof}
+过 $p$ 的块把其余 $126$ 个点分成每组六点的 $21$ 组。设 $p\in H$，这 $21$ 个块有 $u$ 个在 $H$ 内，其余各与 $H$ 交于过 $p$ 的一条直线。在 $H$ 内数异于 $p$ 的点，得到
+\begin{equation*}
+  62=6u+2(21-u),\qquad u=5.
+\end{equation*}
+再数 $H$ 内点与内部块的关联，得块数 $63\cdot5/7=45$。把任意五维子空间 $F$ 放在一个超平面 $H$ 中，设 $F$ 含 $v$ 个块。$H$ 内其余 $45-v$ 个块各与 $F$ 交于一条直线。因此 $31\cdot5=7v+3(45-v)$，即 $v=5$。
+\end{proof}
+
+\begin{definition}\label{def:focus}
+若五维子空间 $F$ 的五个内部块过同一点 $p$，称 $F$ 为 \emph{$\beta$ 空间}（$\beta$-flat），称 $p$ 为其\emph{焦点}。记 $H$ 内所有 $\beta$ 空间的焦点构成的集合为 $T_H$。
+\end{definition}
+
+两个不同的块不能有两个公共点，所以焦点唯一。这五个块一共覆盖 $1+5\cdot6=31$ 个点，恰好覆盖 $F$。因此对每个 $x\in\Pts{F}\setminus\{p\}$ 都有 $B_{px}\leq F$。若 $F\leq H$，这五个块也恰好是 $H$ 内过 $p$ 的全部内部块。任取其中两块就能张成 $F$，故 $H$ 和 $p$ 唯一确定 $F$，记作 $F_H(p)$。特别地，对 $p\in T_H$ 和 $x\in\Pts{H}$ 有
+\begin{equation}\label{eq:shared}
+  x\in F_H(p)
+  \Iff
+  \text{$H$ 内存在同时含 $p$ 和 $x$ 的块。}
+\end{equation}
+这里允许 $x=p$。
+
+\begin{lemma}[Kiermaier {\cite[引理 3.5、3.8]{kiermaier}}]\label{lem:focal}
+若 $p$ 为 $\alpha$ 点，则过 $p$ 的任意两个不同的块张成以 $p$ 为焦点的 $\beta$ 空间。因此
+\begin{equation}\label{eq:alpha-focus}
+  \A\cap H\subseteq T_H\qquad\text{对每个超平面 $H$ 都成立。}
+\end{equation}
+\end{lemma}
+\begin{proof}
+取这样的两块 $B,C$。它们交于 $\Span{p}$，所以 $F=B+C$ 的维数为五。由几何线分划的定义，$F/\Span{p}$ 的每个非零向量都落在一条完全包含于该商空间的派生直线上。取原像就得到对每个 $x\in\Pts{F}\setminus\{p\}$ 都有 $B_{px}\leq F$。若有内部块 $E$ 不过 $p$，则 $E$ 的七个点 $x$ 给出七个不同的内部块 $B_{px}$。一旦重复，该块就与 $E$ 共有两点，从而等于 $E$。这与\Lem{lem:counts}矛盾。最后，在 $H$ 内过 $p$ 的五个块中任取两个，即得包含关系。
+\end{proof}
+
+式 \eqref{eq:alpha-focus} 区分了两个层次。判断一个点是不是焦点，只需看一个截面。一个 $\alpha$ 点却要在过它的 $63$ 个超平面中同时满足相容的条件。下文会两次利用这种相容性，先对一个块取商，再数经过同一个 $\beta$ 空间的超平面。

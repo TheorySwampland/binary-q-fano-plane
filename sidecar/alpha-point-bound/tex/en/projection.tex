@@ -1,0 +1,97 @@
+\section{Quotienting by a block}\label{sec:projection}
+
+We now use the full design. Let $X\subseteq\A$ span $V$. No maximality of $X$ is assumed. For sets of size at least $26$, \eqref{eq:alpha-focus} and the proof in \appref{app:span} guarantee spanning. Indeed, a proper subspace would put all these points in a single hyperplane with at most $25$ foci. The Lean proof uses instead the stronger general section bound $|T_H|\leq21$ from \cite{omega}.
+
+Fix a block $B$. In this section $Q=V/B$, $\pi:V\to Q$ is the projection, and a plane in $\qplane$ has vector dimension three. Two spreads are called disjoint if they have no line in common. Each spread by itself covers all the points.
+
+\begin{lemma}\label{lem:rays}
+For each $p\in X\cap B$, the set
+\begin{equation*}
+  \SsP_p=\{F/B:B\leq F,\ F\text{ is a $\beta$-flat with focus }p\}
+\end{equation*}
+is a line spread of $Q$. For $x\notin B$, its line on $\pi(x)$ is
+\begin{equation}\label{eq:ray}
+  L_p(\pi(x))=(B+B_{px})/B.
+\end{equation}
+The spreads belonging to distinct $p\in X\cap B$ are pairwise disjoint.
+\end{lemma}
+\begin{proof}
+The right side of \eqref{eq:ray} belongs to $\SsP_p$ by \Lem{lem:focal}. Any other candidate has inverse image a $\beta$-flat $F$ containing $x$ and $B$. The covering of $F$ by its five blocks through $p$ implies $B_{px}\leq F$, whence $F=B+B_{px}$. This proves existence and uniqueness for every nonzero quotient point. A common line of two spreads would lift to a $\beta$-flat with two different foci.
+\end{proof}
+
+The next test uses the geometric spread at the \emph{exterior} point $x$.
+
+\begin{lemma}\label{lem:test}
+For distinct $p,q,r\in X\cap B$ and $x\in X\setminus B$,
+\begin{equation}\label{eq:coplanar}
+  L_p(\pi(x)),\,L_q(\pi(x)),\,L_r(\pi(x))\text{ are coplanar}
+  \Iff p+q=r.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $P=B_{xp}$, $P'=B_{xq}$, $R=B_{xr}$. The first two are distinct since a block containing both $p$ and $q$ would equal $B$. By \Lem{lem:focal}, $F=P+P'$ is a $\beta$-flat with focus $x$. Its intersection with $B$ equals $\Span{p,q}$. A larger intersection would put $B$ in $F$ and force $x\in B$.
+
+If $r=p+q$, then $r\in F$ and hence $R\leq F$. The three lines lie in $(B+F)/B$, of dimension three. Conversely, a common plane lifts to a hyperplane containing $B,P,P',R$. Its five internal blocks through $x$ are exactly the internal blocks of $F$. Thus $R\leq F$ and $r\in F\cap B$. The third point of that line is $p+q$.
+\end{proof}
+
+\subsection{A finite test in four dimensions}\label{sec:finite}
+
+\begin{lemma}\label{lem:pg}
+Let $Q$ be a binary four-space and let the line spreads under consideration be pairwise disjoint.
+\begin{enumerate}
+  \item For three spreads, the points where the three incident lines are coplanar do not span $Q$.
+  \item For four spreads, the points where no three of the four incident lines are coplanar do not span $Q$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+If a locus in the statement spans $Q$, take a basis in it and label its vectors by $1,2,4,8$ in four-bit notation. Addition of labels is bitwise exclusive or, written $\oplus$. We can use this same basis in both tests because we enumerate all spreads in these coordinates.
+
+For a basis point $u$, the direction of a line through $u$ is the nonzero class of either of its other points in $Q/\Span{u}$. Distinct lines give distinct directions. Three coplanar lines have directions summing to zero. If no three of four lines are coplanar, the first three directions form a basis of the three-space $Q/\Span{u}$. The fourth must be the sum of all three, since using only one or two is excluded. Again the sum is zero.
+
+Record the four directions of a spread $S$ as $\sigma(S)$, using for each class the representative with the bit $u$ cleared. For each single spread and each unordered disjoint pair record
+\begin{equation*}
+  (\sigma(S),S)
+  \qquad\text{or}\qquad
+  (\sigma(S)+\sigma(T),S\cup T),
+\end{equation*}
+respectively. We claim that two records with the same first entry share a line in their second entries. Here is the entire finite test. The recursion returns sets of lines, with the empty partition as its base case.
+
+\begin{center}
+\begin{minipage}{0.93\linewidth}
+\small
+\begin{tabbing}
+\hspace{1.3em}\=\hspace{1.3em}\=\hspace{1.3em}\=\kill
+$\operatorname{Spreads}(U)$\quad for a set $U$ of unused nonzero labels\\
+\>If $U=\varnothing$, return $\{\varnothing\}$. Otherwise put $a=\min U$ and start an empty list.\\
+\>For $b\in U\setminus\{a\}$, put $c=a\oplus b$. If $b<c$ and $c\in U$,\\
+\>\>for each $R\in\operatorname{Spreads}(U\setminus\{a,b,c\})$, append $R\cup\{\{a,b,c\}\}$.\\
+\>Return the list.\\[2pt]
+Form the records above from $\operatorname{Spreads}(\{1,\ldots,15\})$ and group them by first entry.\\
+Within each group, test each pair of second entries for nonempty intersection.
+\end{tabbing}
+\end{minipage}
+\end{center}
+
+The line on the least unused point is forced in any given partition, and $b<c$ chooses one ordering of its remaining points. Induction therefore enumerates each spread exactly once. The $56$ spreads give $840$ unordered disjoint pairs. The groups of sizes $1,2,3$ number $566,156,6$, respectively, with no larger groups. All $156+3\cdot6=174$ comparisons give a common line.
+
+In case (i) the zero sums force equality of the records' first entries for a pair and the remaining single spread. In case (ii) split the four into two pairs. In either case the common line contradicts pairwise disjointness.
+\end{proof}
+
+\begin{remark}
+The Lean kernel checks the common-line test using ordered pairs, with a proof that the table covers every spread. The small counts above use unordered pairs to make the test easy to repeat. An independent checker also tests coplanarity by taking linear spans directly. It finds $4\,200$ triples and $7\,560$ quartets. For either test, the locus has two points or consists of the seven points of a plane.
+\end{remark}
+
+\subsection{Two restrictions on the chosen points}
+
+\begin{theorem}\label{thm:cap}
+If $X\subseteq\A$ spans $V$, then $X$ is a cap, meaning that no three of its points are collinear. Moreover $|X\cap B|\leq3$ for every block $B\in\D$.
+\end{theorem}
+\begin{proof}
+If $p,q,p+q$ lie in $X$, take $B=B_{pq}$. The nonzero vectors in $\pi(X)$ span $Q$ because $X$ spans $V$. By \eqref{eq:coplanar}, at all these quotient points the three incident lines of the corresponding spreads are coplanar. This contradicts \Lem{lem:pg}(i). Now four chosen points on a block would have no collinear triple. Applying \eqref{eq:coplanar} to all four triples contradicts \Lem{lem:pg}(ii).
+\end{proof}
+
+For a binary cap $Y$ and any $y\in Y$, the sets $Y$ and $y+Y$ are disjoint. Thus a cap in an $r$-space has at most $2^{r-1}$ points for $r\geq1$. In particular, if $X$ spans $V$ and $A_H=X\cap H$ does not span $H$, then $|A_H|\leq16$. If $A_H$ spans $H$, then so does $T_H$, and \Lem{lem:19} applies. We conclude that
+\begin{equation}\label{eq:19}
+  m_H:=|X\cap H|\leq19\quad\text{for every }H,\quad
+  \text{provided }\Span{X}=V.
+\end{equation}

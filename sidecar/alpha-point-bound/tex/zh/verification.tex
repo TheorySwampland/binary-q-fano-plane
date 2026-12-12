@@ -1,0 +1,9 @@
+\section{结论范围与形式化核验}\label{sec:verification}
+
+\Thm{thm:27}的证明排除了指定大小的子集，从而直接证明了\Thm{thm:main}。这一论证没有给出设计的构造，在 $\A$ 为空时也不会导出矛盾。上界能否达到、抽象截面的最大焦点数是多少，都不能由此确定。
+
+另有两条码论命题有助于分清这些问题。对点集 $Y\subseteq\Pts{V}$，若\emph{每个}超平面与它的交数至多为 $18$，则 $|Y|\leq32$。把 $18$ 换为 $16$，则 $|Y|\leq28$。事实上，若能分别取出 $33$ 或 $29$ 个列向量，就会得到最小距离至少为 $15$ 或 $13$ 的七维二元码，超过码表 \cite{codes} 的相应上界。主定理的证明没有假设这两条几何前提。式 \eqref{eq:4620} 的矛盾来自多个截面共用的实际块。
+
+Lean 中的 \texttt{BinaryFano.binary\_q\_fano\_27} 对 $(\mathbb{Z}/2\mathbb{Z})^7$ 的任意子空间有限集 $D$ 量化。唯一假设是 \texttt{Submodule.IsSubspaceDesign 2 7 3 1 D}。子空间设计和普通线分划的谓词移植自 PaperLib \cite{paperlib}，数学背景见 \cite{thomas,etzion,andre}。商空间中派生线分划的定义、几何性条件以及从 \eqref{eq:design} 推出截面公理的形式化均在本工作中完成。
+
+截面定理、焦点交替型和辛空间线分划的基础结果来自 \cite{omega}。其中七个声明改为公开可见，陈述和证明均未改动。商空间检验、它对张成点集的应用和两次关联计数由本工作形式化。有限检验使用内核归约。Lean 报告主定理直接或间接依赖的公理为 \texttt{propext}、\texttt{Classical.choice} 和 \texttt{Quot.sound}，未假设外部求解器证书成立。

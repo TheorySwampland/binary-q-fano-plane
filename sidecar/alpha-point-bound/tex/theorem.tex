@@ -1,0 +1,42 @@
+% The second branch keeps the sources portable on a stock TeX Live installation.
+\IfFileExists{yurie-thm.sty}{%
+  \usepackage{yurie-thm}
+}{%
+  \newtheoremstyle{articlethm}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+  \newtheoremstyle{articlenote}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+  \theoremstyle{articlethm}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{theorem}[definition]{Theorem}
+  \theoremstyle{articlenote}
+  \newtheorem*{fact}{Fact}
+  \newtheorem*{remark}{Remark}
+}
+\ifChinese
+  \newtheoremstyle{cnthm}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{}{0.8em}{}
+  \theoremstyle{cnthm}
+  \newtheorem{cndefinition}[definition]{定义}
+  \newtheorem{cnlemma}[definition]{引理}
+  \newtheorem{cntheorem}[definition]{定理}
+  \newtheorem*{cnfact}{事实}
+  \newtheorem*{cnremark}{注}
+  \let\definition\cndefinition
+  \let\enddefinition\endcndefinition
+  \let\lemma\cnlemma
+  \let\endlemma\endcnlemma
+  \let\theorem\cntheorem
+  \let\endtheorem\endcntheorem
+  \let\fact\cnfact
+  \let\endfact\endcnfact
+  \let\remark\cnremark
+  \let\endremark\endcnremark
+  \renewenvironment{proof}[1][\proofname]{%
+    \par\pushQED{\qed}\normalfont
+    \setlength{\topsep}{5pt plus 2pt minus 1pt}
+    \trivlist\item[\hskip\labelsep\bfseries #1]\ignorespaces
+  }{\popQED\endtrivlist}
+\fi
+\AddToHook{env/theorem/before}{\par\Needspace{4\baselineskip}}
+\AddToHook{env/lemma/before}{\par\Needspace{4\baselineskip}}
+\AddToHook{env/definition/before}{\par\Needspace{4\baselineskip}}
+\AddToHook{env/proof/before}{\par\Needspace{2.5\baselineskip}}

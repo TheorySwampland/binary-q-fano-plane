@@ -1,0 +1,81 @@
+\section{Counting flags}\label{sec:flag}
+
+A single section forgets which of its foci are $\alpha$-points of the original design. We keep this information by counting pairs $(p,H)$ with $p\in X\cap H$. Throughout this section $X\subseteq\A$ spans $V$ and $N=|X|$.
+
+\subsection{A plane at each chosen point}
+
+Fix $p\in X$. Regard the $21$ blocks through $p$ as the points of an auxiliary plane. Its lines are the $\beta$-flats with focus $p$, each represented by its five internal blocks. Two of the auxiliary points determine exactly one line by \Lem{lem:focal}. Each line belongs to three hyperplanes of $V$, since the annihilator of a five-space has dimension two. The $63$ hyperplanes through $p$ are partitioned into these triples by $H\mapsto F_H(p)$. There are therefore $21$ lines. The $15$ hyperplanes through a block similarly give five lines on each auxiliary point. These are the parameters of a projective plane of order four. In particular, two lines meet in one point. Indeed, the five points of one line account for $5\cdot4=20$ other lines, all distinct.
+
+Assign to an auxiliary point $B$ the mark
+\begin{equation}\label{eq:mark}
+  w_p(B)=|(X\setminus\{p\})\cap B|\in\{0,1,2\},
+  \qquad \sum_{B\ni p} w_p(B)=N-1 .
+\end{equation}
+The upper bound follows from \Thm{thm:cap}, and the sum counts each $q\in X\setminus\{p\}$ at $B_{pq}$. We call the points of marks $0,1,2$ empty, single and double. Write $k,s,d$ for their numbers in the plane, and $i,j,h$ for their numbers on a line $F$. Then
+\begin{equation}\label{eq:mass}
+  k+s+d=21,\qquad s+2d=N-1,\qquad
+  |X\cap F|=1+j+2h=11-2i-j .
+\end{equation}
+
+\begin{definition}\label{def:good}
+A line is \emph{rich} if $i\leq1$. It is \emph{good} if in addition $h\geq2$. A flag $(p,H)$ is good when $F_H(p)$ is good in the plane at $p$.
+\end{definition}
+
+Thus at least four of the five blocks of a good line contain a second chosen point, and at least two contain three chosen points including $p$. These requirements have separate roles in the two cases below.
+
+\subsection{How many centers can a hyperplane support?}
+
+\begin{lemma}\label{lem:centers}
+For a fixed $H$ there are at most four good flags $(p,H)$. If $A_H=X\cap H$ does not span $H$, there is at most one. If $A_H$ spans $H$, the bound of four holds even with only the richness requirement.
+\end{lemma}
+\begin{proof}
+First suppose $U=\Span{A_H}$ has dimension at most five. A double point on $F_H(p)$ is a block containing three points of the cap $A_H$. The three are independent, so the entire block lies in $U$. Two such blocks span $F_H(p)$, forcing $U=F_H(p)$. Every good flag must therefore have the unique focus of $U$ as its center.
+
+Now suppose $A_H$ spans $H$. So does $T_H$. Use the form of \Lem{lem:form}. Its rank is at least four, since a form of rank at most two could not supply distinct nonzero functionals for six or more foci. If no center satisfies the richness requirement, we are done. Otherwise fix such a $p$. At least four blocks through it contain two foci and are totally isotropic.
+
+In rank four, the radical $R$ would have dimension two. Each totally isotropic three-space meets $R$ nontrivially, as its image in the symplectic four-space $H/R$ has dimension at most two. The point $p$ does not lie in $R$, since its row is nonzero. The four blocks through $p$ would require four distinct points of $R$, which has only three. Thus the form is nondegenerate.
+
+By parity in $p^\perp/\Span{p}$, the fifth block is also isotropic. All rich centers are fully isotropic foci. By \Lem{lem:full} they lie in a subspace of dimension at most three. Since they belong to a cap, there are at most four.
+\end{proof}
+
+\subsection{An unweighted bound}\label{sec:unweighted}
+
+We first count each good flag once. This gives an independent intermediate bound and illustrates the role of the auxiliary plane.
+
+\begin{lemma}\label{lem:six}
+If the plane carries $28$ marks in total, with at most two at each point, then at least six lines are good.
+\end{lemma}
+\begin{proof}
+Here $d=7+k$ and $s=14-2k$, so $0\leq k\leq7$. For any set of $t$ points, if $u_F$ counts its points on line $F$, then
+\begin{equation}\label{eq:moments}
+  \sum_F u_F=5t,\qquad \sum_F \binom{u_F}{2}=\binom{t}{2}.
+\end{equation}
+These sums count point-line incidences and unordered pairs of points, respectively.
+
+Let $g$ count the good lines. For $k\leq5$ use the following inequality on each line.
+\begin{equation*}
+  \mathbf{1}_{\mathrm{good}}\geq h-1-\tfrac{1}{3}\binom{h}{2}-\binom{i}{2}.
+\end{equation*}
+Indeed $h-1-\binom{h}{2}/3$ is at most one for $0\leq h\leq5$, and is nonpositive for $h\leq1$. Applying \eqref{eq:moments} to double and empty points gives
+\begin{equation*}
+  g\geq 5d-21-\tfrac{1}{3}\binom{d}{2}-\binom{k}{2}
+    =7+\tfrac{2}{3}k(5-k)\geq7.
+\end{equation*}
+
+For $k=6$ or $7$ there are at most two single points, so every rich line is good. Six empty points determine at most fifteen secants, leaving at least six good lines. For seven empty points, let $a_i$ count the lines with $i$ empty points. Since there are $21$ empty pairs and $21$ lines,
+\begin{equation}\label{eq:seven}
+  g=a_0+a_1=2a_3+5a_4+9a_5 .
+\end{equation}
+Every empty point lies on a line containing at least three empty points, since its five lines must accommodate the other six. If at least three such lines occur then $g\geq6$. If there are only two, one contains at least four empty points, giving $g\geq7$. One line cannot cover all seven points.
+\end{proof}
+
+\begin{theorem}\label{thm:28}
+Every binary $q$-Fano plane has at most $28$ $\alpha$-points.
+\end{theorem}
+\begin{proof}
+Choose $29$ of them if possible. They span $V$ by \eqref{eq:alpha-focus} and \appref{app:span}. Each of the $29$ auxiliary planes carries $28$ marks. Each of the six or more good lines at a center gives three distinct flags, without repetition at that center. Counting the set $\flagset$ of good flags by centers and then by hyperplanes, \Lem{lem:centers} gives the impossible inequalities
+\begin{equation}\label{eq:522}
+  522=29\cdot6\cdot3\leq|\flagset|\leq127\cdot4=508 .
+\end{equation}
+There are $127$ hyperplanes because each is the kernel of a unique nonzero linear form on $V$.
+\end{proof}

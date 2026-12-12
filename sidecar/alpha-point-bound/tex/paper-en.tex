@@ -1,0 +1,60 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifChinese
+\Chinesefalse
+\newif\ifBrief
+\Brieffalse
+\newcommand{\MetaTitle}{At most 27 α-points in a binary q-Fano plane}
+\newcommand{\ShortTitle}{$\alpha$-points in a binary $q$-Fano plane}
+\input{layout}
+\input{theorem}
+
+\begin{document}
+\TitleBlock{At most $27$ $\alpha$-points\\in a binary $q$-Fano plane}
+
+\begin{summary}
+In a binary $q$-Fano plane, the blocks through a point induce a line spread in the quotient by that point. A point is an $\alpha$-point when this spread is geometric. We prove that at most $27$ of the $127$ points can have this property. For a spanning set of $\alpha$-points, projection from a block rules out collinear triples and puts at most three chosen points on any block. We use these restrictions to count weighted point-hyperplane incidences. With $28$ chosen points the count would be at least $4620$ and at most $4544$. The proof, including its finite test in four dimensions, has been checked in Lean. It gives a necessary condition for existence.
+\end{summary}
+
+\section{The design and the bound}\label{sec:main}
+
+Let $V=\vct^{7}$, and write $\Pts{U}=U\setminus\{0\}$ for a subspace $U$. We use vector dimensions throughout. A point is identified with its unique nonzero vector. A line is a two-dimensional subspace. A binary $q$-Fano plane, or $S_2(2,3,7)$, is a set $\D$ of three-dimensional subspaces of $V$, called blocks, satisfying
+\begin{equation}\label{eq:design}
+  \bigl|\{B\in\D:L\leq B\}\bigr|=1
+  \qquad\text{for every }L\leq V\text{ with }\dim L=2 .
+\end{equation}
+This is a subspace design with parameters $2$-$(7,3,1)_2$ \cite{thomas,etzion}. Such a design would have $381$ blocks, since $\binom{127}{2}/3=2667$ lines occur in sets of seven. The existence question is separate from the restriction proved here.
+
+\begin{definition}\label{def:alpha}
+For $p\in\Pts{V}$ put $P=\Span{p}$ and $\D_p=\{B/P:B\in\D,\ p\in B\}$. A \emph{line spread} of $V/P$ is a set of two-dimensional subspaces whose nonzero vectors partition $\Pts{(V/P)}$. Following \cite{heden,kiermaier}, we call $p$ an \emph{$\alpha$-point} if $\D_p$ is a geometric line spread. This means that $\D_p$ is a line spread and, for every $L,M\in\D_p$ with $L\ne M$,
+\begin{equation}\label{eq:geometric}
+  \forall y\in\Pts{(L+M)}\quad
+  \exists\, R\in\D_p\quad y\in R\ \text{ and }\ R\leq L+M .
+\end{equation}
+Write $\A=\A(\D)$ for the set of all such points.
+\end{definition}
+
+The spread property itself follows from \eqref{eq:design}. The inverse image of each one-dimensional subspace of $V/P$ is a line on $p$ and lies in exactly one block. Distinct blocks on $p$ have distinct images since both contain $P$. The extra requirement in \eqref{eq:geometric} is that the line covering $y$ stay inside the indicated four-space.
+
+\begin{theorem}\label{thm:main}
+For every $\D$ satisfying \eqref{eq:design},
+\begin{equation*}
+   |\A(\D)|\leq27,\qquad |\Pts{V}\setminus\A(\D)|\geq100.
+\end{equation*}
+\end{theorem}
+
+\subsection{Prior bounds and the method}
+
+Heden and Sissokho \cite{heden} showed that every hyperplane contains a non-$\alpha$-point in the binary case. Kiermaier \cite[Theorem 2]{kiermaier} extended this conclusion to prime or even $q$ and described the $\beta$-flats associated with $\alpha$-points. For $q=2$, Kurz \cite[Theorem 6.10 and Corollary 6.12]{kurz} bounded the number of local foci by $22$ per hyperplane and the number of global $\alpha$-points by $42$. The stronger limit of $19$ foci in a section whose foci span it is also his. An online manuscript \cite{report} reports $21$ and $39$, respectively. A public comment points out a missing case in its written argument. We use an independently checked Lean theorem for the $21$-focus statement \cite{omega}.
+
+The bound $35$ follows quickly by applying the spanning estimate only at a maximum intersection and then using the Griesmer bound (\appref{app:35}). Our main argument uses additional information. At a block carrying several $\alpha$-points, the different derived spreads constrain one another in the same four-dimensional quotient (\Sec{sec:projection}). At a chosen point, the incident blocks form a plane of order four. Counting flags in these planes and in the ambient hyperplanes gives $28$ (\Sec{sec:flag}). Counting the chosen points contributed by each flag rules out equality (\Sec{sec:weight}). The proof never requires that every section have at most $16$ foci.
+
+\input{en/section}
+\input{en/polarity}
+\input{en/projection}
+\input{en/flag}
+\input{en/weight}
+\input{en/verification}
+\input{en/appendix}
+\input{reference}
+\end{document}

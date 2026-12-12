@@ -1,0 +1,59 @@
+\section{The geometry of the focal set}\label{sec:polarity}
+
+Fix $H$ and put $T=T_H$. We recall the part of the section argument of Kurz \cite[Sections 4--6]{kurz} that controls points incident with many isotropic blocks. The proof below also explains why one must check the span before using a form on all of $H$.
+
+\begin{lemma}\label{lem:form}
+Put $U=\Span{T}$. For $p\in T$ let $f_p$ be the unique nonzero linear form on $H$ with kernel $F_H(p)$. There is a unique alternating bilinear form $b$ on $U$ such that
+\begin{equation}\label{eq:rows}
+  b(p,x)=f_p(x)\qquad (p\in T,\ x\in U).
+\end{equation}
+If a block in $U$ contains two distinct foci, it is totally isotropic for $b$.
+\end{lemma}
+\begin{proof}
+For $p,q\in T$, \eqref{eq:shared} gives $f_p(q)=0$ exactly when $f_q(p)=0$. Over $\vct$ the two values are therefore equal. Choose a basis of $U$ in $T$ and prescribe the rows of the matrix of $b$ on this basis by \eqref{eq:rows}. The matrix is symmetric with zero diagonal. Symmetry now gives \eqref{eq:rows} on the basis for every $p\in T$, hence on $U$. The basis rows also give uniqueness.
+
+If $p\in T$ lies in a block $B\leq U$, then $B\leq F_H(p)$, so $p$ lies in the radical of $b|_B$. A nonzero alternating form on a three-space has rank two and its radical has just one point. Two foci force $b|_B=0$.
+\end{proof}
+
+We use two elementary facts about a four-dimensional symplectic space, meaning a space with a nondegenerate alternating form.
+
+\begin{lemma}\label{lem:symplectic}
+In a binary symplectic four-space, a line spread has an even number of nonisotropic lines. Any two spreads consisting entirely of totally isotropic lines share a line.
+\end{lemma}
+\begin{proof}
+In symplectic coordinates the form is the polar form of $Q(x)=x_1x_2+x_3x_4$. On a line with points $u,v,u+v$, the sum of the three $Q$-values is the pairing of $u,v$. Summing over the spread gives zero in $\vct$, since $Q$ is one at exactly six vectors. This proves the parity assertion.
+
+For the second assertion split the space as the orthogonal sum $E\perp G$ of two symplectic planes of vector dimension two. An isotropic line through $(x,0)$ with $x\ne0$ has the form
+\begin{equation*}
+  \{(x,0),(0,y),(x,y)\}
+\end{equation*}
+on nonzero vectors, since the orthogonal complement of $x$ in $E$ is $\Span{x}$. The three lines of this kind in a spread determine a bijection $\phi:\Pts{E}\to\Pts{G}$. Each of the other two lines is the graph of a bijection on these three points. These two bijections must avoid $\phi$ pointwise and differ from each other. They are precisely $\phi$ composed with the two three-cycles on $\Pts{E}$.
+
+If the bijections for two spreads agree anywhere, the spreads share a line of the displayed form. Otherwise they differ by a three-cycle, and their two pairs of graph bijections have one in common.
+\end{proof}
+
+Suppose now that $U=H$ and $b$ is nondegenerate. Call a focus \emph{fully isotropic} if all five internal blocks on it are totally isotropic. At a focus $p$, these five blocks lie in $p^\perp=F_H(p)$ and project to a spread of the symplectic four-space $p^\perp/\Span{p}$. The first assertion of \Lem{lem:symplectic} shows that either all five are isotropic or at least two are nonisotropic.
+
+\begin{lemma}\label{lem:full}
+Under these hypotheses the fully isotropic foci span a totally isotropic subspace of dimension at most three.
+\end{lemma}
+\begin{proof}
+If two such foci $p,q$ were not orthogonal, $L=\Span{p,q}$ would be a symplectic plane. Intersecting the five blocks on $p$ with $L^\perp$ gives an isotropic spread there, since $p^\perp=\Span{p}\oplus L^\perp$. The five blocks on $q$ give another one. The spreads cannot share a line. The original blocks would either be distinct and share that line, or coincide and contain the nonorthogonal pair $p,q$. Both alternatives are impossible. This contradicts \Lem{lem:symplectic}. Thus all the foci in question are mutually orthogonal. Their span lies in its own orthogonal complement, so its dimension is at most three.
+\end{proof}
+
+\begin{lemma}[Spanning case of {\cite[Theorem 6.10]{kurz}}]\label{lem:19}
+If $T$ spans $H$, then $|T|\leq19$.
+\end{lemma}
+\begin{proof}
+Suppose $t=|T|\geq20$. The functionals $f_p$ are distinct because a $\beta$-flat has a unique focus. An alternating form of rank at most four has at most fifteen distinct nonzero rows $b(x,\cdot)$. As the rank is even, $b$ is nondegenerate.
+
+Let $f$ count the fully isotropic foci and $n$ the nonisotropic blocks. Each such block contains at most one focus by \Lem{lem:form}, hence at least six nonfocal points. Counting through the foci and then through the nonfocal points gives
+\begin{equation*}
+  2(t-f)\leq n,\qquad 6n\leq5(63-t).
+\end{equation*}
+Thus $n\leq35$ and $f\geq3$. List the $f$ foci in any order and count the isotropic blocks as they first appear. The first three foci contribute at least $5,4,3$ blocks, respectively. Each later focus contributes at least two. Indeed, a previously counted block through it contains a line joining it to an earlier focus. By \Lem{lem:full} there are at most three such lines through the point, and each lies in only one block. Consequently
+\begin{equation*}
+  45-n\geq 5+4+3+2(f-3)=2f+6.
+\end{equation*}
+This yields $2t\leq n+2f\leq39$, a contradiction.
+\end{proof}

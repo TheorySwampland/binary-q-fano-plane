@@ -1,0 +1,38 @@
+\section{From a point to a hyperplane}\label{sec:section}
+
+Write $B_{xy}$ for the unique block on distinct points $x,y$. Indeed, they span a line, so the design axiom gives exactly one such block. In particular two distinct blocks meet in at most a point. We use \emph{internal} to mean contained in the subspace under discussion.
+
+\begin{lemma}\label{lem:counts}
+There are $21$ blocks on a point. In a hyperplane $H$ there are $45$ internal blocks, five on each point of $H$. Every five-dimensional subspace contains five blocks.
+\end{lemma}
+\begin{proof}
+The blocks on $p$ partition the other $126$ points into sets of six. If $p\in H$ and $u$ of these blocks are internal, each of the remaining $21-u$ meets $H$ in a line on $p$. Counting the other points of $H$ gives
+\begin{equation*}
+  62=6u+2(21-u),\qquad u=5.
+\end{equation*}
+Counting incidences in $H$ gives $63\cdot5/7=45$ blocks. Embed a five-space $F$ in $H$ and let $v$ count its internal blocks. Each of the other $45-v$ blocks in $H$ meets $F$ in a line. Thus $31\cdot5=7v+3(45-v)$, giving $v=5$.
+\end{proof}
+
+\begin{definition}\label{def:focus}
+A \emph{$\beta$-flat} is a five-space $F$ whose five internal blocks have a common point $p$, called its \emph{focus}. Let $T_H$ be the set of foci of the $\beta$-flats contained in $H$.
+\end{definition}
+
+The focus is unique since two different blocks cannot share two points. The five blocks cover all $1+5\cdot6=31$ points of $F$. Hence $B_{px}\leq F$ for every $x\in\Pts{F}\setminus\{p\}$. If $H$ contains $F$, these are exactly the five internal blocks of $H$ on $p$. Any two span $F$, so $F$ is determined by $H$ and $p$. Write it as $F_H(p)$. In particular, for $p\in T_H$ and $x\in\Pts{H}$,
+\begin{equation}\label{eq:shared}
+  x\in F_H(p)
+  \Iff
+  \text{some internal block of $H$ contains both $p$ and $x$}.
+\end{equation}
+This includes $x=p$.
+
+\begin{lemma}[Kiermaier {\cite[Lemmas 3.5 and 3.8]{kiermaier}}]\label{lem:focal}
+If $p$ is an $\alpha$-point, every two distinct blocks on $p$ span a $\beta$-flat with focus $p$. Consequently
+\begin{equation}\label{eq:alpha-focus}
+  \A\cap H\subseteq T_H\qquad\text{for every hyperplane }H.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Take two such blocks $B,C$. Their intersection is $\Span{p}$, so $F=B+C$ has dimension five. In $F/\Span{p}$, the geometric spread condition covers every nonzero vector by a derived line contained in this quotient. Pulling back gives $B_{px}\leq F$ for every $x\in\Pts{F}\setminus\{p\}$. An internal block $E$ missing $p$ would then require seven different internal blocks $B_{px}$, one for each point $x$ of $E$. A repeated block would share two points with $E$ and would equal $E$. This contradicts \Lem{lem:counts}. For the last assertion take two of the five blocks through $p$ inside $H$.
+\end{proof}
+
+The distinction in \eqref{eq:alpha-focus} matters. A focus is defined using just one section. Being an $\alpha$-point imposes compatible conditions in all $63$ hyperplanes through the point. We will exploit this compatibility twice, first in the quotient by a block and then by counting hyperplanes through a $\beta$-flat.

@@ -1,0 +1,46 @@
+\appendix
+\section{A short check of the spanning input}\label{app:span}
+
+The formal proof invokes the general $21$-focus bound \cite{omega}. Kurz's $22$-focus bound \cite[Theorem 6.10]{kurz} would also suffice for the sets used above. To make the argument checkable without the full nonspanning analysis, we prove here the weaker estimate $|T_H|\leq25$, using only the lemmas in \Sec{sec:polarity} and the section incidences. This supplemental argument is separate from the Lean proof of the stronger section bound.
+
+Suppose $|T_H|\geq26$. By \Lem{lem:19}, $T_H$ does not span $H$. Its span $U$ has dimension five, since a four-space contains only fifteen points. Put $Z=\Pts{U}\setminus T_H$ and $z=|Z|\leq5$. The form $b$ on $U$ from \Lem{lem:form} has rank four. Otherwise it would have at most four different rows. Each row has just two extensions to $H$, while the $f_p$ are distinct. Write $\Span{r}=\rad b$.
+
+Each of the five blocks in $U$ contains at least $7-z\geq2$ foci, so is totally isotropic. Each contains $r$, since its image in the symplectic four-space $U/\Span{r}$ has dimension at most two. Thus $U$ is a $\beta$-flat with focus $r$, and its five blocks give an isotropic spread $\SsP$ in the quotient. A point of $Z$ belongs to one internal block of $U$ and to four more blocks of $H$. Each of the latter contains four points outside $U$. These sets of four are disjoint for the given point of $Z$. Hence there are $16z$ pairs $(p,x)$ with $p\in Z$, $x\in H\setminus U$ sharing an internal block of $H$.
+
+Fix $x\in H\setminus U$. The five blocks $C_i$ of $H$ through $x$ cut $U$ in five lines $L_i$ with disjoint point sets. Call $x$ regular here if every $L_i$ contains a focus. For a focus $p\in L_i$, the block $C_i$ is contained in $F_H(p)$. Thus $b(p,L_i)=0$ even though $C_i$ is not in $U$. This makes the two-space $L_i$ isotropic. None contains $r$, as the five blocks on $r$ are in $U$. Their projected lines are outside $\SsP$, since otherwise $L_i$ would be contained in a block of $U$ as well as in $C_i$.
+
+There are fifteen projected incidences, and no quotient point occurs more than twice. At least two points occur twice. With no repetition we would have an isotropic spread disjoint from $\SsP$, contrary to \Lem{lem:symplectic}. With just one repeated point and one missing point, these two would be equal, since each line sums to zero and so do all fifteen nonzero vectors.
+
+Both lifts $p,p+r$ of a repeated point must lie in $Z$. Indeed, suppose $p\in L_i$ is a focus and $p+r\in L_j$. Then $x\in F_H(p)$ and, for $v\in L_j$,
+\begin{equation*}
+   f_p(v)=b(p,v)=b(p+r,v)=0 .
+\end{equation*}
+It follows that $C_j=\Span{x}+L_j\leq F_H(p)$. Every internal block of $F_H(p)$ contains its focus, so $p\in C_j$ and then $r\in C_j$, a contradiction. Each regular $x$ therefore accounts for at least four of the pairs counted above.
+
+At most two lines lie entirely in $Z$ on nonzero vectors, since three distinct binary lines cover at least six points. Each such line can lie in at most one block, with at most four points outside $U$. At least $32-8=24$ exterior points are regular. This forces $16z\geq4\cdot24=96$, impossible for $z\leq5$.
+
+\section{The shorter route to 35}\label{app:35}
+
+There is a useful intermediate consequence of the spanning case of Kurz's theorem alone. It illustrates the gain from comparing several sections while using only the maximum size of their intersections.
+
+\begin{lemma}\label{lem:max}
+Let $Y\subseteq\Pts{V}$ have more than $31$ points. If $H$ maximizes $|Y\cap H|$ among hyperplanes, then $Y\cap H$ spans $H$.
+\end{lemma}
+\begin{proof}
+Otherwise $W=\Span{Y\cap H}$ has dimension at most five. If $Y\subseteq H$ this gives $|Y|\leq31$. Otherwise choose $y\in Y\setminus H$ and extend $W+\Span{y}$ to a hyperplane. It contains $Y\cap H$ and one more point of $Y$.
+\end{proof}
+
+For a spanning point set this is also the familiar characterization of minimal codewords by hyperplane spans \cite[Lemma 3.1]{minimal}. The lemma does not require every section to span.
+
+Suppose that $36$ $\alpha$-points form $Y$. By \eqref{eq:alpha-focus}, the focal set in a maximizing hyperplane spans it. By \Lem{lem:19}, the maximum is at most $19$, and hence $|Y\cap G|\leq19$ for every hyperplane $G$. Evaluate the linear forms of $V^*$ on $Y$. Every nonzero form has weight at least $36-19=17$, since its kernel is a hyperplane. This proves injectivity as well as the distance bound. The binary Griesmer bound \cite{griesmer} yields
+\begin{equation*}
+   36\geq \sum_{i=0}^{6}\left\lceil\frac{17}{2^i}\right\rceil
+      =17+9+5+3+2+1+1=38 ,
+\end{equation*}
+a contradiction. Any larger set would contain such a $Y$. This proves the bound $35$, or at least $92$ non-$\alpha$-points, without using the quotient test.
+
+For completeness, let $c$ be a word of minimum nonzero weight $\delta$ in a binary linear code of dimension $k$. Write the code as $C=\Span{c}\oplus W$. For $a\in W\setminus\{0\}$, let $a'$ be the word obtained by deleting the coordinates in the support of $c$. Then
+\begin{equation*}
+  2\delta\leq\wt(a)+\wt(a+c)=\delta+2\wt(a').
+\end{equation*}
+Thus restriction is injective on the complement and leaves minimum weight at least $\lceil\delta/2\rceil$. Iteration proves the length bound just used.

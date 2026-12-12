@@ -1,0 +1,71 @@
+\section{给关联加权}\label{sec:weight}
+
+本节仍设 $X\subseteq\A$ 张成 $V$，记 $N=|X|$。在上节的计数中，含七个所选点和含十一个所选点的好线贡献相同。现在改数线上原设计中的所选点，把中心本身也算进去。对张成的截面，还可以放宽计入关联的条件。
+
+\begin{definition}\label{def:weight}
+对 $p\in X\cap H$，当 $F=F_H(p)$ 为富线且下列条件至少一个成立时，计入 $(p,H)$。
+\begin{enumerate}
+  \item $A_H=X\cap H$ 张成 $H$。
+  \item $F$ 为好线。
+\end{enumerate}
+每个计入的关联赋权 $w(F)=|X\cap F|$。记 $H$ 中计入的中心集为 $S_H$，记所有计入 $p$ 的超平面给 $p$ 的权之和为 $c(p)$。
+\end{definition}
+
+\begin{lemma}\label{lem:upper}
+对任意超平面 $H$，
+\begin{equation}\label{eq:local-weight}
+  \sum_{p\in S_H}|X\cap F_H(p)|\leq 2m_H+8.
+\end{equation}
+因而 $\sum_{p\in X}c(p)\leq126N+1016$。
+\end{lemma}
+\begin{proof}
+若 $A_H$ 不张成 $H$，则由\Lem{lem:centers}，至多计入一个中心。只要 $|S_H|\leq2$，左端就至多为 $2m_H$。否则 $A_H$ 张成 $H$，由\Lem{lem:centers}的证明得到非退化交替型 $b$。计入的中心全在由全各向同性焦点张成的全各向同性空间 $J$ 中。由于它们组成帽集，三个不同的中心必线性无关。因此 $\dim J=\dim J^\perp=3$。
+
+把左端改按 $q\in A_H$ 计数。中心 $p$ 计入 $q$ 当且仅当 $b(p,q)=0$。若 $q\notin J^\perp$，则 $J\cap q^\perp$ 为二维，至多含 $S_H$ 中的两个点。若 $q\in J^\perp$，则至多有四个中心计入它，且这样的 $q$ 本身至多有四个。故左端至多为 $2m_H+(4-2)\cdot4$。对 $H$ 求和，再用 $\sum_H m_H=63N$ 即得结论。
+\end{proof}
+
+\begin{lemma}\label{lem:credit}
+若 $N=28$，则每个 $p\in X$ 都满足 $c(p)\geq165$。
+\end{lemma}
+\begin{proof}
+固定 $p$。共有 $27$ 个标记，故 $s=15-2k$ 且 $0\leq k\leq7$。每条好线的权都会计入三次。若 $F$ 为好线，置 $U_F=w(F)$，否则置 $U_F=0$。先在 $k>0$ 时证明 $\sum_F U_F\geq55$。
+
+\emph{有一至六个空点。}沿用 \eqref{eq:mass} 中的 $i,j,h$，逐线有
+\begin{equation}\label{eq:line}
+  60\leq 6U_F+30i+5j(j-1).
+\end{equation}
+$i\geq2$ 时显然。若一条线不是好线，则 $i=0,1$ 时分别有 $j\geq4,3$。在好线上代入 $U_F=11-2i-j$，右端变成 $66+18i+j(5j-11)$，对每个非负整数 $j$ 都至少为 $60$。应用 \eqref{eq:moments} 对 \eqref{eq:line} 求和，得到
+\begin{equation*}
+  6\sum_F U_F
+    \geq1260-150k-5(15-2k)(14-2k)
+    =330+20(k-1)(6-k)\geq330 .
+\end{equation*}
+
+\emph{有七个空点。}此时 $s=1$。所有富线都是好线。由 \eqref{eq:seven} 及其证明，好线数 $g$ 至少为六。记至少含三个、至少含四个空点的直线数分别为 $a,b$。同一覆盖论证给出 $7\leq3a+2b$，故 $a+b\geq3$。逐线有
+\begin{equation*}
+  U_F+j+2i\geq7\mathbf{1}_{i\leq1}+4
+         +2\mathbf{1}_{i\geq3}+2\mathbf{1}_{i\geq4}.
+\end{equation*}
+若 $i\leq1$，两边都等于 $11$。其余情形只看左端的 $2i$ 就足够。由 $\sum_F j=5$ 和 $\sum_F i=35$，得到 $\sum_F U_F\geq7g+9+2(a+b)\geq57$。
+
+\emph{没有空点。}此时每条线都是富线，权至少为六。我们数过 $p$ 且 $A_H$ 张成 $H$ 的超平面。若 $A_H$ 不张成 $H$，可取五维空间 $F\leq H$ 包含 $A_H$。过 $F$ 的另两个超平面都包含 $A_H$，而 $H$ 外每个点恰属于其中一个。因此这两个超平面与 $X$ 的交数之和是 $28+m_H$。由 \eqref{eq:19}，$m_H\leq10$。
+
+设过 $p$ 的 $63$ 个超平面中有 $t$ 个满足张成条件。先计 $p$，再计其余 $27$ 个点，得到
+\begin{equation*}
+  900=63+27\cdot31=\sum_{H\ni p}m_H\leq 10(63-t)+19t.
+\end{equation*}
+这里每个异于 $p$ 的点与 $p$ 确定一条直线，共有 $31$ 个超平面经过这条直线。于是 $t\geq30$，故 $c(p)\geq180$。而当 $k>0$ 时，我们已得到 $c(p)\geq3\cdot55=165$。
+\end{proof}
+
+\begin{theorem}\label{thm:27}
+二元 $q$-Fano 平面至多有 $27$ 个 $\alpha$ 点，至少有 $100$ 个非 $\alpha$ 点。
+\end{theorem}
+\begin{proof}
+若至少有 $28$ 个 $\alpha$ 点，则由 \eqref{eq:alpha-focus} 和\appref{app:span}，任取其中 $28$ 个就能张成 $V$。对该点集应用\Lem{lem:credit}和\Lem{lem:upper}，得到
+\begin{equation}\label{eq:4620}
+  4620=28\cdot165
+    \leq\sum_{p\in X} c(p)
+    \leq 2\cdot63\cdot28+8\cdot127=4544 .
+\end{equation}
+矛盾。非 $\alpha$ 点数由 $V$ 的全部 $127$ 个非零向量中取补集得到。
+\end{proof}

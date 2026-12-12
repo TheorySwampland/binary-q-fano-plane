@@ -1,0 +1,71 @@
+\section{Weighting the flags}\label{sec:weight}
+
+We continue to assume that $X\subseteq\A$ spans $V$ and write $N=|X|$. The previous count treats a line with seven chosen points and one with eleven alike. We now count the points themselves, including the center. We also retain more flags when the section spans.
+
+\begin{definition}\label{def:weight}
+For $p\in X\cap H$, select $(p,H)$ if $F=F_H(p)$ is rich and at least one of the following holds.
+\begin{enumerate}
+  \item $A_H=X\cap H$ spans $H$.
+  \item $F$ is good.
+\end{enumerate}
+Give a selected flag weight $w(F)=|X\cap F|$. Write $S_H$ for the set of selected centers in $H$, and $c(p)$ for the sum of weights at $p$ over the hyperplanes that select it.
+\end{definition}
+
+\begin{lemma}\label{lem:upper}
+For every hyperplane $H$,
+\begin{equation}\label{eq:local-weight}
+  \sum_{p\in S_H}|X\cap F_H(p)|\leq 2m_H+8.
+\end{equation}
+Consequently $\sum_{p\in X}c(p)\leq126N+1016$.
+\end{lemma}
+\begin{proof}
+If $A_H$ does not span, \Lem{lem:centers} gives at most one selected center. Whenever $|S_H|\leq2$, the left side is at most $2m_H$. Otherwise $A_H$ spans and the proof of \Lem{lem:centers} supplies a nondegenerate form $b$. All selected centers lie in the totally isotropic span $J$ of the fully isotropic foci. Three distinct centers are independent by the cap property. Thus $\dim J=\dim J^\perp=3$.
+
+Count the left side by $q\in A_H$. A center $p$ counts $q$ exactly when $b(p,q)=0$. If $q\notin J^\perp$, then $J\cap q^\perp$ has dimension two and contains at most two points of the cap. If $q\in J^\perp$, at most four centers count it, and at most four choices of $q$ are exceptional in this way. This gives $2m_H+(4-2)\cdot4$. Sum over $H$ and use $\sum_H m_H=63N$.
+\end{proof}
+
+\begin{lemma}\label{lem:credit}
+If $N=28$, then $c(p)\geq165$ at every $p\in X$.
+\end{lemma}
+\begin{proof}
+Fix $p$. There are $27$ marks, so $s=15-2k$ and $0\leq k\leq7$. Each good line contributes its weight three times. Put $U_F=w(F)$ for a good line and $U_F=0$ otherwise. We first prove $\sum_F U_F\geq55$ when $k>0$.
+
+\emph{One to six empty points.} With $i,j,h$ as in \eqref{eq:mass}, each line satisfies
+\begin{equation}\label{eq:line}
+  60\leq 6U_F+30i+5j(j-1).
+\end{equation}
+For $i\geq2$ this is immediate. For $i=0,1$ on a line that is not good, $j\geq4,3$, respectively. On a good line substitute $U_F=11-2i-j$. The right side becomes $66+18i+j(5j-11)$, at least $60$ for every nonnegative integer $j$. Summing \eqref{eq:line} by \eqref{eq:moments} gives
+\begin{equation*}
+  6\sum_F U_F
+    \geq1260-150k-5(15-2k)(14-2k)
+    =330+20(k-1)(6-k)\geq330 .
+\end{equation*}
+
+\emph{Seven empty points.} Now $s=1$. All rich lines are good. As in \eqref{eq:seven}, their number $g$ is at least six. Write $a$ and $b$ for the numbers of lines with at least three and at least four empty points. The covering argument there gives $7\leq3a+2b$, so $a+b\geq3$. On each line
+\begin{equation*}
+  U_F+j+2i\geq7\mathbf{1}_{i\leq1}+4
+         +2\mathbf{1}_{i\geq3}+2\mathbf{1}_{i\geq4}.
+\end{equation*}
+For $i\leq1$ both sides are $11$. Otherwise the term $2i$ suffices. Since $\sum_F j=5$ and $\sum_F i=35$, we get $\sum_F U_F\geq7g+9+2(a+b)\geq57$.
+
+\emph{No empty points.} In this case every line is rich and weighs at least six. We count hyperplanes through $p$ for which $A_H$ spans. If $A_H$ fails to span, put it in a five-space $F\leq H$. The other two hyperplanes through $F$ contain every point outside $H$ exactly once between them and each contains $A_H$. Thus their intersection sizes with $X$ sum to $28+m_H$. By \eqref{eq:19}, $m_H\leq10$.
+
+If $t$ of the $63$ hyperplanes through $p$ have spanning intersection, counting $p$ and then the other $27$ points gives
+\begin{equation*}
+  900=63+27\cdot31=\sum_{H\ni p}m_H\leq 10(63-t)+19t.
+\end{equation*}
+Here a second point fixes a line with $p$ and hence lies with $p$ in $31$ hyperplanes. It follows that $t\geq30$, so $c(p)\geq180$. For $k>0$ we already have $c(p)\geq3\cdot55=165$.
+\end{proof}
+
+\begin{theorem}\label{thm:27}
+Every binary $q$-Fano plane has at most $27$ $\alpha$-points and at least $100$ non-$\alpha$-points.
+\end{theorem}
+\begin{proof}
+If there were at least $28$ $\alpha$-points, any $28$ of them would span $V$ by \eqref{eq:alpha-focus} and \appref{app:span}. Applying \Lem{lem:credit} and \Lem{lem:upper} to this set gives
+\begin{equation}\label{eq:4620}
+  4620=28\cdot165
+    \leq\sum_{p\in X} c(p)
+    \leq 2\cdot63\cdot28+8\cdot127=4544 .
+\end{equation}
+This is impossible. The complement is taken among the $127$ nonzero vectors of $V$.
+\end{proof}

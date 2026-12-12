@@ -1,0 +1,97 @@
+\section{对一个块取商}\label{sec:projection}
+
+下面使用完整设计。任取张成 $V$ 的集合 $X\subseteq\A$，无需假定 $X$ 极大。当 $|X|\geq26$ 时，式 \eqref{eq:alpha-focus} 与\appref{app:span}的短证已能保证张成性。否则所有这些点都落在某个超平面内，而其中至多有 $25$ 个焦点。Lean 证明调用了更强的一般截面界 $|T_H|\leq21$ \cite{omega}。
+
+固定块 $B$，记 $Q=V/B$，投影为 $\pi:V\to Q$。本节中 $\qplane$ 的平面指向量维数为三的子空间。两个线分划称为\emph{不交}，是指它们没有公共直线。每个分划本身都覆盖所有点。
+
+\begin{lemma}\label{lem:rays}
+对每个 $p\in X\cap B$，集合
+\begin{equation*}
+  \SsP_p=\{F/B:B\leq F,\ F\text{ 是以 }p\text{ 为焦点的 }\beta\text{ 空间}\}
+\end{equation*}
+是 $Q$ 的一个线分划。若 $x\notin B$，其中经过 $\pi(x)$ 的直线为
+\begin{equation}\label{eq:ray}
+  L_p(\pi(x))=(B+B_{px})/B.
+\end{equation}
+不同的 $p\in X\cap B$ 所对应的线分划两两不交。
+\end{lemma}
+\begin{proof}
+由\Lem{lem:focal}，式 \eqref{eq:ray} 右端属于 $\SsP_p$。任一候选直线的原像是含 $x$ 和 $B$ 的 $\beta$ 空间 $F$。过 $p$ 的五个内部块覆盖 $F$，所以 $B_{px}\leq F$，进而 $F=B+B_{px}$。这证明了每个非零商点所在直线的存在性和唯一性。若两个分划有公共直线，其原像就有两个不同的焦点。
+\end{proof}
+
+下一步的关键在于使用\emph{块外点} $x$ 处的几何线分划。
+
+\begin{lemma}\label{lem:test}
+若 $p,q,r\in X\cap B$ 两两不同，$x\in X\setminus B$，则
+\begin{equation}\label{eq:coplanar}
+  L_p(\pi(x)),\,L_q(\pi(x)),\,L_r(\pi(x))\text{ 共面}
+  \Iff p+q=r.
+\end{equation}
+\end{lemma}
+\begin{proof}
+设 $P=B_{xp}$，$P'=B_{xq}$，$R=B_{xr}$。前两个块不同，否则它们同时含 $p,q$，只能等于 $B$。由\Lem{lem:focal}，$F=P+P'$ 是以 $x$ 为焦点的 $\beta$ 空间。它与 $B$ 的交恰为 $\Span{p,q}$。若交更大，则 $B\leq F$，这会迫使 $x\in B$。
+
+若 $r=p+q$，则 $r\in F$，故 $R\leq F$。三条商直线都在三维空间 $(B+F)/B$ 内。反过来，若三线共面，该平面的原像是含 $B,P,P',R$ 的超平面。其中过 $x$ 的五个内部块恰为 $F$ 的内部块，故 $R\leq F$，从而 $r\in F\cap B$。这条交线上除 $p,q$ 外的第三点正是 $p+q$。
+\end{proof}
+
+\subsection{四维空间中的有限检验}\label{sec:finite}
+
+\begin{lemma}\label{lem:pg}
+设 $Q$ 是二元四维空间，所论的线分划两两没有公共直线。
+\begin{enumerate}
+  \item 给定三个分划，在每个点取各分划中过该点的直线。使三线共面的点的集合不能张成 $Q$。
+  \item 给定四个分划，同样取过各点的四条直线。使四线中任意三条都不共面的点的集合也不能张成 $Q$。
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+若所论点集张成 $Q$，从中选一组基，用四位二进制数 $1,2,4,8$ 标记基向量。标号相加就是按位异或，记为 $\oplus$。由于将枚举在这组坐标下的所有分划，两项检验都可用同一组基。
+
+对基点 $u$，过 $u$ 的一条直线的方向是它另外两点在 $Q/\Span{u}$ 中共有的非零像。不同直线的方向不同。三条直线共面时，三个方向之和为零。若四条直线中任意三条都不共面，则前三个方向构成三维商空间 $Q/\Span{u}$ 的一组基。第四个方向不能是其中一个或两个之和，故为三个方向之和。此时四个方向的和也是零。
+
+把分划 $S$ 在四个基点处的方向依次记为 $\sigma(S)$。每个陪集都用标号中对应于 $u$ 的那一位为零的代表元表示。对每个单独的分划，以及每对无公共直线的分划，分别记录
+\begin{equation*}
+  (\sigma(S),S)
+  \qquad\text{或}\qquad
+  (\sigma(S)+\sigma(T),S\cup T).
+\end{equation*}
+我们要检验的是，任意两条记录只要第一项相同，第二项就有公共直线。下面给出完整的有限检验。递归过程返回直线集的列表，初始情形是空分划。
+
+\begin{center}
+\begin{minipage}{0.93\linewidth}
+\small
+\begin{tabbing}
+\hspace{1.3em}\=\hspace{1.3em}\=\hspace{1.3em}\=\kill
+$\operatorname{Spreads}(U)$\quad 输入为尚未覆盖的非零标号集 $U$。\\
+\>若 $U=\varnothing$，返回 $\{\varnothing\}$。否则令 $a=\min U$，新建空列表。\\
+\>对每个 $b\in U\setminus\{a\}$，令 $c=a\oplus b$。若 $b<c$ 且 $c\in U$，\\
+\>\>对每个 $R\in\operatorname{Spreads}(U\setminus\{a,b,c\})$，在列表中加入 $R\cup\{\{a,b,c\}\}$。\\
+\>返回列表。\\[2pt]
+由 $\operatorname{Spreads}(\{1,\ldots,15\})$ 生成上述记录，按第一项分组。\\
+对每组内的每对记录，检验第二项的交是否非空。
+\end{tabbing}
+\end{minipage}
+\end{center}
+
+每个分划都唯一指定过最小未覆盖点的直线，而 $b<c$ 唯一指定余下两点的次序。归纳可知，每个分划恰好出现一次。共得到 $56$ 个分划和 $840$ 对不交分划（不计次序）。大小为 $1,2,3$ 的组分别有 $566,156,6$ 个，没有更大的组。共比较 $156+3\cdot6=174$ 次，每次都找到公共直线。
+
+在情形 (i) 中，方向和为零使一对分划的记录与余下一个分划的记录有相同的第一项。在情形 (ii) 中，把四个分划分成两对即可。两种情形得到的公共直线都与两两不交矛盾。
+\end{proof}
+
+\begin{remark}
+Lean 内核用有序对检验公共直线，并证明表中覆盖了每个分划。为方便复算，上述计数使用无序对。独立核查程序还直接计算直线张成空间的维数来判定共面性，得到 $4\,200$ 组三分划和 $7\,560$ 组四分划。两项检验中，满足条件的点集都只有两点，或恰为一个平面的七个点。
+\end{remark}
+
+\subsection{所选点集的两个限制}
+
+\begin{theorem}\label{thm:cap}
+若 $X\subseteq\A$ 张成 $V$，则 $X$ 是一个帽集，即其中无三点共线。此外，每个块 $B\in\D$ 都满足 $|X\cap B|\leq3$。
+\end{theorem}
+\begin{proof}
+若 $p,q,p+q$ 都在 $X$ 中，取 $B=B_{pq}$。由于 $X$ 张成 $V$，$\pi(X)$ 中的非零向量张成 $Q$。由 \eqref{eq:coplanar}，在所有这些商点处，相应三个分划给出的三条直线都共面，与\Lem{lem:pg}(i) 矛盾。现在，若一个块中有四个所选点，则其中任意三点都不共线。对四种三点组分别应用 \eqref{eq:coplanar}，即与\Lem{lem:pg}(ii) 矛盾。
+\end{proof}
+
+对二元帽集 $Y$ 及任意 $y\in Y$，集合 $Y$ 与 $y+Y$ 不相交。因此在 $r$ 维空间中，帽集至多有 $2^{r-1}$ 个点，其中 $r\geq1$。特别地，设 $X$ 张成 $V$。若 $A_H=X\cap H$ 不张成 $H$，则 $|A_H|\leq16$。若 $A_H$ 张成 $H$，则 $T_H$ 也张成 $H$，可用\Lem{lem:19}。综上，
+\begin{equation}\label{eq:19}
+  m_H:=|X\cap H|\leq19\qquad
+  \text{对张成 $V$ 的 $X$ 及每个 $H$ 成立。}
+\end{equation}
