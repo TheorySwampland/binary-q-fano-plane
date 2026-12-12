@@ -1,0 +1,66 @@
+\section{选出 27 点时的计数}\label{sec:charge}
+
+仍设 $N=27$。每个 $p\in X$ 的辅助平面上共有 $26$ 个标记，故 $s=16-2k$，$d=5+k$，$0\leq k\leq8$。计入中心 $p$ 后，每条富线都含至少五个所选点。由 \eqref{eq:pencil}，即使它不是好线，也至少有一个超平面计入其权。每条好线则计入三次。令
+\begin{equation}\label{eq:charge}
+  b_F=
+  \begin{cases}
+    3w(F)&i\leq1,\ h\geq2,\\
+    w(F)&i\leq1,\ h\leq1,\\
+    0&i\geq2,
+  \end{cases}
+  \qquad w(F)=1+j+2h,\qquad T=\sum_F b_F\leq c(p).
+\end{equation}
+
+\begin{lemma}\label{lem:26marks}
+对每个 $p$，均有 $T\geq165$。
+\end{lemma}
+\begin{proof}
+下面列出所用的逐线不等式。它们只用到 $i,j,h\geq0$、$i+j+h=5$ 和 \eqref{eq:charge}。核对时，依次取 $i=0,\ldots,5$，$j=0,\ldots,5-i$，再令 $h=5-i-j$，总共只有 $21$ 个三元组。最后一个逐线不等式只在 $j\leq2$ 时使用。记 $[P]$ 为命题 $P$ 的指示数，成立时取一，否则取零。
+
+\emph{至多五个空点。}对所有直线求和，所用的逐线不等式为
+\begin{equation*}
+  198\leq6b_F+66i+18j+33i(i-1)+7j(j-1).
+\end{equation*}
+由 \eqref{eq:moments} 得
+\begin{align*}
+  6T&\geq21\cdot198-330k-90s-33k(k-1)-7s(s-1)\\
+    &=1038+317k-61k^2\geq1038 .
+\end{align*}
+故 $T\geq173$。
+
+\emph{六个空点。}此时 $s=4$，$d=11$。用
+\begin{equation*}
+  94+5i(i-1)+10ij
+  \leq 2b_F+52i+20j+6h[w(F)\geq10].
+\end{equation*}
+由一个空点和一个单点组成的点对有 $ks=24$ 对，每对恰在一条直线上。又由\Lem{lem:heavy}，每个双点至多在一条权至少为十的直线上，故 $\sum_F h[w(F)\geq10]\leq11$。从而
+\begin{equation*}
+  2T\geq94\cdot21+5\cdot30+10\cdot24-52\cdot30-20\cdot20-6\cdot11=338 .
+\end{equation*}
+
+\emph{七个空点。}此时只有两个单点。用
+\begin{equation*}
+  24+12[i\geq3]+12[i\geq4]+36[i\leq1]
+  \leq 2b_F+12i+3j(j-1).
+\end{equation*}
+记至少含三个、至少含四个空点的直线数分别为 $a,b$，富线数为 $g$。如\Lem{lem:six}中七个空点的情形，有 $a+b\geq3$ 且 $g\geq6$。求和得 $2T\geq78+12(a+b)+36g\geq330$。
+
+\emph{八个空点。}此时没有单点。设恰含 $i$ 个空点的直线数为 $a_i$，令 $Z=a_0$，$g=a_0+a_1$。若有两条权为十一的直线，它们就会交于一个双点，故 $Z\leq1$。又因两条全由空点组成的直线需要九个空点，故 $a_5\leq1$。由 \eqref{eq:moments} 中的两个矩得
+\begin{equation*}
+  Z=9-a_3-3a_4-6a_5,\qquad
+  g=-7+2a_3+5a_4+9a_5=11-2Z-a_4-3a_5.
+\end{equation*}
+于是 $a_4+2a_5\leq\lfloor(9-Z)/3\rfloor$。当 $Z=0$ 时 $g\geq7$，当 $Z=1$ 时 $g\geq6$。两种情形均有 $T=27g+6Z\geq168$。
+\end{proof}
+
+\begin{theorem}\label{thm:26}
+二元 $q$-Fano 平面至多有 $26$ 个 $\alpha$ 点，至少有 $101$ 个非 $\alpha$ 点。
+\end{theorem}
+\begin{proof}
+反设能选出 $27$ 个 $\alpha$ 点。由 \eqref{eq:alpha-focus} 和\appref{app:span}，它们张成 $V$。结合\Lem{lem:26marks}、式 \eqref{eq:charge} 和\Lem{lem:upper} 得
+\begin{equation}\label{eq:4455}
+   4455=27\cdot165\leq \sum_{p\in X}c(p)
+      \leq 2\cdot27\cdot63+8\cdot127=4418 ,
+\end{equation}
+矛盾。取补集即得非 $\alpha$ 点数的下界。
+\end{proof}

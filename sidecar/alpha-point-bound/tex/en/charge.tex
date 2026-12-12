@@ -1,0 +1,66 @@
+\section{The count with 27 chosen points}\label{sec:charge}
+
+Keep $N=27$. For each $p\in X$, its auxiliary plane carries $26$ marks, so $s=16-2k$, $d=5+k$ and $0\leq k\leq8$. A rich line has at least five chosen points including $p$. By \eqref{eq:pencil} it contributes its weight at least once, even if it is not good. A good line contributes three times. Define
+\begin{equation}\label{eq:charge}
+  b_F=
+  \begin{cases}
+    3w(F)&i\leq1,\ h\geq2,\\
+    w(F)&i\leq1,\ h\leq1,\\
+    0&i\geq2,
+  \end{cases}
+  \qquad w(F)=1+j+2h,\qquad T=\sum_F b_F\leq c(p).
+\end{equation}
+
+\begin{lemma}\label{lem:26marks}
+For each $p$ we have $T\geq165$.
+\end{lemma}
+\begin{proof}
+We give the line inequalities explicitly. They use only $i,j,h\geq0$, $i+j+h=5$ and \eqref{eq:charge}. To check them, take $i=0,\ldots,5$ and $j=0,\ldots,5-i$, then set $h=5-i-j$. There are only $21$ triples. The last inequality below is used only for $j\leq2$. Write $[P]$ for $1$ if $P$ holds and $0$ otherwise.
+
+\emph{At most five empty points.} Sum
+\begin{equation*}
+  198\leq6b_F+66i+18j+33i(i-1)+7j(j-1)
+\end{equation*}
+over the lines. By \eqref{eq:moments},
+\begin{align*}
+  6T&\geq21\cdot198-330k-90s-33k(k-1)-7s(s-1)\\
+    &=1038+317k-61k^2\geq1038 .
+\end{align*}
+Thus $T\geq173$.
+
+\emph{Six empty points.} Here $s=4$ and $d=11$. Use
+\begin{equation*}
+  94+5i(i-1)+10ij
+  \leq 2b_F+52i+20j+6h[w(F)\geq10].
+\end{equation*}
+There are $ks=24$ empty-single pairs, each on one line. Moreover $\sum_F h[w(F)\geq10]\leq11$, since \Lem{lem:heavy} allows each double point on at most one such line. Hence
+\begin{equation*}
+  2T\geq94\cdot21+5\cdot30+10\cdot24-52\cdot30-20\cdot20-6\cdot11=338 .
+\end{equation*}
+
+\emph{Seven empty points.} There are only two single points. Use
+\begin{equation*}
+  24+12[i\geq3]+12[i\geq4]+36[i\leq1]
+  \leq 2b_F+12i+3j(j-1).
+\end{equation*}
+Let $a,b$ count the lines with at least three and at least four empty points, respectively, and let $g$ count the rich lines. As in the seven-point case of \Lem{lem:six}, $a+b\geq3$ and $g\geq6$. Summation gives $2T\geq78+12(a+b)+36g\geq330$.
+
+\emph{Eight empty points.} There are no single points. Write $a_i$ for the number of lines having $i$ empty points, and put $Z=a_0$, $g=a_0+a_1$. We have $Z\leq1$, since two lines of weight eleven would meet in a double point. Also $a_5\leq1$, since two such lines would require nine empty points. The two moments in \eqref{eq:moments} give
+\begin{equation*}
+  Z=9-a_3-3a_4-6a_5,\qquad
+  g=-7+2a_3+5a_4+9a_5=11-2Z-a_4-3a_5.
+\end{equation*}
+Now $a_4+2a_5\leq\lfloor(9-Z)/3\rfloor$. Hence $g\geq7$ if $Z=0$ and $g\geq6$ if $Z=1$. In either case $T=27g+6Z\geq168$.
+\end{proof}
+
+\begin{theorem}\label{thm:26}
+A binary $q$-Fano plane has at most $26$ $\alpha$-points and at least $101$ non-$\alpha$-points.
+\end{theorem}
+\begin{proof}
+If possible, choose $27$ $\alpha$-points. They span by \eqref{eq:alpha-focus} and \appref{app:span}. Combining \Lem{lem:26marks}, \eqref{eq:charge} and \Lem{lem:upper} gives
+\begin{equation}\label{eq:4455}
+   4455=27\cdot165\leq \sum_{p\in X}c(p)
+      \leq 2\cdot27\cdot63+8\cdot127=4418 ,
+\end{equation}
+a contradiction. Taking the complement gives the second assertion.
+\end{proof}

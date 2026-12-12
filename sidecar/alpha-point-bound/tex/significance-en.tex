@@ -13,7 +13,7 @@
 
 \noindent
 \keyphrase{A restriction on every possible design.}
-If a binary $q$-Fano plane exists, at most $27$ of its $127$ points can be $\alpha$-points. At least $100$ points must fail a particular geometric regularity test. The proof also rules out a spanning set of $\alpha$-points containing three collinear points or four points on one block. These are tests one can apply to a proposed configuration before trying to complete it.
+If a binary $q$-Fano plane exists, at most $26$ of its $127$ points can be $\alpha$-points. At least $101$ points must fail a particular geometric regularity test. The proof also rules out a spanning set of $\alpha$-points containing three collinear points or four points on one block. These are tests one can apply to a proposed configuration before trying to complete it.
 
 \section*{What is being counted?}
 
@@ -36,12 +36,15 @@ Kurz \cite{kurz} & $42$ & At most $22$ foci per section\\
 Online manuscript \cite{report} & $39$ & At most $21$ foci per section\\
 Maximum intersection & $35$ & The spanning case of Kurz's bound\\
 Counting flags & $28$ & Spreads in a common block quotient\\
-Weighted count & $\mathbf{27}$ & Incidences within each selected flag\\
+Weighted count & $27$ & Points on each selected flag\\
+Repeated projections & $\mathbf{26}$ & Pairs of lines sharing a double point\\
 \bottomrule
 \end{tabularx}
 \end{center}
 
 The online manuscript is unreviewed. Its $21$-focus statement has a separate formal proof \cite{omega}. The intermediate $35$ is a short consequence of known mathematics. If there were $36$ chosen points, their largest hyperplane intersection would span its hyperplane, so it would have size at most $19$. Their evaluation code would have dimension seven and minimum distance at least $17$, forcing length at least $38$ by the Griesmer bound.
+
+The Lean proof starts with the design predicate adapted from PaperLib \cite{paperlib}. It checks the geometric and counting steps. The following example is a separate comparison.
 
 \newpage
 \markboth{What the count detects}{}
@@ -57,19 +60,21 @@ There are seven choices of nonzero $x$ and four choices of $y$ for each. The lea
   =-\tfrac12\sum_x(-1)^{s\cdot x}\sum_y(-1)^{(x+t)\cdot y}
   =-4(-1)^{s\cdot t}.
 \end{equation*}
-Thus the intersection size is $(28\pm4)/2$, either $12$ or $16$. This example has no blocks attached. It shows exactly what the stronger theorem adds. Even imposing a cap condition and a hypothetical uniform $16$-point intersection limit would still allow $28$ points.
+Thus the intersection size is $(28\pm4)/2$, either $12$ or $16$. This example has no blocks attached. It meets the cap condition and even a hypothetical intersection limit of $16$ without ruling out $28$ points.
 
 \section*{What the design forces}
 
-Assume that $28$ $\alpha$-points have been chosen. They must span, by the section bound. At any block, the chosen points on it give disjoint line spreads in the quotient by that block. Looking back from a chosen point off the block relates coplanarity in the quotient to collinearity on the block. A finite test on only $56$ spreads gives the cap and three-per-block restrictions.
+Assume that $27$ $\alpha$-points have been chosen. They must span, by the section bound. At any block, the chosen points on it give disjoint line spreads in the quotient by that block. Looking back from a chosen point off the block relates coplanarity in the quotient to collinearity on the block. A finite test on only $56$ spreads gives the cap and three-per-block restrictions.
 
 At each chosen point the $21$ incident blocks form the points of an auxiliary plane. Mark a block by the number of other chosen points it contains, at most two. For a hyperplane through the center, consider its five incident blocks. Count a flag when at least four bear marks and either the chosen points in the section span it or at least two blocks bear two marks. Its weight is one plus the sum of the marks.
 
-Counting by center gives at least $165$ per center. Counting by hyperplane gives at most $2m+8$ for a section containing $m$ chosen points, using orthogonality of its heavily occupied centers. Since each point lies in $63$ hyperplanes, the same total must satisfy
+For a block containing three chosen points, its quotient has at most one nonzero point with three or more chosen lifts. Hence two different lines in the auxiliary plane that each account for at least ten chosen points cannot meet in a doubly marked block. This gives a lower bound of $165$ per center. Orthogonality bounds the contribution of a hyperplane containing $m$ chosen points by $2m+8$. Each point lies in $63$ hyperplanes, so
 \begin{equation*}
-  4620=28\cdot165\ \leq\ \text{total weight}\ \leq\ 2\cdot28\cdot63+8\cdot127=4544 .
+  4455=27\cdot165\ \leq\ \text{total weight}\ \leq\ 2\cdot27\cdot63+8\cdot127=4418 .
 \end{equation*}
-This excludes $28$. It neither establishes attainability of $27$ nor decides existence. The Lean proof starts with the design predicate adapted from PaperLib \cite{paperlib} and checks the geometric and counting steps. The numerical example above is a separate comparison.
+This rules out $27$ without deciding whether $26$ is attainable or any design exists.
 
+\begingroup\linespread{1.015}\selectfont
 \input{reference}
+\endgroup
 \end{document}
