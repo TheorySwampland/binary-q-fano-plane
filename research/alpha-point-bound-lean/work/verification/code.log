@@ -1,0 +1,45 @@
+@Code.residual : ∀ {ι : Type u_1} {A : Type u_2} [inst : AddCommGroup A] [inst_1 : Module Kurz42.Binary A]
+  [FiniteDimensional Kurz42.Binary A] {X : Finset ι} {f : ι → Module.Dual Kurz42.Binary A} {k d : ℕ},
+  Module.finrank Kurz42.Binary A = k + 1 →
+    Code.MinWeight X f d →
+      ∀ {c : A},
+        c ≠ 0 →
+          ∃ S Y g,
+            Kurz42.dim S = k ∧ Y.card + Code.weight X f c = X.card ∧ Code.MinWeight Y g (d - Code.weight X f c / 2)
+'BinaryFano.Code.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Code.sphere_one : ∀ {ι : Type u_1} {A : Type u_2} [inst : AddCommGroup A] [inst_1 : Module Kurz42.Binary A]
+  [FiniteDimensional Kurz42.Binary A] {X : Finset ι} {f : ι → Module.Dual Kurz42.Binary A},
+  Code.MinWeight X f 3 → 2 ^ Module.finrank Kurz42.Binary A * (X.card + 1) ≤ 2 ^ X.card
+'BinaryFano.Code.sphere_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Code.no_16_6_7 : ∀ {ι : Type u_1} {A : Type u_2} [inst : AddCommGroup A] [inst_1 : Module Kurz42.Binary A]
+  [FiniteDimensional Kurz42.Binary A] {X : Finset ι} {f : ι → Module.Dual Kurz42.Binary A},
+  Module.finrank Kurz42.Binary A = 6 → X.card ≤ 16 → Code.MinWeight X f 7 → False
+'BinaryFano.Code.no_16_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Code.parity_weight : ∀ {ι : Type u_1} {A : Type u_2} [inst : AddCommGroup A] [inst_1 : Module Kurz42.Binary A]
+  (X : Finset ι) (f : ι → Module.Dual Kurz42.Binary A) (a : A),
+  Code.weight (Finset.insertNone X) (Code.parity X f) a = Code.weight X f a + Code.weight X f a % 2
+'BinaryFano.Code.parity_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Code.weight_gap_34 : ∀ {ι : Type u_1} {A : Type u_2} [inst : AddCommGroup A] [inst_1 : Module Kurz42.Binary A]
+  [FiniteDimensional Kurz42.Binary A] {X : Finset ι} {f : ι → Module.Dual Kurz42.Binary A},
+  Module.finrank Kurz42.Binary A = 7 →
+    X.card = 34 → Code.MinWeight X f 16 → ∀ (c : A), Code.weight X f c ≤ 16 ∨ 32 ≤ Code.weight X f c
+'BinaryFano.Code.weight_gap_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Code.no_full_length_33_7_15 : ∀ {ι : Type u_1} {A : Type u_2} [inst : AddCommGroup A] [inst_1 : Module Kurz42.Binary A]
+  [FiniteDimensional Kurz42.Binary A] {X : Finset ι} {f : ι → Module.Dual Kurz42.Binary A},
+  Module.finrank Kurz42.Binary A = 7 → X.card = 33 → (∀ i ∈ X, f i ≠ 0) → Code.MinWeight X f 15 → False
+'BinaryFano.Code.no_full_length_33_7_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+@card_le_35 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [Fintype V],
+  Module.finrank Kurz42.Binary V = 7 →
+    ∀ (X : Finset V),
+      0 ∉ X → (∀ (H : Submodule Kurz42.Binary V), Kurz42.dim H = 6 → {x ∈ X | x ∈ H}.card ≤ 19) → X.card ≤ 35
+'BinaryFano.card_le_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+@card_le_32 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [Fintype V],
+  Module.finrank Kurz42.Binary V = 7 →
+    ∀ (X : Finset V),
+      0 ∉ X → (∀ (H : Submodule Kurz42.Binary V), Kurz42.dim H = 6 → {x ∈ X | x ∈ H}.card ≤ 18) → X.card ≤ 32
+'BinaryFano.card_le_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+@card_le_28 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [Fintype V],
+  Module.finrank Kurz42.Binary V = 7 →
+    ∀ (X : Finset V),
+      0 ∉ X → (∀ (H : Submodule Kurz42.Binary V), Kurz42.dim H = 6 → {x ∈ X | x ∈ H}.card ≤ 16) → X.card ≤ 28
+'BinaryFano.card_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]

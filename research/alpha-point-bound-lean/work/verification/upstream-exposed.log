@@ -1,0 +1,36 @@
+structure Kurz42.Section.{u_2} (V : Type u_2) [AddCommGroup V] [Module Binary V] [Fintype V] : Type u_2
+number of parameters: 4
+fields:
+  Kurz42.Section.blocks : Finset (Submodule Binary V)
+  Kurz42.Section.block_dim : ∀ B ∈ self.blocks, dim B = 3
+  Kurz42.Section.packing : ∀ B ∈ self.blocks, ∀ C ∈ self.blocks, B ≠ C → dim (B ⊓ C) ≤ 1
+  Kurz42.Section.regular : ∀ (x : V), x ≠ 0 → {x_1 ∈ self.blocks | x ∈ x_1}.card = 5
+constructor:
+  Kurz42.Section.mk.{u_2} {V : Type u_2} [AddCommGroup V] [Module Binary V] [Fintype V]
+    (blocks : Finset (Submodule Binary V)) (block_dim : ∀ B ∈ blocks, dim B = 3)
+    (packing : ∀ B ∈ blocks, ∀ C ∈ blocks, B ≠ C → dim (B ⊓ C) ≤ 1)
+    (regular : ∀ (x : V), x ≠ 0 → {x_1 ∈ blocks | x ∈ x_1}.card = 5) : Section V
+def Kurz42.Section.Focus.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] →
+    [inst_1 : Module Binary V] → [inst_2 : Fintype V] → Section V → Submodule Binary V → V → Prop :=
+fun {V} [AddCommGroup V] [Module Binary V] [Fintype V] K F r => dim F = 5 ∧ r ≠ 0 ∧ r ∈ F ∧ ∀ B ∈ K.inner F, r ∈ B
+def Kurz42.Section.foci.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] → [inst_1 : Module Binary V] → [inst_2 : Fintype V] → Section V → Finset V :=
+fun {V} [AddCommGroup V] [Module Binary V] [Fintype V] K => {r | ∃ F, K.Focus F r}
+def Kurz42.Section.Bound42.{u_2} : (V : Type u_2) → [inst : AddCommGroup V] → [Module Binary V] → [Fintype V] → Prop :=
+fun V [AddCommGroup V] [Module Binary V] [Fintype V] =>
+  Module.finrank Binary V = 6 → ∀ (K : Section V), 42 ≤ K.nonfocal.card
+@Section.card_foci_add_nonfocal : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Binary V]
+  [inst_2 : Fintype V] (K : Section V), Module.finrank Binary V = 6 → K.foci.card + K.nonfocal.card = 63
+'Kurz42.Section.card_foci_add_nonfocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Section.nonfocal_ge_44_of_spanning : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Binary V]
+  [inst_2 : Fintype V] (K : Section V),
+  Module.finrank Binary V = 6 → Submodule.span Binary ↑K.foci = ⊤ → 44 ≤ K.nonfocal.card
+'Kurz42.Section.nonfocal_ge_44_of_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Section.abstract_section_bound42 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Binary V]
+  [inst_2 : Fintype V], Section.Bound42 V
+'Kurz42.Section.abstract_section_bound42' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Section.card_inner_outer : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Binary V] [inst_2 : Fintype V]
+  (K : Section V),
+  Module.finrank Binary V = 6 → ∀ {F : Submodule Binary V}, dim F = 5 → (K.inner F).card = 5 ∧ (K.outer F).card = 40
+'Kurz42.Section.card_inner_outer' depends on axioms: [propext, Classical.choice, Quot.sound]

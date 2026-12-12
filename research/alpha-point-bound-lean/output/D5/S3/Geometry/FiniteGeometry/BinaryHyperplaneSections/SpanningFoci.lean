@@ -1,3 +1,5 @@
+/- Local change (2026-12-12): expose seven declarations for the marked-star bound.
+   The original statements and proofs are unchanged. See ORIGIN.md. -/
 /- GID: D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci
    generality: G
    mirror-B: D5/B/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci
@@ -146,7 +148,7 @@ namespace Kurz42.Section
 variable {V : Type*} [AddCommGroup V] [Module Binary V] [Fintype V]
 variable (K : Section V) (hV : Module.finrank Binary V = 6)
 
-private def FocalPolarity (b : BilinForm Binary V) : Prop :=
+def FocalPolarity (b : BilinForm Binary V) : Prop :=
   ∀ {F r}, K.Focus F r → F = (b r).ker
 
 include hV in
@@ -185,7 +187,7 @@ private theorem exists_spanning_polarity
   ext x
   exact (hpol ⟨r, Submodule.mem_top⟩ F hr ⟨x, Submodule.mem_top⟩).symm
 
-private noncomputable def zeroFoci (b : BilinForm Binary V) : Finset V :=
+noncomputable def zeroFoci (b : BilinForm Binary V) : Finset V :=
   K.foci.filter (fun r => ∀ B ∈ K.blocks, r ∈ B → b.restrict B = 0)
 
 include hV in
@@ -239,7 +241,7 @@ private theorem zero_foci_orthogonal {b : BilinForm Binary V} (ha : b.IsAlt)
     (K.solid_traces_isotropic b (fun B hB => htzero B (K.mem_inner.mp hB).1 (hG.2.2.2 B hB))) hdis
 
 include hV in
-private theorem dim_span_zero_foci_le_three {b : BilinForm Binary V} (ha : b.IsAlt)
+theorem dim_span_zero_foci_le_three {b : BilinForm Binary V} (ha : b.IsAlt)
     (hnd : b.Nondegenerate) (hp : K.FocalPolarity b) :
     dim (Submodule.span Binary (K.zeroFoci b : Set V)) ≤ 3 := by
   let S := Submodule.span Binary (K.zeroFoci b : Set V)
@@ -272,14 +274,14 @@ namespace Kurz42.Section
 variable {V : Type*} [AddCommGroup V] [Module Binary V] [Fintype V]
 variable (K : Section V) (hV : Module.finrank Binary V = 6)
 
-private noncomputable def nonIsotropic (b : BilinForm Binary V) : Finset (Submodule Binary V) :=
+noncomputable def nonIsotropic (b : BilinForm Binary V) : Finset (Submodule Binary V) :=
   K.blocks.filter (fun B => b.restrict B ≠ 0)
 
-private noncomputable def nonIsotropicThrough (b : BilinForm Binary V) (r : V) :
+noncomputable def nonIsotropicThrough (b : BilinForm Binary V) (r : V) :
     Finset (Submodule Binary V) := (K.nonIsotropic b).filter (r ∈ ·)
 
 include hV in
-private theorem even_nonIsotropicThrough {b : BilinForm Binary V} (ha : b.IsAlt)
+theorem even_nonIsotropicThrough {b : BilinForm Binary V} (ha : b.IsAlt)
     (hnd : b.Nondegenerate) (hp : K.FocalPolarity b) {F : Submodule Binary V} {r : V}
     (hr : K.Focus F r) : Even (K.nonIsotropicThrough b r).card := by
   obtain ⟨t, ht⟩ : ∃ t, b r t ≠ 0 := by
@@ -396,7 +398,7 @@ private theorem sum_incidence_cards {A B : Type*} (a : Finset A) (b : Finset B)
   exact Finset.sum_comm
 
 include hV in
-private theorem card_foci_in_nonIsotropic_le_one {b : BilinForm Binary V} (ha : b.IsAlt)
+theorem card_foci_in_nonIsotropic_le_one {b : BilinForm Binary V} (ha : b.IsAlt)
     (hp : K.FocalPolarity b) {B : Submodule Binary V} (hB : B ∈ K.nonIsotropic b) :
     (K.foci.filter (· ∈ B)).card ≤ 1 := by
   obtain ⟨hBk, hBi⟩ := Finset.mem_filter.mp hB
