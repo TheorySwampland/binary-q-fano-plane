@@ -4,7 +4,7 @@
 
 The ten files under [D5](D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/) are from [the Omega Institute, trureturing](https://github.com/the-omega-institute/trureturing/tree/a227424c6c10539c2a6825b32f70aba37ff6f2c2/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections), commit `a227424c6c10539c2a6825b32f70aba37ff6f2c2`, under [Apache 2.0](LICENSE.trureturing). The original module paths and headers are retained. Version and arithmetic depend only on the ten modules and Mathlib. The original and current public section statements were checked locally.
 
-[SpanningFoci.lean](D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci.lean) has one visibility patch. Seven definitions or lemmas were made public to allow direct reuse in the local star argument. No statement or proof changed. The original is archived with the unit inputs, and can also be fetched from the [pinned raw URL](https://raw.githubusercontent.com/the-omega-institute/trureturing/a227424c6c10539c2a6825b32f70aba37ff6f2c2/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci.lean). The remaining files are byte-for-byte upstream sources.
+[SpanningFoci.lean](D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci.lean) has one visibility patch. Nine definitions or lemmas were made public to allow direct reuse in the local star argument. No statement or proof changed. The original is archived with the unit inputs, and can also be fetched from the [pinned raw URL](https://raw.githubusercontent.com/the-omega-institute/trureturing/a227424c6c10539c2a6825b32f70aba37ff6f2c2/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci.lean). The remaining files are byte-for-byte upstream sources.
 
 ## Subspace design and spread
 

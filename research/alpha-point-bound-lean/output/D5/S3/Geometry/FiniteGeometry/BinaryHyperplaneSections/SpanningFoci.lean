@@ -1,4 +1,4 @@
-/- Local change (2026-12-12): expose seven declarations for the marked-star bound.
+/- Local change (2026-12-12): expose nine declarations for the marked-star bound.
    The original statements and proofs are unchanged. See ORIGIN.md. -/
 /- GID: D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci
    generality: G
@@ -175,7 +175,7 @@ private theorem focal_form_top_nondegenerate_of_ge_seventeen (hlarge : 17 ≤ K.
   exact ⟨hleft, fun x hx => hleft x (fun y => ha.eq_iff.mpr (hx y))⟩
 
 include hV in
-private theorem exists_spanning_polarity
+theorem exists_spanning_polarity
     (hspan : Submodule.span Binary (K.foci : Set V) = ⊤)
     (hlarge : 17 ≤ K.foci.card) :
     ∃ b : BilinForm Binary V, b.IsAlt ∧ b.Nondegenerate ∧ K.FocalPolarity b := by
@@ -201,7 +201,7 @@ private theorem focal_block_le_ker {b : BilinForm Binary V} (hp : K.FocalPolarit
   exact (K.mem_inner.mp hh).2
 
 include hV in
-private theorem zero_foci_orthogonal {b : BilinForm Binary V} (ha : b.IsAlt)
+theorem zero_foci_orthogonal {b : BilinForm Binary V} (ha : b.IsAlt)
     (hnd : b.Nondegenerate) (hp : K.FocalPolarity b) :
     ∀ r ∈ K.zeroFoci b, ∀ t ∈ K.zeroFoci b, b r t = 0 := by
   intro r hr t ht

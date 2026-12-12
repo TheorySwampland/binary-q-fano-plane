@@ -1,0 +1,35 @@
+@Kurz42.Section.exists_spanning_polarity : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    Submodule.span Kurz42.Binary ↑K.foci = ⊤ → 17 ≤ K.foci.card → ∃ b, b.IsAlt ∧ b.Nondegenerate ∧ K.FocalPolarity b
+'Kurz42.Section.exists_spanning_polarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.zero_foci_orthogonal : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ {b : LinearMap.BilinForm Kurz42.Binary V},
+      b.IsAlt → b.Nondegenerate → K.FocalPolarity b → ∀ r ∈ K.zeroFoci b, ∀ t ∈ K.zeroFoci b, (b r) t = 0
+'Kurz42.Section.zero_foci_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.cap_foci_le_18 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V), Module.finrank Kurz42.Binary V = 6 → ∀ A ⊆ K.foci, Cap A → A.card ≤ 18
+'Kurz42.Section.cap_foci_le_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.cap_foci_le_16 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 → ∀ A ⊆ K.foci, Cap A → (∀ B ∈ K.blocks, {x ∈ A | x ∈ B}.card ≤ 3) → A.card ≤ 16
+'Kurz42.Section.cap_foci_le_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.cap_slice_le_18 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V} {H : Submodule Kurz42.Binary V},
+  Design D → X ⊆ alphas D → Cap X → Kurz42.dim H = 6 → {x ∈ X | x ∈ H}.card ≤ 18
+'BinaryFano.Design.cap_slice_le_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.spanning_slice_le_16 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V} {H : Submodule Kurz42.Binary V},
+  Design D → X ⊆ alphas D → Submodule.span Kurz42.Binary ↑X = ⊤ → Kurz42.dim H = 6 → {x ∈ X | x ∈ H}.card ≤ 16
+'BinaryFano.Design.spanning_slice_le_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+@alpha_le_39 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 39
+'BinaryFano.alpha_le_39' depends on axioms: [propext, Classical.choice, Quot.sound]
+@alpha_le_32_via_code : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 32
+'BinaryFano.alpha_le_32_via_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+@alpha_le_28_via_code : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 28
+'BinaryFano.alpha_le_28_via_code' depends on axioms: [propext, Classical.choice, Quot.sound]
