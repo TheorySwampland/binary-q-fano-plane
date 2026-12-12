@@ -42,3 +42,9 @@
 * [商空间平面分类](../output/AlphaPointBound/PG3HeavyBoundary.lean)编译并[独立导入核验](verification/boundary.log)通过。九条声明的传递公理均限于三项标准公理。三个模块共 660 行，包括 `decide +kernel` 的有限证明和从任意实际三组铺展到文件内枚举的转换。`PG3.boundary` 需要四维、三组两两无公共线的 spread 和一处非共面见证。
 * 另增 186 行 [ExtensionLayer](../output/AlphaPointBound/ExtensionLayer.lean)，已有两模块中抽出一般阈值形式，净增 47 行。三者均已逐模块编译。这一批共净增 893 行。对完整设计的更强推论尚待最终编译与独立导入。
 * 03:41 的 codex1 共享周余额为 56%。03:50 按 Owner 调度暂停大批次与整套重放，撤回本单元尚未启动的旧队列项，已运行项自然结束。随后只在 `ising.lock` 单队列下以 nice 12、单线程作必要交付验收。
+
+## 2026-12-12 04:12
+
+* [Bound22](../output/AlphaPointBound/Bound22.lean) 净增 739 行，完整编译无警告。[独立导入](verification/bound22.log)核对 23 项声明及传递公理，包括 `BinaryFano.Design.six_outside` 和 `BinaryFano.binary_q_fano_22`。只用三项标准公理。对完整设计得到 α 点至多 22 个、非 α 点至少 105 个。
+* [三组铺展和六点余集](PROJECTION25.md)给出几何路径。任取至少 22 个 α 点，若无三点块，就在一个张成的最大截面中违反四中心上限。若有三点块，则由商空间的平面分类与重复投影论证取得至多漏掉六点的截面。最后使用已验证的 16 点截面界。
+* 首轮增量验收在单队列中等待约 16 分钟，实际命令用时 59.63 秒，其中用户和系统 CPU 约 6.59 秒。发现中间引理仍需有限类型实例，已修复。04:10 至 04:12 的短验收包括正式编译和新进程审计。04:00 的 codex1 共享周余额为 43%，不作单项成本估计。
