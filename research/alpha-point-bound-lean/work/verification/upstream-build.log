@@ -1,0 +1,43 @@
+2026-12-12 02:21:23 UTC
+Lean Mathlib/Algebra/Field/ZMod
+2026-12-12 02:21:27 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/LineTrades
+2026-12-12 02:21:34 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SectionGeometry
+2026-12-12 02:21:38 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/ExteriorIncidence
+2026-12-12 02:21:40 UTC
+Lean Mathlib/LinearAlgebra/BilinearForm/Orthogonal
+2026-12-12 02:21:43 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FocalForms
+2026-12-12 02:21:47 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SymplecticSpreads
+2026-12-12 02:21:50 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FocalSpan
+2026-12-12 02:21:54 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci
+2026-12-12 02:22:05 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FlatTraces
+D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FlatTraces.lean:453:8: warning: automatically included section variable(s) unused in theorem `_private.D5.S3.Geometry.FiniteGeometry.BinaryHyperplaneSections.FlatTraces.0.Kurz42.spanPair_isotropic`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-12 02:22:10 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FlatShadows
+D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FlatShadows.lean:164:0: warning: automatically included section variable(s) unused in theorem `Kurz42.quotient_eq_iff`:
+  [Fintype V]
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FlatShadows.lean:185:8: warning: automatically included section variable(s) unused in theorem `_private.D5.S3.Geometry.FiniteGeometry.BinaryHyperplaneSections.FlatShadows.0.Kurz42.quotient_dim_map_line`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-12 02:22:14 UTC
+Lean D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/Bound42
