@@ -1,0 +1,34 @@
+\section{所选焦点的截面界}\label{sec:cap}
+
+每块至多含三个所选点这一限制有直接的数值后果。下面先在一个截面中陈述，此时要保留对所选点的两项假设。
+
+\begin{theorem}\label{thm:16}
+设 $A\subseteq T_H$ 是帽集。则 $|A|\leq18$。若还对 $H$ 的每个内部块 $B$ 都有 $|A\cap B|\leq3$，则 $|A|\leq16$。
+\end{theorem}
+\begin{proof}
+记 $a=|A|$。只需考虑 $a\geq17$ 的情形。由五维空间中的帽集大小上界，$A$ 必张成 $H$。\Lem{lem:form}所给交替型 $b$ 至少有 $17$ 个不同的非零行泛函，故秩为六。由\Lem{lem:full}，$A$ 中至多有四个全各向同性焦点。记 $\mathcal{R}$ 为含有 $A$ 中的点的非各向同性块的集合。由偶性，其余每个所选焦点至少在两个这样的块上。而每个这样的块只有一个焦点，故
+\begin{equation}\label{eq:roots}
+   |\mathcal{R}|\geq 2(a-4).
+\end{equation}
+
+先设 $a\geq19$。每个 $x\in\Pts{H}\setminus A$ 至多在 $\mathcal{R}$ 的四个块上。否则，由 \eqref{eq:shared} 和对称性，$x^\perp$ 中每个所选点都落在过 $x$ 的五个块中，至多有五个。每个块的限制型的根点是其中的所选焦点，异于 $x$。故泛函 $b(x,\cdot)$ 在每块上均非零，每块各有四点在 $x^\perp$ 外。所得二十个不同的点均不属于 $A$。这样，$x^\perp$ 外至多还有 $32-20=12$ 个所选点，给出 $a\leq17$。现在，$\mathcal{R}$ 的每个块各有六个点在 $A$ 外，故
+\begin{equation*}
+  12(a-4)\leq6|\mathcal{R}|\leq4(63-a),
+\end{equation*}
+推出 $a\leq18$。
+
+证明第二个断言时，使用额外的块条件。若非各向同性块共有 $n$ 个，则所选点与内部块之间的 $5a$ 个关联满足
+\begin{equation*}
+  5a\leq n+3(45-n)=135-2n,\qquad n\geq|\mathcal{R}|\geq2(a-4).
+\end{equation*}
+从而 $9a\leq151$，故 $a\leq16$。
+\end{proof}
+
+\begin{theorem}\label{thm:slices}
+若 $X\subseteq\A$ 张成 $V$，则对每个超平面 $H$ 都有 $|X\cap H|\leq16$。
+\end{theorem}
+\begin{proof}
+对 $A=X\cap H$ 应用\Thm{thm:16}。由 \eqref{eq:alpha-focus} 知 $A\subseteq T_H$，而\Thm{thm:cap}给出两项额外条件。这里无需假定 $X\cap H$ 张成 $H$。
+\end{proof}
+
+这个 $16$ 界针对所选点，不能据此断言任意截面的全部焦点至多有 $16$ 个。若 $|\A|>21$，就可以取 $X=\A$。\Thm{thm:16}的两个估计此时分别提供了\appref{app:code}中两条码论路线所需的几何前提。若 $|\A|\leq21$，相应的 $32$ 和 $28$ 两个上界已经成立。

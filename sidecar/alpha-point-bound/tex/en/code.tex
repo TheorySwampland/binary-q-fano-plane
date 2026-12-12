@@ -1,0 +1,35 @@
+\section{Two coding consequences}\label{app:code}
+
+We give the elementary exclusions behind the entries for dimension seven and lengths $29$ and $33$ in \cite{codes}. The table attributes the length-$33$ upper bound, via a parity extension, to van Tilborg \cite{tilborg}. These exclusions concern arbitrary binary point sets. The geometric hypotheses enter only when we apply them to a design.
+
+In the proof of the Griesmer bound in \appref{app:35}, the same identity applies when the chosen word $c$ has weight $w$ and the code has minimum distance at least $d$. On the complement of $\Span{c}$, deletion of its support leaves minimum weight at least $d-\lfloor w/2\rfloor$. Whenever this number is positive, the residual code has dimension one less than the original code. We will also use the inequality $2^k(n+1)\leq2^n$ for a binary code of dimension $k$, length $n$ and distance at least three. Indeed, balls of radius one around the codewords are disjoint.
+
+\begin{lemma}\label{lem:code}
+For $Y\subseteq\Pts{V}$, put $b=\max_H|Y\cap H|$. If $b\leq16$ then $|Y|\leq28$, and if $b\leq18$ then $|Y|\leq32$.
+\end{lemma}
+\begin{proof}
+We use $[n,k,d]$ here with $d$ a lower bound on the minimum distance. Shorter lengths at fixed $k,d$ can always be padded with zero columns.
+
+If $b\leq16$, choose $29$ points if possible. Evaluation gives a $[29,7,13]$ code. Deletion at a minimum word gives a $[16,6,7]$ code or a shorter one, and a second step gives $[9,5,4]$ or shorter. Puncturing one coordinate of the latter code would give $[8,5,3]$, impossible since $32\cdot9>2^8$.
+
+If $b\leq18$, choosing $33$ points would give a $[33,7,15]$ code with no zero columns. Append a parity coordinate to obtain a $[34,7,16]$ code. If it had a word of weight $17\leq w\leq31$, the residual bound would require
+\begin{equation*}
+  \sum_{i=0}^{5}\left\lceil
+     \frac{16-\lfloor w/2\rfloor}{2^i}
+  \right\rceil\leq34-w .
+\end{equation*}
+Substitution leaves only $w=17,18,20,24$. The first is odd and the extended code is even. The remaining three give $[16,6,7]$, $[14,6,6]$, $[10,6,4]$, respectively. The first has just been excluded. For the second, deletion at a minimum word gives $[8,5,3]$ or shorter. For the third, puncturing gives $[9,6,3]$, impossible since $64\cdot10>2^9$.
+
+Back in the original code each word has weight at most $16$ or at least $31$. At most one word can have weight at least $31$, since two different such words would sum to a nonzero word of weight at most four. The sum of weights of all $128$ words is thus at most $127\cdot16+33=2065$. Each of the original $33$ columns is nonzero and hence contributes $64$, giving $2112$, a contradiction.
+\end{proof}
+
+For the complete design, the case $|\A|\leq21$ needs no further argument. Otherwise $\A$ spans. By \Thm{thm:cap}, each $\A\cap H$ is a cap in $T_H$. The first part of \Thm{thm:16} supplies $b\leq18$ and hence $|\A|\leq32$. Using also the three-per-block restriction supplies $b\leq16$ and hence $|\A|\leq28$. Both applications now use just the design axioms. The second gives a different ending from the flag count in \Sec{sec:unweighted}.
+\begin{remark}
+The $16$-point intersection condition alone allows $28$ points, even for a cap. Take $Y=\{(1,x,y):x,y\in\vct^3,\ x\cdot y=1\}$. There are $7\cdot4$ points, and the first coordinate rules out collinear triples. If $(s,t)\ne(0,0)$, orthogonality of characters gives
+\begin{equation*}
+  \sum_{x\cdot y=1}(-1)^{s\cdot x+t\cdot y}
+  =-\tfrac12\sum_x(-1)^{s\cdot x}\sum_y(-1)^{(x+t)\cdot y}
+  =-4(-1)^{s\cdot t}.
+\end{equation*}
+Thus the intersection sizes are $0,12,16$, the empty intersection coming from the first coordinate. This is a point-set example with no design specified.
+\end{remark}

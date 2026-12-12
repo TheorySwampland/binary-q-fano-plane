@@ -50,7 +50,14 @@ def marks():
     require(27*165 > 2*27*63 + 8*127, 27)
     require(29*6*3 > 4*127, 29)
     require(28*165 > 2*28*63 + 8*127, 28)
-    require(sum((17 + (1 << i) - 1) >> i for i in range(7)) == 38, 36)
+    def length(k, d):
+        return sum((d + (1 << i) - 1) >> i for i in range(k))
+
+    require(length(7, 17) == 38 and length(7, 19) == 41, "Griesmer sums")
+    residual = [w for w in range(17, 32) if length(6, 16 - w//2) <= 34 - w]
+    require(residual == [17, 18, 20, 24], residual)
+    require(32*9 > 2**8 and 64*10 > 2**9 and 127*16 + 33 < 33*64, "packing and column sums")
+    print("Residual candidate weights", residual)
 
 
 def example():

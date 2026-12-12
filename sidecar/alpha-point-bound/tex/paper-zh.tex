@@ -47,16 +47,18 @@
 
 Heden 与 Sissokho \cite{heden} 证明了二元情形的每个超平面都含有非 $\alpha$ 点。Kiermaier \cite[定理 2]{kiermaier} 把这一结论推广到 $q$ 为素数或偶数的情形，并刻画了与 $\alpha$ 点相联系的 $\beta$ 空间。对 $q=2$，Kurz \cite[定理 6.10、推论 6.12]{kurz} 证明每个超平面至多有 $22$ 个局部焦点，全空间至多有 $42$ 个 $\alpha$ 点。当焦点张成该超平面时，至多有 $19$ 个焦点的加强界也来自他的工作。网络稿 \cite{report} 报告的一般截面界和全局界分别为 $21$ 和 $39$，公开评语指出其书面论证漏述了一个分支。本文采用经过独立 Lean 核验的 $21$ 个焦点界 \cite{omega}。
 
-只在交数最大的超平面上应用张成情形，再用 Griesmer 界，就能得到 $35$ 界（\appref{app:35}）。主证明还要利用点与块的相对位置。当一个块含有几个 $\alpha$ 点时，各点的派生分划在同一个四维商空间中相互制约（\Sec{sec:projection}）。固定一个所选点，过它的块组成一个四阶射影平面。分别在这些辅助平面和原空间的超平面中计数，可得 $28$ 界（\Sec{sec:flag}）。再数每个关联实际涉及的所选点，就能排除取等（\Sec{sec:weight}）。第二次使用共面性可以限制同一商点上所选原像的数目（\Sec{sec:fiber}），进而排除 $27$ 点（\Sec{sec:charge}），证明\Thm{thm:main}。这一论证无需假定每个截面至多有 $16$ 个焦点。
+只在交数最大的超平面上应用张成情形，再用 Griesmer 界，就能得到 $35$ 界（\appref{app:35}）。主证明还要利用点与块的相对位置。当一个块含有几个 $\alpha$ 点时，各点的派生分划在同一个四维商空间中相互制约（\Sec{sec:projection}）。由此对满足不同条件的焦点子集可分别得到 $18$ 和 $16$ 两个上界（\Sec{sec:cap}），进而应用两条码论论证（\appref{app:code}）。固定一个所选点，过它的块组成一个四阶射影平面。分别在这些辅助平面和原空间的超平面中计数，可得 $28$ 界（\Sec{sec:flag}）。再数每个关联实际涉及的所选点，就能排除取等（\Sec{sec:weight}）。第二次使用共面性可以限制同一商点上所选原像的数目（\Sec{sec:fiber}），进而排除 $27$ 点（\Sec{sec:charge}），证明\Thm{thm:main}。这一论证无需假定每个截面至多有 $16$ 个焦点。
 
 \input{zh/section}
 \input{zh/polarity}
 \input{zh/projection}
+\input{zh/cap}
 \input{zh/flag}
 \input{zh/weight}
 \input{zh/fiber}
 \input{zh/charge}
 \input{zh/verification}
 \input{zh/appendix}
+\input{zh/code}
 \input{reference}
 \end{document}

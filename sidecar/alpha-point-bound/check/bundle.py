@@ -51,7 +51,11 @@ def locked_proof():
         rel = PurePosixPath(name)
         if mode not in {"100644", "100755"} or kind != "blob":
             raise ValueError(f"Unexpected tree entry: {name}")
-        if name in root_files or (
+        support = {
+            "license/Cli", "license/Dependency", "license/Lean", "license/Mathlib",
+            "script/replay.py",
+        }
+        if name in root_files or name in support or (
             rel.suffix == ".lean" and
             (len(rel.parts) == 1 or rel.parts[0] in {"D5", "AlphaPointBound"})
         ):
@@ -104,6 +108,14 @@ def prepare():
         if threshold.encode("ascii") not in files[path]:
             raise ValueError(f"Theorem version mismatch in {path}")
     for name, data in files.items():
+        if name.endswith(".md"):
+            for href in re.findall(r"\]\(([^)\s]+)\)", data.decode("utf-8")):
+                link = href.partition("#")[0]
+                if not link or link.startswith("https://"):
+                    continue
+                target = str(PurePosixPath(name).parent / link)
+                if target not in files and not any(k.startswith(target + "/") for k in files):
+                    raise ValueError(f"Broken link in {name}: {href}")
         if name.endswith(".pdf"):
             continue
         txt = data.decode("utf-8")

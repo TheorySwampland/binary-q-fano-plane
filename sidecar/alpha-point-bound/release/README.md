@@ -41,6 +41,7 @@ The last command should print the expanded predicates and a theorem named `State
 lake env lean -j1 Audit27.lean
 lake env lean -j1 Audit28.lean
 lake env lean -j1 Audit35.lean
+lake env lean -j1 AuditSection.lean
 lake env lean -j1 AuditCode.lean
 lake env lean -j1 Upstream.lean
 cd ..

@@ -19,6 +19,8 @@ The paths in this table start at the root of the review bundle. The Lean package
 | [Extension](lean/AlphaPointBound/Extension.lean), [Compatibility](lean/AlphaPointBound/Compatibility.lean), [RayTransfer](lean/AlphaPointBound/RayTransfer.lean) | Spanning extensions and the second coplanarity test · 张成延伸与第二个共面见证 | `Design.spanning_over`, `Design.spanning_other`, `Design.equal_rows`, `Design.second_pair` |
 | [PG3HeavyGeometry](lean/AlphaPointBound/PG3HeavyGeometry.lean), [PG3Heavy](lean/AlphaPointBound/PG3Heavy.lean), [Fiber](lean/AlphaPointBound/Fiber.lean), [HeavyPair](lean/AlphaPointBound/HeavyPair.lean), [HeavyLine](lean/AlphaPointBound/HeavyLine.lean) | Uniqueness of a large quotient fiber · 大纤维的唯一性 | `PG3.Heavy.line_unique`, `PG3.heavy_unique`, `Cap.fiber_pair`, `Design.unique_large_fiber`, `Design.heavy_lines` |
 | [Plane26Line](lean/AlphaPointBound/Plane26Line.lean), [Plane26](lean/AlphaPointBound/Plane26.lean), [Bound26](lean/AlphaPointBound/Bound26.lean) | The 27-point contradiction · 排除 27 点 | `Plane.charge_small`, `Plane.charge_six`, `Plane.charge_seven`, `Plane.charge_eight`, `Plane.weight_26`, `Design.credit_27`, `Design.no_27`, `binary_q_fano_26` |
+| [CapSection](lean/AlphaPointBound/CapSection.lean), [CapSection16](lean/AlphaPointBound/CapSection16.lean) | Bounds on selected foci · 帽集与块限制下的焦点子集界 | `Kurz42.Section.cap_foci_le_18`, `Kurz42.Section.cap_foci_le_16`, `Design.cap_slice_le_18`, `Design.spanning_slice_le_16` |
+| [CodeApplication](lean/AlphaPointBound/CodeApplication.lean) | The two geometric inputs supplied from the design · 补足设计上的码论前提 | `alpha_le_39`, `alpha_le_32_via_code`, `alpha_le_28_via_code` |
 | [Maximum](lean/AlphaPointBound/Maximum.lean), [Code](lean/AlphaPointBound/Code.lean), [Bound35](lean/AlphaPointBound/Bound35.lean) | Independent route to 35 and complement convention · 35 的独立短证与补集约定 | `maximum_spans`, `Design.alpha_intersections`, `Code.griesmer`, `card_le_35`, `alpha_partition`, `binary_q_fano_35` |
 | [Code32](lean/AlphaPointBound/Code32.lean), [Code28](lean/AlphaPointBound/Code28.lean) | Conditional point-set implications · 有截面假设的点集命题 | `card_le_32` requires every intersection ≤ 18. `card_le_28` requires every intersection ≤ 16. |
 
@@ -30,8 +32,12 @@ The six-dimensional theorems are in [BinaryHyperplaneSections](lean/D5/S3/Geomet
 
 * [FocalForms](lean/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/FocalForms.lean) gives `exists_focal_form` on the focal span. 交替型首先定义在焦点张成空间上。
 * [SpanningFoci](lean/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/SpanningFoci.lean) gives `nonfocal_ge_44_of_spanning`, `even_nonIsotropicThrough` and `dim_span_zero_foci_le_three`. 焦点张成时至多 19 个焦点。后两个引理用于加权和不加权关联计数。
-* [Bound42](lean/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/Bound42.lean) proves `abstract_section_bound42`, at least 42 nonfocal points in any section. 一般截面至多 21 个焦点。这是证明所选 α 点张成全空间的输入。附录中至多 25 个焦点的简短手证仅供直接复核。
+* [Bound42](lean/D5/S3/Geometry/FiniteGeometry/BinaryHyperplaneSections/Bound42.lean) proves `abstract_section_bound42`, at least 42 nonfocal points in any section. 一般截面至多 21 个焦点。这是证明所选 α 点张成全空间的输入。附录给出该截面定理的手证，最后改数重复的商点。
 * The Lean table includes ordered disjoint pairs and uses `decide +kernel`. The paper and [spread.py](check/spread.py) remove order symmetry. The additional enumeration statistics and the separate 28-point example in the significance notes are independent arithmetic checks, not Lean hypotheses. 形式化以有序对完成内核检验，论文和独立脚本改用无序对。补充统计及重要性说明中的点集例子均未用作 Lean 前提。
+
+The declarations in [AuditSection](lean/AuditSection.lean) distinguish a cap of foci from a cap of foci meeting each block in at most three points. The first condition gives the local bound 18 and the two together give 16. When the number of α-points is greater than 21, spanning is forced and the quotient argument supplies both properties. The other case is already small enough. Thus both design-level coding deductions are unconditional implications from the design predicate.
+
+[AuditSection](lean/AuditSection.lean) 中，局部 18 界要求焦点子集为帽集，16 界还要求每块至多含其三点。若 α 点超过 21 个，则必张成全空间，商空间论证给出上述两项性质。另一分支已满足所需的总数界。因此设计上的两条码论推论均不另加几何假设。
 
 The theorem `alpha_le_32` in [Bound28](lean/AlphaPointBound/Bound28.lean) follows from the direct geometric result. The smaller numbers in [AuditCode](lean/AuditCode.lean) are conditional statements about arbitrary point sets. Keeping the two roles separate avoids reading a bound on the global α-points as a bound on all local foci.
 

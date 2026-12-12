@@ -1,6 +1,6 @@
 \section{Quotienting by a block}\label{sec:projection}
 
-We now use the full design. Let $X\subseteq\A$ span $V$. No maximality of $X$ is assumed. For sets of size at least $26$, \eqref{eq:alpha-focus} and the proof in \appref{app:span} guarantee spanning. Indeed, a proper subspace would put all these points in a single hyperplane with at most $25$ foci. The Lean proof uses instead the stronger general section bound $|T_H|\leq21$ from \cite{omega}.
+We now use the full design. Let $X\subseteq\A$ span $V$. No maximality of $X$ is assumed. For $|X|>21$, spanning is automatic. Otherwise one hyperplane would contain all of $X$, contradicting \eqref{eq:alpha-focus} and the section bound $|T_H|\leq21$ of \cite{omega}. For completeness, \appref{app:span} includes the proof of that bound.
 
 Fix a block $B$. In this section $Q=V/B$, $\pi:V\to Q$ is the projection, and a plane in $\qplane$ has vector dimension three. Two spreads are called disjoint if they have no line in common. Each spread by itself covers all the points.
 
@@ -78,7 +78,7 @@ In case (i) the zero sums force equality of the records' first entries for a pai
 \end{proof}
 
 \begin{remark}
-The Lean kernel checks the common-line test using ordered pairs, with a proof that the table covers every spread. The small counts above use unordered pairs to make the test easy to repeat. An independent checker also tests coplanarity by taking linear spans directly. It finds $4\,200$ triples and $7\,560$ quartets. For either test, the locus has two points or consists of the seven points of a plane.
+The list of 56 spreads is classical. Magaud \cite{magaud} also enumerates them in work on spreads and packings in Coq. Here we regenerate the list to test coplanarity at specified points. The Lean kernel checks the common-line test using ordered pairs, with a proof that the table covers every spread. The small counts above use unordered pairs to make the test easy to repeat. An independent checker also tests coplanarity by taking linear spans directly. It finds $4\,200$ triples and $7\,560$ quartets. For either test, the locus has two points or consists of the seven points of a plane.
 \end{remark}
 
 \subsection{Two restrictions on the chosen points}
