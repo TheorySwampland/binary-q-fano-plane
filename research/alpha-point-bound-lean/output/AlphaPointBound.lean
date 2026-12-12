@@ -1,2 +1,2 @@
-import AlphaPointBound.Bound27
+import AlphaPointBound.Bound26
 import AlphaPointBound.Code32
