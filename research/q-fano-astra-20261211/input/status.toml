@@ -1,0 +1,10 @@
+name = "q-Fano"
+kind = "Problem"
+title = "𝔽₂⁷ 中是否存在二元 q-Fano plane，即 q-Steiner 系 S₂(2,3,7)：一族三维子空间，使每个二维子空间恰含于其中一个"
+
+[source]
+value = "arXiv:2105.00365"
+note = "研究 q-Fano plane 必要结构的论文，其中把存在性列为未决；是单元的文献输入。"
+ref = [
+    "https://arxiv.org/abs/2105.00365v1",
+]
