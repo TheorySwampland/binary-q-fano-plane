@@ -1,0 +1,22 @@
+90 files match the output SHA-256 inventory
+Kiermaier archive and both files match
+10 trureturing sources match both hash lists after reversing the visibility patch
+4 PaperLib excerpts and 2 upstream licenses match
+67 library modules in the root import closure
+Local Lean lines including root, comments and blanks 8956
+Audit.lean matches final.log (15 axiom reports)
+Audit21.lean matches bound21.log (14 axiom reports)
+Audit22.lean matches bound22.log (23 axiom reports)
+Audit26.lean matches bound26.log (18 axiom reports)
+Audit27.lean matches bound27.log (15 axiom reports)
+Audit28.lean matches bound28.log (22 axiom reports)
+Audit35.lean matches bound35.log (16 axiom reports)
+AuditBoundary.lean matches boundary.log (9 axiom reports)
+AuditCode.lean matches code.log (9 axiom reports)
+AuditSection.lean matches section.log (9 axiom reports)
+Upstream.lean matches upstream-exposed.log (4 axiom reports)
+points, lines, planes, spreads, pairs 15 35 15 56 840
+keys, sizes, comparisons 728 [(1, 566), (2, 156), (3, 6)] 174
+all unordered disjoint triples 4200 [('double directions in a plane', 3360), ('forbidden plane', 840)]
+normalized families [8, 8, 8]
+normalized ordered triples 120 [('double directions in a plane', 104), ('forbidden plane', 16)]
