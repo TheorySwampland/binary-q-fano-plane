@@ -22,7 +22,7 @@ variable (K : Section V) (hV : Module.finrank Binary V = 6)
 include hV in
 /-- The alternating form of a spanning focal set, transported from the top submodule.
 This step of `SpanningFoci.exists_spanning_polarity` needs no size or rank bound. -/
-private theorem star_polarity (hs : Submodule.span Binary (K.foci : Set V) = ⊤) :
+theorem star_polarity (hs : Submodule.span Binary (K.foci : Set V) = ⊤) :
     ∃ b : BilinForm Binary V, b.IsAlt ∧ K.FocalPolarity b := by
   obtain ⟨b, ha, hpol⟩ := K.exists_focal_form hV hs
   let e := LinearEquiv.ofTop (⊤ : Submodule Binary V) rfl
@@ -90,7 +90,7 @@ private theorem star_meets_radical {b : BilinForm Binary V} (ha : b.IsAlt)
 include hV in
 /-- Four isotropic blocks through a focus would need four different radical
 points in rank four. There are only three. -/
-private theorem star_nondegenerate (hlarge : 5 ≤ K.foci.card)
+theorem star_nondegenerate (hlarge : 5 ≤ K.foci.card)
     {b : BilinForm Binary V} (ha : b.IsAlt) (hp : K.FocalPolarity b)
     {p : V} (hf : p ∈ K.foci) (D : Finset (Submodule Binary V))
     (hc : 4 ≤ D.card) (hD : ∀ B ∈ D, B ∈ K.blocks ∧ p ∈ B ∧ b.restrict B = 0) :
@@ -126,7 +126,7 @@ private theorem star_nondegenerate (hlarge : 5 ≤ K.foci.card)
 
 include hV in
 /-- Four shared blocks are isotropic. In full rank the fifth is forced by parity. -/
-private theorem star_all_isotropic {b : BilinForm Binary V} (ha : b.IsAlt)
+theorem star_all_isotropic {b : BilinForm Binary V} (ha : b.IsAlt)
     (hp : K.FocalPolarity b) (hnd : b.Nondegenerate)
     {p : V} (hf : p ∈ K.foci) (D : Finset (Submodule Binary V))
     (hc : 4 ≤ D.card) (hD : ∀ B ∈ D, B ∈ K.blocks ∧ p ∈ B ∧ b.restrict B = 0) :

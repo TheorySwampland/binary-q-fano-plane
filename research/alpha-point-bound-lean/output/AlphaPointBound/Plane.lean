@@ -15,14 +15,14 @@ namespace BinaryFano.Plane
 
 variable {P : Type*} [DecidableEq P] {U : Finset P} {L : Finset (Finset P)}
 
-private theorem slice (f : P → Prop) [DecidablePred f] {l : Finset P} (hl : l ⊆ U) :
+theorem slice (f : P → Prop) [DecidablePred f] {l : Finset P} (hl : l ⊆ U) :
     (U.filter f).filter (· ∈ l) = l.filter f := by
   ext p
   simp only [mem_filter]
   exact ⟨fun h => ⟨h.2, h.1.2⟩, fun h => ⟨⟨hl h.1, h.2⟩, h.1⟩⟩
 
 /-- Count incidences with a marked subset, weighted by line. -/
-private theorem incidence (hsub : ∀ l ∈ L, l ⊆ U)
+theorem incidence (hsub : ∀ l ∈ L, l ⊆ U)
     (f : P → Prop) [DecidablePred f] (a : Finset P → ℕ) :
     ∑ l ∈ L, (l.filter f).card * a l =
       ∑ p ∈ U.filter f, ∑ l ∈ L.filter (p ∈ ·), a l := by
@@ -36,7 +36,7 @@ private theorem incidence (hsub : ∀ l ∈ L, l ⊆ U)
       rw [← sum_filter, slice f (hsub l hl), sum_const, smul_eq_mul]
 
 /-- The other marked points occur just once among the lines through a marked point. -/
-private theorem pencil (hsub : ∀ l ∈ L, l ⊆ U)
+theorem pencil (hsub : ∀ l ∈ L, l ⊆ U)
     (hpair : ∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l)
     (f : P → Prop) [DecidablePred f] {p : P} (hp : p ∈ U.filter f) :
     ∑ l ∈ L.filter (p ∈ ·), ((l.filter f).card - 1) = (U.filter f).card - 1 := by
@@ -67,7 +67,7 @@ private theorem pencil (hsub : ∀ l ∈ L, l ⊆ U)
     _ = _ := by rw [← card_eq_sum_ones, card_erase_of_mem hp]
 
 /-- Ordered pair moment of the number of marked points on each line. -/
-private theorem pairs (hsub : ∀ l ∈ L, l ⊆ U)
+theorem pairs (hsub : ∀ l ∈ L, l ⊆ U)
     (hpair : ∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l)
     (f : P → Prop) [DecidablePred f] :
     ∑ l ∈ L, (l.filter f).card * ((l.filter f).card - 1) =
@@ -75,7 +75,7 @@ private theorem pairs (hsub : ∀ l ∈ L, l ⊆ U)
   rw [incidence hsub f (fun l => (l.filter f).card - 1),
     sum_eq_card_nsmul (fun _ hp => pencil hsub hpair f hp), smul_eq_mul]
 
-private theorem first (hsub : ∀ l ∈ L, l ⊆ U)
+theorem first (hsub : ∀ l ∈ L, l ⊆ U)
     (hdeg : ∀ p ∈ U, (L.filter (p ∈ ·)).card = 5)
     (f : P → Prop) [DecidablePred f] :
     ∑ l ∈ L, (l.filter f).card = (U.filter f).card * 5 := by
@@ -85,7 +85,7 @@ private theorem first (hsub : ∀ l ∈ L, l ⊆ U)
 
 /-- Seven points are covered by their trisecants and longer secants. The five lines
 through any such point have to accommodate the other six points. -/
-private theorem seven_cover (hsub : ∀ l ∈ L, l ⊆ U)
+theorem seven_cover (hsub : ∀ l ∈ L, l ⊆ U)
     (hsize : ∀ l ∈ L, l.card = 5) (hdeg : ∀ p ∈ U, (L.filter (p ∈ ·)).card = 5)
     (hpair : ∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l)
     (f : P → Prop) [DecidablePred f] (h : (U.filter f).card = 7) :
@@ -117,7 +117,7 @@ private theorem seven_cover (hsub : ∀ l ∈ L, l ⊆ U)
 
 /-- Count an extra two units for a trisecant and another three for a longer secant
 in the lower bound for the number of lines with zero or one marked point. -/
-private theorem few_secants (hL : L.card = 21) (hsub : ∀ l ∈ L, l ⊆ U)
+theorem few_secants (hL : L.card = 21) (hsub : ∀ l ∈ L, l ⊆ U)
     (hsize : ∀ l ∈ L, l.card = 5) (hdeg : ∀ p ∈ U, (L.filter (p ∈ ·)).card = 5)
     (hpair : ∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l)
     (f : P → Prop) [DecidablePred f] (hlo : 6 ≤ (U.filter f).card)
@@ -140,7 +140,7 @@ private theorem few_secants (hL : L.card = 21) (hsub : ∀ l ∈ L, l ⊆ U)
 
 /-- For a line with `i` empty and `j` doubly marked points, charge one unit
 for a good line and allow one lost unit per pair of empty points. -/
-private theorem line_inequality (i j : ℕ) (hj : j ≤ 5) :
+theorem line_inequality (i j : ℕ) (hj : j ≤ 5) :
     6 * j ≤ 6 + j * (j - 1) + 3 * (i * (i - 1)) +
       6 * (if i ≤ 1 ∧ 2 ≤ j then 1 else 0) := by
   by_cases hi : i ≤ 1
@@ -213,5 +213,118 @@ theorem six_good (U : Finset P) (L : Finset (Finset P)) (w : P → ℕ)
     have h₆ := card_le_card (filter_subset_filter s (hsub l hlL))
     exact mem_filter.mpr ⟨hlL, show 4 ≤ (l.filter m).card by omega,
       show 2 ≤ (l.filter d).card by omega⟩
+
+/-! ## Counting the marks on the good lines -/
+
+/-- A line with no empty point pays ten units unless its single marks
+already give an adequate ordered-pair count. A line with one empty point
+only needs to pay five units. -/
+private theorem line_budget (i j d u : ℕ) (hs : i + j + d = 5)
+    (h : i ≤ 1 → 2 ≤ d → u = 1 + j + 2 * d) :
+    60 ≤ 6 * u + 30 * i + 5 * (j * (j - 1)) := by
+  by_cases hi : 1 < i
+  · omega
+  by_cases hd : 2 ≤ d
+  · have hu := h (by omega) hd
+    by_cases h₃ : 3 ≤ j
+    · have h₆ : 3 * 2 ≤ j * (j - 1) := Nat.mul_le_mul h₃ (by omega)
+      omega
+    by_cases hj : 2 ≤ j
+    · have h₂ : 2 * 1 ≤ j * (j - 1) := Nat.mul_le_mul hj (by omega)
+      omega
+    · omega
+  · by_cases h₀ : i = 0
+    · have h₄ : 4 * 3 ≤ j * (j - 1) := Nat.mul_le_mul (by omega) (by omega)
+      omega
+    · have h₃ : 3 * 2 ≤ j * (j - 1) := Nat.mul_le_mul (by omega) (by omega)
+      omega
+
+/-- Seven empty points leave just one single mark. In this case retain
+the contribution of each trisecant and each longer secant of the empty set. -/
+private theorem line_budget_seven (i j d u : ℕ) (hs : i + j + d = 5)
+    (h : i ≤ 1 → 2 ≤ d → u = 1 + j + 2 * d) (hj : j ≤ 1) :
+    7 * (if i ≤ 1 then 1 else 0) + 4 + 2 * (if 3 ≤ i then 1 else 0) +
+      2 * (if 4 ≤ i then 1 else 0) ≤ u + j + 2 * i := by
+  by_cases hi : i ≤ 1
+  · have hu := h hi (by omega)
+    split_ifs <;> omega
+  · split_ifs <;> omega
+
+/-- For 27 marks with at least one empty point, the good lines contribute
+at least 55 when each counts once plus its total number of marks. -/
+theorem weight_good_of_one (U : Finset P) (L : Finset (Finset P)) (w : P → ℕ)
+    (hU : U.card = 21) (hL : L.card = 21)
+    (hsub : ∀ l ∈ L, l ⊆ U) (hsize : ∀ l ∈ L, l.card = 5)
+    (hdeg : ∀ p ∈ U, (L.filter (p ∈ ·)).card = 5)
+    (hpair : ∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l)
+    (hw : ∀ p ∈ U, w p ≤ 2) (hsum : ∑ p ∈ U, w p = 27)
+    (hk : 1 ≤ (U.filter fun p => w p = 0).card) :
+    55 ≤ ∑ l ∈ L.filter (fun l => 4 ≤ (l.filter fun p => 0 < w p).card ∧
+      2 ≤ (l.filter fun p => w p = 2).card), (1 + ∑ p ∈ l, w p) := by
+  let e := fun p => w p = 0
+  let s := fun p => w p = 1
+  let d := fun p => w p = 2
+  let m := fun p => 0 < w p
+  let W := fun l : Finset P =>
+    if 4 ≤ (l.filter m).card ∧ 2 ≤ (l.filter d).card then 1 + ∑ p ∈ l, w p else 0
+  rw [sum_filter]
+  change 55 ≤ ∑ l ∈ L, W l
+  change 1 ≤ (U.filter e).card at hk
+  have census (l : Finset P) (hl : l ⊆ U) :
+      (l.filter e).card + (l.filter s).card + (l.filter d).card = l.card := by
+    conv_rhs => rw [card_eq_sum_ones]
+    simp only [e, s, d, card_filter, ← sum_add_distrib]
+    refine sum_congr rfl fun p hp => ?_
+    have := hw p (hl hp)
+    split_ifs <;> omega
+  have marks (l : Finset P) (hl : l ⊆ U) :
+      ∑ p ∈ l, w p = (l.filter s).card + 2 * (l.filter d).card := by
+    simp only [s, d, card_filter, mul_sum, ← sum_add_distrib]
+    refine sum_congr rfl fun p hp => ?_
+    have := hw p (hl hp)
+    split_ifs <;> omega
+  have size (l : Finset P) (hl : l ∈ L) :
+      (l.filter e).card + (l.filter s).card + (l.filter d).card = 5 :=
+    (census l (hsub l hl)).trans (hsize l hl)
+  have payment (l : Finset P) (hl : l ∈ L) (he : (l.filter e).card ≤ 1)
+      (hd : 2 ≤ (l.filter d).card) : W l = 1 + (l.filter s).card + 2 * (l.filter d).card := by
+    have hv : (l.filter e).card + (l.filter m).card = 5 := by
+      simpa only [e, m, ← Nat.pos_iff_ne_zero] using
+        (card_filter_add_card_filter_not (s := l) (fun p => w p = 0)).trans (hsize l hl)
+    unfold W
+    rw [ite_eq_left ⟨by omega, hd⟩, marks l (hsub l hl), add_assoc]
+  have h₁ := census U (Subset.refl U)
+  have h₂ := marks U (Subset.refl U)
+  have ht : (U.filter s).card = 15 - 2 * (U.filter e).card := by omega
+  have hk' : (U.filter e).card ≤ 7 := by omega
+  by_cases h : (U.filter e).card ≤ 6
+  · have hh := sum_le_sum (s := L) (fun l hl =>
+      line_budget _ _ _ _ (size l hl) (payment l hl))
+    simp only [sum_add_distrib, sum_const, smul_eq_mul, ← mul_sum, hL, first hsub hdeg e,
+      pairs hsub hpair s, ht] at hh
+    interval_cases (U.filter e).card <;> omega
+  · have he : (U.filter e).card = 7 := by omega
+    have hs : (U.filter s).card = 1 := by omega
+    have hj (l : Finset P) (hl : l ∈ L) : (l.filter s).card ≤ 1 :=
+      (card_le_card (filter_subset_filter s (hsub l hl))).trans_eq hs
+    have hh := sum_le_sum (s := L) (fun l hl =>
+      line_budget_seven _ _ _ _ (size l hl) (payment l hl) (hj l hl))
+    simp only [sum_add_distrib, sum_const, smul_eq_mul, ← mul_sum, ← card_filter,
+      first hsub hdeg e, first hsub hdeg s, hL, he, hs] at hh
+    have hc := seven_cover hsub hsize hdeg hpair e he
+    have hg := few_secants hL hsub hsize hdeg hpair e (by omega) hk'
+    omega
+
+/-- Variant with the two-empty-point hypothesis supplied by the design argument. -/
+theorem weight_good (U : Finset P) (L : Finset (Finset P)) (w : P → ℕ)
+    (hU : U.card = 21) (hL : L.card = 21)
+    (hsub : ∀ l ∈ L, l ⊆ U) (hsize : ∀ l ∈ L, l.card = 5)
+    (hdeg : ∀ p ∈ U, (L.filter (p ∈ ·)).card = 5)
+    (hpair : ∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l)
+    (hw : ∀ p ∈ U, w p ≤ 2) (hsum : ∑ p ∈ U, w p = 27)
+    (hk : 2 ≤ (U.filter fun p => w p = 0).card) :
+    55 ≤ ∑ l ∈ L.filter (fun l => 4 ≤ (l.filter fun p => 0 < w p).card ∧
+      2 ≤ (l.filter fun p => w p = 2).card), (1 + ∑ p ∈ l, w p) :=
+  weight_good_of_one U L w hU hL hsub hsize hdeg hpair hw hsum (by omega)
 
 end BinaryFano.Plane

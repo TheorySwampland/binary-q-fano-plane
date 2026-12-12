@@ -19,3 +19,9 @@
 * 加强界已从设计公理直接证明。[Bound28.lean](../output/AlphaPointBound/Bound28.lean) 中的 `BinaryFano.binary_q_fano_28` 得到 α 点至多 28 个、非 α 点至少 99 个。`alpha_le_32` 是直接推论。无局部假设。[Audit28.lean](../output/Audit28.lean) 独立导入，22 项[实测声明和传递公理](verification/bound28.log)，其中枚举核验 `PG3.Table.collide` 仅用 propext 和 Quot.sound，其余仅三项标准公理。
 * [直接几何证明](INCIDENCE.md) 使用完整设计的块商 spread、四阶平面标记和截面完整星。29 点迫使至少 522 次关联，至多 508 次。没有证明任意抽象截面的 16 焦点界。此阶段新增 1,999 行 Lean（15 个模块，含注释空行，少量沿用上游极性运输代码），累计 3,300 行本机模块，另有 66 行 PaperLib 移植，10 个 trureturing 模块。已增量编译全部 26 个 AlphaPointBound 子模块和总入口。
 * Owner 确认原仓周期性同步由其安排。只按单元路径本地提交，不操作 remote。后续重点为检查等号能否排除、独立恢复及面向稿件的引理映射。
+
+## 2026-12-12 03:04
+
+* [加权论证](WEIGHT.md) 排除了 28 点取等。[Bound27.lean](../output/AlphaPointBound/Bound27.lean) 仅用设计公理，`BinaryFano.binary_q_fano_27` 给出 α 点至多 27 个、非 α 点至少 100 个。[独立导入日志](verification/bound27.log) 检查 15 条声明的实际类型和标准公理。
+* 已编译 Star、StarWeight、Plane、Profile、Mass、WeightUpper 与 Bound27，较 28 界增 787 行（含注释空行，三个本地辅助引理公开不计净增）。$4620>4544$ 为最后矛盾。四阶平面、星点两个加权引理独立于完整设计。先前证书可由提交 `486f8e9` 复核。codex1 账号 02:57 的共享周余额为 89%，不归因给单一项目。
+* 下一步尝试 26 点界所需的高重投影额外限制。该设想目前仍在核验。原仓正常自动同步由 Owner 管理。
