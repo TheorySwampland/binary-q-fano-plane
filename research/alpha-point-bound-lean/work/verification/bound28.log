@@ -1,0 +1,148 @@
+def BinaryFano.Beta.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] →
+    [inst_1 : Module Kurz42.Binary V] → Finset (Submodule Kurz42.Binary V) → V → Submodule Kurz42.Binary V → Prop :=
+fun {V} [AddCommGroup V] [Module Kurz42.Binary V] D p F => Kurz42.dim F = 5 ∧ p ≠ 0 ∧ p ∈ F ∧ ∀ B ∈ inside D F, p ∈ B
+def BinaryFano.Cap.{u_1} : {V : Type u_1} → [AddCommGroup V] → Finset V → Prop :=
+fun {V} [AddCommGroup V] X => ∀ p ∈ X, ∀ q ∈ X, p + q ∉ X
+def BinaryFano.marks.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] → [inst_1 : Module Kurz42.Binary V] → Finset V → V → Submodule Kurz42.Binary V → ℕ :=
+fun {V} [AddCommGroup V] [Module Kurz42.Binary V] X p B => {x ∈ X.erase p | x ∈ B}.card
+def BinaryFano.Rich.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] →
+    [inst_1 : Module Kurz42.Binary V] → Finset V → V → Finset (Submodule Kurz42.Binary V) → Prop :=
+fun {V} [AddCommGroup V] [Module Kurz42.Binary V] X p l => 4 ≤ {B ∈ l | 0 < marks X p B}.card
+def BinaryFano.Good.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] →
+    [inst_1 : Module Kurz42.Binary V] → Finset V → V → Finset (Submodule Kurz42.Binary V) → Prop :=
+fun {V} [AddCommGroup V] [Module Kurz42.Binary V] X p l => Rich X p l ∧ 2 ≤ {B ∈ l | marks X p B = 2}.card
+def BinaryFano.centers.{u_1} : {V : Type u_1} →
+  [inst : AddCommGroup V] →
+    [inst_1 : Module Kurz42.Binary V] →
+      Finset (Submodule Kurz42.Binary V) → Finset V → Submodule Kurz42.Binary V → Finset V :=
+fun {V} [AddCommGroup V] [Module Kurz42.Binary V] D X H => {p ∈ X | p ∈ H ∧ Good X p (pencil D p H)}
+@PG3.Table.collide : ∀ {a b c d : ℕ}, (a, b) ∈ PG3.Table.entries → (c, d) ∈ PG3.Table.entries → a = c → b &&& d ≠ 0
+'BinaryFano.PG3.Table.collide' depends on axioms: [propext, Quot.sound]
+@PG3.catalog_complete : ∀ {W : Type u_1} [inst : AddCommGroup W] {S : Finset (Finset W)} [inst_1 : DecidableEq W]
+  (f : PG3.Label W), Kurz42.BinarySpread S → ∃ u ∈ PG3.Table.catalog, PG3.Records f S PG3.Table.points u
+'BinaryFano.PG3.catalog_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PG3.triple : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module Kurz42.Binary W] [inst_2 : DecidableEq W],
+  Module.finrank Kurz42.Binary W = 4 →
+    ∀ {S T U : Finset (Finset W)},
+      Kurz42.BinarySpread S →
+        Kurz42.BinarySpread T →
+          Kurz42.BinarySpread U →
+            Disjoint S T →
+              Disjoint S U →
+                Disjoint T U → ∀ {X : Set W}, PG3.TripleCondition S T U X → Submodule.span Kurz42.Binary X ≠ ⊤
+'BinaryFano.PG3.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PG3.quartet : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module Kurz42.Binary W] [inst_2 : DecidableEq W],
+  Module.finrank Kurz42.Binary W = 4 →
+    ∀ {S T U R : Finset (Finset W)},
+      Kurz42.BinarySpread S →
+        Kurz42.BinarySpread T →
+          Kurz42.BinarySpread U →
+            Kurz42.BinarySpread R →
+              Disjoint S T →
+                Disjoint S U →
+                  Disjoint S R →
+                    Disjoint T U →
+                      Disjoint T R →
+                        Disjoint U R →
+                          ∀ {X : Set W}, PG3.QuartetCondition S T U R X → Submodule.span Kurz42.Binary X ≠ ⊤
+'BinaryFano.PG3.quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@IsAlpha.rays_spread : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {p : V} {B : Submodule Kurz42.Binary V},
+  IsAlpha D p → Design D → B ∈ D → p ∈ B → Kurz42.BinarySpread (rays D B p)
+'BinaryFano.IsAlpha.rays_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+@rays_disjoint : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {p q : V},
+  Design D → ∀ (B : Submodule Kurz42.Binary V), p ≠ q → Disjoint (rays D B p) (rays D B q)
+'BinaryFano.rays_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ray_test : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {p q r x : V} {B : Submodule Kurz42.Binary V},
+  Design D →
+    B ∈ D →
+      IsAlpha D x →
+        x ∉ B →
+          p ≠ 0 →
+            q ≠ 0 →
+              r ≠ 0 →
+                p ≠ q →
+                  p ≠ r →
+                    q ≠ r →
+                      p ∈ B →
+                        q ∈ B →
+                          r ∈ B →
+                            ∀ {l m n : Finset (V ⧸ B)},
+                              l ∈ rays D B p →
+                                B.mkQ x ∈ l →
+                                  m ∈ rays D B q →
+                                    B.mkQ x ∈ m → n ∈ rays D B r → B.mkQ x ∈ n → (PG3.Coplanar l m n ↔ p + q = r)
+'BinaryFano.ray_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.span_of_gt_21 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V},
+  Design D → X ⊆ alphas D → 21 < X.card → Submodule.span Kurz42.Binary ↑X = ⊤
+'BinaryFano.Design.span_of_gt_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.cap : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V},
+  Design D → X ⊆ alphas D → Submodule.span Kurz42.Binary ↑X = ⊤ → Cap X
+'BinaryFano.Design.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.block_cap : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V} {B : Submodule Kurz42.Binary V},
+  Design D → X ⊆ alphas D → Submodule.span Kurz42.Binary ↑X = ⊤ → B ∈ D → {x ∈ X | x ∈ B}.card ≤ 3
+'BinaryFano.Design.block_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@IsAlpha.card_flats : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {p : V}, IsAlpha D p → Design D → (flats D p).card = 21
+'BinaryFano.IsAlpha.card_flats' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Plane.six_good : ∀ {P : Type u_1} [inst : DecidableEq P] (U : Finset P) (L : Finset (Finset P)) (w : P → ℕ),
+  U.card = 21 →
+    L.card = 21 →
+      (∀ l ∈ L, l ⊆ U) →
+        (∀ l ∈ L, l.card = 5) →
+          (∀ p ∈ U, {x ∈ L | p ∈ x}.card = 5) →
+            (∀ p ∈ U, ∀ q ∈ U, p ≠ q → ∃! l, l ∈ L ∧ p ∈ l ∧ q ∈ l) →
+              (∀ p ∈ U, w p ≤ 2) →
+                ∑ p ∈ U, w p = 28 → 6 ≤ {l ∈ L | 4 ≤ {p ∈ l | 0 < w p}.card ∧ 2 ≤ {p ∈ l | w p = 2}.card}.card
+'BinaryFano.Plane.six_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+@IsAlpha.transfer : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {p : V},
+  IsAlpha D p →
+    Design D →
+      ∀ (P : Finset (Submodule Kurz42.Binary V) → Prop) [inst_3 : DecidablePred P],
+        {H ∈ hypers V | p ∈ H ∧ P (pencil D p H)}.card = (Finset.filter P (planeLines D p)).card * 3
+'BinaryFano.IsAlpha.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Kurz42.Section.star_card_le_four : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] (K : Kurz42.Section V),
+  Module.finrank Kurz42.Binary V = 6 →
+    ∀ (A S : Finset V),
+      A ⊆ K.foci →
+        Submodule.span Kurz42.Binary ↑A = ⊤ →
+          (∀ p ∈ A, ∀ q ∈ A, p + q ∉ A) →
+            S ⊆ A → (∀ p ∈ S, 4 ≤ {B ∈ K.blocks | p ∈ B ∧ ∃ q ∈ A, q ≠ p ∧ q ∈ B}.card) → S.card ≤ 4
+'Kurz42.Section.star_card_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.many_sections : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V} {p : V},
+  Design D → X ⊆ alphas D → X.card = 29 → p ∈ X → 18 ≤ {H ∈ hypers V | p ∈ centers D X H}.card
+'BinaryFano.Design.many_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.centers_le_four : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V]
+  [inst_2 : Fintype V] {D : Finset (Submodule Kurz42.Binary V)} {X : Finset V} {H : Submodule Kurz42.Binary V},
+  Design D → X ⊆ alphas D → Cap X → Kurz42.dim H = 6 → (centers D X H).card ≤ 4
+'BinaryFano.Design.centers_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Design.no_29 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  {D : Finset (Submodule Kurz42.Binary V)}, Design D → ∀ {X : Finset V}, X ⊆ alphas D → X.card = 29 → False
+'BinaryFano.Design.no_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+@alpha_le_32 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 32
+'BinaryFano.alpha_le_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+@nonAlpha_ge_95 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → 95 ≤ (nonAlphas D).card
+'BinaryFano.nonAlpha_ge_95' depends on axioms: [propext, Classical.choice, Quot.sound]
+@alpha_le_28 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 28
+'BinaryFano.alpha_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+@nonAlpha_ge_99 : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Kurz42.Binary V] [inst_2 : Fintype V]
+  (D : Finset (Submodule Kurz42.Binary V)), Submodule.IsSubspaceDesign 2 7 3 1 D → 99 ≤ (nonAlphas D).card
+'BinaryFano.nonAlpha_ge_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+binary_q_fano_28 : ∀ (D : Finset (Submodule (ZMod 2) (Fin 7 → ZMod 2))),
+  Submodule.IsSubspaceDesign 2 7 3 1 D → (alphas D).card ≤ 28 ∧ 99 ≤ (nonAlphas D).card
+'BinaryFano.binary_q_fano_28' depends on axioms: [propext, Classical.choice, Quot.sound]

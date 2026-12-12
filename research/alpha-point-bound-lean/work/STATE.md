@@ -13,3 +13,9 @@
 * `BinaryFano.binary_q_fano_35` 从 `Submodule.IsSubspaceDesign 2 7 3 1 D` 得出至多 35 个 α 点、至少 92 个非 α 点。商空间定义、派生 spread、最大截面和主定理的实测类型及公理均在日志中。
 * 为加强界公开 SpanningFoci 的七个 private 声明，重编 SpanningFoci 与 Bound42。声明和证明未改。[重检结果](verification/upstream-exposed.log) 与原日志一致。
 * 独立点集界 18 → 32 和 16 → 28 另增 327 行，已构建并实测[类型与公理](verification/code.log)。目前只在几何输入满足时可用。加强界另有直接几何路线在推进。
+
+## 2026-12-12 02:50
+
+* 加强界已从设计公理直接证明。[Bound28.lean](../output/AlphaPointBound/Bound28.lean) 中的 `BinaryFano.binary_q_fano_28` 得到 α 点至多 28 个、非 α 点至少 99 个。`alpha_le_32` 是直接推论。无局部假设。[Audit28.lean](../output/Audit28.lean) 独立导入，22 项[实测声明和传递公理](verification/bound28.log)，其中枚举核验 `PG3.Table.collide` 仅用 propext 和 Quot.sound，其余仅三项标准公理。
+* [直接几何证明](INCIDENCE.md) 使用完整设计的块商 spread、四阶平面标记和截面完整星。29 点迫使至少 522 次关联，至多 508 次。没有证明任意抽象截面的 16 焦点界。此阶段新增 1,999 行 Lean（15 个模块，含注释空行，少量沿用上游极性运输代码），累计 3,300 行本机模块，另有 66 行 PaperLib 移植，10 个 trureturing 模块。已增量编译全部 26 个 AlphaPointBound 子模块和总入口。
+* Owner 确认原仓周期性同步由其安排。只按单元路径本地提交，不操作 remote。后续重点为检查等号能否排除、独立恢复及面向稿件的引理映射。
