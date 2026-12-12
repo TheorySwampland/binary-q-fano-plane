@@ -1,0 +1,19 @@
+first forms 120
+pencil 1 315 2 6
+pencil 8 336 2 4
+pencil 36 5040 4 4
+  rank distribution {13: 3072}
+pencil 40 5040 4 4
+  rank distribution {13: 3072}
+pencil 43 336 4 2
+pencil 66 3780 4 6
+  extensions, both nonsingular 96 0
+pencil 130 4032 4 6
+  extensions, both nonsingular 1920 0
+pencil 656 4032 6 4
+pencil 658 2880 6 6
+  rank distribution {13: 960}
+pencil 664 3780 6 4
+pencil 666 2880 6 6
+  rank distribution {13: 960}
+pencil 777 315 6 2
