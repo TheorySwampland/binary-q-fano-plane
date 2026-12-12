@@ -1,0 +1,45 @@
+@boundary : ∀ {W : Type u_1} [inst : AddCommGroup W] [inst_1 : Module Kurz42.Binary W] [inst_2 : DecidableEq W]
+  {S T U : Finset (Finset W)},
+  Module.finrank Kurz42.Binary W = 4 →
+    Kurz42.BinarySpread S →
+      Kurz42.BinarySpread T →
+        Kurz42.BinarySpread U →
+          Disjoint S T → Disjoint S U → Disjoint T U → ∀ {o : W}, o ≠ 0 → OffPlane S T U o → Boundary S T U
+def BinaryFano.PG3.Boundary.{u_1} : {W : Type u_1} →
+  [inst : AddCommGroup W] →
+    [Module Kurz42.Binary W] → [DecidableEq W] → Finset (Finset W) → Finset (Finset W) → Finset (Finset W) → Prop :=
+fun {W} [AddCommGroup W] [Module Kurz42.Binary W] [DecidableEq W] S T U =>
+  (∃ E, Kurz42.dim E = 3 ∧ ∀ x ∈ E, x ≠ 0 → ¬OffPlane S T U x) ∨
+    ∃ N,
+      Kurz42.dim N = 3 ∧
+        (∀ (x : W), x ≠ 0 → OffPlane S T U x → DoublePoint S T U x → x ∈ N) ∧
+          ∃ a b, a ∉ N ∧ b ∉ N ∧ a ≠ b ∧ ¬OffPlane S T U a ∧ ¬OffPlane S T U b
+def BinaryFano.PG3.DoublePoint.{u_1} : {W : Type u_1} →
+  [inst : AddCommGroup W] →
+    [Module Kurz42.Binary W] → [DecidableEq W] → Finset (Finset W) → Finset (Finset W) → Finset (Finset W) → W → Prop :=
+fun {W} [AddCommGroup W] [Module Kurz42.Binary W] [DecidableEq W] S T U o =>
+  HeavyPair S T o ∨ HeavyPair S U o ∨ HeavyPair T U o ∨ ThreeTerm S T U o
+def BinaryFano.PG3.ThreeTerm.{u_1} : {W : Type u_1} →
+  [inst : AddCommGroup W] →
+    [Module Kurz42.Binary W] → [DecidableEq W] → Finset (Finset W) → Finset (Finset W) → Finset (Finset W) → W → Prop :=
+fun {W} [AddCommGroup W] [Module Kurz42.Binary W] [DecidableEq W] S T U o =>
+  ∃ K, Kurz42.IsLine K ∧ o ∈ K ∧ ∃ u ∈ K, u ≠ o ∧ Apart S T U K o ∧ Apart S T U K u
+def BinaryFano.PG3.Apart.{u_1} : {W : Type u_1} →
+  [inst : AddCommGroup W] →
+    [Module Kurz42.Binary W] → Finset (Finset W) → Finset (Finset W) → Finset (Finset W) → Finset W → W → Prop :=
+fun {W} [AddCommGroup W] [Module Kurz42.Binary W] S T U K o =>
+  ¬ThroughPair S T K o ∧ ¬ThroughPair S U K o ∧ ¬ThroughPair T U K o
+def BinaryFano.PG3.OffPlane.{u_1} : {W : Type u_1} →
+  [inst : AddCommGroup W] →
+    [Module Kurz42.Binary W] → Finset (Finset W) → Finset (Finset W) → Finset (Finset W) → W → Prop :=
+fun {W} [AddCommGroup W] [Module Kurz42.Binary W] S T U o =>
+  ∀ A ∈ S, o ∈ A → ∀ B ∈ T, o ∈ B → ∀ C ∈ U, o ∈ C → ¬Coplanar A B C
+'BinaryFano.PG3.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Decision.result_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Decision.atP_spec' depends on axioms: [propext, Quot.sound]
+'BinaryFano.PG3.Boundary.coplanar_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Boundary.interpret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Boundary.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Boundary.double_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Boundary.forbidden_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryFano.PG3.Boundary.label' depends on axioms: [propext, Classical.choice, Quot.sound]

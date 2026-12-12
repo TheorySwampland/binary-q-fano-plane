@@ -92,13 +92,30 @@ theorem Design.heavy_of_spanning (hD : Design D) (hX : X ⊆ alphas D)
   · exact hD.second_pair hX hp hq hx hy hs hb hc hpb hqb hxc hyc huc
       hf hbf hcf hh hfh hg hj (sup_le hbh hph) (sup_le hbh hqh) hug huj hh' hfh' hdiff hsp
 
-/-- Here the given common difference lies on B, and the fiber of x together
-with B provides six chosen points in the intervening four-space. -/
-theorem Design.heavy_of_pair (hD : Design D) (hX : X ⊆ alphas D) (hxcard : X.card = 27)
+/-- For a configuration of three distinct five-spaces over W in H,
+choose a spanning hyperplane over the first one other than H. The other
+two five-spaces will be β-flats, hence their intersection bounds of eleven. -/
+def Alternatives (X : Finset V) (k : ℕ) : Prop :=
+  ∀ {W F G J H : Submodule Binary V}, dim W = 4 → k ≤ (X.filter (· ∈ W)).card →
+    dim H = 6 → dim F = 5 → dim G = 5 → dim J = 5 →
+    W ≤ F → W ≤ G → W ≤ J → F ≤ H → G ≤ H → J ≤ H →
+    F ≠ G → F ≠ J → G ≠ J →
+    (X.filter (· ∈ G)).card ≤ 11 → (X.filter (· ∈ J)).card ≤ 11 →
+    ∃ H' : Submodule Binary V, dim H' = 6 ∧ F ≤ H' ∧ H' ≠ H ∧ Spans X H'
+
+theorem Design.alternatives_27 (hD : Design D) (hX : X ⊆ alphas D) (hc : X.card = 27) :
+    Alternatives X 6 := by
+  intro W F G J H
+  exact hD.spanning_other hX hc
+
+/-- The same projected pair argument works with any verified threshold
+for the intervening four-space. -/
+theorem Design.heavy_with (hD : Design D) (hX : X ⊆ alphas D)
+    (hspan : Submodule.span Binary (X : Set V) = ⊤) {k : ℕ} (halt : Alternatives X k)
     (hp : p ∈ X) (hq : q ∈ X) (hx : x ∈ X) (hy : y ∈ X)
     (hpq : p ≠ q) (hxy : x ≠ y) (hs : p + q = x + y)
     (hb : B ∈ D) (hpb : p ∈ B) (hqb : q ∈ B) (hxb : x ∉ B)
-    (hlarge : 6 ≤ (X.filter (· ∈ B ⊔ pt x)).card) :
+    (hlarge : k ≤ (X.filter (· ∈ B ⊔ pt x)).card) :
     PG3.HeavyPair (rays D B p) (rays D B q) (B.mkQ x) := by
   have hp' := mem_alphas.mp (hX hp)
   have hq' := mem_alphas.mp (hX hq)
@@ -141,16 +158,26 @@ theorem Design.heavy_of_pair (hD : Design D) (hX : X ⊆ alphas D) (hxcard : X.c
     fun e => hpq (hg.center_unique (e.symm ▸ hj) hD)
   have hw : dim (B ⊔ pt x) = 4 :=
     (dim_snoc hxb).trans (by rw [show dim B = 3 from hD.finrank_block hb])
-  have hspan := hD.span_of_gt_21 hX (by omega)
   refine hD.heavy_of_spanning hX hp hq hx hy hs hb hc hpb hqb hxc hyc hxb hpc hqc
     (mem_star.mpr ⟨hP, hxP⟩) (mem_star.mpr ⟨hQ, hxQ⟩) hpP hqQ hf hg hj hh hbh
     (hce.trans heh) (le_sup_left.trans heh) (le_sup_right.trans heh) ?_
-  exact hD.spanning_other hX hxcard hw hlarge hh hf hg.1 hj.1
+  exact halt hw hlarge hh hf hg.1 hj.1
     (sup_le le_sup_left (pt_le.mpr (Submodule.mem_sup_right hxc)))
     (sup_le le_sup_left (pt_le.mpr (Submodule.mem_sup_right hxP)))
     (sup_le le_sup_left (pt_le.mpr (Submodule.mem_sup_right hxQ)))
     (sup_le hbh (hce.trans heh)) (sup_le hbh (le_sup_left.trans heh))
     (sup_le hbh (le_sup_right.trans heh)) (hfne hpc hg) (hfne hqc hj) hgj
     (hg.eleven hD hX hspan hp) (hj.eleven hD hX hspan hq)
+
+/-- Here the given common difference lies on B, and the fiber of x together
+with B provides six chosen points in the intervening four-space. -/
+theorem Design.heavy_of_pair (hD : Design D) (hX : X ⊆ alphas D) (hxcard : X.card = 27)
+    (hp : p ∈ X) (hq : q ∈ X) (hx : x ∈ X) (hy : y ∈ X)
+    (hpq : p ≠ q) (hxy : x ≠ y) (hs : p + q = x + y)
+    (hb : B ∈ D) (hpb : p ∈ B) (hqb : q ∈ B) (hxb : x ∉ B)
+    (hlarge : 6 ≤ (X.filter (· ∈ B ⊔ pt x)).card) :
+    PG3.HeavyPair (rays D B p) (rays D B q) (B.mkQ x) :=
+  hD.heavy_with hX (hD.span_of_gt_21 hX (by omega)) (hD.alternatives_27 hX hxcard)
+    hp hq hx hy hpq hxy hs hb hpb hqb hxb hlarge
 
 end BinaryFano
