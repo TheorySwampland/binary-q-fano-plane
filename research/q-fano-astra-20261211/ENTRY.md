@@ -68,3 +68,7 @@ $$
 在明确资源范围内持续推进，面对困难与失败继续寻找突破，直至达成研究目标或触及明确限制。
 
 如实报告当前证据支持的最强结果及其关键依据；认为问题已经解决时，注明结果尚待复核。问题尚未解决时，交代实质进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚存缺口。
+
+## 旧路径
+
+`input/` 保留读取时的原样，不随路径迁移改写；其中 research-discussion 的 `zoo/atlas/`、`zoo/lean/` 已撤销，现为 research-task 的 `task/research-swarm/atlas/`、`task/research-swarm/lean/`。
