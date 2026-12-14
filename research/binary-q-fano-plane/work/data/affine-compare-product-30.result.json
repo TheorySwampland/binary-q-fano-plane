@@ -2,33 +2,33 @@
   "artifacts": {
     "cnf": {
       "bytes": 1642643,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf",
       "sha256": "c93c00211ccd2f285b6207839115514e8c56530a945e3705ee089379fcea5199"
     },
     "extension_stack": {
       "bytes": 1768668,
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-product-30.extension",
       "sha256": "0e328b91aec9aa82b4e5773d12257ca9d14abb8a1ab3e1942bf2236bc57fea0f",
       "storage": "local temporary archive; excluded from repository"
     },
     "proof": {
       "bytes": 75534645,
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-product-30.drat",
       "sha256": "dc1b5d138b9927177236d4fa1fd4268bd13799d9c04c9c4dc7b55d9cad874af7",
       "storage": "local temporary archive; excluded from repository"
     },
     "simplified_cnf": {
       "bytes": 2105911,
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-product-30.simplified.cnf",
       "sha256": "20294a8d7a410b153ceaf5b5d32a8430d18da66472ab3b88c0727cf911bdb9c8",
       "storage": "local temporary archive; excluded from repository"
     },
     "witness": {
       "bytes": 10,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness",
       "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
     }
   },
@@ -41,13 +41,13 @@
     "-t",
     "30",
     "-w",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.witness",
     "-o",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.simplified.cnf",
     "-e",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.extension",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.drat"
   ],
   "elapsed_seconds": 30.054,
   "finished_utc": "2026-09-05T17:50:59.914285+00:00",

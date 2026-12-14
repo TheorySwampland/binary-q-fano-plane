@@ -8,7 +8,7 @@
       "mode": "pairwise",
       "peak_combined_rss_bytes": 379191296,
       "proof_recorded": true,
-      "result": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.result.json",
+      "result": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.result.json",
       "return_code": 0,
       "statistics": {
         "conflicts": 560616,
@@ -33,7 +33,7 @@
       "mode": "product",
       "peak_combined_rss_bytes": 257458176,
       "proof_recorded": true,
-      "result": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.result.json",
+      "result": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-product-30.result.json",
       "return_code": 0,
       "statistics": {
         "conflicts": 447427,
@@ -58,7 +58,7 @@
       "mode": "product-fourier",
       "peak_combined_rss_bytes": 480362496,
       "proof_recorded": true,
-      "result": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.result.json",
+      "result": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-fourier-30.result.json",
       "return_code": 0,
       "statistics": {
         "conflicts": 150618,
@@ -83,7 +83,7 @@
       "mode": "product",
       "peak_combined_rss_bytes": 354467840,
       "proof_recorded": false,
-      "result": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.result.json",
+      "result": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-product-600.result.json",
       "return_code": 0,
       "statistics": {
         "conflicts": 7015555,
@@ -106,14 +106,14 @@
     {
       "bytes": 1642643,
       "name": "affine-smoke-product.cnf",
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-smoke-product.cnf",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-smoke-product.cnf",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-smoke-product.cnf",
       "sha256": "c93c00211ccd2f285b6207839115514e8c56530a945e3705ee089379fcea5199"
     },
     {
       "bytes": 3224869,
       "name": "affine-restore-product-30.cnf",
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-restore-product-30.cnf",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-restore-product-30.cnf",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-restore-product-30.cnf",
       "sha256": "01e0d4c80f600ae0246772860f013a7f3177b1fbed32ead658f735cbaee7c9db"
     }

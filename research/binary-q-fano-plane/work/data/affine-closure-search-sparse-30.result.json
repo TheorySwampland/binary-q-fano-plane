@@ -3,26 +3,26 @@
   "artifacts": {
     "cnf": {
       "bytes": 2978382,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf",
       "sha256": "243f16544ef34e2a394316a552b1ab19e8dbba747912d9e8fcc3aa267bb33ad1"
     },
     "extension_stack": {
       "bytes": 3078215,
-      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension",
+      "original_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension",
       "path": "/private/tmp/binary-q-fano-affine-closure-search-sparse-30-archive/affine-closure-search-sparse-30.extension",
       "sha256": "2b50da08653dd0d732093657e55a196227c0ebbad42cb2816d1ee02129034e8e",
       "storage": "temporary archive; not canonical evidence"
     },
     "simplified_cnf": {
       "bytes": 5880056,
-      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf",
+      "original_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf",
       "path": "/private/tmp/binary-q-fano-affine-closure-search-sparse-30-archive/affine-closure-search-sparse-30.simplified.cnf",
       "sha256": "ed658d82e1c795d3ffcbc8791f21ae4fe9d7a108860397e0ba96a6d436f67e05",
       "storage": "temporary archive; not canonical evidence"
     },
     "witness": {
       "bytes": 10,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness",
       "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
     }
   },
@@ -36,12 +36,12 @@
     "-t",
     "30",
     "-w",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.witness",
     "-o",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.simplified.cnf",
     "-e",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.extension",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf"
   ],
   "elapsed_seconds": 30.172,
   "encoding_sha256": "d6ff09055917756f5109516694670f43d3ab6d5ee520cbcaab90dd962abc7851",

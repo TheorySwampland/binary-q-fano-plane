@@ -27,7 +27,7 @@
     "variables": 2604
   },
   "input_claimed_scope": "all regular 45-block sections invariant under multiplication by g^7 in GF(64)",
-  "input_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/section-diversity.json",
+  "input_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/section-diversity.json",
   "input_sha256": "d41fb5287a31e91aed36df66c4f94621e27e01080b35416552d4510ad8e62c09",
   "maximum_rss_bytes": 35454976,
   "rank_consistency_histogram": [

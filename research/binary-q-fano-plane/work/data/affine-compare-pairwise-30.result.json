@@ -2,33 +2,33 @@
   "artifacts": {
     "cnf": {
       "bytes": 4020346,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.cnf",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.cnf",
       "sha256": "f8160962fa7d0974cf2de7f2cd509b6cf6b234a9776721f51aa929a36e18d8f8"
     },
     "extension_stack": {
       "bytes": 1771,
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.extension",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.extension",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-pairwise-30.extension",
       "sha256": "0bedcdfd74a4457a4d31ba7f85577d156fcf3251d9a6c92a685476d9fb14f043",
       "storage": "local temporary archive; excluded from repository"
     },
     "proof": {
       "bytes": 122428594,
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.drat",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.drat",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-pairwise-30.drat",
       "sha256": "9139b43177db3db08a325bb391b3de3d23deb626fc1854168a985bb6d4fb3ab4",
       "storage": "local temporary archive; excluded from repository"
     },
     "simplified_cnf": {
       "bytes": 3875345,
-      "original_run_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.simplified.cnf",
+      "original_run_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.simplified.cnf",
       "path": "/private/tmp/binary-q-fano-affine-trace/affine-compare-pairwise-30.simplified.cnf",
       "sha256": "b9f7687b6883496f9a4c28e4a5cf1cab9a50c76c10beba8e6bc710b5021fa8c9",
       "storage": "local temporary archive; excluded from repository"
     },
     "witness": {
       "bytes": 10,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.witness",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.witness",
       "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
     }
   },
@@ -41,13 +41,13 @@
     "-t",
     "30",
     "-w",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.witness",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.witness",
     "-o",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.simplified.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.simplified.cnf",
     "-e",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.extension",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.cnf",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.drat"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.extension",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-compare-pairwise-30.drat"
   ],
   "elapsed_seconds": 30.066,
   "finished_utc": "2026-09-05T17:50:11.263066+00:00",

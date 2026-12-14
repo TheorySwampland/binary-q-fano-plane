@@ -28,9 +28,9 @@
         "-t",
         "30",
         "-w",
-        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.model",
-        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf",
-        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat"
+        "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.model",
+        "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.cnf",
+        "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k34.drat"
       ],
       "proof_bytes": 648294,
       "fixed_star_indices": [
@@ -60,9 +60,9 @@
         "-t",
         "30",
         "-w",
-        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.model",
-        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.cnf",
-        "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.drat"
+        "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.model",
+        "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.cnf",
+        "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/symplectic-star-k33.drat"
       ],
       "proof_bytes": 86823,
       "fixed_star_indices": [

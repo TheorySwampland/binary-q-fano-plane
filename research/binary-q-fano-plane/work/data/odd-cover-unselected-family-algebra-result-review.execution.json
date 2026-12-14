@@ -11,7 +11,7 @@
     "audit_complete": true,
     "complete": true,
     "exit_code": 0,
-    "output": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra-result-review.json",
+    "output": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra-result-review.json",
     "output_sha256": "4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed",
     "postwrite_peak_rss_bytes": 26247168,
     "postwrite_process_cpu_seconds": 0.030199,

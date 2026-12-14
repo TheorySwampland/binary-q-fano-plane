@@ -3,26 +3,26 @@
   "artifacts": {
     "cnf": {
       "bytes": 17608844,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf",
       "sha256": "2929dae72d1b308a45e033e885ac388e47df5528f8eeeb922efcb8aab9b292f1"
     },
     "extension_stack": {
       "bytes": 7739137,
-      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension",
+      "original_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension",
       "path": "/private/tmp/binary-q-fano-fiveflat-extension-quotient-30-archive/fiveflat-extension-quotient-30.extension",
       "sha256": "5fcb90c6f6da4e3d515137e9c7b4d7a38f82505f695a1cc237b04d42cd5616d4",
       "storage": "temporary archive; not canonical evidence"
     },
     "simplified_cnf": {
       "bytes": 13005804,
-      "original_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf",
+      "original_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf",
       "path": "/private/tmp/binary-q-fano-fiveflat-extension-quotient-30-archive/fiveflat-extension-quotient-30.simplified.cnf",
       "sha256": "ca330d06a2f801be4bd849a69b48feca5d26b672c557bf27244b0708e0ce5795",
       "storage": "temporary archive; not canonical evidence"
     },
     "witness": {
       "bytes": 10,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness",
       "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
     }
   },
@@ -35,12 +35,12 @@
     "-t",
     "30",
     "-w",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.witness",
     "-o",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.simplified.cnf",
     "-e",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.extension",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fiveflat-extension-quotient-30.cnf"
   ],
   "elapsed_seconds": 30.152,
   "encoding_sha256": "aedd40ef2b2664ea6726a0f8f7e85acf1b0fb3beab149c8aa053d4a5964246a3",

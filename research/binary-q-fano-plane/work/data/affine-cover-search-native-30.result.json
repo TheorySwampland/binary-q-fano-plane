@@ -2,31 +2,31 @@
   "artifacts": {
     "cnf": {
       "bytes": 220560,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.cnf",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.cnf",
       "sha256": "e1d577a62fd31925e8ff8d617a2ef7a2f9b9bea409ff83b788a1c4f77b8fe93e"
     },
     "encoding.json": {
       "bytes": 2369,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.encoding.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.encoding.json",
       "sha256": "7d6f1a261ab20dd1d57c12c8ee883151ab0115dc5770f9056e0b202176a66643"
     },
     "worker-result.json": {
       "bytes": 907,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.worker-result.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.worker-result.json",
       "sha256": "55442854ae7c4f8327f5e7d1eaebc4f71d15ecfc27064e6495f55439b8c637c5"
     },
     "xor.json": {
       "bytes": 185154,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.xor.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30.xor.json",
       "sha256": "0661ee702887827e5a4bc38d142ff4dbff565e65f6b4b8410d8c04cf068069df"
     }
   },
   "checkpoint_limit": "No resumable native learned clauses, Gaussian state, or heuristic state is preserved after this worker exits. Prepared inputs are reproducible, not a search checkpoint.",
   "command": [
     "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmp0ddGqB/bin/python",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_search.py",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_search.py",
     "--worker",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-search-native-30"
   ],
   "elapsed_seconds": 30.82,
   "experiment_scope": "Exact full extension of the fixed 45-block section: direction EO plus all choice-cover XOR rows and full translation gauge. No invariant-solution assumption.",

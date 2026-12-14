@@ -60,7 +60,7 @@
     "stable_linear_rank": 834
   },
   "maximum_rss_bytes": 294780928,
-  "model_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-moment-model.json",
+  "model_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-moment-model.json",
   "model_sha256": "c6c46bcad98e0d54ac697226a8431fcc7cf5866a32633a5eafe1432aa620a9a5",
   "quadratic_on_stable_space": {
     "all_630_exact_seven_Q_identities_checked": true,
@@ -13976,10 +13976,10 @@
     }
   ],
   "source_sha256": {
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment.md": "568258face408fdc6392608c1d9bc0507c563da4be0867880043d4f7a7e08ba9",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_moment.py": "35459251e4e5020ccf9086c2564cf73fa8f653bf4b397ba99048915e391cbff3",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-obstruction.json": "62139928b02b1789004c5c5583b9eeaecf00628c8b425a2c61a31f24463f6d1e"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/affine-moment.md": "568258face408fdc6392608c1d9bc0507c563da4be0867880043d4f7a7e08ba9",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_moment.py": "35459251e4e5020ccf9086c2564cf73fa8f653bf4b397ba99048915e391cbff3",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/fourflat-obstruction.json": "62139928b02b1789004c5c5583b9eeaecf00628c8b425a2c61a31f24463f6d1e"
   },
   "stable_free_original_indices": [
     0,

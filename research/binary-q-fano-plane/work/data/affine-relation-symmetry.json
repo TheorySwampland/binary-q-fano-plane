@@ -13220,7 +13220,7 @@
       }
     ]
   },
-  "input_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json",
+  "input_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json",
   "input_sha256": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
   "maximum_rss_bytes": 245284864,
   "orbit_generator_count": 10,
