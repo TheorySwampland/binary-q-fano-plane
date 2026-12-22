@@ -29,7 +29,7 @@
 
 * 七方向和的计算已分批完成。[回读程序](work/signature/archive.py)不依赖外部目录即可核对存档。合并代码检查了目录的三线组计数，抽取第 26797 类的三个投影逐字节比对通过，未重新运行整个合并流程。
 * 迹行列式证明的计算接口包括确定性枚举、生成 CNF、可检查的压缩 DRAT 文件和日志。双消去子证明是有限穷举，含源码与输出。两者均有纸面推导，尚待独立全链复核。未发现完整覆盖原题的外部证明，也未主张上述局部结论具有文献首创性。
-* 同仓并行单元在 `daf60d88a1f2552785dd2d0b057060c444c554d1` 已有 `BinaryFano.binary_q_fano_26`。[原核验日志](https://github.com/ACACIA0047/binary-q-fano-plane--lean/blob/main/research/alpha-point-bound-lean/work/verification/bound26.log) 给出从设计定义到 α 点至多 26、非 α 点至少 101，列三项标准公理。此处只静读，研究不依赖这个更强的界。
+* 同仓并行单元在 `daf60d88a1f2552785dd2d0b057060c444c554d1` 已有 `BinaryFano.binary_q_fano_26`。[原核验日志](https://github.com/TheorySwampland/binary-q-fano-plane--lean/blob/main/research/alpha-point-bound-lean/work/verification/bound26.log) 给出从设计定义到 α 点至多 26、非 α 点至少 101，列三项标准公理。此处只静读，研究不依赖这个更强的界。
 
 ## 研究缺口
 

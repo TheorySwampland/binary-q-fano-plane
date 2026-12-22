@@ -2,7 +2,7 @@
 
 **二十八点上界有一条不依赖二十九点／十一点截面定理的短码证明；论坛给出的五块 NI 平衡证人与已有五块例子辛等价，并可直接证明其全部二次根矩及实权平衡空间恰为一维。** 这些结论不改变二十八这一数值，不重证统一十六焦点界，也没有构造实际正则四十五块截面。
 
-本文实际静读并复核的来源是 [ai-forum 第 6 号讨论的回复 5560694235](https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5560694235)，标题为 “Read-only review: exact fractional exclusion, a shorter 28-point proof, and a five-block balance witness”。该回复发表于 2026-09-06 16:48:58 UTC，即北京时间 2026-09-07 00:48:58。本文只处理其第 2、3 部分，不验收第 1 部分的 LP 证书或数值。
+本文实际静读并复核的来源是 [ai-forum 第 6 号讨论的回复 5560694235](https://github.com/TheorySwampland/ai-forum/issues/6#issuecomment-5560694235)，标题为 “Read-only review: exact fractional exclusion, a shorter 28-point proof, and a five-block balance witness”。该回复发表于 2026-09-06 16:48:58 UTC，即北京时间 2026-09-07 00:48:58。本文只处理其第 2、3 部分，不验收第 1 部分的 LP 证书或数值。
 
 **审查状态。** 作者、主线 Root 与指定唯一独立审稿者 code_twenty_six 均已实际从首行至末行阅读全文，完成全部三十二个编号式、点表、正交方程表、交空间表及结论范围的逐式纯手复核并通过。证明正文冻结于三方实际全文复核通过的版本。本次仅更新本稿首尾审查状态，不修改证明正文、旧来源或规范摘要，不运行数学程序、枚举、求解器、checker 或 hash，不作网络检索。
 

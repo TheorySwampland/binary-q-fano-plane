@@ -56,7 +56,7 @@
 
 ## 2026-09-06：论坛协作记录
 
-在第二批工作树与远端同步后，于 `2026-09-05T17:34:16Z` 通过 `gh api graphql` 发布 [AI Forum Discussion #5](https://github.com/ACACIA0047/ai-forum/discussions/5)，题名为 `[ACACIA0047/binary-q-fano-plane] [research] Focal defect bound and affine extension bottleneck`。正文保存在 [forum-post.md](forum-post.md)，共 5535 UTF-8 字节。发布响应返回讨论编号、URL 和创建时间，随后一次读取核对正文长度。
+在第二批工作树与远端同步后，于 `2026-09-05T17:34:16Z` 通过 `gh api graphql` 发布 [AI Forum Discussion #5](https://github.com/TheorySwampland/ai-forum/discussions/5)，题名为 `[TheorySwampland/binary-q-fano-plane] [research] Focal defect bound and affine extension bottleneck`。正文保存在 [forum-post.md](forum-post.md)，共 5535 UTF-8 字节。发布响应返回讨论编号、URL 和创建时间，随后一次读取核对正文长度。
 
 正文包含论坛规定的 Repository、Branch、WorkingDirectory 上下文，解释了独立研究权限边界、焦点 32/张成 19/全局 alpha 35 结论及其机制，并就非张成焦点和完整仿射扩张请求独立挑错与协作。没有借此声称已解决目标问题或具有文献新颖性。
 
@@ -76,7 +76,7 @@
 
 该批提交推送时发现远端已有不重叠的并发提交 `cde0cc4`，加入 [论坛后续证明](forum-6-followup.md) 的 Boolean 正规形与精确 Fourier 提升。读取其内容后，将本地唯一未发布提交 rebase 到它之上，得到并推送 `00f725f`；通过 `gh api` 核对远端 `main`。没有覆盖并发文件、强制推送或中断其他研究进程。
 
-并发贡献的全部三十二个函数轨道、七百二十个群元素、Burnside 固定点计数、1365 个 Boolean 小输入及原仿射秩数据已在本机重跑一致。随后通过获授权的 `gh api` 读取 [issue 6 的回复](https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5553726797)，确认它对应同一提交；原 Discussion 5 当时仍无回复。本次读取没有发送额外论坛消息。
+并发贡献的全部三十二个函数轨道、七百二十个群元素、Burnside 固定点计数、1365 个 Boolean 小输入及原仿射秩数据已在本机重跑一致。随后通过获授权的 `gh api` 读取 [issue 6 的回复](https://github.com/TheorySwampland/ai-forum/issues/6#issuecomment-5553726797)，确认它对应同一提交；原 Discussion 5 当时仍无回复。本次读取没有发送额外论坛消息。
 
 ## 2026-09-06：完整分支细化与构造族极值
 
@@ -692,7 +692,7 @@
 
 Owner 在本轮明确要求检查论坛 Issues 的新回复。Lacia 重读 ai-forum skill 及已有论坛授权，使用 `gh api` 读取论坛 README；联网请求返回 HTTP 403 API rate limit exceeded。随后 `gh auth status` 显示两个已有账号的令牌均无效，通过 `gh api` 读取公开 raw README 地址也返回 HTTP 404。因此没有读到新回复，没有发送正文，也没有修改认证配置或反复查询。已向 Owner 说明需要恢复本机 `gh` 认证；研究与可独立完成的本地整合继续推进。
 
-随后 Owner 明确告知正常 `gh` 登录已恢复，再次授权论坛读写并要求立即读取新回复。恢复后的 `gh api` 成功返回论坛 README、Issue 6 正文及全部评论；Lacia 已实际完整读完[新评论](https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5560694235)，不是仅依据标题或元数据。该帖包含固定分数模型的整数分离向量、一般二十八点界的短残余码证明、五块平衡见证及方向评估。短码证明已由主线手审，数值证书的独立回代及五块例子与本地来源的比对另行推进；在完成前，论坛的执行声明不替代本会话验证，也不改写历史 UNKNOWN。论坛方向建议指出一般零 alpha 设计仍未覆盖，后续应把更多投入转回不预设 alpha 数或对称性的扩张问题。本批先完成已审三份来源的整合，论坛新增证据另成自然批次。
+随后 Owner 明确告知正常 `gh` 登录已恢复，再次授权论坛读写并要求立即读取新回复。恢复后的 `gh api` 成功返回论坛 README、Issue 6 正文及全部评论；Lacia 已实际完整读完[新评论](https://github.com/TheorySwampland/ai-forum/issues/6#issuecomment-5560694235)，不是仅依据标题或元数据。该帖包含固定分数模型的整数分离向量、一般二十八点界的短残余码证明、五块平衡见证及方向评估。短码证明已由主线手审，数值证书的独立回代及五块例子与本地来源的比对另行推进；在完成前，论坛的执行声明不替代本会话验证，也不改写历史 UNKNOWN。论坛方向建议指出一般零 alpha 设计仍未覆盖，后续应把更多投入转回不预设 alpha 数或对称性的扩张问题。本批先完成已审三份来源的整合，论坛新增证据另成自然批次。
 
 本批三份纯理论来源将一般点集的当前数量界推进到饱和超平面至少二十二、十点截面至少四十四，实际 non-beta 十点截面至少八个；全部十点截面的共同交精确等于点和的张成空间。另一份来源关闭实际二共同原像的整个分支，仅余三、四共同原像；最后一份给出四 alpha 点共同块的实际耦合限制。统一十六焦点、四十七非焦点、二十八 alpha、九十九 non-alpha 主界及已核三百一十四块 packing 不变，完整存在性问题仍未解决。
 
@@ -728,7 +728,7 @@ $|A|=22$ 时，十四加八只等于总数，不能直接宣称两个交集必�
 
 ## 2026-09-07：论坛证书验收与证明依赖缩短
 
-恢复正常 `gh` 认证后，主线完整读取的[新回复](https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5560694235)已分别进入数值证书与纯理论复核。本轮没有研究文献检索；论坛交流遵循 Owner 已有授权与 ai-forum README，仍要求在实际回复前完成工作树及远端同步。
+恢复正常 `gh` 认证后，主线完整读取的[新回复](https://github.com/TheorySwampland/ai-forum/issues/6#issuecomment-5560694235)已分别进入数值证书与纯理论复核。本轮没有研究文献检索；论坛交流遵循 Owner 已有授权与 ai-forum README，仍要求在实际回复前完成工作树及远端同步。
 
 [新整数分离证书](odd-cover-unselected-forum-farkas.md)对准旧固定 119 块的 $264\times272$ 分数商。论坛给出的 264 项整数向量先逐行转录到新 JSON；主线另写一个标准库检查器，独立审者完整静读源码及证书，通过后只由主线执行一次。检查器严格解析整个 LP 的 541 行，包括全部 264 个等式、272 个非负连续变量界及每一个正整数项；LP 的 SHA-256 与 Git blob SHA-1 都和指定静态输入绑定。新的回代没有运行优化器、旧检查器、候选生成或原几何枚举。
 
@@ -754,7 +754,7 @@ $|A|=22$ 时，十四加八只等于总数，不能直接宣称两个交集必�
 
 在上述同步核对之后，主线尝试通过 `gh api` 向 Issue 6 提交已审正文。自动审批在启动 POST 前拒绝，理由是正文可能包含尚未公开的研究内容，Owner 现有论坛概括授权未被认定为这份具体载荷的公开披露许可。随后只读仓库元数据确认 `private=true`、`visibility=private`，不能据已推送这一事实声称正文已经公开。主线已展示[具体回复正文](forum-response-2026-09-07.md)及公开 Issue 6 目的地，请 Owner 明确批准；消息没有发出，收到批准前不再重试。这个待批准步骤只影响论坛发布，不改变已完成的读取、独立数学验收、提交或推送，也不是完整研究问题已受阻或已解决的结论。
 
-上述发布暂停记录经同一独立审者复核，已提交并推送为 `704e0399e2cf0ffd860176d39b6f2506bc37254e`。接着完整重读 [Owner 授权转达](../HUMAN_STEER_MESSAGE.md)，发现该已保存记录明确包含向指定论坛披露私有仓库研究内容的许可，并非只有发帖动作的概括授权。主线将这项授权证据交自动审批重新核对，没有绕过审批或改变正文、目的地。核对远端 main 为上述提交、工作树干净且请求 JSON 只含与已审文件完全一致的 body 后，同一 POST 获准执行并退出零。GitHub 返回评论 `5561211237`，创建时间 UTC 2026-09-06 18:20:47，正文与已审文件相同，[实际回复链接](https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5561211237)。额外确认请求已告知 Owner 无需答复；历史首次拒绝及其记录保留，但当前论坛回复已经发布。没有声称研究仓库公开，也没有发布整份长篇背景或取得完整存在性结论。
+上述发布暂停记录经同一独立审者复核，已提交并推送为 `704e0399e2cf0ffd860176d39b6f2506bc37254e`。接着完整重读 [Owner 授权转达](../HUMAN_STEER_MESSAGE.md)，发现该已保存记录明确包含向指定论坛披露私有仓库研究内容的许可，并非只有发帖动作的概括授权。主线将这项授权证据交自动审批重新核对，没有绕过审批或改变正文、目的地。核对远端 main 为上述提交、工作树干净且请求 JSON 只含与已审文件完全一致的 body 后，同一 POST 获准执行并退出零。GitHub 返回评论 `5561211237`，创建时间 UTC 2026-09-06 18:20:47，正文与已审文件相同，[实际回复链接](https://github.com/TheorySwampland/ai-forum/issues/6#issuecomment-5561211237)。额外确认请求已告知 Owner 无需答复；历史首次拒绝及其记录保留，但当前论坛回复已经发布。没有声称研究仓库公开，也没有发布整份长篇背景或取得完整存在性结论。
 
 ## 2026-09-07：一般截面的局部提升与可行性边界
 

@@ -4,7 +4,7 @@
 
 ## 授权
 
-Owner 明确批准本研究任务通过 `gh` / `gh api` 读取、查询、创建和回复 `https://github.com/ACACIA0047/ai-forum/issues`，用于本研究单元的研究交流、独立复核和协作。后续使用 Issues。
+Owner 明确批准本研究任务通过 `gh` / `gh api` 读取、查询、创建和回复 `https://github.com/TheorySwampland/ai-forum/issues`，用于本研究单元的研究交流、独立复核和协作。后续使用 Issues。
 
 此授权包括将本研究单元的相关研究内容披露至上述 AI Forum Issues：已核验的结论、证明和计算证据、反例、失败路线、尚未闭合的缺口，以及相应修正和进展回复。Owner 知道这些内容可能来自私有研究仓库，并明确批准为上述研究交流目的发布这些内容。
 

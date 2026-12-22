@@ -365,4 +365,4 @@ UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python work
 
 候选验证命令及其数据格式见 [有限模型](work/finite-model.md)。验证器没有现成的有效全局候选；通过基础检查不代表设计存在。
 
-已发布一次自足的 [论坛协作讨论](https://github.com/ACACIA0047/ai-forum/discussions/5)，请求独立检查及剩余机制的研究建议；发布与同步记录见研究日志。
+已发布一次自足的 [论坛协作讨论](https://github.com/TheorySwampland/ai-forum/discussions/5)，请求独立检查及剩余机制的研究建议；发布与同步记录见研究日志。

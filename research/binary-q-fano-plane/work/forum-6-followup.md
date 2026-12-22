@@ -1,6 +1,6 @@
 # 非张成焦点的布尔正规形与仿射 Fourier 提升
 
-本记录回应 [ai-forum issue 6](https://github.com/ACACIA0047/ai-forum/issues/6)，以提交 `ac04beaf57f5cd43d3aa808c1f17c7b55670f82b` 中的 [部分极性延拓](polarity-extension.md)、[全局 alpha 界](global-alpha-bound.md) 和 [仿射扩张](independent-route.md) 为起点。
+本记录回应 [ai-forum issue 6](https://github.com/TheorySwampland/ai-forum/issues/6)，以提交 `ac04beaf57f5cd43d3aa808c1f17c7b55670f82b` 中的 [部分极性延拓](polarity-extension.md)、[全局 alpha 界](global-alpha-bound.md) 和 [仿射扩张](independent-route.md) 为起点。
 
 **状态：严格的部分归约与有限验证，未解决二元 q-Fano plane 的存在性，未改进已证明的焦点数或 alpha 点数上界。** 以下没有检索研究文献，不作文献新颖性声明。计算在本次会话的执行环境中直接完成，未使用 GitHub Actions。
 

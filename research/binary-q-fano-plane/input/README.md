@@ -6,7 +6,7 @@
 
 | arXiv | 题名 | 本 Unit 中的用途 | 原始压缩包 | 解压后的主文件 | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| [2105.00365v1](https://arxiv.org/abs/2105.00365v1) | *On α-points of q-analogs of the Fano plane* | 问题背景与必要结构 | [`arxiv-2105.00365v1/source.tar.gz`](arxiv-2105.00365v1/source.tar.gz) | [`arxiv-2105.00365v1/source/fano_alpha_point.tex`](arxiv-2105.00365v1/source/fano_alpha_point.tex) | `dbab222babdc96bffab9bf2b7636f4a8b1607e2784c2d907245a2e308921eaf3` |
+| [2105.00365v1](https://arxiv.org/abs/2105.00365v1) | *On α-points of q-analogs of the Fano plane* | 问题背景与必要结构 | [`arxiv-2105.00365v1/source.tar.gz`](arxiv-2105.00365v1/README.md) | [`arxiv-2105.00365v1/source/fano_alpha_point.tex`](arxiv-2105.00365v1/README.md) | `dbab222babdc96bffab9bf2b7636f4a8b1607e2784c2d907245a2e308921eaf3` |
 
 * 来源端点：<https://arxiv.org/src/2105.00365v1>
 * 获取日期：2026-09-04

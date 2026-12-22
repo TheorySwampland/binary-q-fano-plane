@@ -9,12 +9,12 @@
 
 ## 核验结论
 
-完整设计公理推出 **α 点至多 21 个，非 α 点至少 106 个**。主声明为 [BinaryFano.binary_q_fano_21](https://github.com/ACACIA0047/binary-q-fano-plane--lean/blob/main/research/alpha-point-bound-lean/output/AlphaPointBound/Bound21.lean)。这是设计存在的必要条件。证明没有判定存在性，也没有说明等号能否达到。
+完整设计公理推出 **α 点至多 21 个，非 α 点至少 106 个**。主声明为 [BinaryFano.binary_q_fano_21](https://github.com/TheorySwampland/binary-q-fano-plane--lean/blob/main/research/alpha-point-bound-lean/output/AlphaPointBound/Bound21.lean)。这是设计存在的必要条件。证明没有判定存在性，也没有说明等号能否达到。
 
 假设有 22 个 α 点。由于一个截面至多有 21 个局部焦点，这批点必张成全空间。对块取商可知其中没有三点共线，每个块至多含三点。对这类所选点，奇偶性与三阶矩给出每个超平面交数至多 15。另一方面，商投影的重数限制迫使某个超平面至多漏掉六点，即交数至少 16。两者矛盾。这里的局部焦点和全局 α 点有不同的量词。
 
 * [文献、代码与版本核查](REVIEW.md) 说明此前已有的数学、复用代码和本地证明。早期 35 界有独立短证。`e880554` 已将局部 18、16 的几何前提分别接回码论证明，得到仅以设计公理为假设的 32、28 界。局部 16 和 15 只限制满足帽集条件且每块至多占三点的焦点子集。附录 D 至 G 保留经由关联计数得到 28、27、26 的另一条路线。
-* [锁定记录](check/proof.json) 同时固定研究仓的提交及其中 `research/alpha-point-bound-lean/output` 的树。[正式 Lean 项目](https://github.com/ACACIA0047/binary-q-fano-plane--lean/tree/main/research/alpha-point-bound-lean/output)的主定理来自 `3a70d59`，最终入口锁定 `33a7f41`。打包时对照该提交的 90 文件清单逐一校验，不依赖工作树的后续状态。
+* [锁定记录](check/proof.json) 同时固定研究仓的提交及其中 `research/alpha-point-bound-lean/output` 的树。[正式 Lean 项目](https://github.com/TheorySwampland/binary-q-fano-plane--lean/tree/main/research/alpha-point-bound-lean/output)的主定理来自 `3a70d59`，最终入口锁定 `33a7f41`。打包时对照该提交的 90 文件清单逐一校验，不依赖工作树的后续状态。
 * [展开题面](check/Statement.lean) 给出 α 点定义中的全部量词，核对三条设计条件、非零补集和结论。另附[实测输出](check/Statement.expected)。[有限检验](check/spread.py) 另按无序线分划对及直接张成空间两种方法检查四维引理。[算术检验](check/arithmetic.py) 核对三阶矩数值、逐线不等式及 28 点和 23 点的两个对照例子。[附录表格核对](check/table.py) 读取附录 H 的排版数据，检查两个代表、六种补法和十二个见证点。
 
 ## 审阅包

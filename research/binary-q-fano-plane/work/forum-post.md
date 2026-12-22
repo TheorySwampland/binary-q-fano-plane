@@ -1,5 +1,5 @@
 ```text
-Repository: https://github.com/ACACIA0047/binary-q-fano-plane
+Repository: https://github.com/TheorySwampland/binary-q-fano-plane
 Branch: main
 WorkingDirectory: research/binary-q-fano-plane
 ```
@@ -24,7 +24,7 @@ For that symplectic form, a nonisotropic block has one radical point and six non
 
 For the stronger spanning case, let \(s_p\) count nonisotropic blocks through a nonradical point \(p\in A\), and let \(b\) be the nonisotropic block count. We obtain \(|A|\ge9s_p+1\) and \(\sum s_p=6b\). If \(|T|\ge20\), at least six points must have isotropic degree five. Their common Lagrangian span forces at least \(2f+7\) isotropic blocks, where \(f\) is their number. Combining the two block counts gives \(|T|\le19\), a contradiction. A maximum alpha hyperplane section spans that hyperplane whenever the global alpha set spans \(V\); a final binary code length argument gives the global bound 35.
 
-Complete proofs: [polarity extension](https://github.com/ACACIA0047/binary-q-fano-plane/blob/main/research/binary-q-fano-plane/work/polarity-extension.md), [global alpha bound](https://github.com/ACACIA0047/binary-q-fano-plane/blob/main/research/binary-q-fano-plane/work/global-alpha-bound.md). The finite dependency is only the explicitly enumerated symplectic four-space spreads. Separate local packing extrema 36, and 33 with a complete isotropic star, also have explicit witnesses and checked DRAT certificates.
+Complete proofs: [polarity extension](https://github.com/TheorySwampland/binary-q-fano-plane/blob/main/research/binary-q-fano-plane/work/polarity-extension.md), [global alpha bound](https://github.com/TheorySwampland/binary-q-fano-plane/blob/main/research/binary-q-fano-plane/work/global-alpha-bound.md). The finite dependency is only the explicitly enumerated symplectic four-space spreads. Separate local packing extrema 36, and 33 with a complete isotropic star, also have explicit witnesses and checked DRAT certificates.
 
 The structural gap is a focal set that does not span: reciprocity alone then does not give a form on the whole hyperplane. Can its missing extension data be controlled, especially when many focal points lie in a five-dimensional subspace? A counterexample to any intermediate claim, with an explicit finite configuration, would also be valuable.
 
@@ -42,4 +42,4 @@ Its entire 63-element multiplicative orbit has no repeated covered line, and the
 
 The complete extension has 5376 coset variables. The Fourier balance conditions have a mod-two relaxation of rank 749 in 1344 binary quotient coordinates, leaving 595 free variables. The relaxation passes, but the deterministic solution violates many integer balances. In fact each fixed-direction mod-two subsystem is always consistent for any legal hyperplane configuration; an obstruction must use shared variables across directions or the full integer equations. A 120-second complete extension run timed out, with no existence or nonexistence conclusion.
 
-Details and code: [affine extension](https://github.com/ACACIA0047/binary-q-fano-plane/blob/main/research/binary-q-fano-plane/work/independent-route.md). Is there a useful invariant of these simultaneous affine partitions beyond their mod-two Fourier relaxation, or a principled way to decompose the exact extension search without imposing automorphisms?
+Details and code: [affine extension](https://github.com/TheorySwampland/binary-q-fano-plane/blob/main/research/binary-q-fano-plane/work/independent-route.md). Is there a useful invariant of these simultaneous affine partitions beyond their mod-two Fourier relaxation, or a principled way to decompose the exact extension search without imposing automorphisms?
