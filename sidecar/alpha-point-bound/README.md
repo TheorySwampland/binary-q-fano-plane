@@ -19,7 +19,7 @@
 
 ## 审阅包
 
-[复现说明](release/README.md) 和 [Lean 源码映射](release/MAP.md) 是压缩包的顶层文档，文内链接按解压后的目录布局解析。压缩包 [output/alpha-point-bound.zip](output/alpha-point-bound.zip) 仅为本地生成物，不入版本库。它可供单独审阅或准备新的 GitHub 源码树，不含 Git 历史、旧研究原稿、构建日志、Lake 缓存、私有依赖覆盖、SyncTeX 或本地调度记录。没有创建远程仓库或执行上传。
+[复现说明](release/README.md) 和 [Lean 源码映射](release/MAP.md) 是压缩包的顶层文档，文内链接按解压后的目录布局解析。压缩包 `output/alpha-point-bound.zip` 仅为本地生成物，不入版本库。它可供单独审阅或准备新的 GitHub 源码树，不含 Git 历史、旧研究原稿、构建日志、Lake 缓存、私有依赖覆盖、SyncTeX 或本地调度记录。没有创建远程仓库或执行上传。
 
 包中 `lean/` 取自锁定的 Git 树。移植组件和依赖的来源记录与许可文本随源码保留。没有为本地新增内容擅定对外许可。对外分发前需由权利人决定这些内容的许可。
 
