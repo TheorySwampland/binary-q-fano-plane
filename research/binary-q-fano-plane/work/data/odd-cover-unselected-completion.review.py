@@ -20,11 +20,11 @@ DATA = Path(__file__).resolve().parent
 WORK = DATA.parent
 PREFIX = DATA / "odd-cover-unselected-completion"
 GENERATOR = WORK / "odd_cover_unselected_completion.py"
-GENERATOR_HASH = "f93e0b80597d3026eff2ae4ffa2ab60218d448cefb6b41d82c515a198e9d4165"
+GENERATOR_HASH = "e72464fb8be7cac15c0c4eec87cf7efb6ed0897e97647abcb06c916072cd32a3"
 FROZEN = {
-    DATA / "odd-cover-unselected-residual.json": "f01e3737ee09f7d8251385f155f075254556dbe323a911cdbbbd236b18f414e2",
-    WORK / "odd-cover-unselected-residual.py": "e0df337725dde89ef268a6b46f4027899edf04f968d04ecea5382326172d1bcb",
-    DATA / "odd-cover-unselected-coupling.json": "22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c",
+    DATA / "odd-cover-unselected-residual.json": "094c0a7eec8ea0fbd7bd69e870fedc45684bb40192003ee3ea26aa6a52ec0f6e",
+    WORK / "odd-cover-unselected-residual.py": "63dbd3022c6c53b45158e70562bd890310f57c0aef5780939c649e2c399bc2d2",
+    DATA / "odd-cover-unselected-coupling.json": "7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3",
 }
 CNF = PREFIX.with_suffix(".cnf")
 GEOMETRY = PREFIX.with_suffix(".geometry.json")

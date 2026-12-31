@@ -16,8 +16,8 @@
     "--autodisablegauss",
     "0",
     "--dumpresult",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cli-result",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cli-result",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf"
   ],
   "elapsed_seconds": 0.074,
   "external_stop_seconds": 1,

@@ -15,9 +15,9 @@ DATA = Path(__file__).resolve().parent
 WORK = DATA.parent
 OUTPUT = DATA / "odd-cover-unselected-coupling-result-review.json"
 CLAIM = DATA / "odd-cover-unselected-coupling-result-review.started.json"
-EXPECTED_SOURCE = "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08"
+EXPECTED_SOURCE = "8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641"
 EXPECTED_INPUTS = {
-    "data/odd-cover-unselected-35.json": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+    "data/odd-cover-unselected-35.json": "2db9d07feae5a38906d86cedcf45709e6cf11eb41d0dca503c8c017b8f84e204",
     "odd-cover-unselected-lift.py": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
     "data/odd-cover-unselected-lift.json": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
     "odd-cover-unselected.py": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",

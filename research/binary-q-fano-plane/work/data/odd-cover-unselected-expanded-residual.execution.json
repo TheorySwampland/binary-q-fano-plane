@@ -5,11 +5,11 @@
   "exit_code": 0,
   "tool_wall_time_seconds": 0.137651541,
   "source_path": "research/binary-q-fano-plane/work/odd-cover-unselected-expanded-residual.py",
-  "source_sha256": "1d269e3a53cc0371c4532eca632bfac6ada5bf535bed25cd8e6c7942cdc66b95",
+  "source_sha256": "53a4de802011dae593e25f9939759b3092cb16a2bdbda3e8c15e6f76df95aae2",
   "claim_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-residual.started.json",
-  "claim_sha256": "0ccc688f7a3096a0ca2b40c2b42dbb18ef30cb6db63a1c5bfd56cc32ba2b15da",
+  "claim_sha256": "b32816b1722cbe07628f93391156d8b4593f8df2eaddb4da3b51e00dcf11d8e2",
   "result_path": "research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-residual.json",
-  "result_sha256": "1c9dcfed2c9f93746bbc3c25067460eec745fca888cf7e5c60950e62ed6f11b3",
+  "result_sha256": "2e4fe63a3fbe1ad57699fad14d9848923e91d4b653cd090372ec3b7e6290d9db",
   "source_mutated_after_run": false,
   "stdout_json": {
     "class_complete": {
@@ -21,7 +21,7 @@
     "measurement_scope": "Total process CPU includes imports, inputs, both independent catalogs, both geometry writes, final input/source/output hashes, report write and report hash; excludes this footer serialization and printing",
     "outcome": "PREPARED both complete residual models; zero-row candidates or undecided status are recorded separately",
     "peak_rss_bytes_after_report_write_and_hash": 41123840,
-    "result_sha256": "1c9dcfed2c9f93746bbc3c25067460eec745fca888cf7e5c60950e62ed6f11b3",
+    "result_sha256": "2e4fe63a3fbe1ad57699fad14d9848923e91d4b653cd090372ec3b7e6290d9db",
     "total_process_cpu_seconds_after_report_write_and_hash": 0.201519,
     "within_budget": true
   }

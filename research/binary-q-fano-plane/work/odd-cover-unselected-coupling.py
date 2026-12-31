@@ -30,7 +30,7 @@ PREFIX = DATA / "odd-cover-unselected-coupling"
 OUTPUT = PREFIX.with_suffix(".json")
 CLAIM = PREFIX.with_suffix(".started.json")
 INPUTS = {
-    DATA / "odd-cover-unselected-35.json": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+    DATA / "odd-cover-unselected-35.json": "2db9d07feae5a38906d86cedcf45709e6cf11eb41d0dca503c8c017b8f84e204",
     WORK / "odd-cover-unselected-lift.py": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
     DATA / "odd-cover-unselected-lift.json": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
     WORK / "odd-cover-unselected.py": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",

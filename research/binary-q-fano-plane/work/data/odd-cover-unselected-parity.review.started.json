@@ -1,14 +1,14 @@
 {
-  "checker_sha256": "797fe287a8740737d9b73a94a7d8801c3f7c16d97954733a4254770b021e1969",
+  "checker_sha256": "a3935f73da1148ad801c02250bee9ba266c39390e0200704a60144786c95d59a",
   "complete": false,
   "cpu_guard_seconds": 0.75,
   "directly_verified_parity_solution": false,
   "elimination_performed": false,
   "frozen_inputs": {
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.geometry.json": "7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-parity.json": "e769033c97596c6e721673f6eaa74f0e6dee8de6176c9e5328e8f18c5340769f",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-parity.started.json": "58c2c8f7fd45aa7d0a554a6ae4047403907d93884b751c8be9a60b17f96d283c",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_unselected_parity.py": "59c8c08b9c017fce7657f6664105262c443ff757608a418496e9215149a3bd27"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.geometry.json": "7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-parity.json": "865a0879522e09ccf5d38ff0c66ab129b6538c794967ab829a5907129bf37df7",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-parity.started.json": "813a595ecbf15a5b793a0056291161d0fb86fc9cf93ba2c7a08261fac5f53e75",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_unselected_parity.py": "59c8c08b9c017fce7657f6664105262c443ff757608a418496e9215149a3bd27"
   },
   "geometry_enumeration_performed": false,
   "research_module_imports": 0,

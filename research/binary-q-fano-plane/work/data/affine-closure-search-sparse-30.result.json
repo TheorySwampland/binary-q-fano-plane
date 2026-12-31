@@ -44,7 +44,7 @@
     "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-closure-search-sparse-30.cnf"
   ],
   "elapsed_seconds": 30.172,
-  "encoding_sha256": "d6ff09055917756f5109516694670f43d3ab6d5ee520cbcaab90dd962abc7851",
+  "encoding_sha256": "01315995c04feb15bc900a65ee23b1d5ca0a049bf17f4e0babefa7bdfda7bca5",
   "experiment_scope": "Exact full extension of the fixed 45-block section, with translation gauge and 85 necessary affine consequences; no C9 lex encoding or invariance assumption.",
   "finished_utc": "2026-09-05T19:07:03.394423+00:00",
   "memory_limit_bytes": 1000000000,

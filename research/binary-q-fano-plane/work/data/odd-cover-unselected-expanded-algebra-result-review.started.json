@@ -3,19 +3,19 @@
   "created_utc": "2026-09-06T06:36:19.380748+00:00",
   "early_total_process_cpu_stop_seconds": 0.7,
   "input_sha256": {
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra.execution.json": "43a2aba742da7dbf32cc4cd5b23357847d22569624f4a6f0097f8c3327718f0d",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra.json": "13ce7d147edbcc125d97937fd61d9379152aef454b228f65b55802eb00c70db1",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra.started.json": "d6377c4040fa81ad5a053ab7bef5fef35258e61d39a3681e0ab3ae3aa9bf17fd",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family-result-review.execution.json": "9a8b9310e56678f71459dc111fd3ce282edc90d7bc453089e439c18e190ede06",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family-result-review.json": "56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family.json": "22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra-result-review.json": "4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra.json": "ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-expanded-algebra.py": "90a9f6f91e04e5c1f7fd061e60b5ce2e2d11d218f0a48f5974314342bc80d472",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-expanded-family.py": "ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-family.md": "80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra.execution.json": "a0f5c6da9493eb6de53c8239a42246bf2ca75e558f8d634f95e72db4f24bc9d3",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra.json": "a81f174c442d00450f70c6934f8c51c959aefebcc1b77fe0a47ac72061a850bb",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-algebra.started.json": "eb62c281812657cf0c454f8766cc549e81c67109d95a8651533f886deab76d6b",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family-result-review.execution.json": "c1c50a0eb64d48188a3201995f1686e50563a96193dca8e3e9ceb8586ad65bd6",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family-result-review.json": "dacdc4da5c7d622c574928b2af776ee7ba2095d9cd4eb6b156dac5cddf01d5f5",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-expanded-family.json": "f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra-result-review.json": "92f1e88b2d2d1ff8fdf946178953d3bdb60427e239a6efd44c6ccdfac13899f0",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-family-algebra.json": "e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-expanded-algebra.py": "857a152dd06bf98ae938ce29fb2554708c8d6714c1c6853a4f70e229e67f0774",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-expanded-family.py": "6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/odd-cover-unselected-family.md": "80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1"
   },
   "maximum_attempts": 1,
   "memory_budget_bytes": 150000000,
-  "source_sha256": "fba9be5b31192437c16c5231f2c8df828a70c9c009f53dfb65f5df31f316d4d1"
+  "source_sha256": "e019d159bca236de3ed39abe7dbb8dc15d4f7fd23248301c23f9fdffbf2b54dc"
 }

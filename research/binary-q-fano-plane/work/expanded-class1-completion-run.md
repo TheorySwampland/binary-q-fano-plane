@@ -2,9 +2,9 @@
 
 **唯一实际尝试的结果为 UNKNOWN。** [运行器](expanded-class1-completion-run.py)已独立核对全部原行编码字节并唯一调用 CaDiCaL；求解器正常返回 20 后，唯一 DRAT-trim 调用正常返回 **1**。虽然其日志含有 `s VERIFIED`，这不满足执行前已经冻结的“DRAT 退出码必须为 0”规则。完整尝试退出码为 **2**；数学成功标志保持为假，不能把此次记录改写成已认证 UNSAT。
 
-[配置](data/expanded-class1-completion-run.config.json)只处理认证类一代表 $(32,39,34,38,36,37,35)$，其实际 CNF 有 **1821 个变量、42987 条子句**。源码、配置及原先接受规则均保持冻结，没有重跑 native 程序。[执行前准备说明](expanded-class1-completion-run-preparation.md)按原文存档，SHA-256 为 `9d1be1a47085b94cd43840621dc2a5fd010282475998759f67aaec5108dbab8a`。
+[配置](data/expanded-class1-completion-run.config.json)只处理认证类一代表 $(32,39,34,38,36,37,35)$，其实际 CNF 有 **1821 个变量、42987 条子句**。源码、配置及原先接受规则均保持冻结，没有重跑 native 程序。[执行前准备说明](expanded-class1-completion-run-preparation.md)按原文存档，SHA-256 为 `023be6f4b61792cb39a3e9046f4f682114e05b55d8b2ff842fab94b924528c1a`。
 
-冻结源码 SHA-256 为 `b53e482dba123493f2d2e2fcd455573710448681a9e35655a4dbcc78f98be152`，配置 SHA-256 为 `624b4f3e5f796c341613c9e70912666bb976ff6c5dc75339dfa612724501d744`。配置直接绑定这个源码、十四项真实输入、两个冻结本地二进制、精确命令、资源策略和所有新输出。本前缀属于后续独立批次，不修改已冻结的原几何和编码材料。
+冻结源码 SHA-256 为 `1f8a67b51433ea4fbd77c2fe636f9c463b114db1f1841269d0fb51194e5af341`，配置 SHA-256 为 `e0e9a225148461f8b1a7224de37dbb99c3d13c0d674fc7e30441325081bd8319`。配置直接绑定这个源码、十四项真实输入、两个冻结本地二进制、精确命令、资源策略和所有新输出。本前缀属于后续独立批次，不修改已冻结的原几何和编码材料。
 
 ## 已完成的输入
 
@@ -16,11 +16,11 @@
 
 关键散列为：
 
-* 几何：`4ae9016b40805e9d5d5d1cb28d233c47ef4eb9bc654662bca6ec50a3da34dcf7`。
-* 编码源码：`33ebbd2e77d47fb1ca324386d54352fa8d1bd72adcff7d42847b4f5e93255241`。
-* CNF：`a3178ad828ace2507833145725885f63b6fa27bf3098eeeb23855552d77d3f24`。
-* 编码报告：`1d04778482c9a0c08d5ea2ee3740d8da93b3fb34664cc9756ed2b7c2c67ea47c`。
-* 编码实际执行记录：`55f6488f21f09e5e4a5e56ff43801a418b4d0fdd63a7c99efe0ee4d99081e3e1`。
+* 几何：`8981c126ee5cbacb7ec0b31162a1f15dd0edf35c619c2061afca3c2133670a58`。
+* 编码源码：`0cfec1e4d4fa9a8cca7e88ee25a75ccd47f6b0fcc572fce13c33fdf514b85106`。
+* CNF：`cb1784e87b27164b8603d8e13ada7238db83c687060944fb04f568f72a6ad2cf`。
+* 编码报告：`b6a07256d0feb06dd3c1f91e8c4e52196a689ae270e0d37046da1004f79091f5`。
+* 编码实际执行记录：`55b7d355b8f0ce684122985f061b47d1639d9a4ac1422d04e2e66cab7d71eff9`。
 
 ## 启动前的独立 CNF 回查
 
@@ -98,11 +98,11 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 关键实际产物 SHA-256 为：
 
-* 唯一运行声明：`bc00e6c9873476883e6e8ed74afc0ba08a3f7088d72ea1a72c6e1b53dcbfd39a`。
-* 原行 CNF 回查：`4881fe1786646f702e101c8abdf26c58af77e5841f1ecc328128c5f65f0abfeb`。
+* 唯一运行声明：`2baee6d446e37c79be161ac7284ab79b5cb9252de65a09b0d61c1e306ad7a0b5`。
+* 原行 CNF 回查：`8eb3d7b2c123f3679c16dcc831384325afc9eccd4751cba4b0dd4037cab11ee0`。
 * 1385 字节证明：`3b3b2c903eebc3e11255043eb984b97b8698709ab1ce5627b9e0df3a96ec9683`。
-* 运行报告：`28e2cabafd2c89543708ed1711fc829a634c8c718c873e8d28434bf9132dd010`。
-* 实际执行记录：`d23f7cebfca12b1816c1f83d94717831f3cc8757bcb098a90c1874299a6bf24f`。
+* 运行报告：`df162310c70580b14d499ac2e0f92b46756c70ad165b1d78ec7bb019b033141e`。
+* 实际执行记录：`4874871933479a47f728e7323144f2b86649e84509217098d3f789ba8c886efd`。
 
 本地未找到 `drat-trim.c` 的源版本。对同一个冻结安装二进制的极小静态反汇编显示，主函数在打印 `c trivial UNSAT\ns VERIFIED` 的分支将返回寄存器设为一；这能解释日志文字与退出码并存，却不改变原验收协议，也不在本批重新执行该二进制。随后可另行准备独立的原 CNF 与已存证明回代；新检查若成功，将提供新的数学证据，不会倒改本次 UNKNOWN 记录。
 

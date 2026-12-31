@@ -2,41 +2,41 @@
   "artifacts": {
     ".cnf": {
       "bytes": 4032185,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.cnf",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.cnf",
       "sha256": "5f623ff33e0e362b43440f42d7198153469e1c578cf1cf516881b73a38e54088"
     },
     ".counter.json": {
       "bytes": 426766,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.counter.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.counter.json",
       "sha256": "d9b3fbff0ec8f6428567c561420f82cbcac8c2fcb7cb2c4c6492b0984c8d53dd"
     },
     ".encoding.json": {
       "bytes": 1462,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.encoding.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.encoding.json",
       "sha256": "579a41d8d5161101ea112554997234296b4426ba127d457a51bd32e0b85a335c"
     },
     ".run-config.json": {
       "bytes": 926,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.run-config.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.run-config.json",
       "sha256": "cf892b821f080978b9421cb9c5af72248009173e3d20f9af31d8215bba2a9b39"
     },
     ".worker-result.json": {
       "bytes": 886,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.worker-result.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.worker-result.json",
       "sha256": "7d59d1d84c50055f8512d6f6e16a3d8779f51ebfb456247e669892c94a0b9605"
     },
     ".xor.json": {
       "bytes": 578081,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.xor.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30.xor.json",
       "sha256": "71fb61e2615aaba6474d6814abdc0999e597d2c36ec9d895de493f74a1bff84f"
     }
   },
   "checkpoint_limit": "Files reproduce the formula, not the exited solver's learned or Gaussian state.",
   "command": [
     "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmpreSFeA/bin/python",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/global_cover_search.py",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/global_cover_search.py",
     "--worker",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-native-30"
   ],
   "elapsed_seconds": 30.745,
   "external_stop_seconds": 33,

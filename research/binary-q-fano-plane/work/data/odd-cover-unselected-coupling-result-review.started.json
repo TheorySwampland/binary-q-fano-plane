@@ -3,6 +3,6 @@
   "created_utc": "2026-09-05T23:12:29.638846+00:00",
   "maximum_attempts": 1,
   "memory_budget_bytes": 100000000,
-  "reviewer_source_sha256": "8a86f3b5b6e67ea8d2608e24bb1281b4358edd4c785bbcb98eeb94308480249a",
+  "reviewer_source_sha256": "792976427e6e9842d77f49cbdedb393f898010cdb2c52d10535fb81a9d7345c5",
   "scope": "Independent validation only; no search or native solver"
 }

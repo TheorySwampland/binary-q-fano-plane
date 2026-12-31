@@ -4,9 +4,9 @@
 
 ## 冻结输入
 
-[检查源码](expanded-class1-completion-rup-review.py) SHA-256 为 `4b116bd75a745d35dccf509fb97f324af19f08b05bf25734ac0efdcafca51284`。[配置](data/expanded-class1-completion-rup-review.config.json)精确绑定三十个已有文件：原运行配置内的十四个几何、独立几何回查和编码文件，两份原生二进制，以及原运行的十四个 source/config/声明/报告/执行记录/CNF 回查/证明/模型/阶段记录及日志。二进制仅取散列；本源码不启动任何子进程，不导入项目程序。
+[检查源码](expanded-class1-completion-rup-review.py) SHA-256 为 `495a61999368e08f5035a96c66a54ec3f89c06dffaadc48ae11bf57b004b0d97`。[配置](data/expanded-class1-completion-rup-review.config.json)精确绑定三十个已有文件：原运行配置内的十四个几何、独立几何回查和编码文件，两份原生二进制，以及原运行的十四个 source/config/声明/报告/执行记录/CNF 回查/证明/模型/阶段记录及日志。二进制仅取散列；本源码不启动任何子进程，不导入项目程序。
 
-数学输入是 630568 字节、1821 个变量、42987 条子句的[原 CNF](data/expanded-class1-completion.cnf)，SHA-256 `a3178ad828ace2507833145725885f63b6fa27bf3098eeeb23855552d77d3f24`，以及原尝试留下的 1385 字节[二进制证明](data/expanded-class1-completion-run.drat)，SHA-256 `3b3b2c903eebc3e11255043eb984b97b8698709ab1ce5627b9e0df3a96ec9683`。全部输入在检查前后各取一次散列；新 source/config/独占声明也作终末绑定。几何和编码已接受的实际退出码、唯一调用、报告与终末预算 footer 必须通过；原尝试的退出 2、UNKNOWN、完整资源账目和所有回收记录则按其实际状态核对。
+数学输入是 630568 字节、1821 个变量、42987 条子句的[原 CNF](data/expanded-class1-completion.cnf)，SHA-256 `cb1784e87b27164b8603d8e13ada7238db83c687060944fb04f568f72a6ad2cf`，以及原尝试留下的 1385 字节[二进制证明](data/expanded-class1-completion-run.drat)，SHA-256 `3b3b2c903eebc3e11255043eb984b97b8698709ab1ce5627b9e0df3a96ec9683`。全部输入在检查前后各取一次散列；新 source/config/独占声明也作终末绑定。几何和编码已接受的实际退出码、唯一调用、报告与终末预算 footer 必须通过；原尝试的退出 2、UNKNOWN、完整资源账目和所有回收记录则按其实际状态核对。
 
 原 CNF 已在启动 solver 之前逐字节回查为原 1848 行的 1848 条 ALO 和 41139 条两两 AMO。本次绑定该[独立回查](data/expanded-class1-completion-run.cnf-review.json)，并重新读取原 CNF 的全部子句，检查唯一固定 header、变量范围、每条终止零、全部变量和 42987 条总数。不会重建几何或再次编码。
 

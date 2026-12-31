@@ -23,7 +23,7 @@ PREFIX = "odd-cover-unselected-joint-model"
 CONFIG = WORK / (PREFIX + ".config.json")
 SCOPE = "all_completions_of_fixed_21_eta_zero"
 INPUTS = {
-    "data/odd-cover-unselected-35.json": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+    "data/odd-cover-unselected-35.json": "2db9d07feae5a38906d86cedcf45709e6cf11eb41d0dca503c8c017b8f84e204",
     "data/odd-cover-unselected-lift.json": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
     "odd-cover-unselected-local-count.md": "fe64b351d63069824c81c6a1d9a446b43b9fac351d90fe13dc694979c1ddbb8a",
     "odd-cover-unselected-local-pair.md": "75f9c38bed18b8e5e82fbef62215ed3616b9fc9ccfe1cf632c7e8303bd2fe27c",

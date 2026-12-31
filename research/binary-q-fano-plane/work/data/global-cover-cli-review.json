@@ -56,14 +56,14 @@
       "gaussian_activity"
     ],
     "all_native_statistics_and_config_unchanged": true,
-    "raw_result_sha256": "e4a72ee099a6fe584f955c6f69807cdee99d07978a147681115e8d29f345a044",
-    "corrected_result_sha256": "cf18fc7490058ce667b686d91a719107fb4124907383ef2e4816f5e79fefc89d",
-    "log_sha256": "f4e71760d551ddb531e061b700ba6aff309bc2ecc325e7cecc1e904ed6289c1c",
+    "raw_result_sha256": "cdb0e0c036170c8259f8d18416cb9bb1b1519c450e6e3dddb12c1e172758f7d1",
+    "corrected_result_sha256": "ffbc4dfd72cfa192190a4e8416e499657d6de0f400bb9a93fb808a8b1fff4ee8",
+    "log_sha256": "852da56f8b05f50f97ed6cea768fba0dec047ac43e4088caaffc785e7c56dd4d",
     "executed_runner_snapshot_sha256": "f0d57782d74da1a4aaac3e78a4234c6fe565dd79dec81bba2a60d23368d5d894",
     "corrected_parser_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a"
   },
   "actual_formal_configuration_checked_without_running": true,
-  "actual_formal_run_config_sha256": "bb5a50c3249fe2c1ffb6040edf7ec749d6a201d2d06d689a6d328436315b6045",
+  "actual_formal_run_config_sha256": "7d762d3f92f0389ac7bd2f98609a96c506d7cfd07b24d92a368abb1c8913f740",
   "source_sha256": "339bdc8193ebb7d70236149ed05361edf504e9bdba10fa9b58e9c9b9268cff1a",
   "helper_sha256": "7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d",
   "run_config_sha256": "0763f8618680947148cbe7730af5dc4fa369a3ab5759f78cf2bab15ac11a4383",
@@ -75,9 +75,9 @@
   "formal_result_review": {
     "status": "PASS: actual formal UNKNOWN result and Gaussian-activity scope agree with original evidence",
     "method": "Read-only comparison of original log lines, diagnostic excerpts, result/config/termination hashes and the running-result prose in global-cover-cut.md.",
-    "log_sha256": "39c4692a409f0ec56bcc6b42560c01411690d0f6ccabd3c982457b2e6570804a",
-    "result_sha256": "d0ae59ea648697285253eef618f8047fbb028b4448f9b9e7ccae98eedc6bc531",
-    "run_config_sha256": "bb5a50c3249fe2c1ffb6040edf7ec749d6a201d2d06d689a6d328436315b6045",
+    "log_sha256": "2ba055af4f42e79e10917c228cbf50d60faa6fb1d7006400018f4bdcdee52939",
+    "result_sha256": "070d7c38030c375ccace3d56ffb6f4dc1a4289a16a5f5a24b0bb4e52aa579edd",
+    "run_config_sha256": "7d762d3f92f0389ac7bd2f98609a96c506d7cfd07b24d92a368abb1c8913f740",
     "all_diagnostic_selected_lines_match_original_log": true,
     "initialization_epoch_start_lines": [
       23,

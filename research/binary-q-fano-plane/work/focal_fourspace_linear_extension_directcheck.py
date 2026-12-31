@@ -10,7 +10,7 @@ import sys
 from time import process_time
 
 
-BASE = Path('/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work')
+BASE = Path('/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work')
 CERTIFICATE = BASE / 'data/focal-fourspace-linear-extension.json'
 CANONICAL = BASE / 'data/focal-fourspace-completion-catalog.json'
 FROZEN_SOURCE = BASE / 'focal_fourspace_linear_extension.py'

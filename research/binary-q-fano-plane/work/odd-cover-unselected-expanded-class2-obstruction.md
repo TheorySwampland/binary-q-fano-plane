@@ -8,12 +8,12 @@ The fixed seed is class index `2`, with representative variant tuple `(32, 59, 4
 
 | Artifact | SHA-256 |
 | --- | --- |
-| [Model source](odd-cover-unselected-expanded-residual.py) | `1d269e3a53cc0371c4532eca632bfac6ada5bf535bed25cd8e6c7942cdc66b95` |
-| [Class 2 geometry](data/odd-cover-unselected-expanded-residual.class2.geometry.json) | `5fb85eb79b66d472a14203229505214b048b0068f67d7006fa800b3a8acd30de` |
-| [Model summary](data/odd-cover-unselected-expanded-residual.json) | `1c9dcfed2c9f93746bbc3c25067460eec745fca888cf7e5c60950e62ed6f11b3` |
-| [Actual execution record](data/odd-cover-unselected-expanded-residual.execution.json) | `bd73668c8fe26ce0e169e8f357b5e49dbb1703308dd814f0278b74cd9330c6e8` |
-| [Independent geometry review result](data/odd-cover-unselected-expanded-residual-result-review.json) | `f3831068123d75ca9d92cc853dd943c30f992698ca2fd5e64bb373ca3eb9b2e7` |
-| [Independent review execution record](data/odd-cover-unselected-expanded-residual-result-review.execution.json) | `3da8a59218d6b4a8adab6f4e764926954d170bdf427d6b7e4a98ddc4998057ad` |
+| [Model source](odd-cover-unselected-expanded-residual.py) | `53a4de802011dae593e25f9939759b3092cb16a2bdbda3e8c15e6f76df95aae2` |
+| [Class 2 geometry](data/odd-cover-unselected-expanded-residual.class2.geometry.json) | `2d666405d88ecb06896a5ffc022f5b0c0ccbdacb8b63f5eb89c6629f397323ea` |
+| [Model summary](data/odd-cover-unselected-expanded-residual.json) | `2e4fe63a3fbe1ad57699fad14d9848923e91d4b653cd090372ec3b7e6290d9db` |
+| [Actual execution record](data/odd-cover-unselected-expanded-residual.execution.json) | `ee5ca7f90407cf76723704afa51bb7998432bae8f5e079b98fb2f5aedd481c29` |
+| [Independent geometry review result](data/odd-cover-unselected-expanded-residual-result-review.json) | `a4934e12d34f3f878475c9af12e3a3547351bbcded4c376b159a39495d01743c` |
+| [Independent review execution record](data/odd-cover-unselected-expanded-residual-result-review.execution.json) | `80c98e8f03e32c21d5fe5afc8fe61c9aaa8cfac7b8342753e9b2a6e9204876a2` |
 
 The frozen class 2 geometry records `model_complete = true` and `independent_original_geometry_review_required = true`; the bound independent result now discharges that review requirement. All identifiers below are the identifiers stored in that geometry artifact. Point labels encode binary vectors, so addition is bitwise XOR.
 

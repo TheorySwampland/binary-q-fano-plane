@@ -3,9 +3,9 @@
   "checker_stage_attempts": 0,
   "complete_381_block_design_claimed": false,
   "config": {
-    "bytes": 11295,
-    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.run-config.json",
-    "sha256": "f1999963f00498ecb458e60b51a390e5f4020ba6d0a8ce212196fbf188676d58"
+    "bytes": 11607,
+    "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.run-config.json",
+    "sha256": "a52d8fe002e029ff338d48599da3b4990412e0c692197e86cada3082e3698328"
   },
   "fixed_seed_nonextendible": false,
   "odd_cover_383_verified": false,

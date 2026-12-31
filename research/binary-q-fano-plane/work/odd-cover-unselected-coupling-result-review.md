@@ -20,11 +20,11 @@
 
 | 证据 | SHA-256 |
 | --- | --- |
-| [协调源码](odd-cover-unselected-coupling.py) | `b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08` |
-| [实际结果及 119 组基](data/odd-cover-unselected-coupling.json) | `22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c` |
-| [原启动声明](data/odd-cover-unselected-coupling.started.json) | `b2eaa1dcda966c8a2f1f409387e425b153fb9ec80c6755d5e4d24f8b746de1d9` |
+| [协调源码](odd-cover-unselected-coupling.py) | `8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641` |
+| [实际结果及 119 组基](data/odd-cover-unselected-coupling.json) | `7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3` |
+| [原启动声明](data/odd-cover-unselected-coupling.started.json) | `51451b7958045e19993cdeb1d2ed92e5c868cedabe4f45bd3943ee9d9e6f6b45` |
 | [实际执行转录](data/odd-cover-unselected-coupling.execution.json) | `0cd79a4cd4de7daa8666e95a3a96b9c0c393a1dca465dc69c370e31b1fb87e3e` |
-| [独立检查源码](data/odd-cover-unselected-coupling-result-review.py) | `8a86f3b5b6e67ea8d2608e24bb1281b4358edd4c785bbcb98eeb94308480249a` |
+| [独立检查源码](data/odd-cover-unselected-coupling-result-review.py) | `792976427e6e9842d77f49cbdedb393f898010cdb2c52d10535fb81a9d7345c5` |
 
 原程序记录变体枚举、兼容图和存在性决策均完成，搜索未穷尽，因为已经在八个节点找到正例。启动声明限制唯一尝试；源码的独占创建及已存在结果检查阻止重复启动。运行命令明确使用 `PYTHONOPTIMIZE=0`，保留原程序的断言。原程序记录原生求解器调用数为零。
 

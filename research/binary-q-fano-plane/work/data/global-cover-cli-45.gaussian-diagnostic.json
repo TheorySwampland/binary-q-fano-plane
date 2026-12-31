@@ -1,7 +1,7 @@
 {
   "scope": "Literal first-epoch coverage-matrix initialization and runtime statistics, plus final status; K/M suffixes retained as printed.",
-  "log_sha256": "39c4692a409f0ec56bcc6b42560c01411690d0f6ccabd3c982457b2e6570804a",
-  "result_sha256": "d0ae59ea648697285253eef618f8047fbb028b4448f9b9e7ccae98eedc6bc531",
+  "log_sha256": "2ba055af4f42e79e10917c228cbf50d60faa6fb1d7006400018f4bdcdee52939",
+  "result_sha256": "070d7c38030c375ccace3d56ffb6f4dc1a4289a16a5f5a24b0bb4e52aa579edd",
   "initial_shape": [
     2646,
     11178

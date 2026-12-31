@@ -24,8 +24,8 @@ OUTPUT = PREFIX.with_suffix(".json")
 CLAIM = PREFIX.with_suffix(".started.json")
 COUPLING = DATA / "odd-cover-unselected-coupling.json"
 INPUTS = {
-    COUPLING: "22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c",
-    WORK / "odd-cover-unselected-coupling.py": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08",
+    COUPLING: "7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3",
+    WORK / "odd-cover-unselected-coupling.py": "8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641",
     WORK / "odd-cover-unselected-family.md": "80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1",
 }
 EARLY_CPU_STOP = 0.70

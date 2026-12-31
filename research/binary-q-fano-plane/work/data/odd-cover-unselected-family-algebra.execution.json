@@ -7,9 +7,9 @@
   "time_wrapper_used": false,
   "tool_wall_time_seconds": 0.000002834,
   "tool_wall_time_interpretation": "Recorded for provenance only; not a measurement of the research process duration",
-  "source_sha256": "ded5ac8febe1a5fb47971adf3cea4c3b1ff3ae5c652e0ca95b2c64b1ed84454c",
-  "result_sha256": "ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7",
-  "claim_sha256": "f41efa7d32a58b7e8b091145c51c8af7006b21d3cf6e9e1f88f105ffcc0b77bd",
+  "source_sha256": "bc88d56c596806bc82e821d4636fccb35b69e98f0eb71bcc7a3a1a1286bddf4f",
+  "result_sha256": "e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb",
+  "claim_sha256": "121844e702bc0a4eb089ee343ddfa23f0604e0d7faf87225db6be74894bdee1d",
   "stdout_json": {
     "outcome": "COMPLETE algebraic classification of the frozen compatibility family",
     "affine_relations_complete": true,

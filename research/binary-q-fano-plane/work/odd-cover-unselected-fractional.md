@@ -119,13 +119,13 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 上述命令已由 Root 执行一次，完整退出码为 0。写出后总 CPU 为 **0.071427 秒**，峰值 RSS 为 **29,474,816 字节**；写报告前分别为 0.071252 秒及相同 RSS。矩阵的 1879 个非零项之和为 1898，全部 1848 条原行均通过商行恢复核验。执行原文与散列绑定保存在[准备执行记录](data/odd-cover-unselected-fractional.prepare.execution.json)，不得重新运行 `--prepare`。
 
-实际产物为[启动声明](data/odd-cover-unselected-fractional.prepare.started.json)、[完整商及轨道映射](data/odd-cover-unselected-fractional.quotient.json)、[连续 LP](data/odd-cover-unselected-fractional.lp)与[准备报告](data/odd-cover-unselected-fractional.prepare.json)。商 JSON 的 SHA-256 为 `aa867b2be054dc8de649949c209a3f33fdf13b714dfd0f6d7cfbd2567da27933`，LP 为 `934e8b1a055ce70e44a251e82ed308ffd61efdb8694075ede77dff85970b220e`。
+实际产物为[启动声明](data/odd-cover-unselected-fractional.prepare.started.json)、[完整商及轨道映射](data/odd-cover-unselected-fractional.quotient.json)、[连续 LP](data/odd-cover-unselected-fractional.lp)与[准备报告](data/odd-cover-unselected-fractional.prepare.json)。商 JSON 的 SHA-256 为 `ce08f1498008cab5fda0d398a1449d99a62e1ae8a99aa76d93613e27eddfd8ed`，LP 为 `934e8b1a055ce70e44a251e82ed308ffd61efdb8694075ede77dff85970b220e`。
 
 ## 精确 LP 与证书方案
 
 本地静态检查发现 SageMath 10.9 环境及 PPL 编译模块已经存在，不需要下载依赖。读取的本地 PPL 后端源码明确使用有理输入，并从优化点的整数坐标及公分母返回精确有理数。相反，本地 `GLPK/exact` 后端虽做内部有理单纯形计算，但接口把值作为 double 返回，因此不能仅凭该接口的数值结果直接下数学结论。
 
-[唯一精确 LP worker 与监督](odd_cover_unselected_fractional_run.py)通过 `uv run --no-project --python /var/tmp/sage-10.9-current/venv/bin/python3` 调用。worker 直接导入现有 `ppl`，不导入 `sage.all`，也不设置任何整数变量。运行前只静读本地入口和实现源码，没有单独的导入探测或求解探针；实际导入包含于唯一尝试预算。源码已获 Root 与 **branch_review** 全文静审 PASS，冻结 SHA-256 为 `4219261eb4e6edbb146b152ad7b47a077c2dd5cd8de5200ddde32afab5de20d3`。以下命令已由 Root 执行一次，**不得重跑**：
+[唯一精确 LP worker 与监督](odd_cover_unselected_fractional_run.py)通过 `uv run --no-project --python /var/tmp/sage-10.9-current/venv/bin/python3` 调用。worker 直接导入现有 `ppl`，不导入 `sage.all`，也不设置任何整数变量。运行前只静读本地入口和实现源码，没有单独的导入探测或求解探针；实际导入包含于唯一尝试预算。源码已获 Root 与 **branch_review** 全文静审 PASS，冻结 SHA-256 为 `d9dac247f470fac5bb77378c5192407d525d68a883b6f6671d6cd2569d66d181`。以下命令已由 Root 执行一次，**不得重跑**：
 
 ```sh
 env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project --python /var/tmp/sage-10.9-current/venv/bin/python3 research/binary-q-fano-plane/work/odd_cover_unselected_fractional_run.py --run-prepared
@@ -176,9 +176,9 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 * 仅保存启动声明、worker 启动声明、日志和运行报告；没有生成 `.candidate.json` 或 `.worker.json`，没有正证书或负证书。
 * 没有启动条件对偶，没有重试或增加预算，没有执行独立 Fraction 检查器。
 
-运行报告 SHA-256 为 `52c4789d3bcea5460abe7ca49afa7964918fb2eff7a72db40818c5500ebc19ec`，日志为 `00eab30636bc98fbfaf6bdea0317101ee990743ec81ee29016833a0c89e0061b`。原问题尚未返回 `unfeasible`，因此触发对偶的条件从未成立，不能把 CPU 停止解释成分数不可行。
+运行报告 SHA-256 为 `4c8ee1632448af6a38dbf7df8a79a8c3e348fba10b70b894d32d6026ac7046ae`，日志为 `00eab30636bc98fbfaf6bdea0317101ee990743ec81ee29016833a0c89e0061b`。原问题尚未返回 `unfeasible`，因此触发对偶的条件从未成立，不能把 CPU 停止解释成分数不可行。
 
-独立检查器源码已经完成并由 **fractional_checker_design_review** 独立静审数学、轨道映射及完整执行绑定，Lacia 亦全文复读通过；冻结 SHA-256 为 `26198560b1813472f40dd46b1e4a1f21c68738f8fbb016187bc41b7b6947b8fb`。由于此次没有候选，该源码保持**准备完成但未执行**，没有制造无意义的检查失败批次。
+独立检查器源码已经完成并由 **fractional_checker_design_review** 独立静审数学、轨道映射及完整执行绑定，Lacia 亦全文复读通过；冻结 SHA-256 为 `726b8897cd686a493a55b7957a287cb119c982059f9760ce14d963c25b695906`。由于此次没有候选，该源码保持**准备完成但未执行**，没有制造无意义的检查失败批次。
 
 本次失败执行链另经 **branch_review** 只读静审 PASS：四个已生成核心产物的散列、完整标准输出、退出与回收、日志阶段及本稿转录均一致。worker 启动声明中的调用次数零是运行前快照；实际已进入一次原问题求解由阶段日志确认，不能把该初始值误读为从未调用 LP。
 

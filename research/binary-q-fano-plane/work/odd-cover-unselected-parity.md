@@ -61,12 +61,12 @@ time: sysctl kern.clockrate: Operation not permitted
 | 产物 | SHA-256 |
 | --- | --- |
 | [原几何映射](data/odd-cover-unselected-completion.geometry.json) | `7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382` |
-| [生产者启动声明](data/odd-cover-unselected-parity.started.json) | `58c2c8f7fd45aa7d0a554a6ae4047403907d93884b751c8be9a60b17f96d283c` |
-| [保存特解](data/odd-cover-unselected-parity.json) | `e769033c97596c6e721673f6eaa74f0e6dee8de6176c9e5328e8f18c5340769f` |
-| [独立检查器](odd_cover_unselected_parity_review.py) | `797fe287a8740737d9b73a94a7d8801c3f7c16d97954733a4254770b021e1969` |
-| [独立启动声明](data/odd-cover-unselected-parity.review.started.json) | `7d3db2271d1ebbcde732a828beaa79a400d717fe7ab09e4ee7366472ab1f6fa4` |
-| [逐行回代报告](data/odd-cover-unselected-parity.review.json) | `6d6589681d8173150034d07e451fc06111a77ddb90792bda3ffec28490e601ba` |
-| [实际执行记录](data/odd-cover-unselected-parity.review.execution.json) | `27be10dd2beea46fa64940fea1d24d5943a250b3a76a28232a45e9138ab102e3` |
+| [生产者启动声明](data/odd-cover-unselected-parity.started.json) | `813a595ecbf15a5b793a0056291161d0fb86fc9cf93ba2c7a08261fac5f53e75` |
+| [保存特解](data/odd-cover-unselected-parity.json) | `865a0879522e09ccf5d38ff0c66ab129b6538c794967ab829a5907129bf37df7` |
+| [独立检查器](odd_cover_unselected_parity_review.py) | `a3935f73da1148ad801c02250bee9ba266c39390e0200704a60144786c95d59a` |
+| [独立启动声明](data/odd-cover-unselected-parity.review.started.json) | `91808994290aeb45fb762b9cee46189d148c2bf646e35c25400e6df39ea05872` |
+| [逐行回代报告](data/odd-cover-unselected-parity.review.json) | `37e2e3cb32326f4154b4af0665c0f581a99b9a9aeafe1996bc11725e10707c44` |
+| [实际执行记录](data/odd-cover-unselected-parity.review.execution.json) | `31ebcb958c83857a8bcee40ecd23893fde67d5a5e81929ce8c988c0aaa94e700` |
 
 检查器的启动声明和输出均以排他新建方式写入，现有声明会阻止重复尝试。全部冻结输入只读，主计算与其证书未修改。
 

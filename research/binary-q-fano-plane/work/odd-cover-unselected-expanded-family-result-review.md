@@ -51,9 +51,9 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
-| [独立检查器](data/odd-cover-unselected-expanded-family-result-review.py) | `cfd697319f24eae1fa7ab48e705573673511733f6c01d50e5d3d58ccb43b9ede` |
-| [读回结果](data/odd-cover-unselected-expanded-family-result-review.json) | `56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587` |
-| [独占启动声明](data/odd-cover-unselected-expanded-family-result-review.started.json) | `55beeb9f429e32da81c2dc20bdea3dfb3336d691c042ecb50fa7bb63bf31e6fe` |
-| [实际读回执行记录](data/odd-cover-unselected-expanded-family-result-review.execution.json) | `9a8b9310e56678f71459dc111fd3ce282edc90d7bc453089e439c18e190ede06` |
+| [独立检查器](data/odd-cover-unselected-expanded-family-result-review.py) | `9301689b82ef8d53405f992e1a46ca00caaef43c8d2b43f7a718daaf68af992b` |
+| [读回结果](data/odd-cover-unselected-expanded-family-result-review.json) | `dacdc4da5c7d622c574928b2af776ee7ba2095d9cd4eb6b156dac5cddf01d5f5` |
+| [独占启动声明](data/odd-cover-unselected-expanded-family-result-review.started.json) | `a4f0894e5bcd02212ab51113abf4714e797c71abb0902166cae961c544b9c6fc` |
+| [实际读回执行记录](data/odd-cover-unselected-expanded-family-result-review.execution.json) | `c1c50a0eb64d48188a3201995f1686e50563a96193dca8e3e9ceb8586ad65bd6` |
 
-这些读回文件在本次唯一执行后冻结。主结果 SHA-256 为 `22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6`，主执行记录 SHA-256 为 `fcebbf08e7441d3924043777aed65a4555178ed4aaa340d126b861e143cb36b2`。
+这些读回文件在本次唯一执行后冻结。主结果 SHA-256 为 `f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7`，主执行记录 SHA-256 为 `9c0acaabe8693a1d8b6ef67eaac518cce7c6c5494c8db9464feacf63ea88ae5b`。

@@ -105,6 +105,6 @@ CPU 提前停止采用包含导入的进程总 CPU 1.40 秒阈值，另设两秒
 env UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd-cover-unselected-expanded-family.py
 ```
 
-冻结源码 SHA-256 为 `ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b`，实际结果 SHA-256 为 `22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6`。生产程序和完整结果不再修改或重跑；任何下一种代数缩减都须使用新的独立诊断前缀，直接读取这批已存几何表。
+冻结源码 SHA-256 为 `6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1`，实际结果 SHA-256 为 `f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7`。生产程序和完整结果不再修改或重跑；任何下一种代数缩减都须使用新的独立诊断前缀，直接读取这批已存几何表。
 
 两原型扩族仍未涵盖[完整局部色标模型](odd-cover-unselected-local-lift.md)的全部提升；即使某个新 119 块配置相容，也不表示其 383 块补全存在。

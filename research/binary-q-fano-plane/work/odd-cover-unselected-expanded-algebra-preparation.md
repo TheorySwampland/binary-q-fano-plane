@@ -8,12 +8,12 @@
 
 | 输入 | SHA-256 |
 | --- | --- |
-| `data/odd-cover-unselected-expanded-family.json` | `22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6` |
-| `odd-cover-unselected-expanded-family.py` | `ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b` |
-| `data/odd-cover-unselected-expanded-family-result-review.json` | `56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587` |
-| `data/odd-cover-unselected-expanded-family-result-review.execution.json` | `9a8b9310e56678f71459dc111fd3ce282edc90d7bc453089e439c18e190ede06` |
-| `data/odd-cover-unselected-family-algebra.json` | `ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7` |
-| `data/odd-cover-unselected-family-algebra-result-review.json` | `4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed` |
+| `data/odd-cover-unselected-expanded-family.json` | `f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7` |
+| `odd-cover-unselected-expanded-family.py` | `6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1` |
+| `data/odd-cover-unselected-expanded-family-result-review.json` | `dacdc4da5c7d622c574928b2af776ee7ba2095d9cd4eb6b156dac5cddf01d5f5` |
+| `data/odd-cover-unselected-expanded-family-result-review.execution.json` | `c1c50a0eb64d48188a3201995f1686e50563a96193dca8e3e9ceb8586ad65bd6` |
+| `data/odd-cover-unselected-family-algebra.json` | `e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb` |
+| `data/odd-cover-unselected-family-algebra-result-review.json` | `92f1e88b2d2d1ff8fdf946178953d3bdb60427e239a6efd44c6ccdfac13899f0` |
 | `odd-cover-unselected-family.md` | `80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1` |
 
 新输出前缀为 `data/odd-cover-unselected-expanded-algebra`。源码在开始时核对以上全部散列及记录间的绑定，并检查原坐标审查的实际退出码、标准输出完成标记与报告散列。旧分类及其独立审查提供已经核定的两个全旧规范化合法元组和该旧类的既有排除状态。上述文件全部只读；新源文件自身及全部输入在报告写出前再次核散列。

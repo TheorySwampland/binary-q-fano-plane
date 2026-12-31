@@ -57,7 +57,7 @@ M^i1=(1,6,3,7,5,4,2),\qquad
 
 ## 执行边界
 
-负责人批准一次不超过一 CPU 秒、100 MB 的确定性枚举诊断。完整源码通过[独立静态审查](odd-cover-unselected-residual-review.md)，SHA-256 为 `e0df337725dde89ef268a6b46f4027899edf04f968d04ecea5382326172d1bcb`；随后由负责人唯一执行。实际命令为：
+负责人批准一次不超过一 CPU 秒、100 MB 的确定性枚举诊断。完整源码通过[独立静态审查](odd-cover-unselected-residual-review.md)，SHA-256 为 `63dbd3022c6c53b45158e70562bd890310f57c0aef5780939c649e2c399bc2d2`；随后由负责人唯一执行。实际命令为：
 
 ```sh
 env UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd-cover-unselected-residual.py
@@ -88,6 +88,6 @@ env UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python 
 
 全部行度频数均被七整除，与前述七阶自同构相容。零行数为零只表明该最简单的局部阻断未出现，不提供一个精确覆盖。
 
-生成程序记录 CPU 时间 0.065889 秒、峰值 RSS 37,797,888 字节，均在最终报告写出前测量。模型文件为 3,287,592 字节，SHA-256 为 `f01e3737ee09f7d8251385f155f075254556dbe323a911cdbbbd236b18f414e2`；启动声明和原始输出保留，未重复执行。
+生成程序记录 CPU 时间 0.065889 秒、峰值 RSS 37,797,888 字节，均在最终报告写出前测量。模型文件为 3,287,604 字节，SHA-256 为 `094c0a7eec8ea0fbd7bd69e870fedc45684bb40192003ee3ea26aa6a52ec0f6e`；启动声明和原始输出保留，未重复执行。
 
 独立审查只重建固定 119 块及 1898 个有效候选的原七维几何，对全部已存候选核对参数完整性及 5782 个已占线拒绝见证，没有重新生成 \(15\times512\) 候选族。它核对了全部 2240 条零交原线、392 条旧占线、1848 条残余行、13286 次关联及来源散列。唯一实际审查的内部核验 CPU 时间为 0.051423 秒，写出前峰值 RSS 为 40,714,240 字节；外层完整进程记录为 user 0.09 秒、sys 0.01 秒。初始化缓存失败发生在 Python 审查及启动声明创建之前，随后只执行了这一次实际审查。

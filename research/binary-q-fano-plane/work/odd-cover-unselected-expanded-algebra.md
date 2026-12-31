@@ -2,7 +2,7 @@
 
 负责人唯一[实际运行](data/odd-cover-unselected-expanded-algebra.execution.json)及[完整独立证书回代](odd-cover-unselected-expanded-algebra-result-review.md)均已通过：全部 84 个仿射包、128 个原型分支和 104 个仿射候选得到六个合法规范化元组，分为三个家族内 \(G/GL\) 类。每类含 64 个未规范化配置，总计 192 个；稳定子阶均为七。合法原型模式只有全零和全一，两种原型混合的模式没有合法元组。**这完整分类了本次两个指定原型的剪切扩族。**
 
-[源码](odd-cover-unselected-expanded-algebra.py)经[独立静审](odd-cover-unselected-expanded-algebra-review.md)通过后，由负责人只执行一次，实际退出码零，末尾 `complete` 与 `within_budget` 均为真；未重造旧几何或启动求解器。写出报告及读取最终散列后的总 CPU 为 **0.236094 秒**，峰值 RSS 为 **36,585,472 字节**。冻结的[执行前准备快照](odd-cover-unselected-expanded-algebra-preparation.md)保留原始字节及 SHA-256 `4c288469692358f6312b1f2ed3080b9d80850d5d57338e7f48f35a99ef53de55`，与静审记录中的快照一致；源码和静审稿保持原样。
+[源码](odd-cover-unselected-expanded-algebra.py)经[独立静审](odd-cover-unselected-expanded-algebra-review.md)通过后，由负责人只执行一次，实际退出码零，末尾 `complete` 与 `within_budget` 均为真；未重造旧几何或启动求解器。写出报告及读取最终散列后的总 CPU 为 **0.236094 秒**，峰值 RSS 为 **36,585,472 字节**。冻结的[执行前准备快照](odd-cover-unselected-expanded-algebra-preparation.md)保留原始字节及 SHA-256 `fdf1ab6f6a82699e13d168e29566ba523949e7f8a310bae009e37dfdcfb4fc8a`，与静审记录中的快照一致；源码和静审稿保持原样。
 
 旧类已有冻结的不可补全证明。两个新增类的 264 块补全均未评估，分类本身不产生新的补全或全局不存在性结论。独立检查器经负责人及另一位审查者全文静审通过后只执行一次，退出码零，末尾 `audit_complete`、`complete` 与 `within_budget` 均为真；[实际回代记录](data/odd-cover-unselected-expanded-algebra-result-review.execution.json)给出写出报告及读取最终散列后的 CPU **0.153715 秒**、峰值 RSS **35,782,656 字节**。
 
@@ -26,20 +26,20 @@
 
 每类保存十四个首组归零变换证书，共 42 个。独立回代逐项核验了这些证书与全部六个元组的类别分割，同时核验了 84 张子表的全部 1024 项、35 张必要仿射包的全部 4480 个额外点、128 支原行来源及 104 个 Gray 计数器对应的首个反例。全部 98 个被拒候选的首反例都确实落在对应必要包的额外点集中。这里的 192 是本指定家族内的完整配置数，不是环境 \(GL(7,2)\) 的轨道大小。
 
-[独立回代结果](data/odd-cover-unselected-expanded-algebra-result-review.json) SHA-256 为 `40ff6ac026a68734bef70eda7b8e4d4fac58001774ada4460bee2a43a5664194`，其[执行记录](data/odd-cover-unselected-expanded-algebra-result-review.execution.json) SHA-256 为 `112dd54941b6d7c492ef2dca6756f56b171021a6739aaecb708538f4a64c926a`。检查器没有选择新主元、重求仿射包、重建几何或调用求解器，也没有重复枚举 192 个未规范化配置。
+[独立回代结果](data/odd-cover-unselected-expanded-algebra-result-review.json) SHA-256 为 `359109f81aa551eb01eb505d7f1cf67751c77da3da8863a63430882fcca5b31b`，其[执行记录](data/odd-cover-unselected-expanded-algebra-result-review.execution.json) SHA-256 为 `04b3b3c2732da188c3318d33fb7aa266e9c9d43ff2b35a543d3f9df7aa1c423a`。检查器没有选择新主元、重求仿射包、重建几何或调用求解器，也没有重复枚举 192 个未规范化配置。
 
-主源码 SHA-256 为 `90a9f6f91e04e5c1f7fd061e60b5ce2e2d11d218f0a48f5974314342bc80d472`，[主结果](data/odd-cover-unselected-expanded-algebra.json) SHA-256 为 `13ce7d147edbcc125d97937fd61d9379152aef454b228f65b55802eb00c70db1`，[实际执行记录](data/odd-cover-unselected-expanded-algebra.execution.json) SHA-256 为 `43a2aba742da7dbf32cc4cd5b23357847d22569624f4a6f0097f8c3327718f0d`。写出前读数为 0.225699 CPU 秒和 35,209,216 字节；最终资源验收使用上文写出并读取散列后的读数。以下保留方法、证书设计和准入边界，以便独立核验实际产物。
+主源码 SHA-256 为 `857a152dd06bf98ae938ce29fb2554708c8d6714c1c6853a4f70e229e67f0774`，[主结果](data/odd-cover-unselected-expanded-algebra.json) SHA-256 为 `a81f174c442d00450f70c6934f8c51c959aefebcc1b77fe0a47ac72061a850bb`，[实际执行记录](data/odd-cover-unselected-expanded-algebra.execution.json) SHA-256 为 `a0f5c6da9493eb6de53c8239a42246bf2ca75e558f8d634f95e72db4f24bc9d3`。写出前读数为 0.225699 CPU 秒和 35,209,216 字节；最终资源验收使用上文写出并读取散列后的读数。以下保留方法、证书设计和准入边界，以便独立核验实际产物。
 
 ## 冻结输入
 
 | 输入 | SHA-256 |
 | --- | --- |
-| `data/odd-cover-unselected-expanded-family.json` | `22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6` |
-| `odd-cover-unselected-expanded-family.py` | `ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b` |
-| `data/odd-cover-unselected-expanded-family-result-review.json` | `56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587` |
-| `data/odd-cover-unselected-expanded-family-result-review.execution.json` | `9a8b9310e56678f71459dc111fd3ce282edc90d7bc453089e439c18e190ede06` |
-| `data/odd-cover-unselected-family-algebra.json` | `ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7` |
-| `data/odd-cover-unselected-family-algebra-result-review.json` | `4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed` |
+| `data/odd-cover-unselected-expanded-family.json` | `f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7` |
+| `odd-cover-unselected-expanded-family.py` | `6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1` |
+| `data/odd-cover-unselected-expanded-family-result-review.json` | `dacdc4da5c7d622c574928b2af776ee7ba2095d9cd4eb6b156dac5cddf01d5f5` |
+| `data/odd-cover-unselected-expanded-family-result-review.execution.json` | `c1c50a0eb64d48188a3201995f1686e50563a96193dca8e3e9ceb8586ad65bd6` |
+| `data/odd-cover-unselected-family-algebra.json` | `e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb` |
+| `data/odd-cover-unselected-family-algebra-result-review.json` | `92f1e88b2d2d1ff8fdf946178953d3bdb60427e239a6efd44c6ccdfac13899f0` |
 | `odd-cover-unselected-family.md` | `80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1` |
 
 新输出前缀为 `data/odd-cover-unselected-expanded-algebra`。源码在开始时核对以上全部散列及记录间的绑定，并检查原坐标审查的实际退出码、标准输出完成标记与报告散列。旧分类及其独立审查提供已经核定的两个全旧规范化合法元组和该旧类的既有排除状态。上述文件全部只读；新源文件自身及全部输入在报告写出前再次核散列。

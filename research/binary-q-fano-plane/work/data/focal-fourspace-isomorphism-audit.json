@@ -15,12 +15,12 @@
   "inputs": {
     "action_report": {
       "bytes": 312667,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/focal-fourspace-isomorphism-review.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/focal-fourspace-isomorphism-review.json",
       "sha256": "fb64306d9a16848c3c67b1e01ecdd8d9941a13c4c1d8e7564da16228a2a58334"
     },
     "catalog": {
       "bytes": 642407,
-      "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/focal-fourspace-completion-catalog.json",
+      "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/focal-fourspace-completion-catalog.json",
       "sha256": "8a131cf39163ba5c0580d154193be10c3e9dd9cdbbe2839fcb48b76d0f54c457"
     }
   },

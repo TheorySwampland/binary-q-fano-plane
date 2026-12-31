@@ -4,7 +4,7 @@
 
 [模型源码](odd-cover-unselected-expanded-residual.py)由 Root 唯一执行成功，两个新代表分别得到 **1821** 和 **1828** 个合法候选，各有 1848 条残余行，均无零行。两份完整目录共用一次 **1 CPU 秒、150 MB** 的准备预算，实际写后全进程 CPU 为 **0.201519 秒**、峰值 RSS 为 **41,123,840 字节**，完整退出码零。随后独立检查器在另一次同样的整批预算内唯一执行，实际写后 CPU 为 **0.263369 秒**、峰值 RSS 为 **47,415,296 字节**，完整退出码零。两次执行均未启动 SAT、LP、旧研究程序或 CNF 编码。
 
-执行前的[准备说明](odd-cover-unselected-expanded-residual-preparation.md)按原文保留，SHA-256 为 `10e95310c9bdd241f99f7aea713954ff4cfb1c9852fdc1ea56733af9e71e7d51`；源码及其十项输入没有修改。
+执行前的[准备说明](odd-cover-unselected-expanded-residual-preparation.md)按原文保留，SHA-256 为 `8419b5147caf96873591a07516545fe0633eb69dd5e489b8df806272f1ebfb8b`；源码及其十项输入没有修改。
 
 ## 已认证的输入
 
@@ -25,11 +25,11 @@
 
 关键输入 SHA-256 为：
 
-* 代数结果：`13ce7d147edbcc125d97937fd61d9379152aef454b228f65b55802eb00c70db1`。
-* 代数实际执行记录：`43a2aba742da7dbf32cc4cd5b23357847d22569624f4a6f0097f8c3327718f0d`。
-* 独立回代结果：`40ff6ac026a68734bef70eda7b8e4d4fac58001774ada4460bee2a43a5664194`。
-* 独立回代实际执行记录：`112dd54941b6d7c492ef2dca6756f56b171021a6739aaecb708538f4a64c926a`。
-* 变体几何：`22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6`。
+* 代数结果：`a81f174c442d00450f70c6934f8c51c959aefebcc1b77fe0a47ac72061a850bb`。
+* 代数实际执行记录：`a0f5c6da9493eb6de53c8239a42246bf2ca75e558f8d634f95e72db4f24bc9d3`。
+* 独立回代结果：`359109f81aa551eb01eb505d7f1cf67751c77da3da8863a63430882fcca5b31b`。
+* 独立回代实际执行记录：`04b3b3c2732da188c3318d33fb7aa266e9c9d43ff2b35a543d3f9df7aa1c423a`。
+* 变体几何：`f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7`。
 
 ## 原种子的几何验证
 
@@ -94,7 +94,7 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 实际验收同时取得完整退出码零、最终标准输出 `complete=true`、`within_budget=true`、两个 `class_complete=true`，以及汇总报告绑定的两个完整模型散列；最终标准输出记录写报告与取散列后的全进程 CPU 和峰值 RSS。标准输出最后一段自身的序列化与打印不包含在该采样值内。Root 保存的[实际执行记录](data/odd-cover-unselected-expanded-residual.execution.json)绑定该完整返回链。
 
-**fractional_checker_prepare** 已全文核验十项前置散列和实际证书字段、119 块来源、完整图目录及原始关联；**branch_review** 已全文核验独立缓存、单次输出、资源守卫、失败阶段及数学完整性，两者均为静态 PASS，没有执行、导入、编译或修改研究源码。冻结源码 SHA-256 为 `1d269e3a53cc0371c4532eca632bfac6ada5bf535bed25cd8e6c7942cdc66b95`。
+**fractional_checker_prepare** 已全文核验十项前置散列和实际证书字段、119 块来源、完整图目录及原始关联；**branch_review** 已全文核验独立缓存、单次输出、资源守卫、失败阶段及数学完整性，两者均为静态 PASS，没有执行、导入、编译或修改研究源码。冻结源码 SHA-256 为 `53a4de802011dae593e25f9939759b3092cb16a2bdbda3e8c15e6f76df95aae2`。
 
 ## 唯一执行结果
 
@@ -129,15 +129,15 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 实际产物 SHA-256 为：
 
-* 启动声明：`0ccc688f7a3096a0ca2b40c2b42dbb18ef30cb6db63a1c5bfd56cc32ba2b15da`。
-* 类 1 几何：`4ae9016b40805e9d5d5d1cb28d233c47ef4eb9bc654662bca6ec50a3da34dcf7`。
-* 类 2 几何：`5fb85eb79b66d472a14203229505214b048b0068f67d7006fa800b3a8acd30de`。
-* 汇总报告：`1c9dcfed2c9f93746bbc3c25067460eec745fca888cf7e5c60950e62ed6f11b3`。
-* 实际执行记录：`bd73668c8fe26ce0e169e8f357b5e49dbb1703308dd814f0278b74cd9330c6e8`。
+* 启动声明：`b32816b1722cbe07628f93391156d8b4593f8df2eaddb4da3b51e00dcf11d8e2`。
+* 类 1 几何：`8981c126ee5cbacb7ec0b31162a1f15dd0edf35c619c2061afca3c2133670a58`。
+* 类 2 几何：`2d666405d88ecb06896a5ffc022f5b0c0ccbdacb8b63f5eb89c6629f397323ea`。
+* 汇总报告：`2e4fe63a3fbe1ad57699fad14d9848923e91d4b653cd090372ec3b7e6290d9db`。
+* 实际执行记录：`ee5ca7f90407cf76723704afa51bb7998432bae8f5e079b98fb2f5aedd481c29`。
 
 ## 独立原几何检查
 
-[独立检查器](data/odd-cover-unselected-expanded-residual-result-review.py)由没有编写本生产源码的现有审者 **fractional_checker_prepare** 准备，在两次独立全文静审及 Root 全文静审 PASS 后，由 Root 唯一执行成功。冻结源码 SHA-256 为 `3b9c7749eb18cbbbaa7272b8bebacc3d8eba8b1e99f1b9606ec9e481559eec4e`。它只检查保存的两个目录：重新绑定两个 119 块种子，从每个已存候选基独立展开七点、以全部 21 个点对求原线，核对全部 7680 个保存候选、2240 条原线及各 24 个原始拥有者、1848 条残余行、合法变量和全部拒绝见证，并检查本次实际执行链。
+[独立检查器](data/odd-cover-unselected-expanded-residual-result-review.py)由没有编写本生产源码的现有审者 **fractional_checker_prepare** 准备，在两次独立全文静审及 Root 全文静审 PASS 后，由 Root 唯一执行成功。冻结源码 SHA-256 为 `dbe60de81aa7ba57b220190fd3a02496f519e65bf5ab770d12e6be8301737501`。它只检查保存的两个目录：重新绑定两个 119 块种子，从每个已存候选基独立展开七点、以全部 21 个点对求原线，核对全部 7680 个保存候选、2240 条原线及各 24 个原始拥有者、1848 条残余行、合法变量和全部拒绝见证，并检查本次实际执行链。
 
 完整性不依赖重新枚举目录：每份保存数据含 7680 个各自合法、与 $B$ 零交且两两互异的三维块，等于这一几何全集的已知基数；2240 条原线同理。逐候选重建的拥有者列表再与每条原线的全部 24 个保存拥有者比较，并精确恢复每条残余行。源码从前置认证到新模型共绑定十六项文件，在全部检查完成后重新检查散列。
 
@@ -165,9 +165,9 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 检查产物 SHA-256 为：
 
-* 启动声明：`e7dc82e2bfca6b1fb483b52ea250389413ad7f3b67efd256e84ceec47f474e5a`。
-* 完成报告：`f3831068123d75ca9d92cc853dd943c30f992698ca2fd5e64bb373ca3eb9b2e7`。
-* 实际执行记录：`3da8a59218d6b4a8adab6f4e764926954d170bdf427d6b7e4a98ddc4998057ad`。
+* 启动声明：`9dca007834dbcb09843f2b2315bbe70e19bb3f167c9833074d60acb7124ef769`。
+* 完成报告：`a4934e12d34f3f878475c9af12e3a3547351bbcded4c376b159a39495d01743c`。
+* 实际执行记录：`80c98e8f03e32c21d5fe5afc8fe61c9aaa8cfac7b8342753e9b2a6e9204876a2`。
 
 在已认证的三个线性等价类中，旧类的 64 个种子已由原整数证书排除，类 2 的 64 个种子现由原行非负证书排除，类 1 的 64 个种子尚未决定。本批不声称任意 119 块种子、任意奇覆盖或一般二元 $q$-Fano 平面不存在。
 

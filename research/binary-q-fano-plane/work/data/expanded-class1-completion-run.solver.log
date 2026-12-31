@@ -15,13 +15,13 @@ c setting time limit to 2 seconds real time (due to '-t 2')
 c 
 c --- [ proof tracing ] ------------------------------------------------------
 c 
-c opening file to write '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat'
-c writing binary proof trace to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat'
+c opening file to write '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat'
+c writing binary proof trace to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat'
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion.cnf'
 c found 'p cnf 1821 42987' header
 c parsed 42987 clauses in 0.01 seconds process time
 c 
@@ -49,14 +49,14 @@ c 0  0.01  0  1 0   0  1   24   10 1.9 2 1 2 6 18% 42987 1521 84%
 c 
 c --- [ closing proof ] ------------------------------------------------------
 c 
-c DRAT proof file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat' closed
+c DRAT proof file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.drat' closed
 c DRAT 319 added clauses 97.55%
 c DRAT 8 deleted clauses 2.45%
 c DRAT 1385 bytes (0.00 MB)
 c 
 c --- [ result ] -------------------------------------------------------------
 c 
-c writing result to '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.model'
+c writing result to '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/expanded-class1-completion-run.model'
 c 
 c --- [ run-time profiling ] -------------------------------------------------
 c 

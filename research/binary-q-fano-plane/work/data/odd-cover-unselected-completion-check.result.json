@@ -4,8 +4,8 @@
   "child_cpu_seconds_including_ps_samples": 0.05474899999999999,
   "command": [
     "/Users/Reiko/.local/bin/drat-trim",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.cnf",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion-solve.drat",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion-solve.drat",
     "-t",
     "10"
   ],

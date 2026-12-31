@@ -25,23 +25,23 @@ EXECUTION = DATA / "odd-cover-unselected-expanded-family.execution.json"
 OUTPUT = DATA / "odd-cover-unselected-expanded-family-result-review.json"
 CLAIM = DATA / "odd-cover-unselected-expanded-family-result-review.started.json"
 PRODUCER_INPUTS = {
-    DATA / "odd-cover-unselected-coupling.json": "22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c",
-    DATA / "odd-cover-unselected-family-algebra.json": "ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7",
-    DATA / "odd-cover-unselected-35.json": "7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e",
+    DATA / "odd-cover-unselected-coupling.json": "7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3",
+    DATA / "odd-cover-unselected-family-algebra.json": "e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb",
+    DATA / "odd-cover-unselected-35.json": "2db9d07feae5a38906d86cedcf45709e6cf11eb41d0dca503c8c017b8f84e204",
     DATA / "odd-cover-unselected-lift.json": "3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c",
-    DATA / "odd-cover-unselected-family-algebra-result-review.json": "4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed",
-    WORK / "odd-cover-unselected-coupling.py": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08",
-    WORK / "odd-cover-unselected-family-algebra.py": "ded5ac8febe1a5fb47971adf3cea4c3b1ff3ae5c652e0ca95b2c64b1ed84454c",
+    DATA / "odd-cover-unselected-family-algebra-result-review.json": "92f1e88b2d2d1ff8fdf946178953d3bdb60427e239a6efd44c6ccdfac13899f0",
+    WORK / "odd-cover-unselected-coupling.py": "8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641",
+    WORK / "odd-cover-unselected-family-algebra.py": "bc88d56c596806bc82e821d4636fccb35b69e98f0eb71bcc7a3a1a1286bddf4f",
     WORK / "odd-cover-unselected-family.md": "80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1",
     WORK / "odd-cover-unselected-lift.py": "20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f",
     WORK / "odd-cover-unselected.py": "e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893",
 }
 INPUTS = {
     **PRODUCER_INPUTS,
-    PRODUCER: "ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b",
-    RESULT: "22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6",
-    PRODUCER_CLAIM: "5145cf500dd11e56f74320fa036f7ae79db39c778cdeaf1e7315ad5053c9fab7",
-    EXECUTION: "fcebbf08e7441d3924043777aed65a4555178ed4aaa340d126b861e143cb36b2",
+    PRODUCER: "6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1",
+    RESULT: "f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7",
+    PRODUCER_CLAIM: "41ffbc06eddbb76ed4bd4f7b8d287c67a466f09c48316ca25df0cb6d1b968e17",
+    EXECUTION: "9c0acaabe8693a1d8b6ef67eaac518cce7c6c5494c8db9464feacf63ea88ae5b",
 }
 POINTS = (4, 1, 3, 7, 6, 5, 2)
 LOW32 = (1 << 32) - 1

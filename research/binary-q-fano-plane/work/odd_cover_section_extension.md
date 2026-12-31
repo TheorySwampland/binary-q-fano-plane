@@ -117,7 +117,7 @@ UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python rese
 
 SAT 分支在保留原始模型哈希的同时调用前述原空间验证。正常 UNSAT 的证明在检查前后必须哈希一致；只有 DRAT-trim 正常返回零且输出完整的 `s VERIFIED` 行，才设置 `fixedsection_nonextendible`。该字段只排除此固定新截面的扩张，不是全局不存在性或全部距离三十修复的排除。
 
-默认准备入口执行一次，生成 [运行配置](data/odd-cover-section-extension.run-config.json)；准备时没有创建运行占用、求解或检查文件。包装器源码 SHA256 为 `c41942d214fcdb05d188cef7e7a4d86e9cc4d5ca3c5f379a19ba13d17e686139`，配置 SHA256 为 `e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1`。
+默认准备入口执行一次，生成 [运行配置](data/odd-cover-section-extension.run-config.json)；准备时没有创建运行占用、求解或检查文件。包装器源码 SHA256 为 `bc86e1739ad91778bed6ca058d75b54de52ef57a5a8eb39961941f9509e94c8d`，配置 SHA256 为 `7cd2bd6016a2d0e6388c44f31771b794cde8971f9ec84efe7ddea1033e9b6d73`。
 
 [包装器独立审查](data/odd-cover-section-extension.run-review.json) 已通过。一次假分支测试覆盖十八个结果与异常分支、九项实际配置及漂移检查，以及十二个保留输出的逐项拒绝，耗 0.114855 CPU 秒、峰值 RSS 36634624 字节。测试全程禁止 `subprocess.Popen`，实际调用数为零；没有重做几何、建模或旧监控器的进程测试。执行前审查时，配置绑定的十五个源码、十个输入和两个二进制文件均保持原哈希，真实运行输出尚不存在。
 

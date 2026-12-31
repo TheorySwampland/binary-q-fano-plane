@@ -20,8 +20,8 @@ c writing binary proof trace to '/tmp/construction-escape-next-t2mhzx19/proof.dr
 c 
 c --- [ parsing input ] ------------------------------------------------------
 c 
-c reading DIMACS file from '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
-c opening file to read '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
+c reading DIMACS file from '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
+c opening file to read '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/construction-escape-next-singer-three.cnf'
 c found 'p cnf 50731 154748' header
 c parsed 154748 clauses in 0.03 seconds process time
 c 

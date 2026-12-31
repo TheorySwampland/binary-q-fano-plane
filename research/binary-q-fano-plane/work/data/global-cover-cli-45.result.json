@@ -15,8 +15,8 @@
     "--autodisablegauss",
     "0",
     "--dumpresult",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf"
   ],
   "coverage_matrix_initialized": true,
   "elapsed_seconds": 45.615,
@@ -73,7 +73,7 @@
   "proof_enabled": false,
   "resource_note": "Child CPU includes the solver and ps sampler children; separate peak sum is a conservative bound, not a simultaneous measurement.",
   "return_code": 15,
-  "run_config_sha256": "bb5a50c3249fe2c1ffb6040edf7ec749d6a201d2d06d689a6d328436315b6045",
+  "run_config_sha256": "7d762d3f92f0389ac7bd2f98609a96c506d7cfd07b24d92a368abb1c8913f740",
   "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",
   "separate_peak_sum_upper_bound_bytes": 403488768,
   "solver_pid": 20260,

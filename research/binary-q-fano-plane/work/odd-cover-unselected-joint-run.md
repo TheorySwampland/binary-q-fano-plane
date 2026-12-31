@@ -17,9 +17,9 @@
 | 输入 | SHA-256 |
 | --- | --- |
 | [原 CNF](data/odd-cover-unselected-joint-model.cnf) | `af54bbe34db71a135197da1b3963100fe3b5ebb40cd3af5759871c673289dc74` |
-| [原几何](data/odd-cover-unselected-joint-model.geometry.json) | `68c7050a98b09e7f5fd5965006470a2adb4f272575088100351e70e621a76250` |
-| [独立检查报告](data/odd-cover-unselected-joint-model-review.json) | `03dfa2ad1906217dfa95891819a87434a7209dc31980ae01f62c4b1575c2ad49` |
-| [独立执行记录](data/odd-cover-unselected-joint-model-review.execution.json) | `978ed52019cf0997d120d35edefded9ef22d1df3d81e0a54a5b01c5ec4628615` |
+| [原几何](data/odd-cover-unselected-joint-model.geometry.json) | `e5b964a281970a34b4da94af0fa8c1ac22a2366f48394b74273b587aff5e127c` |
+| [独立检查报告](data/odd-cover-unselected-joint-model-review.json) | `1723f81b1af94ada7c22f60b0ffb0a0bde0d3752e45003223a14c175b312442d` |
+| [独立执行记录](data/odd-cover-unselected-joint-model-review.execution.json) | `ba6ba279a76afcb9aa2f1b16e09d3dd77f680d3db2453959da32209ccdec6f9a` |
 
 原生程序也只使用以下已保存摘要的安装文件；不调用其 help/version 作为额外探测：
 
@@ -145,9 +145,9 @@ solver 的停止原因原文是 `BudgetStop('Sampled proof or auxiliary-evidence
 
 | 冻结记录 | SHA-256 |
 | --- | --- |
-| [运行前准备副本](odd-cover-unselected-joint-run-preparation.md) | `4a95518eb5bd2b67fa032ea5048f8701f870b68e820e7c8dcb9af7707dacd847` |
-| [本次 claim](data/odd-cover-unselected-joint-run.started.json) | `970784db672522191aa3f6ddd5841a390654d4062ba053e5abb75b6a02536f83` |
-| [实际报告](data/odd-cover-unselected-joint-run.json) | `df627e2da05a42b191cee9aa76ec12cf09700c1de8de75be580433eba1d2aa1f` |
-| [Root 执行记录](data/odd-cover-unselected-joint-run.execution.json) | `f14ada95f3a96ea21ee81cfe511a0449fb94a1deb99acf37f04a4afe8db15c38` |
+| [运行前准备副本](odd-cover-unselected-joint-run-preparation.md) | `d92f2ae2a1e46d5a428db9eee78ef504cfafcb05a50d87c0079e3a74261f8c83` |
+| [本次 claim](data/odd-cover-unselected-joint-run.started.json) | `6de93fff9e1ce79f137886c15475d5619e99ab497c112bbce1f5c82941d807a0` |
+| [实际报告](data/odd-cover-unselected-joint-run.json) | `f36265ff69ab624222d45d52f636ce05ac1b3dddb326cc45004f63177370ff4d` |
+| [Root 执行记录](data/odd-cover-unselected-joint-run.execution.json) | `1cce6b1e4f7ba94798fcb02f18debdd46670b24610c217687ecafe73b683fda6` |
 
 两条前置模型执行链已核对，最终输入绑定保持不变。原模型仍只取得模型等价性认证，本次有界尝试未决定固定二十一邻块分支能否补全；`odd_cover_383_verified=false`、`fixed_21_branch_nonextendible=false`、`global_nonexistence_claimed=false` 和 `complete_381_block_design_claimed=false` 均保持原样。

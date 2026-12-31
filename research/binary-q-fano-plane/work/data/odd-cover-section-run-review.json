@@ -1,7 +1,7 @@
 {
   "status": "PASS: prepared wrapper and isolated result branches; no solver run",
   "wrapper_sha256": "026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065",
-  "config_sha256": "31e0a2938999f05501b20ac3b30c045e53cc458c7d89c4f18335111f5dd344e1",
+  "config_sha256": "65132cc9d41d41c974c5376023b077b8c079d57fe7289dff849085af6bd02699",
   "checks": [
     "actual config binds every consumed source and input",
     "exact CLI commands and budgets",
@@ -73,7 +73,7 @@
   ],
   "native_processes_launched": 0,
   "cpu_seconds": 0.039868,
-  "checker_source_sha256": "8c419d64be591615369a4c8ea0cc88e9f620a855f849e962cf8076d3be1a8aef",
+  "checker_source_sha256": "a2a7e4049eb597b6d0d183d8e93170591d5f6fb4f8b2435dfe73c2e979f2efde",
   "static_cleanup_review": {
     "separate_reviewer": "gauge_review",
     "proof_exception_ordinary_path_reaps_before_propagation": true,
@@ -119,9 +119,9 @@
       "restarts": 12397,
       "status_lines": []
     },
-    "result_sha256": "1f57367c0c01fa44fd77c0898a4266ab8b62442cddb5935c6fad272073455f8f",
-    "log_sha256": "013f981ebbc3e09762f698d16007f0299f3e46deeb1616681cc69c55ebe3c488",
-    "termination_sha256": "d7992e9b0be282fc200b7524443052f2d9ac94584860c42010acc1bf5f69a15b",
+    "result_sha256": "a398cfc0da187a072292846149f571979432b78bfda4f9bbc39b7668f6deeb69",
+    "log_sha256": "c271a1ddeb226e63d9662a6f61bd4ed501ab88afac9326e31208699078ca9d44",
+    "termination_sha256": "da7678866eeaf35276bdb479f891119c657cc9f3274a5254372895feddd0d265",
     "checker_or_solver_rerun": false,
     "cpu_seconds": 0.024009
   }

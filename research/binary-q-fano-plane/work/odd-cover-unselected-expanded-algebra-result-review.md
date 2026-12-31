@@ -22,14 +22,14 @@
 
 | 实际产物 | SHA-256 |
 | --- | --- |
-| [检查器](data/odd-cover-unselected-expanded-algebra-result-review.py) | `fba9be5b31192437c16c5231f2c8df828a70c9c009f53dfb65f5df31f316d4d1` |
-| [回代结果](data/odd-cover-unselected-expanded-algebra-result-review.json) | `40ff6ac026a68734bef70eda7b8e4d4fac58001774ada4460bee2a43a5664194` |
-| [独占启动声明](data/odd-cover-unselected-expanded-algebra-result-review.started.json) | `a5894847bcb7344e8c0aebdd256ca7cfd53fe3ac7317c7d2eb5d81b3c32b50ce` |
-| [实际执行记录](data/odd-cover-unselected-expanded-algebra-result-review.execution.json) | `112dd54941b6d7c492ef2dca6756f56b171021a6739aaecb708538f4a64c926a` |
+| [检查器](data/odd-cover-unselected-expanded-algebra-result-review.py) | `e019d159bca236de3ed39abe7dbb8dc15d4f7fd23248301c23f9fdffbf2b54dc` |
+| [回代结果](data/odd-cover-unselected-expanded-algebra-result-review.json) | `359109f81aa551eb01eb505d7f1cf67751c77da3da8863a63430882fcca5b31b` |
+| [独占启动声明](data/odd-cover-unselected-expanded-algebra-result-review.started.json) | `7240c8b86dc6d48fa7dec937a9f985a4704b0adacd5f0d3d21c88cf135da8653` |
+| [实际执行记录](data/odd-cover-unselected-expanded-algebra-result-review.execution.json) | `04b3b3c2732da188c3318d33fb7aa266e9c9d43ff2b35a543d3f9df7aa1c423a` |
 
 ## 冻结输入与检查边界
 
-检查器绑定主源码、主结果、主启动声明和实际执行记录，同时绑定主程序使用的七个冻结输入。完整散列在检查器的 `INPUTS` 中保存，首尾均重新核对。其中主结果 SHA-256 为 `13ce7d147edbcc125d97937fd61d9379152aef454b228f65b55802eb00c70db1`，主源码为 `90a9f6f91e04e5c1f7fd061e60b5ce2e2d11d218f0a48f5974314342bc80d472`，执行记录为 `43a2aba742da7dbf32cc4cd5b23357847d22569624f4a6f0097f8c3327718f0d`。
+检查器绑定主源码、主结果、主启动声明和实际执行记录，同时绑定主程序使用的七个冻结输入。完整散列在检查器的 `INPUTS` 中保存，首尾均重新核对。其中主结果 SHA-256 为 `a81f174c442d00450f70c6934f8c51c959aefebcc1b77fe0a47ac72061a850bb`，主源码为 `857a152dd06bf98ae938ce29fb2554708c8d6714c1c6853a4f70e229e67f0774`，执行记录为 `a0f5c6da9493eb6de53c8239a42246bf2ca75e558f8d634f95e72db4f24bc9d3`。
 
 原七维几何及全部兼容矩阵已由[冻结几何审查](odd-cover-unselected-expanded-family-result-review.md)独立核验。本次从这些原矩阵读取支持和条目，不生成剪切、变体、块或线。它也不重新选择主元、求仿射包、求解线性系统，或调用求解器。
 

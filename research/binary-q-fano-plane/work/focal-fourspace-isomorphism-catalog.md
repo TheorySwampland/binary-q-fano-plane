@@ -87,6 +87,6 @@
 | 动作源码，30629 字节 | `2f9f667d4c90727d44ac34cf79af51111664066375ff7c95b3224b2ae95ae3c3` |
 | 动作报告，312667 字节 | `fb64306d9a16848c3c67b1e01ecdd8d9941a13c4c1d8e7564da16228a2a58334` |
 | 独立检查器，35453 字节 | `3be1898b351cc2acf2762c75dd8c80ea725d3da49e714f6db792a98f44eea7f4` |
-| 独立审查报告，223155 字节 | `4a604f4ee1b3dada47748d7e7b466afff26103369121567d6c573e913ae9b493` |
+| 独立审查报告，223167 字节 | `da87dbf16de33af6ddc89289de161744822879399ecc1f8d33827c498c69a4dc` |
 
 动作报告的 `source_sha256` 与 `input_sha256` 分别绑定动作源码和冻结目录。独立报告的 `source_sha256` 绑定独立检查器；`inputs.action_report.sha256`、`inputs.catalog.sha256` 分别绑定两份实际输入；`recorded_action_producer_source_sha256`、`recorded_catalog_producer_source_sha256` 记录相应输入声明的源码绑定。

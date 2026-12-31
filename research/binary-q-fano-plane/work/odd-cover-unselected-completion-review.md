@@ -34,11 +34,11 @@
 | --- | --- |
 | [CNF](data/odd-cover-unselected-completion.cnf) | `a57980e089cefa65a4f67e0a64ff9f5048a3ea796e34df00fd3b872fa73cccb4` |
 | [几何来源](data/odd-cover-unselected-completion.geometry.json) | `7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382` |
-| [生成源码](odd_cover_unselected_completion.py) | `f93e0b80597d3026eff2ae4ffa2ab60218d448cefb6b41d82c515a198e9d4165` |
-| [编码记录](data/odd-cover-unselected-completion.encoding.json) | `02f46c0115a6a78d93833e6fb11254139d3b2b7a8dad6837bf84713f40e23cd0` |
-| [独立审查源码](data/odd-cover-unselected-completion.review.py) | `4a41b8041a2220df2196d319b58f20c10731f81b938087e1db28a24ad7c0a774` |
+| [生成源码](odd_cover_unselected_completion.py) | `e72464fb8be7cac15c0c4eec87cf7efb6ed0897e97647abcb06c916072cd32a3` |
+| [编码记录](data/odd-cover-unselected-completion.encoding.json) | `2345d523b06604dde2df1b432bc66c8b0e20cd80deb33010d582e0853307d931` |
+| [独立审查源码](data/odd-cover-unselected-completion.review.py) | `a493572dd73908e37101260bf3e3cf9080d64cf2216bcb42fd0553b625f72085` |
 
-CNF 为 637924 字节，几何来源为 814948 字节。完整机器报告保存全部受审文件的来源信息，并在顶层提供 `verdict: "PASS"`、`cnf_sha256`、`generator_source_sha256`、`geometry_sha256`，供后续运行器绑定本次审查对象。启动声明散列为 `82c3a856f6976238580afecf49660d697bd48589bd9ad3f3bda9b29d5ae2b96c`。
+CNF 为 637924 字节，几何来源为 814948 字节。完整机器报告保存全部受审文件的来源信息，并在顶层提供 `verdict: "PASS"`、`cnf_sha256`、`generator_source_sha256`、`geometry_sha256`，供后续运行器绑定本次审查对象。启动声明散列为 `ebd55931d471d5b1713712138c1f911e29e31e04c66f47dfca4a524afb0e213d`。
 
 ## 执行与资源
 

@@ -1,6 +1,6 @@
 # Class 1 点 74 的七行条件不等式
 
-本页从[冻结的 Class 1 原几何](data/odd-cover-unselected-expanded-residual.class1.geometry.json)直接提取七条覆盖行，得到一个可手审的条件阻碍；它不是 Class 1 不可延拓性的独立完整短证，也不排除整个非负实数模型。几何文件 SHA-256 为 `4ae9016b40805e9d5d5d1cb28d233c47ef4eb9bc654662bca6ec50a3da34dcf7`。这里 $x_v$ 的编号取 `variables.variable`，表示一个允许的新三维子空间；行号取 `rows.residual_line_id`，两者不同。例如 $x_{1147}$ 不是第 1147 条覆盖行。所有覆盖行满足变量之和等于一，且 $x_v\ge0$；整数精确覆盖时 $x_v\in\{0,1\}$。
+本页从[冻结的 Class 1 原几何](data/odd-cover-unselected-expanded-residual.class1.geometry.json)直接提取七条覆盖行，得到一个可手审的条件阻碍；它不是 Class 1 不可延拓性的独立完整短证，也不排除整个非负实数模型。几何文件 SHA-256 为 `8981c126ee5cbacb7ec0b31162a1f15dd0edf35c619c2061afca3c2133670a58`。这里 $x_v$ 的编号取 `variables.variable`，表示一个允许的新三维子空间；行号取 `rows.residual_line_id`，两者不同。例如 $x_{1147}$ 不是第 1147 条覆盖行。所有覆盖行满足变量之和等于一，且 $x_v\ge0$；整数精确覆盖时 $x_v\in\{0,1\}$。
 
 | 原行 | 非零点 | 完整变量支持 |
 | --- | --- | --- |

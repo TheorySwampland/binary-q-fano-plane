@@ -1,6 +1,6 @@
 # 剪切兼容矩阵代数诊断的独立静态审查
 
-最终结论为 **PASS：仿射提取、来源消元、受限完整枚举、GL 类划分及资源收尾通过静态审查**。受审[最终源码](odd-cover-unselected-family-algebra.py) SHA-256 为 `ded5ac8febe1a5fb47971adf3cea4c3b1ff3ae5c652e0ca95b2c64b1ed84454c`。源码散列由负责人提供，本次没有重新计算散列、运行程序、枚举数值、调用求解器或修改已冻结输入。
+最终结论为 **PASS：仿射提取、来源消元、受限完整枚举、GL 类划分及资源收尾通过静态审查**。受审[最终源码](odd-cover-unselected-family-algebra.py) SHA-256 为 `bc88d56c596806bc82e821d4636fccb35b69e98f0eb71bcc7a3a1a1286bddf4f`。源码散列由负责人提供，本次没有重新计算散列、运行程序、枚举数值、调用求解器或修改已冻结输入。
 
 本次完整审查数学主体，随后单独审查最终资源收尾改动；[准备说明](odd-cover-unselected-family-algebra.md)与最终行为一致。审查日期为 2026-09-06。本记录不含实际维数、合法 tuple 数或 GL 类数。
 
@@ -8,8 +8,8 @@
 
 源码绑定[完整兼容记录](data/odd-cover-unselected-coupling.json)、[其产生源码](odd-cover-unselected-coupling.py)及[独立群论证明](odd-cover-unselected-family.md)，预期散列分别为：
 
-* `22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c`。
-* `b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08`。
+* `7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3`。
+* `8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641`。
 * `80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1`。
 
 程序检查七组、全部 21 个不同无序组对、每表 32 行及每个行掩码的范围和位数。表的兼容对数分布必须为十四个 256 和七个 384。既有规范化七元组还须逐一满足全部原表，作为后续不能遗漏的已知合法选择。

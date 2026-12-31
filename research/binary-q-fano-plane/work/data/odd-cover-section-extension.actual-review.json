@@ -57,9 +57,9 @@
         "sha256": "6dbd2fa55106883f7a2010a081304b9e12f230631de6d340df3cb3b428bc3ea2"
       },
       ".encoding.json": {
-        "bytes": 4266,
+        "bytes": 4314,
         "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.encoding.json",
-        "sha256": "a79e46e6524403314327900ca39c20d25159e62a66be0cc46ce31260693b6522"
+        "sha256": "5c5dbe115100388887685aa86a5773b499c0ded6a2ff57164c879fab3f44d79d"
       },
       ".geometry.json": {
         "bytes": 300691,
@@ -67,9 +67,9 @@
         "sha256": "b77cc4c346eec4eba429ab67f090da34f9dc9d432de7a0b4ac7daf441ecf47c8"
       },
       ".review.json": {
-        "bytes": 5385,
+        "bytes": 5421,
         "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.review.json",
-        "sha256": "351d2ca79107568747dceeaf88c00611d0ed6d7685e4d7fa4376a76463d5a062"
+        "sha256": "dc2c985985d35427191f6080ed1f10f14b1b973b5227922cef6d818f575f81a8"
       },
       ".xor-chain.json": {
         "bytes": 9299,
@@ -151,7 +151,7 @@
       "odd_cover_section_extension_run.py": {
         "bytes": 15404,
         "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/odd_cover_section_extension_run.py",
-        "sha256": "c41942d214fcdb05d188cef7e7a4d86e9cc4d5ca3c5f379a19ba13d17e686139"
+        "sha256": "bc86e1739ad91778bed6ca058d75b54de52ef57a5a8eb39961941f9509e94c8d"
       },
       "odd_cover_section_parity.py": {
         "bytes": 3223,
@@ -177,14 +177,14 @@
       "sha256": "936c8fce80b7dd2bb2d63a914524dda473feb484c8637872188c61ceaff47c14"
     },
     "odd-cover-section-extension-solve.heartbeat.json": {
-      "bytes": 1374,
+      "bytes": 1392,
       "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
-      "sha256": "db2d52a36b51aa12e7ddf57da2f02b8ba6388a85121074a7dd3a78814d27f235"
+      "sha256": "b2f1bc94638ba9fc9bf7ed0926253de80a1470b95af4f96f32045f60b6848aab"
     },
     "odd-cover-section-extension-solve.log": {
-      "bytes": 17751,
+      "bytes": 17787,
       "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.log",
-      "sha256": "80919832ebb670a44d45f7de35dcf96fd9d3030971eae83cf51b831971792172"
+      "sha256": "438f0b2840388d73658000aa460d4092b094aee87a65bd75005ad11618d90aa2"
     },
     "odd-cover-section-extension-solve.model": {
       "bytes": 10,
@@ -192,20 +192,20 @@
       "sha256": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb"
     },
     "odd-cover-section-extension-solve.result.json": {
-      "bytes": 2631,
+      "bytes": 2649,
       "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
-      "sha256": "f1e6ee4645b64c27d2cbcb90d9c04a469f5568dbd1e4edd2ff797a9692fa485c"
+      "sha256": "c19ff243ea12a0c1b2a4d36fee9847546eaa5d6561960eb910db4bcae7e976b2"
     },
     "odd-cover-section-extension.run-started.json": {
       "bytes": 670,
       "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-started.json",
-      "sha256": "124acfeda23463e97a31eec842b15b281ed26b4effe28445cf8e09211f5afaf7"
+      "sha256": "3232ef5f89032fbd8bb582499fd069d5cae6f78737bd2e15000d5ecd4fcaeb70"
     }
   },
   "configuration": {
-    "bytes": 11643,
+    "bytes": 11895,
     "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-config.json",
-    "sha256": "e00d42e561287162eb89579c3210e26eab01d28eabc38c46d78fc0e0ce6b29b1"
+    "sha256": "7cd2bd6016a2d0e6388c44f31771b794cde8971f9ec84efe7ddea1033e9b6d73"
   },
   "expected_absent_checker_and_sat_certificate_paths": [
     "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-check.log",
@@ -224,9 +224,9 @@
   "no_solver_checker_geometry_or_model_called": true,
   "partial_proof_preserved_without_modification": true,
   "pre_run_wrapper_review": {
-    "bytes": 7099,
+    "bytes": 7111,
     "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-review.json",
-    "sha256": "3d2d7e76237cbe886ef78aa4d00d8e6fb100cb472f4d21ca15ef08ef4d10e396"
+    "sha256": "3c79e768915530068916b7112211b3c461ffed39a5cfd642d71816950a5f4bac"
   },
   "recorded_utc": "2026-09-05T23:13:05.255100+00:00",
   "resource_record": {
@@ -244,9 +244,9 @@
   "review_cpu_seconds": 0.030139,
   "review_peak_rss_bytes": 25018368,
   "run_result": {
-    "bytes": 5809,
+    "bytes": 5863,
     "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
-    "sha256": "8b323ed0769fd690c436a52e899ea8b826396cb3bb1160766e62d213b2f31222"
+    "sha256": "b08ca80a40fd8d42ff9f90c84d8fc4bf5e29286f0942ba16344eb186214799d0"
   },
   "scope": "Only the one bounded extension attempt for this fixed new45-plane section; no existence or nonexistence certificate",
   "source_input_binary_binding_counts": {
@@ -267,8 +267,8 @@
   },
   "status": "PASS: read-only actual-run integrity and UNKNOWN classification review",
   "termination": {
-    "bytes": 1859,
+    "bytes": 1877,
     "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.termination.json",
-    "sha256": "e84c9e2b568e4252b09375c3de3b0a02ef86b1d666ac123caf7131249e4e52f7"
+    "sha256": "1e65156b946866990af0e4da8a57c0641818c234d2952aebe6df939397ecbc15"
   }
 }

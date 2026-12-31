@@ -1,6 +1,6 @@
 c direct class-1 original-row exact cover; no auxiliary variables or assumptions
-c geometry_sha256 4ae9016b40805e9d5d5d1cb28d233c47ef4eb9bc654662bca6ec50a3da34dcf7
-c encoder_sha256 33ebbd2e77d47fb1ca324386d54352fa8d1bd72adcff7d42847b4f5e93255241
+c geometry_sha256 8981c126ee5cbacb7ec0b31162a1f15dd0edf35c619c2061afca3c2133670a58
+c encoder_sha256 0cfec1e4d4fa9a8cca7e88ee25a75ccd47f6b0fcc572fce13c33fdf514b85106
 p cnf 1821 42987
 c original_line_id 1
 357 376 736 1238 1248 1268 1316 1337 0

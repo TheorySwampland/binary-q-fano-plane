@@ -158,10 +158,10 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 | 实际文件 | SHA-256 |
 | --- | --- |
-| [原几何目录](data/odd-cover-unselected-joint-model.geometry.json) | `68c7050a98b09e7f5fd5965006470a2adb4f272575088100351e70e621a76250` |
+| [原几何目录](data/odd-cover-unselected-joint-model.geometry.json) | `e5b964a281970a34b4da94af0fa8c1ac22a2366f48394b74273b587aff5e127c` |
 | [原行 CNF](data/odd-cover-unselected-joint-model.cnf) | `af54bbe34db71a135197da1b3963100fe3b5ebb40cd3af5759871c673289dc74` |
-| [生成报告](data/odd-cover-unselected-joint-model.json) | `5fb99cb080e0883bcc5b4497e634fc927eba77c398f075c958ece9129a50839f` |
-| [实际执行记录](data/odd-cover-unselected-joint-model.execution.json) | `c9aeefe50f420a19e34a458898e758b2d4273061f5bfed528da09dc2834d83dd` |
+| [生成报告](data/odd-cover-unselected-joint-model.json) | `872019e7c540e5537c7617bb7782fdfc1265aa481705b56a4818c427d754c1a9` |
+| [实际执行记录](data/odd-cover-unselected-joint-model.execution.json) | `0c4bd8b82753d1948a43fb84520822c77210af2cc49d49f35e66366796052716` |
 
 本节只转录已保存的生成报告与执行记录；没有重跑生成器。生成报告中的 `MODEL_GENERATED_REQUIRES_INDEPENDENT_REVIEW` 保持为该阶段的历史状态，不因随后独立检查通过而改写。生成阶段本身的结论是“模型已生成并通过生产者严格回读”，不包含可满足性结论。
 
@@ -175,7 +175,7 @@ Root 随后唯一执行[独立检查器](odd-cover-unselected-joint-model-review
 
 | 独立实际文件 | SHA-256 |
 | --- | --- |
-| [检查报告](data/odd-cover-unselected-joint-model-review.json) | `03dfa2ad1906217dfa95891819a87434a7209dc31980ae01f62c4b1575c2ad49` |
-| [实际执行记录](data/odd-cover-unselected-joint-model-review.execution.json) | `978ed52019cf0997d120d35edefded9ef22d1df3d81e0a54a5b01c5ec4628615` |
+| [检查报告](data/odd-cover-unselected-joint-model-review.json) | `1723f81b1af94ada7c22f60b0ffb0a0bde0d3752e45003223a14c175b312442d` |
+| [实际执行记录](data/odd-cover-unselected-joint-model-review.execution.json) | `ba6ba279a76afcb9aa2f1b16e09d3dd77f680d3db2453959da32209ccdec6f9a` |
 
 本次主文更新只静读上述已保存报告与执行记录，没有重新运行独立检查；生产源码、配置、准备记录及全部数据保持冻结。现在已得到指定固定二十一邻块分支的完整、独立认证模型，尚未得到该模型的 SAT 或 UNSAT 结果。

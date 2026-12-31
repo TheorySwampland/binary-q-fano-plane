@@ -6,9 +6,9 @@
     "-t",
     "20",
     "-w",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.model",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.drat"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.model",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.cnf",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.drat"
   ],
   "elapsed_seconds": 15.773,
   "external_stop_seconds": 24,
@@ -16,7 +16,7 @@
   "finished_utc": "2026-09-05T23:08:37.146363+00:00",
   "largest_sampled_proof_bytes": 50577408,
   "legacy_stage_settings_restored": true,
-  "log_sha256": "80919832ebb670a44d45f7de35dcf96fd9d3030971eae83cf51b831971792172",
+  "log_sha256": "438f0b2840388d73658000aa460d4092b094aee87a65bd75005ad11618d90aa2",
   "memory_limit_bytes": 400000000,
   "memory_measurement_note": "Sampled combined RSS is not an exact peak. Sum of self and all-reaped-child high-water marks is a conservative bound; in the checker stage the child maximum also includes the earlier solver and all ps samples.",
   "memory_stop_bytes": 380000000,

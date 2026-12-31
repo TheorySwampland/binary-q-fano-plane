@@ -1,7 +1,7 @@
 {
   "base_encoder_sha256": "510fb2833bbc965427c91207f6c79fd2168854c18eeb0b903d52f54b2d4d3cbd",
   "clauses": 172415,
-  "closure_source_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json",
+  "closure_source_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-obstruction-closure.json",
   "closure_source_sha256": "8940754042db46072d39ce5e7a2385079111b8d3224f39530f4330fe5e5e885e",
   "cnf_bytes": 2978382,
   "cnf_sha256": "243f16544ef34e2a394316a552b1ab19e8dbba747912d9e8fcc3aa267bb33ad1",

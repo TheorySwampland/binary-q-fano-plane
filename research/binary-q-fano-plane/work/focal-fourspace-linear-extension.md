@@ -188,7 +188,7 @@ L=\langle16,64\rangle=\{0,16,64,80\}.
 
 随后进行了一次独立保存证书回代，没有导入原生成器，也没有重跑候选生成。[验收摘要](data/focal-fourspace-linear-extension-directcheck.json) 确认：173 个原始基覆盖 1211 条互异线，头四十五个基与 canonical 输入逐项相同；全部 768 行、5376 条原截面拒绝和 6144 条 eligible 记录均逐条核验；184 个合法候选各出现四次；全部 240 个零图行的十五项拒绝链都成立。此外，192 条内部切线的选项记录、其中 84 条零切线，以及全部 112 条图点度记录也完成回代。每条拒绝均直接检查保存的二维线同时位于相应候选和已选块中。
 
-回代的实际执行路径是 `/private/tmp/focal_fourspace_linear_extension_directcheck.py`；其确切字节现已归档为 [独立回代源码](focal_fourspace_linear_extension_directcheck.py)。实际执行文件与归档文件的 SHA256 均为 `69541386e8fac117fa84d632131c28ca02657465df83cbbf565191b4ec3cd3d0`，没有修改验收报告中的执行历史字段。唯一回代写盘后的总 CPU 为 \(0.05578\) 秒，峰值 RSS 为 \(35569664\) 字节，`within_budget` 为真。
+回代的实际执行路径是 `/private/tmp/focal_fourspace_linear_extension_directcheck.py`；其确切字节现已归档为 [独立回代源码](focal_fourspace_linear_extension_directcheck.py)。实际执行文件与归档文件的 SHA256 均为 `661efc946814ebf78d438ab2e425230bebba10d6be88b494f0611fd5130b86e0`，没有修改验收报告中的执行历史字段。唯一回代写盘后的总 CPU 为 \(0.05578\) 秒，峰值 RSS 为 \(35569664\) 字节，`within_budget` 为真。
 
 从仓库根目录向新文件复现：
 

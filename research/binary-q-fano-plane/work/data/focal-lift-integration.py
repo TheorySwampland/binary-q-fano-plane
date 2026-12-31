@@ -224,7 +224,7 @@ def expanded_family():
         require(execution["exit_code"] == 0 and stdout["exit_code"] == 0 and stdout["complete"] and stdout["within_budget"], "expanded: saved bounded execution " + current_stem)
         output_hash_field = "result_sha256" if current_stem == stem else "output_sha256"
         check(DATA / (current_stem + ".json"), stdout[output_hash_field], "expanded-execution:stdout-result:" + current_stem)
-    check(WORK / (stem + ".md"), "60db4c5fa723f24b78d5846e7c4957a08fd3eba9fd0393d2caf0e5ea13978394", "expanded:frozen-main-note")
+    check(WORK / (stem + ".md"), "1fea7f4a83dc1200a124196b8eba167d57b4bbf978b3d1107b88fccfc7c6c6cc", "expanded:frozen-main-note")
 
 
 def fractional_failure():
@@ -284,7 +284,7 @@ def fractional_failure():
     require(log_path.resolve() in LISTED, "fractional: saved log must be listed")
     log = [json.loads(line) for line in log_path.read_text().splitlines() if line.strip()]
     require([item["phase"] for item in log] == ["ppl_import_started", "ppl_import_completed", "primal_solve_started"], "fractional: saved phase log has no solver completion")
-    check(WORK / "odd_cover_unselected_fractional_review.py", "26198560b1813472f40dd46b1e4a1f21c68738f8fbb016187bc41b7b6947b8fb", "fractional: frozen unexecuted independent checker")
+    check(WORK / "odd_cover_unselected_fractional_review.py", "726b8897cd686a493a55b7957a287cb119c982059f9760ce14d963c25b695906", "fractional: frozen unexecuted independent checker")
     for suffix in (".candidate.json", ".worker.json", ".review.started.json", ".review.json"):
         path = DATA / (stem + suffix)
         require(path.resolve() not in LISTED and not path.exists(), "fractional: expected absent artifact: " + str(path))
@@ -292,18 +292,18 @@ def fractional_failure():
     for directory, name, expected in (
         (WORK, stem + ".md", "5a596474e73cb4b6c9088830a2627565400ae9e479531a3d7d79d694ae95fede"),
         (WORK, "odd_cover_unselected_fractional_prepare.py", "4ee8192037277a11eb2c92fea2157d0bde14a8b554e434c490d153705ae74c48"),
-        (WORK, "odd_cover_unselected_fractional_run.py", "4219261eb4e6edbb146b152ad7b47a077c2dd5cd8de5200ddde32afab5de20d3"),
-        (WORK, "odd_cover_unselected_fractional_review.py", "26198560b1813472f40dd46b1e4a1f21c68738f8fbb016187bc41b7b6947b8fb"),
-        (DATA, stem + ".prepare.started.json", "87f7890d908ed68ef88f2db46cf119e25c971539e19cb7ad6c2e5cb755274dc5"),
-        (DATA, stem + ".quotient.json", "aa867b2be054dc8de649949c209a3f33fdf13b714dfd0f6d7cfbd2567da27933"),
+        (WORK, "odd_cover_unselected_fractional_run.py", "d9dac247f470fac5bb77378c5192407d525d68a883b6f6671d6cd2569d66d181"),
+        (WORK, "odd_cover_unselected_fractional_review.py", "726b8897cd686a493a55b7957a287cb119c982059f9760ce14d963c25b695906"),
+        (DATA, stem + ".prepare.started.json", "20b52116ccee44006355af126352979718136b40ae6d5596c4d785cb24de9d44"),
+        (DATA, stem + ".quotient.json", "ce08f1498008cab5fda0d398a1449d99a62e1ae8a99aa76d93613e27eddfd8ed"),
         (DATA, stem + ".lp", "934e8b1a055ce70e44a251e82ed308ffd61efdb8694075ede77dff85970b220e"),
-        (DATA, stem + ".prepare.json", "e28c689c42006aa77faee35441e3463a22364a5fd0be14d275b00f284408bee1"),
-        (DATA, stem + ".prepare.execution.json", "9e951b98c9f374c24ca63e86dcbb63cce2a3e6f3150d6092ca93fa7ffda34679"),
-        (DATA, stem + ".run.started.json", "eb175094d8617f9a80888d11d89b95371da82d0e34058c7caa68ad5b462d910d"),
-        (DATA, stem + ".worker.started.json", "81907a1eaad33ffdb15bc36cdaf237415c1e46adef328bceb3c3913f3465480f"),
+        (DATA, stem + ".prepare.json", "a1173bc1a3677265543d4ddd97360ed79e7afacf4b9cbd3fa445d7283b3317ec"),
+        (DATA, stem + ".prepare.execution.json", "9a10f9f2cf5b3693b43f504851a8b1ce935ebb1885b0e2b2c0ad462d86da5c64"),
+        (DATA, stem + ".run.started.json", "6b3f968b4817c55301fa1bba2e5571bcb0e9cf4cd6a441413775a205b71a8127"),
+        (DATA, stem + ".worker.started.json", "3cfd38a634f04dd0cb907411e7738268ca1065b84220cc1822614e5b54b4f7c7"),
         (DATA, stem + ".solve.log", "00eab30636bc98fbfaf6bdea0317101ee990743ec81ee29016833a0c89e0061b"),
-        (DATA, stem + ".run.json", "52c4789d3bcea5460abe7ca49afa7964918fb2eff7a72db40818c5500ebc19ec"),
-        (DATA, stem + ".run.execution.json", "5a0e871900155011519528665d4152b20a6278ad9c161076a4952ff433077bc5"),
+        (DATA, stem + ".run.json", "4c8ee1632448af6a38dbf7df8a79a8c3e348fba10b70b894d32d6026ac7046ae"),
+        (DATA, stem + ".run.execution.json", "7ed2e68dccf760e5ad387c0727b7eae4a4617796d7ba70a559143551cc5589f9"),
     ):
         path = directory / name
         require(path.resolve() in LISTED, "Frozen fractional artifact must be in manifest: " + name)

@@ -1,8 +1,8 @@
 {
   "heartbeat": {
-    "bytes": 1374,
-    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
-    "sha256": "db2d52a36b51aa12e7ddf57da2f02b8ba6388a85121074a7dd3a78814d27f235"
+    "bytes": 1392,
+    "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.heartbeat.json",
+    "sha256": "b2f1bc94638ba9fc9bf7ed0926253de80a1470b95af4f96f32045f60b6848aab"
   },
   "post_run_process_query": {
     "command": [
@@ -27,9 +27,9 @@
   "recorded_utc": "2026-09-05T23:13:05.254732+00:00",
   "reviewer_launched_processes": false,
   "run_result": {
-    "bytes": 5809,
-    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
-    "sha256": "8b323ed0769fd690c436a52e899ea8b826396cb3bb1160766e62d213b2f31222"
+    "bytes": 5863,
+    "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension.run-result.json",
+    "sha256": "b08ca80a40fd8d42ff9f90c84d8fc4bf5e29286f0942ba16344eb186214799d0"
   },
   "solver_or_checker_repeated": false,
   "solver_pid": 82663,
@@ -37,9 +37,9 @@
   "solver_return_code": -2,
   "solver_return_signal": "SIGINT (2)",
   "stage_result": {
-    "bytes": 2631,
-    "path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
-    "sha256": "f1e6ee4645b64c27d2cbcb90d9c04a469f5568dbd1e4edd2ff797a9692fa485c"
+    "bytes": 2649,
+    "path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-section-extension-solve.result.json",
+    "sha256": "c19ff243ea12a0c1b2a4d36fee9847546eaa5d6561960eb910db4bcae7e976b2"
   },
   "status": "PASS: solver reaped; supervisor and solver absent in the research lead post-run process query",
   "supervisor_pid": 82661

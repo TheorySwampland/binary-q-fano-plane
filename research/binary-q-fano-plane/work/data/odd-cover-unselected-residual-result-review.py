@@ -17,10 +17,10 @@ PREFIX = DATA / "odd-cover-unselected-residual-result-review"
 OUTPUT = PREFIX.with_suffix(".json")
 CLAIM = PREFIX.with_suffix(".started.json")
 PINS = {
-    WORK / "odd-cover-unselected-residual.py": "e0df337725dde89ef268a6b46f4027899edf04f968d04ecea5382326172d1bcb",
-    DATA / "odd-cover-unselected-residual.json": "f01e3737ee09f7d8251385f155f075254556dbe323a911cdbbbd236b18f414e2",
-    WORK / "odd-cover-unselected-coupling.py": "b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08",
-    DATA / "odd-cover-unselected-coupling.json": "22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c",
+    WORK / "odd-cover-unselected-residual.py": "63dbd3022c6c53b45158e70562bd890310f57c0aef5780939c649e2c399bc2d2",
+    DATA / "odd-cover-unselected-residual.json": "094c0a7eec8ea0fbd7bd69e870fedc45684bb40192003ee3ea26aa6a52ec0f6e",
+    WORK / "odd-cover-unselected-coupling.py": "8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641",
+    DATA / "odd-cover-unselected-coupling.json": "7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3",
 }
 
 

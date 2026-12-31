@@ -4,7 +4,7 @@
   "last_reported_solver_cpu_seconds": 0.53,
   "conservative_total_attempt_cpu_charge_seconds": 2.0,
   "log": "construction-escape-next-interrupted.log",
-  "log_sha256": "d826a48c274dd0a731f3fc04cf17f9dc8e5d7bf675f224f7e24d9525379a3248",
+  "log_sha256": "0c4513da92d24186c87cf36096fa722d155b0d152c6c5a1489594599d9b3e292",
   "partial_proof": "/tmp/construction-escape-next-t2mhzx19/proof.drat",
   "mathematical_result": "none",
   "retry_was_sequential": true

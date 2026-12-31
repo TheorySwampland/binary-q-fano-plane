@@ -9,8 +9,8 @@ c Using CCAnr from 'CCAnr: A Conf. Checking Based Local Search Solver [...]'
 c       by Shaowei Cai, Chuan Luo, and Kaile Su, SAT 2015
 c Using Oracle code from 'Integrating Tree Decompositions [...]'
 c       by Tuukka Korhonen and Matti Jarvisalo, CP 2021
-c Executed with command line: /private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5 --threads 1 --verb 3 --maxtime 1 --maxconfl 1 --maxmatrixrows 2000 --maxmatrixcols 6000 --autodisablegauss 0 --dumpresult /Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cli-result /Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf
-c Reading file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf'
+c Executed with command line: /private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5 --threads 1 --verb 3 --maxtime 1 --maxconfl 1 --maxmatrixrows 2000 --maxmatrixcols 6000 --autodisablegauss 0 --dumpresult /Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cli-result /Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf
+c Reading file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-cli-init.cnf'
 c o -- header says num vars:           8064
 c o -- header says num clauses:       16870
 c -- clauses added: 15133

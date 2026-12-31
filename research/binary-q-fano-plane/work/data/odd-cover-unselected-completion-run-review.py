@@ -19,7 +19,7 @@ SCOPE = "Completion of only the frozen 119-block partial odd cover; no imposed s
 PINS = {
     WORK / "odd_cover_unselected_completion_run.py": "a15374db5582124cc0aed31f0f0adcdb37cc1d344b229662d714a31ee1b8acb0",
     WORK / "odd_cover_section_run.py": "026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065",
-    DATA / (NAME + ".run-config.json"): "f1999963f00498ecb458e60b51a390e5f4020ba6d0a8ce212196fbf188676d58",
+    DATA / (NAME + ".run-config.json"): "a52d8fe002e029ff338d48599da3b4990412e0c692197e86cada3082e3698328",
     Path("/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical"): "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa",
     Path("/Users/Reiko/.local/bin/drat-trim"): "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
 }

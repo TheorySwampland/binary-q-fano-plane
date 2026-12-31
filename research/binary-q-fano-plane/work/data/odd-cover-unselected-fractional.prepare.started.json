@@ -4,7 +4,7 @@
   "cpu_guard_seconds": 0.75,
   "elimination_performed": false,
   "fractional_feasibility": null,
-  "input_path": "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.geometry.json",
+  "input_path": "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/odd-cover-unselected-completion.geometry.json",
   "input_sha256": "7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382",
   "lp_solver_invocations": 0,
   "quotient_prepared": false,

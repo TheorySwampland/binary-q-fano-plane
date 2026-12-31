@@ -17,9 +17,9 @@
 | 输入 | SHA-256 |
 | --- | --- |
 | [原 CNF](data/odd-cover-unselected-joint-model.cnf) | `af54bbe34db71a135197da1b3963100fe3b5ebb40cd3af5759871c673289dc74` |
-| [原几何](data/odd-cover-unselected-joint-model.geometry.json) | `68c7050a98b09e7f5fd5965006470a2adb4f272575088100351e70e621a76250` |
-| [独立检查报告](data/odd-cover-unselected-joint-model-review.json) | `03dfa2ad1906217dfa95891819a87434a7209dc31980ae01f62c4b1575c2ad49` |
-| [独立执行记录](data/odd-cover-unselected-joint-model-review.execution.json) | `978ed52019cf0997d120d35edefded9ef22d1df3d81e0a54a5b01c5ec4628615` |
+| [原几何](data/odd-cover-unselected-joint-model.geometry.json) | `e5b964a281970a34b4da94af0fa8c1ac22a2366f48394b74273b587aff5e127c` |
+| [独立检查报告](data/odd-cover-unselected-joint-model-review.json) | `1723f81b1af94ada7c22f60b0ffb0a0bde0d3752e45003223a14c175b312442d` |
+| [独立执行记录](data/odd-cover-unselected-joint-model-review.execution.json) | `ba6ba279a76afcb9aa2f1b16e09d3dd77f680d3db2453959da32209ccdec6f9a` |
 
 原生程序也只使用以下已保存摘要的安装文件；不调用其 help/version 作为额外探测：
 

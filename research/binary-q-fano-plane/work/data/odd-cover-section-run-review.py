@@ -27,7 +27,7 @@ w = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(w)
 config = w.checked_config()
 assert sha256(Path(w.__file__).read_bytes()).hexdigest() == '026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065'
-assert w.file_hash(w.CONFIG_PATH) == '31e0a2938999f05501b20ac3b30c045e53cc458c7d89c4f18335111f5dd344e1'
+assert w.file_hash(w.CONFIG_PATH) == '65132cc9d41d41c974c5376023b077b8c079d57fe7289dff849085af6bd02699'
 assert set(config['sources']) == set(w.source_paths())
 assert all(Path(config['sources'][k]['path']) == p for k, p in w.source_paths().items())
 assert all(Path(config['inputs'][suffix]['path']) == w.MODEL_PREFIX.with_suffix(suffix)

@@ -34,7 +34,7 @@
 
 ## 运行记录
 
-输入、CLI 参数和监督退出路径经独立只读审查通过后，唯一探测于 `2026-09-05T21:05:58Z` 启动。源代码 SHA-256 为 `7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d`，运行绑定的 encoding SHA-256 为 `d3382fc7d76b33f0ee3e3f5c9d52340d25ddf287f08003b1d527135701b831b5`。
+输入、CLI 参数和监督退出路径经独立只读审查通过后，唯一探测于 `2026-09-05T21:05:58Z` 启动。源代码 SHA-256 为 `7caef9a1b6e3ba0bcbe5d2e9151281deb8bef1e7c2b11c34ca03aa477ccd5a5d`，运行绑定的 encoding SHA-256 为 `f7e028520974210989e56b5a9d55bf9b69979e5f564a277d2bebac677d752c31`。
 
 [实际日志](data/affine-cover-cli-init.log) 只含一轮矩阵初始化，其连续记录为：
 

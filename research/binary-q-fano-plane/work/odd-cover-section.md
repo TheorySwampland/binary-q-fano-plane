@@ -187,6 +187,6 @@ SAT 分支保留原始赋值后调用前述验证器。UNSAT 分支仅在求解�
 | 绑定对象 | SHA-256 |
 | --- | --- |
 | 运行包装器 | `026048f7a8f037657b97ffb9f4dd7e6c6272832f9b1ffe97eda442e8ddab9065` |
-| 运行配置 | `31e0a2938999f05501b20ac3b30c045e53cc458c7d89c4f18335111f5dd344e1` |
+| 运行配置 | `65132cc9d41d41c974c5376023b077b8c079d57fe7289dff849085af6bd02699` |
 | CaDiCaL 3.0.1 | `601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa` |
 | DRAT-trim | `f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47` |

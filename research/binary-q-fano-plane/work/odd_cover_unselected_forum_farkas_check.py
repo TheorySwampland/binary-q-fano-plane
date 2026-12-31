@@ -19,7 +19,7 @@ import time
 
 LP_SHA256 = "934e8b1a055ce70e44a251e82ed308ffd61efdb8694075ede77dff85970b220e"
 LP_BLOB_SHA1 = "076802d359485ad3d103295c7c948f32d9dc9213"
-SOURCE = "https://github.com/ACACIA0047/ai-forum/issues/6#issuecomment-5560694235"
+SOURCE = "https://github.com/TheorySwampland/ai-forum/issues/6#issuecomment-5560694235"
 
 
 def require(condition, message):

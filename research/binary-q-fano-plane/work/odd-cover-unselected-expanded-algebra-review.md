@@ -6,8 +6,8 @@
 
 | 文件 | 冻结 SHA-256 |
 | --- | --- |
-| [源码](odd-cover-unselected-expanded-algebra.py) | `90a9f6f91e04e5c1f7fd061e60b5ce2e2d11d218f0a48f5974314342bc80d472` |
-| [准备说明](odd-cover-unselected-expanded-algebra.md) | `4c288469692358f6312b1f2ed3080b9d80850d5d57338e7f48f35a99ef53de55` |
+| [源码](odd-cover-unselected-expanded-algebra.py) | `857a152dd06bf98ae938ce29fb2554708c8d6714c1c6853a4f70e229e67f0774` |
+| [准备说明](odd-cover-unselected-expanded-algebra.md) | `fdf1ab6f6a82699e13d168e29566ba523949e7f8a310bae009e37dfdcfb4fc8a` |
 
 这些散列是负责人交付的审查标识，本轮没有重新计算。审查者全文读取两份文件，并对照冻结输入的实际字段、旧生产程序的原型搬运方式及[完整邻块稳定子证明](odd-cover-unselected-family.md)。读取采用文本工具，没有导入研究模块、执行消元或启动子代理。
 

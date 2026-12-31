@@ -20,7 +20,7 @@
   "maxmatrixrows": 20000,
   "native_cpu_seconds": 45,
   "outer_seconds": 50,
-  "preflight_result_sha256": "cf18fc7490058ce667b686d91a719107fb4124907383ef2e4816f5e79fefc89d",
+  "preflight_result_sha256": "ffbc4dfd72cfa192190a4e8416e499657d6de0f400bb9a93fb808a8b1fff4ee8",
   "probe_only": false,
   "proof_enabled": false,
   "scope": "All S_2(2,3,7) designs up to GL(7,2); no prescribed section or automorphism invariance",

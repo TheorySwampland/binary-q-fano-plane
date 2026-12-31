@@ -103,13 +103,13 @@ UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project --python /v
 本次执行绑定的检查器 SHA-256 为
 
 ```text
-ec06c31f8dad8ff3168a10b46dd1e017aac9c3bfdb3723a35283e31a82c743e4
+c9daef321c6f09a3e57146a2f5752a0a26d4c5af11ba1ae5c43b597c45d10058
 ```
 
 证书 JSON 的 SHA-256 为
 
 ```text
-c53a64062778ccbddd724e34c738a5fcdb23b97676ee2766479a45e0240c080b
+8714725620dd5c5d2d9ce9266b9302ec036f082485aedc3f454e03ae0cde4c9c
 ```
 
 这两个散列与执行前的冻结字节一致，LP 的双散列也与论坛指定对象一致。完整退出、最终标准输出及实际报告共同构成本次数值验收证据。此检查没有重新验证旧几何枚举；向原 1848 行及群等价种子的传递依赖上文明确给出的数学关系与已有原行恢复。

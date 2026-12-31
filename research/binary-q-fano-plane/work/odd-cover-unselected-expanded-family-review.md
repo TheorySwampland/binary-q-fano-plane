@@ -1,6 +1,6 @@
 # 两原型剪切家族诊断的独立静审
 
-结论：**PASS**。本次全文只读审查覆盖[诊断源码](odd-cover-unselected-expanded-family.py)、[准备说明](odd-cover-unselected-expanded-family.md)及[相对剪切证明](odd-cover-unselected-expanded-pair.md)。源码 SHA-256 为 `ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b`。第二次独立静审也通过了分支、枚举、分类与资源准入逻辑。
+结论：**PASS**。本次全文只读审查覆盖[诊断源码](odd-cover-unselected-expanded-family.py)、[准备说明](odd-cover-unselected-expanded-family.md)及[相对剪切证明](odd-cover-unselected-expanded-pair.md)。源码 SHA-256 为 `6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1`。第二次独立静审也通过了分支、枚举、分类与资源准入逻辑。
 
 本稿记录的是执行前审查。审查没有执行、编译或 AST 解析目标源码，没有运行枚举、消元或求解器，也没有产生新的兼容数、类别数或补全结论。唯一实际运行由负责人统一调度，授权预算为两 CPU 秒、150 MB。
 

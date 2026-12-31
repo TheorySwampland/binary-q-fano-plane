@@ -21,11 +21,11 @@
 
 关键输入 SHA-256 为：
 
-* 代数结果：`13ce7d147edbcc125d97937fd61d9379152aef454b228f65b55802eb00c70db1`。
-* 代数实际执行记录：`43a2aba742da7dbf32cc4cd5b23357847d22569624f4a6f0097f8c3327718f0d`。
-* 独立回代结果：`40ff6ac026a68734bef70eda7b8e4d4fac58001774ada4460bee2a43a5664194`。
-* 独立回代实际执行记录：`112dd54941b6d7c492ef2dca6756f56b171021a6739aaecb708538f4a64c926a`。
-* 变体几何：`22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6`。
+* 代数结果：`a81f174c442d00450f70c6934f8c51c959aefebcc1b77fe0a47ac72061a850bb`。
+* 代数实际执行记录：`a0f5c6da9493eb6de53c8239a42246bf2ca75e558f8d634f95e72db4f24bc9d3`。
+* 独立回代结果：`359109f81aa551eb01eb505d7f1cf67751c77da3da8863a63430882fcca5b31b`。
+* 独立回代实际执行记录：`04b3b3c2732da188c3318d33fb7aa266e9c9d43ff2b35a543d3f9df7aa1c423a`。
+* 变体几何：`f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7`。
 
 ## 原种子的几何验证
 
@@ -90,6 +90,6 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 实际验收必须同时取得完整退出码零、最终标准输出 `complete=true`、`within_budget=true`，以及汇总报告绑定的两个完整模型散列；最终标准输出记录写报告与取散列后的全进程 CPU 和峰值 RSS。标准输出最后一段自身的序列化与打印不包含在该采样值内。Root 另保存实际执行记录，不用预先填写成功资源或生成空模型。
 
-**fractional_checker_prepare** 已全文核验十项前置散列和实际证书字段、119 块来源、完整图目录及原始关联；**branch_review** 已全文核验独立缓存、单次输出、资源守卫、失败阶段及数学完整性，两者均为静态 PASS，没有执行、导入、编译或修改研究源码。冻结源码 SHA-256 为 `1d269e3a53cc0371c4532eca632bfac6ada5bf535bed25cd8e6c7942cdc66b95`。
+**fractional_checker_prepare** 已全文核验十项前置散列和实际证书字段、119 块来源、完整图目录及原始关联；**branch_review** 已全文核验独立缓存、单次输出、资源守卫、失败阶段及数学完整性，两者均为静态 PASS，没有执行、导入、编译或修改研究源码。冻结源码 SHA-256 为 `53a4de802011dae593e25f9939759b3092cb16a2bdbda3e8c15e6f76df95aae2`。
 
 本稿与源码属于新的准备批次，不修改已冻结的三类认证、旧 119 块排除或分数诊断产物。当前仅完成源码与计划，尚无新的候选数、零行数或补全判断。

@@ -5,11 +5,11 @@
   "checkpoint_limit": "Only prepared inputs and diagnostic logs remain; no native search state or learned clauses are retained.",
   "command": [
     "/private/tmp/binary-q-fano-uv-cache/builds-v0/.tmpKIvblw/bin/python",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/affine_cover_basis_search.py",
     "--worker-input",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30",
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30",
     "--worker-output",
-    "/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30-probe"
+    "/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/affine-cover-basis-30-probe"
   ],
   "configured_conflict_limit": 1,
   "elapsed_seconds": 0.12,
@@ -71,7 +71,7 @@
   },
   "outer_limit_seconds": 2,
   "peak_combined_rss_bytes": 33947648,
-  "prepared_encoding_sha256": "c5c01cce569e13a7a06d5d6d1b77a2a7ac90f3d9623f296e2d8f0e9910332a98",
+  "prepared_encoding_sha256": "47678c1afa6d99fe73b846634c1c996a36a9da6cf342fccd991f76a1359fa2d9",
   "probe_only": true,
   "process_group": 6902,
   "process_usage": [

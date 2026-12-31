@@ -2,7 +2,7 @@
 
 审查结论为 **PASS：固定残余模型的 CNF 生成、完整赋值解析、原空间验证及 369 块 packing 提取通过静态审查**。本次只读取[源码](odd_cover_unselected_completion.py)，没有执行它，没有调用求解器、数值枚举或联网，也没有重新计算散列。本记录不包含实际 SAT、UNSAT 或 packing 证书。
 
-审查版本 SHA-256 为 `f93e0b80597d3026eff2ae4ffa2ab60218d448cefb6b41d82c515a198e9d4165`，由负责人提供。审查日期为 2026-09-06。数学模型的前提见[残余模型静态审查](odd-cover-unselected-residual-review.md)；本次范围仅是固定 119 块种子的补全。
+审查版本 SHA-256 为 `e72464fb8be7cac15c0c4eec87cf7efb6ed0897e97647abcb06c916072cd32a3`，由负责人提供。审查日期为 2026-09-06。数学模型的前提见[残余模型静态审查](odd-cover-unselected-residual-review.md)；本次范围仅是固定 119 块种子的补全。
 
 ## 来源与入口
 
@@ -10,9 +10,9 @@
 
 | 输入 | SHA-256 |
 | --- | --- |
-| [完整残余数据](data/odd-cover-unselected-residual.json) | `f01e3737ee09f7d8251385f155f075254556dbe323a911cdbbbd236b18f414e2` |
-| [残余枚举源码](odd-cover-unselected-residual.py) | `e0df337725dde89ef268a6b46f4027899edf04f968d04ecea5382326172d1bcb` |
-| [固定 119 块结果](data/odd-cover-unselected-coupling.json) | `22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c` |
+| [完整残余数据](data/odd-cover-unselected-residual.json) | `094c0a7eec8ea0fbd7bd69e870fedc45684bb40192003ee3ea26aa6a52ec0f6e` |
+| [残余枚举源码](odd-cover-unselected-residual.py) | `63dbd3022c6c53b45158e70562bd890310f57c0aef5780939c649e2c399bc2d2` |
+| [固定 119 块结果](data/odd-cover-unselected-coupling.json) | `7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3` |
 
 默认入口只调用 `prepare()`，写出 CNF、几何来源和编码记录，不导入或启动求解器。正例验证必须由调用方明确调用 `verify_witness(model_path)`。源码没有 UNSAT 证明验证路径；解析或检查失败不会产生无解结论。
 

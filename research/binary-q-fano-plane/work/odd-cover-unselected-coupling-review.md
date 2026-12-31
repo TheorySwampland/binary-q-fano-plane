@@ -2,7 +2,7 @@
 
 审查结论为 **PASS：理论动作、规范化和完整源码通过静态审查**。这一结论针对 119 块方案的运行前准备态，不含运行结果。本次独立审查没有执行程序、求解器、数值检查或网络访问，也没有创建启动声明或结果文件。
 
-本审查先完整阅读 [`ENTRY.md`](../ENTRY.md)，再审查[七双占构造](odd-cover-unselected.md)、[冻结的 35 块证书](data/odd-cover-unselected-35.json)及[七组耦合源码](odd-cover-unselected-coupling.py)。审查日期为 2026-09-06。源码 SHA-256 为 `b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08`；该值由团队的只读散列记录提供，本次独立审查没有重新计算散列。
+本审查先完整阅读 [`ENTRY.md`](../ENTRY.md)，再审查[七双占构造](odd-cover-unselected.md)、[冻结的 35 块证书](data/odd-cover-unselected-35.json)及[七组耦合源码](odd-cover-unselected-coupling.py)。审查日期为 2026-09-06。源码 SHA-256 为 `8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641`；该值由团队的只读散列记录提供，本次独立审查没有重新计算散列。
 
 ## 审查范围
 
@@ -83,7 +83,7 @@ C_0,\qquad \sigma_{f_0+f_i}C_i\in\mathcal F_i\quad(i>0).
 
 | 输入 | SHA-256 |
 | --- | --- |
-| [35 块证书](data/odd-cover-unselected-35.json) | `7d8663220d9e33afb3d8c7ddc6ba891cfd93d58c835059267d8551086cd51d5e` |
+| [35 块证书](data/odd-cover-unselected-35.json) | `2db9d07feae5a38906d86cedcf45709e6cf11eb41d0dca503c8c017b8f84e204` |
 | [七维提升源码](odd-cover-unselected-lift.py) | `20c76f9fda9d2c068e1f1cc1fd750a965feebff9dd01f78f34984eaec3ff985f` |
 | [点商证书](data/odd-cover-unselected-lift.json) | `3bfc4c4d30508c57fde481f7536d575fa485418e625987aa8ecb79d71768635c` |
 | [点商搜索源码](odd-cover-unselected.py) | `e9d6920b853a31805fd93f9721ea66fe0187ab6fff23e4434e8f107724292893` |

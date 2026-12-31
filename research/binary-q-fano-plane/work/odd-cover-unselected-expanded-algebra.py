@@ -30,12 +30,12 @@ OLD_ALGEBRA = DATA / "odd-cover-unselected-family-algebra.json"
 OLD_REVIEW = DATA / "odd-cover-unselected-family-algebra-result-review.json"
 GL_THEOREM = WORK / "odd-cover-unselected-family.md"
 INPUTS = {
-    EXPANDED: "22f69d0a3f7887768dc59eca4ae657545a5a957b4ed40f7d03d1fe91ac7646d6",
-    PRODUCER: "ca1539fbac5a1228ecf7a87bf538fe85c01b3257d4ae0b73a74b9241f4fe056b",
-    REVIEW: "56a3b05ffba1aec1b5cb1dd046731a913ddc6fd044c37da83adee0cc6be4d587",
-    REVIEW_EXECUTION: "9a8b9310e56678f71459dc111fd3ce282edc90d7bc453089e439c18e190ede06",
-    OLD_ALGEBRA: "ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7",
-    OLD_REVIEW: "4b89e44103c699f864526dc717567e8342df78f30224f2f9b7ff532f6981aeed",
+    EXPANDED: "f1bd135d23ac7b66f889ad9743e42d6fd534af3f79d9108035fb21411fc8c3a7",
+    PRODUCER: "6a7a394c255dc2dbd8fbcbcb05c471a6dfa1c2a6b92af0835a9ef0526b90d1e1",
+    REVIEW: "dacdc4da5c7d622c574928b2af776ee7ba2095d9cd4eb6b156dac5cddf01d5f5",
+    REVIEW_EXECUTION: "c1c50a0eb64d48188a3201995f1686e50563a96193dca8e3e9ceb8586ad65bd6",
+    OLD_ALGEBRA: "e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb",
+    OLD_REVIEW: "92f1e88b2d2d1ff8fdf946178953d3bdb60427e239a6efd44c6ccdfac13899f0",
     GL_THEOREM: "80b3f27c3d78c0b0327e0ac9d1172030f35cc00b5fcfedc387e19cbb18d952c1",
 }
 POINT_LABELS = (4, 1, 3, 7, 6, 5, 2)

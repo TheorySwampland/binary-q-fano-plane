@@ -22,9 +22,9 @@
 
 * [完整 CNF](data/odd-cover-unselected-completion.cnf)，637924 字节，SHA-256 `a57980e089cefa65a4f67e0a64ff9f5048a3ea796e34df00fd3b872fa73cccb4`。
 * [变量、原线及子句来源](data/odd-cover-unselected-completion.geometry.json)，SHA-256 `7de236f6ffa4ac806134d07aab2b41bf5e16ec6bf841b57b7f5ea85b4de17382`。
-* [编码清单](data/odd-cover-unselected-completion.encoding.json)，SHA-256 `02f46c0115a6a78d93833e6fb11254139d3b2b7a8dad6837bf84713f40e23cd0`。
+* [编码清单](data/odd-cover-unselected-completion.encoding.json)，SHA-256 `2345d523b06604dde2df1b432bc66c8b0e20cd80deb33010d582e0853307d931`。
 
-源码 SHA-256 为 `f93e0b80597d3026eff2ae4ffa2ab60218d448cefb6b41d82c515a198e9d4165`，通过[独立静态审查](odd-cover-unselected-completion-source-review.md)。一次默认准备的内部 CPU 时间为 0.061042 秒、峰值 RSS 为 47,677,440 字节，均在最后编码清单写出前测量；外层完整进程记录为 user 0.08 秒、sys 0.01 秒。准备未调用求解器。
+源码 SHA-256 为 `e72464fb8be7cac15c0c4eec87cf7efb6ed0897e97647abcb06c916072cd32a3`，通过[独立静态审查](odd-cover-unselected-completion-source-review.md)。一次默认准备的内部 CPU 时间为 0.061042 秒、峰值 RSS 为 47,677,440 字节，均在最后编码清单写出前测量；外层完整进程记录为 user 0.08 秒、sys 0.01 秒。准备未调用求解器。
 
 [独立全子句审查](odd-cover-unselected-completion-review.md)逐条核对了 46585 个子句，重建 1898 个变量与原候选的双射、1848 条原行来源和 13286 次关联，确认没有额外约束。其[机器报告](data/odd-cover-unselected-completion.review.json)绑定上述三个核心散列，全部输入在检查前后保持不变。唯一审查记录 CPU 0.060340 秒、RSS 44,040,192 字节，外层完整进程为 user 0.08 秒、sys 0.01 秒。
 
@@ -44,7 +44,7 @@
 
 [薄运行器](odd_cover_unselected_completion_run.py)直接复用已审查并冻结的 `odd_cover_section_run.run_stage`，不复制进程监视器。它只临时调整原阶段的六项设置，并在 `finally` 中全部恢复：原生时间十秒、外层十五秒、RSS 预算 400 MB/采样停止 380 MB、证明文件采样停止 50 MB，以及本批证明路径。
 
-薄运行器 SHA-256 为 `a15374db5582124cc0aed31f0f0adcdb37cc1d344b229662d714a31ee1b8acb0`，通过[独立静态审查](odd-cover-unselected-completion-run-review.md)。默认准备冻结的[运行配置](data/odd-cover-unselected-completion.run-config.json) SHA-256 为 `f1999963f00498ecb458e60b51a390e5f4020ba6d0a8ce212196fbf188676d58`；准备后另行只读复核了全部绑定及尚未出现任何原生运行输出的状态。负责人调度的唯一执行命令为：
+薄运行器 SHA-256 为 `a15374db5582124cc0aed31f0f0adcdb37cc1d344b229662d714a31ee1b8acb0`，通过[独立静态审查](odd-cover-unselected-completion-run-review.md)。默认准备冻结的[运行配置](data/odd-cover-unselected-completion.run-config.json) SHA-256 为 `a52d8fe002e029ff338d48599da3b4990412e0c692197e86cada3082e3698328`；准备后另行只读复核了全部绑定及尚未出现任何原生运行输出的状态。负责人调度的唯一执行命令为：
 
 ```sh
 env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd_cover_unselected_completion_run.py --run-prepared

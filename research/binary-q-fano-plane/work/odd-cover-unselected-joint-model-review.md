@@ -91,10 +91,10 @@ Root 的唯一实际调用记录为 `c29d8f`，正常退出 **0**。报告中的
 
 冻结 SHA-256 为：
 
-* 检查源码：`87a573953109232417299952bc5f040d765bf32a16b137f454744148e59892d4`。
-* 配置：`a2e92895d4e84479bc6c1f52c85cdeb3e8291841c6c943d1e57688e1ace9f33c`。
-* 唯一 claim：`cb5c8bf5cf31c571018c307d2132419e300003ffd1f1c64b43d9f8cd6158a340`。
-* 实际报告：`03dfa2ad1906217dfa95891819a87434a7209dc31980ae01f62c4b1575c2ad49`。
-* Root 执行记录：`978ed52019cf0997d120d35edefded9ef22d1df3d81e0a54a5b01c5ec4628615`。
+* 检查源码：`bb4dc9d6092efa13285ba49a8627fd87aa9b1dcb96fd52a2e6864ed45e8ff2bf`。
+* 配置：`dbd6c74fffafd1e39e2642dd1a457688dfff1eda93cac5009890a2192afdca79`。
+* 唯一 claim：`2ce9b362e04d8cbfeda9f923d90056848b04082fe09a3c1be6a82580f231dcef`。
+* 实际报告：`1723f81b1af94ada7c22f60b0ffb0a0bde0d3752e45003223a14c175b312442d`。
+* Root 执行记录：`ba6ba279a76afcb9aa2f1b16e09d3dd77f680d3db2453959da32209ccdec6f9a`。
 
 检查没有生成新的候选目录或改变原模型，也没有调用 SAT 求解器。报告中的 `sat_status=null`、`global_nonexistence_claimed=false` 保持明确：固定二十一邻块完整模型的可满足性仍未决定。实际报告、执行记录与本稿的最终转录已由同一独立审者全文核对通过；没有重跑检查。

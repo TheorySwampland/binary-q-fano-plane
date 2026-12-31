@@ -102,7 +102,7 @@ M\text{ 的列为 }(6,1,2),\quad S\text{ 的列为 }(3,4,1).
 
 负责人批准一次不超过一 CPU 秒、100 MB 的小诊断，并在独立静审通过后完成唯一实际执行，退出码为零、标准错误为空。[执行记录](data/odd-cover-unselected-family-algebra.execution.json)直接转录负责人实际工具输出，没有补跑计时器或重复源码。写出报告后的进程总 CPU 为 **0.033191 秒**，峰值 RSS 为 **26,263,552 字节**；`complete` 与 `within_budget` 均为真。该测量包含 Python 导入及报告序列化，仍早于最终标准输出自身的序列化与打印。JSON 内写出前记录为 0.012253 CPU 秒、26,181,632 字节；前者从主函数计时起点计算，不含所有导入。
 
-最终源码 SHA-256 为 `ded5ac8febe1a5fb47971adf3cea4c3b1ff3ae5c652e0ca95b2c64b1ed84454c`，结果 SHA-256 为 `ed9a528298697d906f98b90b7eb5e3fdda71a7342108d35e5e233afd7def85d7`。唯一实际命令为：
+最终源码 SHA-256 为 `bc88d56c596806bc82e821d4636fccb35b69e98f0eb71bcc7a3a1a1286bddf4f`，结果 SHA-256 为 `e6afddb2cd7e67e0200cbff30b775ff2bd74b11e1af442ac71bcbbdefb994ebb`。唯一实际命令为：
 
 ```sh
 env UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --no-project python research/binary-q-fano-plane/work/odd-cover-unselected-family-algebra.py

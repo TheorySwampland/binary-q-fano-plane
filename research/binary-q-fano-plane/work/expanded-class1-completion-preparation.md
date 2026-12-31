@@ -2,7 +2,7 @@
 
 **当前为 PREPARED：前置独立几何回代已通过，编码源码已准备；尚未生成 CNF，也未决定新类一的可补全性。** [编码源码](expanded-class1-completion.py)已经绑定独立检查器的冻结源码、PASS 报告、启动声明与 Root 保存的实际成功退出记录，九项输入散列均有真实值。唯一编码仍交 Root 安排。
 
-本批只处理完整七变体编号为 $(32,39,34,38,36,37,35)$ 的认证类一。其[原始几何](data/odd-cover-unselected-expanded-residual.class1.geometry.json)由[双种子生产程序](odd-cover-unselected-expanded-residual.py)实际生成，保存 1821 个合法原始块变量及 1848 条原始残余覆盖行。几何文件 SHA-256 为 `4ae9016b40805e9d5d5d1cb28d233c47ef4eb9bc654662bca6ec50a3da34dcf7`。完整原几何已经[独立回代](data/odd-cover-unselected-expanded-residual-result-review.json)及其[实际成功执行记录](data/odd-cover-unselected-expanded-residual-result-review.execution.json)确认，不能只用生产文件内部的 `complete` 字段代替。
+本批只处理完整七变体编号为 $(32,39,34,38,36,37,35)$ 的认证类一。其[原始几何](data/odd-cover-unselected-expanded-residual.class1.geometry.json)由[双种子生产程序](odd-cover-unselected-expanded-residual.py)实际生成，保存 1821 个合法原始块变量及 1848 条原始残余覆盖行。几何文件 SHA-256 为 `8981c126ee5cbacb7ec0b31162a1f15dd0edf35c619c2061afca3c2133670a58`。完整原几何已经[独立回代](data/odd-cover-unselected-expanded-residual-result-review.json)及其[实际成功执行记录](data/odd-cover-unselected-expanded-residual-result-review.execution.json)确认，不能只用生产文件内部的 `complete` 字段代替。
 
 ## 绑定边界
 
@@ -12,10 +12,10 @@
 
 回代绑定散列为：
 
-* 源码：`3b9c7749eb18cbbbaa7272b8bebacc3d8eba8b1e99f1b9606ec9e481559eec4e`。
-* 启动声明：`e7dc82e2bfca6b1fb483b52ea250389413ad7f3b67efd256e84ceec47f474e5a`。
-* PASS 报告：`f3831068123d75ca9d92cc853dd943c30f992698ca2fd5e64bb373ca3eb9b2e7`。
-* 实际执行记录：`3da8a59218d6b4a8adab6f4e764926954d170bdf427d6b7e4a98ddc4998057ad`。
+* 源码：`dbe60de81aa7ba57b220190fd3a02496f519e65bf5ab770d12e6be8301737501`。
+* 启动声明：`9dca007834dbcb09843f2b2315bbe70e19bb3f167c9833074d60acb7124ef769`。
+* PASS 报告：`a4934e12d34f3f878475c9af12e3a3547351bbcded4c376b159a39495d01743c`。
+* 实际执行记录：`80c98e8f03e32c21d5fe5afc8fe61c9aaa8cfac7b8342753e9b2a6e9204876a2`。
 
 编码源码同时核对回代覆盖完整类一原几何、源与启动声明、类一几何输入散列，以及实际执行记录中的源码／声明／结果散列、退出码与写后预算。回代报告还确认了类二的固定三行矛盾；这个总体排除标志不适用于类一，本批不为类二生成 CNF，也不读取其几何内容。
 

@@ -2,9 +2,9 @@
 
 **Root 已唯一完成完整原行编码：1821 个变量、1848 条 ALO、41139 条逐对 AMO，共 42987 条子句，实际逐字读回全部通过。** [编码结果](data/expanded-class1-completion.json)及其[实际执行记录](data/expanded-class1-completion.execution.json)显示完整退出码零，最终 `complete`、`within_budget` 均为真；写报告并取散列后的绝对进程 CPU 为 0.101925 秒，峰值 RSS 为 42,041,344 字节。尚未执行 SAT 或 DRAT，新类一的可补全性仍未决定。
 
-[执行前说明](expanded-class1-completion-preparation.md)已按原字节保留，SHA-256 为 `c7974cdc8c9cb93384978d7f00f752a0be6d379d8d5b3444a0357cf20a2a7525`。[编码源码](expanded-class1-completion.py)保持冻结，已经绑定独立检查器的源码、PASS 报告、启动声明与实际成功退出记录；九项输入均在编码结束时再次确认原散列。
+[执行前说明](expanded-class1-completion-preparation.md)已按原字节保留，SHA-256 为 `eff35f02a88d2797f8942da22484fc718e5d0ef5ee03813548ca93c21fa0f0bb`。[编码源码](expanded-class1-completion.py)保持冻结，已经绑定独立检查器的源码、PASS 报告、启动声明与实际成功退出记录；九项输入均在编码结束时再次确认原散列。
 
-本批只处理完整七变体编号为 $(32,39,34,38,36,37,35)$ 的认证类一。其[原始几何](data/odd-cover-unselected-expanded-residual.class1.geometry.json)由[双种子生产程序](odd-cover-unselected-expanded-residual.py)实际生成，保存 1821 个合法原始块变量及 1848 条原始残余覆盖行。几何文件 SHA-256 为 `4ae9016b40805e9d5d5d1cb28d233c47ef4eb9bc654662bca6ec50a3da34dcf7`。完整原几何已经[独立回代](data/odd-cover-unselected-expanded-residual-result-review.json)及其[实际成功执行记录](data/odd-cover-unselected-expanded-residual-result-review.execution.json)确认，不能只用生产文件内部的 `complete` 字段代替。
+本批只处理完整七变体编号为 $(32,39,34,38,36,37,35)$ 的认证类一。其[原始几何](data/odd-cover-unselected-expanded-residual.class1.geometry.json)由[双种子生产程序](odd-cover-unselected-expanded-residual.py)实际生成，保存 1821 个合法原始块变量及 1848 条原始残余覆盖行。几何文件 SHA-256 为 `8981c126ee5cbacb7ec0b31162a1f15dd0edf35c619c2061afca3c2133670a58`。完整原几何已经[独立回代](data/odd-cover-unselected-expanded-residual-result-review.json)及其[实际成功执行记录](data/odd-cover-unselected-expanded-residual-result-review.execution.json)确认，不能只用生产文件内部的 `complete` 字段代替。
 
 ## 绑定边界
 
@@ -14,10 +14,10 @@
 
 回代绑定散列为：
 
-* 源码：`3b9c7749eb18cbbbaa7272b8bebacc3d8eba8b1e99f1b9606ec9e481559eec4e`。
-* 启动声明：`e7dc82e2bfca6b1fb483b52ea250389413ad7f3b67efd256e84ceec47f474e5a`。
-* PASS 报告：`f3831068123d75ca9d92cc853dd943c30f992698ca2fd5e64bb373ca3eb9b2e7`。
-* 实际执行记录：`3da8a59218d6b4a8adab6f4e764926954d170bdf427d6b7e4a98ddc4998057ad`。
+* 源码：`dbe60de81aa7ba57b220190fd3a02496f519e65bf5ab770d12e6be8301737501`。
+* 启动声明：`9dca007834dbcb09843f2b2315bbe70e19bb3f167c9833074d60acb7124ef769`。
+* PASS 报告：`a4934e12d34f3f878475c9af12e3a3547351bbcded4c376b159a39495d01743c`。
+* 实际执行记录：`80c98e8f03e32c21d5fe5afc8fe61c9aaa8cfac7b8342753e9b2a6e9204876a2`。
 
 编码源码同时核对回代覆盖完整类一原几何、源与启动声明、类一几何输入散列，以及实际执行记录中的源码／声明／结果散列、退出码与写后预算。回代报告还确认了类二的固定三行矛盾；这个总体排除标志不适用于类一，本批不为类二生成 CNF，也不读取其几何内容。
 
@@ -81,11 +81,11 @@ env PYTHONOPTIMIZE=0 UV_CACHE_DIR=/private/tmp/binary-q-fano-uv-cache uv run --n
 
 实际冻结产物的 SHA-256 为：
 
-* 源码：`33ebbd2e77d47fb1ca324386d54352fa8d1bd72adcff7d42847b4f5e93255241`。
-* 启动声明：`4798a2531a371a30d44d133fc9f9b1c02249ce0e286c3fa2410246d15f6fa15e`。
-* CNF：`a3178ad828ace2507833145725885f63b6fa27bf3098eeeb23855552d77d3f24`。
-* 结果报告：`1d04778482c9a0c08d5ea2ee3740d8da93b3fb34664cc9756ed2b7c2c67ea47c`。
-* 实际执行记录：`55f6488f21f09e5e4a5e56ff43801a418b4d0fdd63a7c99efe0ee4d99081e3e1`。
+* 源码：`0cfec1e4d4fa9a8cca7e88ee25a75ccd47f6b0fcc572fce13c33fdf514b85106`。
+* 启动声明：`ff15f164ace9925350f0c994cbe0d753e27ab4175dca32ceef45af33b6ead659`。
+* CNF：`cb1784e87b27164b8603d8e13ada7238db83c687060944fb04f568f72a6ad2cf`。
+* 结果报告：`b6a07256d0feb06dd3c1f91e8c4e52196a689ae270e0d37046da1004f79091f5`。
+* 实际执行记录：`55b7d355b8f0ce684122985f061b47d1639d9a4ac1422d04e2e66cab7d71eff9`。
 
 本批没有重建候选，也没有运行 SAT、DRAT 或传播搜索。编码完成只证明生成了固定类一完整原行问题的等价 CNF，可满足性继续未决。后续唯一求解驱动另行准备，使用新前缀，不重跑本编码源码。
 

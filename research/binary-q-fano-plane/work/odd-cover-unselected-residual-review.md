@@ -2,7 +2,7 @@
 
 审查结论为 **PASS：完整候选、原始行、过滤见证、关联记录及完成标志通过静态审查**。本记录审查运行前准备的模型生成程序，没有执行脚本、求解器、数值枚举或联网，也没有产生枚举结果。静态 PASS 不表示固定 119 块已经被证明可以补全或不可补全。
 
-本次在已完整阅读 [ENTRY.md](../ENTRY.md)的范围内，审查了[残余模型源码](odd-cover-unselected-residual.py)及[模型说明](odd-cover-unselected-residual.md)。源码 SHA-256 为 `e0df337725dde89ef268a6b46f4027899edf04f968d04ecea5382326172d1bcb`，由负责人提供，本审查未重新计算散列。审查日期为 2026-09-06。
+本次在已完整阅读 [ENTRY.md](../ENTRY.md)的范围内，审查了[残余模型源码](odd-cover-unselected-residual.py)及[模型说明](odd-cover-unselected-residual.md)。源码 SHA-256 为 `63dbd3022c6c53b45158e70562bd890310f57c0aef5780939c649e2c399bc2d2`，由负责人提供，本审查未重新计算散列。审查日期为 2026-09-06。
 
 ## 数学模型的等价性
 
@@ -26,8 +26,8 @@
 
 | 输入 | SHA-256 |
 | --- | --- |
-| [119 块结果](data/odd-cover-unselected-coupling.json) | `22a64922616f307a795deaaacc5ee140eab8752f6d5c9c09e0a5cfc57e6afe4c` |
-| [119 块产生源码](odd-cover-unselected-coupling.py) | `b8b4f6e976dc9b2b4ada59e5e6e506fea4de21248ab4c140a7e68b79d880ae08` |
+| [119 块结果](data/odd-cover-unselected-coupling.json) | `7498efa83f91ebf10a1474561b268f5c4a4163c697314021e8eaa48ea7f7b4b3` |
+| [119 块产生源码](odd-cover-unselected-coupling.py) | `8a229310cc45497a1ad52cf046ee34b9cf2728ba1cb452732e5668d77dcba641` |
 
 两个散列均在解析结果前检查。随后重新从 119 个原七维基构造全部子空间、线与点关联，核对基向量范围、维数、块互异性、\(B\) 未选、交维数分布、七条 \(B\) 线三重、812 条外线单重，以及 \(B\) 点度 23 和外点度分布。
 

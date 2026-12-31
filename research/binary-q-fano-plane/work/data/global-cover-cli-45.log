@@ -9,8 +9,8 @@ c Using CCAnr from 'CCAnr: A Conf. Checking Based Local Search Solver [...]'
 c       by Shaowei Cai, Chuan Luo, and Kaile Su, SAT 2015
 c Using Oracle code from 'Integrating Tree Decompositions [...]'
 c       by Tuukka Korhonen and Matti Jarvisalo, CP 2021
-c Executed with command line: /private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5 --threads 1 --verb 3 --maxtime 45 --maxmatrixrows 20000 --maxmatrixcols 40000 --autodisablegauss 0 --dumpresult /Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result /Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf
-c Reading file '/Users/Reiko/Project/Research/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf'
+c Executed with command line: /private/tmp/binary-q-fano-cms-cli-5.14.7-arm64/cryptominisat5 --threads 1 --verb 3 --maxtime 45 --maxmatrixrows 20000 --maxmatrixcols 40000 --autodisablegauss 0 --dumpresult /Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cli-result /Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf
+c Reading file '/Users/Reiko/Project/Research/Topic/binary-q-fano-plane/research/binary-q-fano-plane/work/data/global-cover-cli-45.cnf'
 c o -- header says num vars:          35419
 c o -- header says num clauses:      183014
 c -- clauses added: 180347
