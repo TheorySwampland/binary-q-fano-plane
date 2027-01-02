@@ -14,7 +14,7 @@
 
 ## 查重
 
-启动于 2026-12-12 UTC。research-task 的 [task/research-swarm/atlas/STATUS.state.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/archive/atlas/STATUS.state.md) 登记本题由 `t155` 研究完整存在性。[task/research-swarm/lean/screen/discrete.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/archive/lean/screen/discrete.md)（当时 SHA-256 为 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`）在下列范围未见精确覆盖。检索有时间和索引限制。
+启动于 2026-12-12 UTC。[research-swarm/archive/atlas/STATUS.state.md](https://github.com/ACACIA0047/research-swarm/blob/main/archive/atlas/STATUS.state.md) 登记本题由 `t155` 研究完整存在性。[research-swarm/archive/lean/screen/discrete.md](https://github.com/ACACIA0047/research-swarm/blob/main/archive/lean/screen/discrete.md)（当时 SHA-256 为 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`）在下列范围未见精确覆盖。检索有时间和索引限制。
 
 * [OpenAI math](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md)、[ten-proofs](https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/formalization.yaml)、[Anthropic formal-math](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md) 与发布目录。
 * [Google DeepMind PaperLib](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Combinatorics/BlockDesign/SubspaceDesign.lean#L100-L103) 给出设计定义。[普通 Steiner 系统](https://github.com/google-deepmind/formal-conjectures/blob/9c07ad104a66d835e6318480010d5c17f940adec/FormalConjectures/Wikipedia/SteinerSystem.lean) 和 [Hexagon 2611.01247v1](https://hexagonmath.org/pdf/2611.01247v1) 的普通 Fano 对象不满足题面。
